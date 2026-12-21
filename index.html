@@ -120,6 +120,7 @@ footer p+p{margin-top:6px}
 .trad .note2{font-family:var(--sans);font-size:12.5px;color:#7A6643;margin-top:6px}
 .m-badge{display:inline-flex;align-items:center;gap:6px;color:#4C3F28}
 .keys .m-badge{justify-self:start}
+.thick{margin:0;display:grid;grid-template-columns:minmax(0,1fr);gap:2px}.thick dt{font-family:var(--serif);font-size:17px;font-weight:600;color:var(--plate-ink);margin-top:8px}.thick dd{margin:0;font-size:15px;line-height:1.45;color:var(--plate-ink-2)}.thick .lk{font-family:var(--serif);font-size:17px}
 .rels{display:flex;flex-wrap:wrap;gap:6px}
 .rc{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-family:var(--sans);font-size:13px;color:#4C3F28;border:1px solid var(--plate-line);border-radius:999px;padding:4px 10px}
 .rc i{width:10px;height:10px;border-radius:50%}
@@ -537,7 +538,11 @@ function card(soft){
     h=`<button type="button" class="back" id="back">← All religions</button>
     <div class="k"><i style="background:${r.color}"></i>${esc(GROUPS.find(x=>x[0]===r.g)[1])}</div>
     <h2>${esc(r.name)}</h2>
+    ${r.parent&&rel(r.parent)?`<div class="rels"><button type="button" class="rc" data-r="${r.parent}">Part of: ${esc(rel(r.parent).name)}</button></div>`:''}
     <p>${esc(r.intro)}</p>
+    ${(()=>{const kids=R.filter(x=>x.parent===r.id);return kids.length?`<div><div class="sub">Named traditions</div><div class="rels">${kids.map(k=>`<button type="button" class="rc" data-r="${k.id}"><i style="background:${k.color}"></i>${esc(k.name)}</button>`).join('')}</div></div>`:''})()}
+    ${(()=>{const T=r.thick;if(!T)return'';const sec=(h,a,pl)=>a&&a.length?`<div><div class="sub">${h}</div><dl class="thick">${a.map(x=>`<dt>${pl?`<button type="button" class="lk" data-go="${x[1]},${x[2]}">${esc(x[0])} →</button>`:esc(x[0])}</dt><dd>${esc(pl?x[3]:x[1])}</dd>`).join('')}</dl></div>`:'';
+      return sec('Gods and sacred beings',T.beings)+sec('Practice',T.practice)+sec('Sacred places',T.places,1)+sec('Sacred texts and oral tradition',T.texts)})()}
     <div class="rows">${rows}</div>
     <div><div class="sub">How it spread · click a step to go there</div><ul class="steps">${steps}</ul></div>
     ${(()=>{const fs=F.filter(f=>f.r.includes(r.id)).sort((a,b)=>(a.myth?-1e5:a.y0)-(b.myth?-1e5:b.y0));return fs.length?`<div><div class="sub">Figures</div><ul class="steps figs">${fs.map(figRow).join('')}</ul></div>`:''})()}
@@ -548,6 +553,7 @@ function card(soft){
 $('card').addEventListener('click',e=>{
   if(e.target.closest('#back')){if(st.fig){st.fig=null;card();return}return select(null,false)}
   const fb=e.target.closest('[data-f]');if(fb)return selectFig(fb.dataset.f);
+  const go=e.target.closest('[data-go]');if(go){const [lo,la]=go.dataset.go.split(',').map(Number);flyTo(lo,la);setZoom(2.2);return}
   const rb=e.target.closest('[data-r]');if(rb){st.fig=null;return select(rb.dataset.r)}
   const b=e.target.closest('[data-y]');if(b){stop();setYear(+b.dataset.y)}
 });

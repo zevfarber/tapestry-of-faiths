@@ -1,0 +1,35 @@
+# The Tapestry of Faiths: what goes up next
+
+Zev can suggest swaps, additions or a different order at any time: just say so in the thread, and the runs apply it.
+Three units a day (9:13, 14:13, 21:13 Israel time). Rewritten 21 Dec 2026, evening: named traditions first, to replace broad labels like "West African traditions" and give the globe depth.
+
+## Two kinds of unit
+- **Name it.** Split a broad label into a named tradition, with depth: its gods and sacred beings, its practice, its sacred places (clickable on the globe), its texts or oral corpus, 3-8 figures, and dated steps for where it is practised. The broad label shrinks as named traditions cover it, and is dropped once they do.
+- **Period.** One religion in one period: 8-12 figures and finer dated steps.
+
+## Round 1
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 1 | Period | Judaism, Second Temple (539 BCE - 70 CE) | Zerubbabel, Nehemiah, Simeon the Just, Ben Sira, Judah Maccabee, Teacher of Righteousness, Honi, Shammai, Philo, John the Baptist, Yohanan ben Zakkai | added 21 Dec 2026 |
+| 2 | Name it | Yoruba religion (Ìṣẹ̀ṣe), from "West African traditions" | Olódùmarè, the òrìṣà (Ọbàtálá, Ṣàngó, Ògún, Ọ̀ṣun, Yemọja, Èṣù), Ifá divination; Ile-Ife, Osun-Osogbo grove, Oyo; figures: Odùduwà (founder-king of tradition), Ṣàngó as king of Oyo; spread to Cuba, Brazil, Trinidad | queued |
+| 3 | Name it | Hinduism: Vaishnava, Shaiva and Shakta streams | the three great streams and their gods; Kashi, Vrindavan, Tirupati, Kamakhya; figures: Ramanuja, Madhva, Basava, Abhinavagupta, Chaitanya, Mirabai, Tulsidas | queued |
+| 4 | Name it | Lakota religion, from "Native North American traditions" | Wakȟáŋ Tȟáŋka, White Buffalo Calf Woman, the seven rites, Sun Dance, vision quest; Black Hills (Ȟe Sápa), Bear Butte; figures: Sitting Bull, Black Elk, Crazy Horse | queued |
+| 5 | Name it | Akan religion and Vodun of Dahomey | Akan: Onyame, the abosom, ancestors, the Golden Stool (Okomfo Anokye); Fon Vodun: Mawu-Lisa, Legba, the python temple at Ouidah, Abomey; spread to Haitian Vodou | queued |
+| 6 | Period | Hinduism, Vedic and Upanishadic (1500 - 300 BCE) | Vishvamitra and Vasishtha (seers of tradition), Yajnavalkya, Gargi, Maitreyi, Uddalaka Aruni, Shvetaketu, Panini; Kuru and Panchala, Videha | queued |
+| 7 | Name it | Aztec (Mexica) religion, from "Mesoamerican religion" | Huitzilopochtli, Tlaloc, Quetzalcoatl, Tezcatlipoca, the Templo Mayor, the calendar and the Fifth Sun; figures: Tlacaelel, Nezahualcoyotl, Moctezuma II | queued |
+| 8 | Name it | Classic Maya religion | the maize god, Chaak, K'awiil, the Popol Vuh's Hero Twins, the Long Count; Tikal, Palenque, Copán, Chichén Itzá; figures: K'inich Janaab Pakal, Lady K'ab'al Xook, Yax K'uk' Mo' | queued |
+| 9 | Name it | Norse religion, from "Germanic and Norse religion" | Odin, Thor, Freyja, Frey, the Æsir and Vanir, seiðr, blót; Uppsala, Lejre, Þingvellir; figures: Snorri Sturluson (recorder), Óláfr Tryggvason and Þorgeirr at the conversion of Iceland | queued |
+| 10 | Name it | Chinese popular religion: named cults | Mazu, Guan Yu, the Kitchen God, the City Gods, the Jade Emperor, ancestor halls; Meizhou island, Mount Tai; figures: Lin Moniang (Mazu), Guan Yu | queued |
+| 11 | Period | Buddhism, early sangha to Ashoka (450 - 100 BCE) | Ananda, Mahakashyapa, Shariputra, Mahaprajapati, Moggaliputta Tissa, Mahinda, Sanghamitta; the councils of Rajagriha and Vaishali | queued |
+| 12 | Name it | Yolŋu and Arrernte, from "Aboriginal Australian traditions" | Yolŋu: Djang'kawu, Wagilag sisters, bark-painting and song cycles; Arrernte: Altyerre, Uluru (Aṉangu), Mparntwe (Alice Springs) | queued |
+| 13 | Name it | Māori and Hawaiian religion, from "Polynesian religion" | Ranginui and Papatūānuku, Tāne, marae; Hawaiian Kāne, Kū, Lono, Pele, heiau, kapu; figures: Pāʻao (tradition), Kamehameha I, Kaʻahumanu ending kapu (1819) | queued |
+| 14 | Name it | Shona and Zulu religion, from "Bantu traditions" | Shona: Mwari, the mhondoro spirit mediums, Great Zimbabwe, the Matopos shrines, Nehanda; Zulu: uNkulunkulu, amadlozi, izangoma; figures: Mbuya Nehanda, Isaiah Shembe | queued |
+| 15 | Period | Christianity, apostolic to Nicaea (30 - 325 CE) | Peter, James the brother of Jesus, Mary Magdalene, Ignatius of Antioch, Polycarp, Justin Martyr, Irenaeus, Origen, Tertullian, Perpetua, Antony of Egypt, Constantine | queued |
+| 16 | Name it | Diné (Navajo) and Hopi religion | Diné: the Holy People, Changing Woman, the Blessingway, the four sacred mountains; Hopi: the katsinam, kivas, the Snake Dance, Oraibi | queued |
+| 17 | Name it | Igbo religion and the Dogon | Igbo: Chukwu, Ala, the chi, Nri kingdom; Dogon: Amma, the Nommo, the Sigi festival, the Bandiagara cliffs | queued |
+| 18 | Period | Islam, Prophet and Rashidun (610 - 661 CE) | Khadija, Abu Bakr, Umar, Uthman, Aisha, Fatima, Bilal, Salman the Persian, Abu Dharr | queued |
+| 19 | Name it | Inca state religion and Andean practice | Inti, Viracocha, Pachamama, the huacas and ceques of Cusco, Coricancha, capacocha; Pachacamac oracle; Taki Onqoy (1560s) | queued |
+| 20 | Name it | Tengrism and Mongolian shamanism, from "Steppe religion and Tengri" | Tengri, Umay, Eje, the ovoo cairns; Burkhan Khaldun; figures: Kököchü (Teb Tengri), Chinggis Khan | queued |
+
+## Later rounds
+Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kongo, Maasai, Oromo Waaqeffanna, Haudenosaunee, Anishinaabe Midewiwin, Inuit, Mapuche, Guaraní, Amazonian peoples by name, Igorot, Dayak, Toraja, Pacific islands by name); then ideas and concepts; then books and canons.

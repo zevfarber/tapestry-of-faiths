@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>The Tapestry of Faiths</title>
+<meta name="claude:search" content="The Tapestry of Faiths, a working prototype of a religion atlas: a spinning globe drawn like an antique map plate, with a time slider from 3500 BCE to today. About forty religions and traditions, from world religions to ancient and indigenous ones, appear as hand-coloured washes that spread across the world over time, with religious figures placed where and when they lived, and a mythic-time view for figures of sacred story, and each religion's start date is labelled as documented, conventional or theoretical. Similar to a historical atlas or a time-lapse map of world religions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&family=Archivo:wght@400;500;600&display=swap">
+<style>
+:root{
+  color-scheme:dark;
+  --black:#0C0D10;--black-2:#14161B;--black-3:#1C1F26;--line:#2A2E37;
+  --white:#F3EFE7;--white-2:#C9C4BA;--white-3:#8E8A81;
+  --gold:#C9A25C;--gold-2:#E2C078;
+  --plate:#EFE6D2;--plate-ink:#2E2516;--plate-ink-2:#4C3F28;--plate-ink-3:#7A6643;--plate-line:#BFAE8A;
+  --serif:"Newsreader",Georgia,serif;--text:"Source Serif 4",Georgia,serif;--sans:"Archivo",system-ui,sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--black);color:var(--white);font:17px/1.5 var(--text);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;line-height:1.08}
+p{margin:0}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold-2);outline-offset:3px}
+
+header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;padding:18px clamp(16px,3vw,36px) 8px;max-width:1400px;margin:0 auto}
+header h1{font-size:clamp(30px,3.6vw,46px);letter-spacing:-.015em}
+header h1 em{font-style:italic;font-weight:300;color:var(--gold-2)}
+header p{font-family:var(--sans);font-size:13px;color:var(--white-3)}
+header p b{color:var(--gold-2);font-weight:600}
+
+main{max-width:1400px;margin:0 auto;padding:0 clamp(16px,3vw,36px) 28px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(16px,2.5vw,32px);align-items:start}
+.stage{position:relative;aspect-ratio:1/1;max-height:min(78vh,820px);width:100%;margin-inline:auto;background:radial-gradient(circle at 50% 50%,rgba(201,162,92,.16),transparent 62%);touch-action:none;cursor:grab;user-select:none}
+.stage.drag{cursor:grabbing}
+canvas#globe{position:absolute;inset:0;width:100%;height:100%;display:block}
+#labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.lbl{position:absolute;transform:translate(-50%,-50%);font-family:var(--serif);font-style:italic;font-size:clamp(13px,1.35vw,17px);font-weight:500;color:#2a2114;white-space:nowrap;text-shadow:0 0 3px #f3ead6,0 0 6px #f3ead6,0 0 10px #f3ead6;transition:opacity .25s}
+.lbl.sel{font-weight:700;font-size:clamp(15px,1.6vw,20px)}
+.lbl.dim{opacity:.45}
+.org{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;border:1.5px solid #2a2114;background:#f3ead6}
+.org::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1.5px solid #2a2114;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{opacity:.9;transform:scale(.4)}100%{opacity:0;transform:scale(1.6)}}
+#loading{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--sans);font-size:14px;color:var(--white-3)}
+.zoom{position:absolute;right:6px;bottom:6px;display:flex;flex-direction:column;gap:6px}
+.zoom button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(20,22,27,.8);font-size:22px;line-height:1;cursor:pointer}
+.zoom button:hover{border-color:var(--gold)}
+.hintline{position:absolute;left:6px;bottom:8px;font-family:var(--sans);font-size:12.5px;color:var(--white-3);max-width:60%}
+
+/* card: the map plate */
+aside{background:var(--plate);color:var(--plate-ink);border:1px solid #3a3326;box-shadow:0 30px 60px rgba(0,0,0,.45);padding:20px 22px 22px;display:flex;flex-direction:column;gap:14px;min-height:300px}
+aside .k{font-family:var(--sans);font-size:12.5px;font-weight:600;color:#8A6B2F;display:flex;align-items:center;gap:8px}
+aside .k i{width:12px;height:12px;border-radius:50%;display:inline-block}
+aside h2{font-size:clamp(28px,2.6vw,36px);color:var(--plate-ink)}
+aside p{font-size:16px;line-height:1.5;color:var(--plate-ink-2)}
+.rows{display:flex;flex-direction:column;border-top:1px solid var(--plate-line)}
+.row{padding:11px 0;border-bottom:1px solid var(--plate-line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}
+.row .w{font-family:var(--sans);font-size:12.5px;font-weight:600;color:var(--plate-ink-3)}
+.row .d{font-family:var(--serif);font-size:19px;font-weight:500;color:var(--plate-ink);grid-column:1}
+.row p{grid-column:1/-1;font-size:15px}
+.badge{grid-row:1/3;grid-column:2;align-self:start;font-family:var(--sans);font-size:12px;font-weight:600;padding:4px 9px;border-radius:2px;border:1.5px solid currentColor;white-space:nowrap}
+.b-documented{color:#2F6B3A}.b-conventional{color:#8A6B2F}.b-theoretical{color:#9A3A2A;border-style:dashed}.b-unknown{color:#5E5A52;border-style:dotted}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.steps li button{all:unset;cursor:pointer;display:grid;grid-template-columns:76px minmax(0,1fr);gap:10px;padding:7px 4px;border-radius:2px;font-size:15px;line-height:1.35;color:var(--plate-ink-3);width:100%;box-sizing:border-box}
+.steps li button b{font-family:var(--sans);font-size:12.5px;font-weight:600;font-variant-numeric:tabular-nums;padding-top:2px}
+.steps li button.on{color:var(--plate-ink)}
+.steps li button.on b{color:#8A6B2F}
+.steps li button:hover{background:#F6EEDC}
+.steps li button:focus-visible{outline:2px solid #A3772B}
+.sub{font-family:var(--sans);font-size:12.5px;font-weight:600;color:#8A6B2F;margin-bottom:2px}
+.keys{display:flex;flex-direction:column;gap:10px}
+.keys div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:10px;align-items:start}
+.keys .badge{grid-row:auto;grid-column:auto;justify-self:start}
+.keys p{font-size:15px}
+.note{font-family:var(--sans);font-size:12.5px;line-height:1.45;color:#6E5C3C;border-top:1px dashed var(--plate-line);padding-top:10px;margin-top:auto}
+.back{all:unset;cursor:pointer;font-family:var(--sans);font-size:13px;font-weight:600;color:#8A6B2F;align-self:flex-start;padding:4px 0}
+.back:hover{color:var(--plate-ink)}
+
+/* time bar */
+.time{grid-column:1/-1;border-top:1px solid var(--line);padding-top:16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 22px;align-items:center}
+.yr{display:flex;align-items:center;gap:14px}
+#play{width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:var(--gold);color:var(--black);cursor:pointer;display:grid;place-items:center}
+#play:hover{background:var(--gold-2)}
+#year{font-family:var(--serif);font-size:clamp(32px,3.6vw,48px);font-weight:500;font-variant-numeric:tabular-nums;min-width:5.2em;line-height:1}
+.track{position:relative;padding:8px 0 26px}
+input[type=range]{width:100%;appearance:none;-webkit-appearance:none;background:transparent;height:44px;margin:0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:4px;background:linear-gradient(90deg,var(--gold) var(--p,50%),var(--line) var(--p,50%));border-radius:2px}
+input[type=range]::-moz-range-track{height:4px;background:var(--line);border-radius:2px}
+input[type=range]::-moz-range-progress{height:4px;background:var(--gold)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--white);border:3px solid var(--gold);margin-top:-9px}
+input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--white);border:3px solid var(--gold)}
+.ticks{position:absolute;left:11px;right:11px;bottom:4px;height:18px;font-family:var(--sans);font-size:12px;color:var(--white-3)}
+.ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}.ticks span:first-child{transform:none}.ticks span:last-child{transform:translateX(-100%)}
+.legend{grid-column:1/-1;display:flex;flex-direction:column;gap:12px}.chips{display:flex;flex-wrap:wrap;gap:6px}.gh{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--gold-2);margin-bottom:6px}
+.chip{display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:5px 12px 5px 9px;border:1px solid var(--line);border-radius:999px;background:var(--black-2);cursor:pointer;font-family:var(--sans);font-size:13.5px;color:var(--white-2)}
+.chip i{width:12px;height:12px;border-radius:50%}
+.chip:hover{border-color:var(--gold);color:var(--white)}
+.chip[aria-pressed=true]{border-color:var(--gold-2);color:var(--white);background:var(--black-3)}
+.chip.off{opacity:.45}
+
+footer{max-width:1400px;margin:0 auto;padding:8px clamp(16px,3vw,36px) 32px;font-family:var(--sans);font-size:13px;color:var(--white-3);line-height:1.5}
+footer p+p{margin-top:6px}
+
+/* figures */
+.fig{all:unset;position:absolute;display:flex;align-items:center;gap:5px;transform:translate(-7px,-50%);pointer-events:auto;cursor:pointer;padding:3px 0;font-family:var(--serif);font-size:13.5px;font-weight:500;color:#1f1a10;white-space:nowrap;text-shadow:0 0 3px #f3ead6,0 0 6px #f3ead6,0 0 9px #f3ead6}
+.fig:hover span,.fig.on span{text-decoration:underline;text-underline-offset:3px}
+.fig.on{font-weight:700;font-size:15px;z-index:2}
+.fig.dim{opacity:.4!important}
+.fig:focus-visible{outline:2px solid #A3772B}
+.mk{width:12px;height:12px;border-radius:50%;flex:none;display:inline-block;box-sizing:border-box}
+.fig i{width:12px;height:12px;border-radius:50%;flex:none;box-sizing:border-box}
+.m-hist i,.mk.m-hist{background:var(--c);border:2px solid #1f1a10}
+.m-acht i,.mk.m-acht{background:var(--c);border:2px solid #f3ead6;box-shadow:0 0 0 1.5px #1f1a10}
+.m-unc i,.mk.m-unc{background:linear-gradient(90deg,var(--c) 50%,#f3ead6 50%);border:2px solid #1f1a10}
+.m-trad i,.mk.m-trad{background:#f3ead6;border:2px dashed var(--c)}
+.fig.halo i{outline:2px dotted #A3772B;outline-offset:2px}
+.trad{border-left:3px solid #C9A25C;padding:4px 0 4px 14px;background:#F6EEDC}
+.trad{margin-top:8px}.tw{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-family:var(--sans);font-size:12.5px;font-weight:600;color:#6E5C3C;margin-bottom:4px}.tw i{width:10px;height:10px;border-radius:50%}.tw .badge{font-size:11px;padding:2px 6px}
+.note2{font-family:var(--sans);font-size:12.5px;color:#7A6643;margin-top:8px}
+.trad .note2{font-family:var(--sans);font-size:12.5px;color:#7A6643;margin-top:6px}
+.m-badge{display:inline-flex;align-items:center;gap:6px;color:#4C3F28}
+.keys .m-badge{justify-self:start}
+.rels{display:flex;flex-wrap:wrap;gap:6px}
+.rc{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-family:var(--sans);font-size:13px;color:#4C3F28;border:1px solid var(--plate-line);border-radius:999px;padding:4px 10px}
+.rc i{width:10px;height:10px;border-radius:50%}
+.rc:hover{background:#F6EEDC}
+.lks{display:flex;flex-direction:column;gap:4px}
+.lk{all:unset;cursor:pointer;font-family:var(--sans);font-size:13.5px;color:#8A6B2F;padding:4px 0}
+.lk b{color:var(--plate-ink);font-weight:600}
+.lk:hover{color:var(--plate-ink)}
+.steps small{font-family:var(--sans);font-size:12px;color:#8A7550}
+.steps.figs li button,aside>.steps li button{grid-template-columns:22px minmax(0,1fr);color:var(--plate-ink)}
+#mythbtn{min-height:44px;padding:8px 16px;border-radius:999px;border:1px dashed var(--gold);background:transparent;color:var(--gold-2);font-family:var(--sans);font-size:14px;font-weight:600;cursor:pointer}
+#mythbtn[aria-pressed=true]{background:var(--gold);color:var(--black);border-style:solid}
+body.myth #slider{opacity:.35}
+body.myth #year{font-style:italic;color:var(--gold-2)}
+@media(max-width:900px){
+  main{grid-template-columns:1fr}
+  .stage{max-height:none}
+  .time{grid-row:2}
+  aside{grid-row:3}
+}
+@media(max-width:600px){
+  .ticks span:nth-child(even){display:none}
+  .time{grid-template-columns:1fr}
+  .hintline{display:none}
+}
+@media(prefers-reduced-motion:reduce){.org::after{animation:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>The Tapestry of Faiths <em>through space and time</em></h1>
+  <p><b>Working prototype</b> · Prisma · areas are rough sketches, not researched borders</p>
+</header>
+
+<main>
+  <div class="stage" id="stage">
+    <canvas id="globe" aria-label="Globe showing where religions were practised in the chosen year"></canvas>
+    <div id="labels"></div>
+    <div id="loading">Loading the map…</div>
+    <div class="hintline">Drag to turn the globe. Click a coloured area to open its religion.</div>
+    <div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button></div>
+  </div>
+
+  <aside id="card" aria-live="polite"></aside>
+
+  <div class="time">
+    <div class="yr">
+      <button type="button" id="play" aria-label="Play"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path id="playicon" d="M5 3l10 6-10 6z" fill="currentColor"/></svg></button>
+      <div id="year" aria-live="off">500 BCE</div>
+      <button type="button" id="mythbtn" aria-pressed="false">Mythic time</button>
+    </div>
+    <div class="track">
+      <input type="range" id="slider" min="-3500" max="2025" step="5" value="-500" aria-label="Year">
+      <div class="ticks" id="ticks"></div>
+    </div>
+    <div class="legend" id="legend" role="group" aria-label="Religions"></div>
+  </div>
+</main>
+
+<footer>
+  <p>Map: Natural Earth coastlines, rivers, lakes and shaded relief (public domain), drawn in the colours of an old atlas plate. Religion areas are hand-placed circles for this prototype only: they show the rough region and order of spread, not borders, majorities or numbers.</p>
+  <p>Date labels follow the Atlas brief: documented, conventional, theoretical, and unknown where no beginning can be dated.</p>
+</footer>
+
+<script src="religions.js"></script>
+<script src="figures.js"></script>
+<script>
+{
+/* ---------------- data ----------------
+   Each religion: rows = how its start is dated; steps = spread milestones.
+   Each step's areas: [lon, lat, radius km, end year (optional)]. Areas appear at the step's year. */
+const KINDS={
+  documented:['Documented','Dated by written evidence from the time, or close to it.'],
+  conventional:['Conventional','The date most scholars use, reached by inference or later tradition. It could shift.'],
+  theoretical:['Theoretical','Scholars disagree widely. The date depends on which theory you hold.'],
+  unknown:['Unknown','No known beginning, or beliefs we cannot read: older than any record, known from archaeology or later accounts.']
+};
+const R=window.RELIGIONS,GROUPS=window.GROUPS,F=window.FIGURES,HIST=window.HIST;
+const rel=id=>R.find(x=>x.id===id);
+
+/* ---------------- state ---------------- */
+const $=i=>document.getElementById(i);
+const st={year:-500,sel:null,fig:null,myth:false,figs:true,lon:60,lat:22,zoom:1,spin:true};
+const prev=window.claude?.hot?.data; if(prev&&typeof prev.year==='number'){st.year=prev.year;st.sel=prev.sel??null;st.fig=prev.fig??null;st.myth=!!prev.myth}
+window.claude?.hot?.snapshot?.(()=>({year:st.year,sel:st.sel,fig:st.fig,myth:st.myth}));
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduce)st.spin=false;
+const fmt=y=>y<0?`${-y} BCE`:y===0?'1 CE':`${y} CE`;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rad=Math.PI/180;
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+
+/* active areas with a grow-in / fade-out factor */
+function areas(r,y){
+  const out=[];
+  for(const s of r.steps)for(const a of s.a){
+    if(y<s.y)continue;
+    const end=a[3]??1e9;if(y>end+120)continue;
+    let f=Math.min(1,(y-s.y)/120);
+    const g=.35+.65*f;
+    let al=Math.min(1,.3+f);
+    if(y>end)al*=1-(y-end)/120;
+    out.push({lon:a[0],lat:a[1],r:a[2]*g,al});
+  }
+  return out;
+}
+
+/* ---------------- overlay texture (equirectangular washes) ---------------- */
+const OW=1024,OH=512;
+const ov=document.createElement('canvas');ov.width=OW;ov.height=OH;
+const oc=ov.getContext('2d');
+const tmp=document.createElement('canvas');tmp.width=OW;tmp.height=OH;
+const tc=tmp.getContext('2d');
+function drawBlob(ctx,lon,lat,rkm,al){
+  const ry=rkm/111.32*(OH/180);
+  const rx=ry/Math.max(.18,Math.cos(lat*rad));
+  const x=(lon+180)/360*OW,y=(90-lat)/180*OH;
+  for(const dx of [-OW,0,OW]){
+    const cx=x+dx;if(cx+rx<0||cx-rx>OW)continue;
+    ctx.save();ctx.translate(cx,y);ctx.scale(rx/ry,1);
+    const g=ctx.createRadialGradient(0,0,0,0,0,ry);
+    g.addColorStop(0,`rgba(255,255,255,${al})`);g.addColorStop(.72,`rgba(255,255,255,${al})`);g.addColorStop(1,'rgba(255,255,255,0)');
+    ctx.fillStyle=g;ctx.beginPath();ctx.arc(0,0,ry,0,7);ctx.fill();ctx.restore();
+  }
+}
+function drawOverlay(){
+  oc.clearRect(0,0,OW,OH);
+  if(st.myth){ovDirty=true;return}
+  for(const r of R){
+    const A=areas(r,st.year);if(!A.length)continue;
+    let x0=OW,x1=0,y0=OH,y1=0;
+    for(const a of A){const ry=a.r/111.32*(OH/180),rx=ry/Math.max(.18,Math.cos(a.lat*rad)),x=(a.lon+180)/360*OW,y=(90-a.lat)/180*OH;x0=Math.min(x0,x-rx);x1=Math.max(x1,x+rx);y0=Math.min(y0,y-ry);y1=Math.max(y1,y+ry)}
+    if(x0<0||x1>OW){x0=0;x1=OW}
+    x0=Math.floor(Math.max(0,x0));y0=Math.floor(Math.max(0,y0));x1=Math.ceil(Math.min(OW,x1));y1=Math.ceil(Math.min(OH,y1));
+    const bw=x1-x0,bh=y1-y0;if(bw<1||bh<1)continue;
+    tc.globalCompositeOperation='source-over';tc.clearRect(x0,y0,bw,bh);
+    tc.globalCompositeOperation='lighten';
+    for(const a of A)drawBlob(tc,a.lon,a.lat,a.r,a.al);
+    tc.globalCompositeOperation='source-in';tc.fillStyle=r.color;tc.fillRect(x0,y0,bw,bh);
+    oc.globalAlpha=st.sel?(st.sel===r.id?.85:.2):.6;
+    oc.drawImage(tmp,x0,y0,bw,bh,x0,y0,bw,bh);
+  }
+  oc.globalAlpha=1;
+  ovDirty=true;
+}
+let ovDirty=true;
+
+/* ---------------- WebGL globe ---------------- */
+const cv=$('globe'),stage=$('stage');
+const gl=cv.getContext('webgl2',{antialias:true,premultipliedAlpha:false});
+const VS=`#version 300 es
+in vec2 p;out vec2 v;void main(){v=p;gl_Position=vec4(p,0.,1.);}`;
+const FS=`#version 300 es
+precision highp float;
+in vec2 v;out vec4 o;
+uniform sampler2D E,O;uniform mat3 M;uniform vec2 res;uniform float rad;uniform float my;
+const float PI=3.14159265;
+void main(){
+  vec2 px=(v*.5+.5)*res;vec2 c=res*.5;
+  vec2 q=(px-c)/rad;float d=length(q);
+  float aa=1.5/rad;
+  if(d>1.+aa){
+    float h=exp(-(d-1.)*9.)*.35;o=vec4(.79,.64,.36,h);return;}
+  float z=sqrt(max(0.,1.-d*d));
+  vec3 w=M*vec3(q.x,q.y,z);
+  float lat=asin(clamp(w.y,-1.,1.)),lon=atan(w.x,w.z);
+  vec2 uv=vec2(lon/(2.*PI)+.5,.5-lat/PI);
+  vec2 uv2=vec2(fract(uv.x+.5),uv.y);
+  vec2 dx=dFdx(uv),dy=dFdy(uv),dx2=dFdx(uv2),dy2=dFdy(uv2);
+  bool alt=abs(dx.x)+abs(dy.x)>abs(dx2.x)+abs(dy2.x);
+  vec2 gx=alt?dx2:dx,gy=alt?dy2:dy;
+  vec3 col=textureGrad(E,uv,gx,gy).rgb;
+  vec4 ov=textureGrad(O,uv,gx,gy);
+  col=mix(col,col*mix(vec3(1.),ov.rgb,.9)+ov.rgb*.06,ov.a);
+  float lg=lon*180./PI/15.,la=lat*180./PI/15.;
+  vec2 fw=vec2(fwidth(lg),fwidth(la));
+  vec2 gd=abs(fract(vec2(lg,la)-.5)-.5)/max(fw,1e-4);
+  float gr=1.-min(min(gd.x,gd.y),1.);
+  col=mix(col,vec3(.55,.46,.31),gr*.28);
+  float eq=1.-min(abs(la)/max(fw.y,1e-4),1.);
+  col=mix(col,vec3(.55,.42,.22),eq*.35);
+  float lum=dot(col,vec3(.3,.59,.11));col=mix(col,vec3(lum*1.08,lum*.93,lum*.68),my*.75);
+  float sh=.80+.20*pow(z,.6);
+  col*=sh;
+  col=mix(col,vec3(.36,.28,.17),smoothstep(.93,1.,d)*.35);
+  float rim=smoothstep(1.-aa*2.,1.,d)*(1.-smoothstep(1.,1.+aa,d));
+  col=mix(col,vec3(.35,.27,.15),rim);
+  float a=1.-smoothstep(1.,1.+aa,d);
+  o=vec4(col,a);
+}`;
+let prog,tE,tO,uM,uRes,uRad,uMy,ready=false,myT=0;
+function sh(t,s){const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(x);return x}
+function mkTex(){const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.REPEAT);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);return t}
+function initGL(img){
+  prog=gl.createProgram();gl.attachShader(prog,sh(gl.VERTEX_SHADER,VS));gl.attachShader(prog,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(prog);gl.useProgram(prog);
+  const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+  const l=gl.getAttribLocation(prog,'p');gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,2,gl.FLOAT,false,0,0);
+  tE=mkTex();gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,img);gl.generateMipmap(gl.TEXTURE_2D);
+  const ext=gl.getExtension('EXT_texture_filter_anisotropic');if(ext)gl.texParameterf(gl.TEXTURE_2D,ext.TEXTURE_MAX_ANISOTROPY_EXT,8);
+  tO=mkTex();
+  gl.uniform1i(gl.getUniformLocation(prog,'E'),0);gl.uniform1i(gl.getUniformLocation(prog,'O'),1);
+  uM=gl.getUniformLocation(prog,'M');uRes=gl.getUniformLocation(prog,'res');uRad=gl.getUniformLocation(prog,'rad');uMy=gl.getUniformLocation(prog,'my');
+  gl.enable(gl.BLEND);gl.blendFunc(gl.SRC_ALPHA,gl.ONE_MINUS_SRC_ALPHA);
+  ready=true;
+}
+/* rotation: M = Rx(lat) * Ry(-lon); view = M * world */
+function mat(){
+  const a=-st.lon*rad,t=st.lat*rad,ca=Math.cos(a),sa=Math.sin(a),ct=Math.cos(t),s=Math.sin(t);
+  const Ry=[[ca,0,sa],[0,1,0],[-sa,0,ca]],Rx=[[1,0,0],[0,ct,-s],[0,s,ct]];
+  return Rx.map(r=>[0,1,2].map(j=>r[0]*Ry[0][j]+r[1]*Ry[1][j]+r[2]*Ry[2][j]));
+}
+const w3=(lon,lat)=>[Math.cos(lat*rad)*Math.sin(lon*rad),Math.sin(lat*rad),Math.cos(lat*rad)*Math.cos(lon*rad)];
+let W=0,H=0,DPR=1,RAD=0;
+function size(){
+  const r=stage.getBoundingClientRect();DPR=Math.min(2,devicePixelRatio||1);
+  W=r.width;H=r.height;cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);
+}
+const ro=new ResizeObserver(size);ro.observe(stage);size();
+function project(lon,lat,M){
+  const p=w3(lon,lat);const v=M.map(r=>r[0]*p[0]+r[1]*p[1]+r[2]*p[2]);
+  return{x:W/2+v[0]*RAD,y:H/2-v[1]*RAD,z:v[2]};
+}
+function unproject(x,y,M){
+  const qx=(x-W/2)/RAD,qy=-(y-H/2)/RAD,d=qx*qx+qy*qy;if(d>1)return null;
+  const q=[qx,qy,Math.sqrt(1-d)];
+  const w=[0,1,2].map(j=>M[0][j]*q[0]+M[1][j]*q[1]+M[2][j]*q[2]);
+  return{lat:Math.asin(w[1])/rad,lon:Math.atan2(w[0],w[2])/rad};
+}
+function render(){
+  if(!ready)return;
+  RAD=Math.min(W,H)*.46*st.zoom;
+  const M=mat();
+  gl.viewport(0,0,cv.width,cv.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
+  gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tE);
+  gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,tO);
+  if(ovDirty){gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,ov);gl.generateMipmap(gl.TEXTURE_2D);ovDirty=false}
+  gl.uniformMatrix3fv(uM,false,M.flat());
+  gl.uniform2f(uRes,cv.width,cv.height);gl.uniform1f(uRad,RAD*DPR);myT+=((st.myth?1:0)-myT)*.08;gl.uniform1f(uMy,myT);
+  gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+  labels(M);
+}
+
+/* labels: one per active religion, at the weighted centre of its areas */
+const LB=$('labels'),LR=document.createElement('div'),LF=document.createElement('div'),FE=new Map();LB.append(LR,LF);
+function labels(M){
+  const L=[];
+  for(const r of R){
+    const A=areas(r,st.year);if(!A.length)continue;
+    let s=[0,0,0],tot=0;for(const a of A){const p=w3(a.lon,a.lat),k=a.r*a.r*a.al;tot+=k;s=s.map((v,i)=>v+p[i]*k)}
+    const n=Math.hypot(...s);if(!n)continue;
+    const lat=Math.asin(s[1]/n)/rad,lon=Math.atan2(s[0],s[2])/rad;
+    const p=project(lon,lat,M);if(p.z<.3)continue;
+    L.push({r,p,pr:(st.sel===r.id?1e12:0)+tot});
+  }
+  L.sort((a,b)=>b.pr-a.pr);
+  const placed=[];let h='';const fs=Math.max(13,Math.min(17,W*.0135));
+  if(st.myth)L.length=0;
+  const seen=new Set();
+  for(const f of visFigs()){
+    const p=project(f.at[0],f.at[1],M);if(p.z<.15)continue;
+    const w=f.name.length*7+22;let y=p.y,tries=0;
+    while(tries<4&&placed.some(q=>Math.abs(q.x-(p.x+w/2))<(q.w+w)/2&&Math.abs(q.y-y)<17)){y+=17;tries++}
+    placed.push({x:p.x+w/2,y,w});seen.add(f.id);
+    let el=FE.get(f.id);
+    if(!el){el=document.createElement('button');el.type='button';el.dataset.fig=f.id;el.setAttribute('aria-label',f.name);el.innerHTML=`<i></i><span>${esc(f.name)}</span>`;el.style.setProperty('--c',rel(f.r[0])?.color||'#555');FE.set(f.id,el);LF.appendChild(el)}
+    const dim=(st.fig&&st.fig!==f.id)||(st.sel&&!f.r.includes(st.sel));
+    const cls=`fig m-${f.h}${(f.tr||f.tellings)?' halo':''}${st.fig===f.id?' on':''}${dim?' dim':''}`;if(el.className!==cls)el.className=cls;
+    el.style.left=p.x.toFixed(1)+'px';el.style.top=y.toFixed(1)+'px';el.style.opacity=Math.min(1,(p.z-.15)*5);
+  }
+  for(const [id,el] of FE)if(!seen.has(id)){el.remove();FE.delete(id)}
+  for(const {r,p} of L){
+    const w=r.name.length*fs*.46+8,hh=fs*1.3;
+    if(p.x-w/2<2||p.x+w/2>W-2||p.y<fs||p.y>H-fs)continue;
+    if(placed.some(q=>Math.abs(q.x-p.x)<(q.w+w)/2&&Math.abs(q.y-p.y)<hh))continue;
+    placed.push({x:p.x,y:p.y,w});
+    const cls=st.sel===r.id?'lbl sel':st.sel?'lbl dim':'lbl';
+    h+=`<span class="${cls}" style="left:${p.x.toFixed(1)}px;top:${p.y.toFixed(1)}px;opacity:${Math.min(1,(p.z-.3)*5)}">${esc(r.name)}</span>`;
+  }
+  const r=R.find(x=>x.id===st.sel);
+  if(r){const p=project(r.origin[0],r.origin[1],M);if(p.z>.1)h+=`<span class="org" style="left:${p.x}px;top:${p.y}px" title="Where it began"></span>`}
+  LR.innerHTML=h;
+}
+
+/* ---------------- interaction ---------------- */
+let drag=null,idle=0,anim=null,moved=0;
+let downFig=null;
+stage.addEventListener('pointerdown',e=>{downFig=e.target.closest('.fig')?.dataset.fig||null;if(e.target.closest('button:not(.fig)'))return;drag={x:e.clientX,y:e.clientY,lon:st.lon,lat:st.lat};moved=0;stage.setPointerCapture(e.pointerId);stage.classList.add('drag');st.spin=false;anim=null});
+stage.addEventListener('pointermove',e=>{if(!drag)return;const k=90/RAD;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;moved=Math.max(moved,Math.hypot(dx,dy));st.lon=drag.lon-dx*k;st.lat=Math.max(-75,Math.min(75,drag.lat+dy*k))});
+stage.addEventListener('pointerup',e=>{
+  stage.classList.remove('drag');
+  if(drag&&moved<5&&downFig){selectFig(downFig)}
+  else if(drag&&moved<5){const b=cv.getBoundingClientRect();const g=unproject(e.clientX-b.left,e.clientY-b.top,mat());if(g)pick(g)}
+  drag=null;idle=performance.now();
+});
+stage.addEventListener('wheel',e=>{e.preventDefault();setZoom(st.zoom*Math.exp(-e.deltaY*.0015))},{passive:false});
+LB.addEventListener('click',e=>{const b=e.target.closest('.fig');if(b&&e.detail===0)selectFig(b.dataset.fig)});
+const setZoom=z=>{st.zoom=Math.max(.8,Math.min(5,z))};
+$('zin').onclick=()=>setZoom(st.zoom*1.35);$('zout').onclick=()=>setZoom(st.zoom/1.35);
+function pick(g){
+  const p=w3(g.lon,g.lat);let best=null,bd=1e9;
+  for(const r of R)for(const a of areas(r,st.year)){
+    const q=w3(a.lon,a.lat);const ang=Math.acos(Math.min(1,p[0]*q[0]+p[1]*q[1]+p[2]*q[2]))*6371;
+    if(ang<a.r&&ang/a.r<bd){bd=ang/a.r;best=r}
+  }
+  select(best?best.id:null,false);
+}
+function flyTo(lon,lat){
+  const l0=st.lon,a0=st.lat;let dl=((lon-l0)%360+540)%360-180;const t0=performance.now(),T=reduce?1:900;
+  anim=t=>{const k=Math.min(1,(t-t0)/T),e=k<.5?2*k*k:1-(-2*k+2)**2/2;st.lon=l0+dl*e;st.lat=a0+(Math.max(-60,Math.min(60,lat))-a0)*e;if(k>=1)anim=null};
+}
+function visFigs(){
+  if(!st.figs)return[];
+  return F.filter(f=>st.myth?!!f.myth:(f.y0!=null&&st.year>=f.y0-25&&st.year<=f.y1+25));
+}
+function selectFig(id,fly=true){
+  const f=F.find(x=>x.id===id);st.fig=f?id:null;st.spin=false;idle=performance.now();
+  if(f){
+    if(f.myth&&!st.myth)setMyth(true);
+    if(!f.myth){if(st.myth)setMyth(false);if(st.year<f.y0-25||st.year>f.y1+25){stop();setYear(Math.round((f.y0+f.y1)/2/5)*5)}}
+    if(fly)flyTo(f.at[0],f.at[1]);
+  }
+  card();
+}
+function setMyth(on){
+  st.myth=on;if(on)stop();
+  $('mythbtn').setAttribute('aria-pressed',on);document.body.classList.toggle('myth',on);
+  $('year').textContent=on?'Mythic time':fmt(st.year);
+  if(st.fig&&!!F.find(x=>x.id===st.fig)?.myth!==on)st.fig=null;
+  drawOverlay();card();legend();
+}
+function select(id,fly=true){
+  st.sel=id;st.fig=null;st.spin=false;idle=performance.now();
+  const r=R.find(x=>x.id===id);
+  if(r&&fly)flyTo(r.origin[0],r.origin[1]);
+  drawOverlay();card();legend();
+}
+
+/* time */
+const sl=$('slider');
+function setYear(y,fromSlider){
+  if(st.myth){st.myth=false;$('mythbtn').setAttribute('aria-pressed','false');document.body.classList.remove('myth')}
+  st.year=Math.round(y);if(!fromSlider)sl.value=st.year;
+  sl.style.setProperty('--p',((st.year+3500)/5525*100)+'%');
+  $('year').textContent=fmt(st.year);
+  if(!playing||Math.abs(st.year-lastDrawn)>=10){lastDrawn=st.year;drawOverlay();card(true);legend()}
+}
+let lastDrawn=-1e9;
+sl.addEventListener('input',()=>{stop();setYear(+sl.value,true)});
+let playing=false,lastT=0;
+const playI='M5 3l10 6-10 6z',pauseI='M4 3h3.5v12H4zM10.5 3H14v12h-3.5z';
+function stop(){playing=false;$('playicon').setAttribute('d',playI);$('play').setAttribute('aria-label','Play')}
+$('play').onclick=()=>{
+  if(playing)return stop();
+  if(st.year>=2025)setYear(-3500);
+  playing=true;lastT=performance.now();$('playicon').setAttribute('d',pauseI);$('play').setAttribute('aria-label','Pause');
+};
+const ticks=[-3500,-2000,-1000,1,1000,2000];
+$('ticks').innerHTML=ticks.map(y=>`<span style="left:${(y+3500)/5525*100}%">${y<0?-y+' BCE':y===1?'1 CE':y}</span>`).join('');
+
+/* legend */
+function legend(){
+  $('legend').innerHTML=`<div class="grp"><button type="button" class="chip" id="figtog" aria-pressed="${st.figs}"><i class="mk m-hist" style="--c:#C9A25C"></i>Show religious figures</button></div>`+GROUPS.map(([g,gn])=>`<div class="grp"><div class="gh">${esc(gn)}</div><div class="chips">${R.filter(r=>r.g===g).map(r=>{const on=areas(r,st.year).length>0;return`<button type="button" class="chip${on?'':' off'}" data-id="${r.id}" aria-pressed="${st.sel===r.id}"><i style="background:${r.color}"></i>${esc(r.name)}</button>`}).join('')}</div></div>`).join('');
+}
+$('legend').addEventListener('click',e=>{if(e.target.closest('#figtog')){st.figs=!st.figs;return legend()}const b=e.target.closest('.chip');if(b)select(st.sel===b.dataset.id?null:b.dataset.id)});
+
+/* card */
+let lastCard='';
+const figRow=f=>{const c=rel(f.r[0])?.color||'#555';return`<li><button type="button" data-f="${f.id}"><b><i class="mk m-${f.h}" style="--c:${c}"></i></b><span>${esc(f.name)} <small>${esc(f.myth?f.myth:f.d[1])}</small></span></button></li>`};
+function figCard(f){
+  const rs=f.r.map(id=>rel(id)).filter(Boolean);
+  const [hn,ht]=HIST[f.h];
+  const links=(f.links||[]).map(([id,l])=>{const g=F.find(x=>x.id===id);return g?`<button type="button" class="lk" data-f="${g.id}">${esc(l)} <b>${esc(g.name)}</b> →</button>`:''}).join('');
+  return`<button type="button" class="back" id="back">← ${st.sel?'Back to '+esc(rel(st.sel).name):st.myth?'Mythic time':'All religions'}</button>
+  <div class="k"><i class="mk m-${f.h}" style="--c:${rs[0]?.color}"></i>${f.myth?'Figure in mythic time':'Religious figure'}</div>
+  <h2>${esc(f.name)}</h2>
+  <div class="rels">${rs.map(r=>`<button type="button" class="rc" data-r="${r.id}"><i style="background:${r.color}"></i>${esc(r.name)}</button>`).join('')}</div>
+  <p>${esc(f.t)}</p>
+  <div class="rows">
+   <div class="row"><span class="w">Did they live?</span><span class="d">${hn}</span><span class="badge m-badge m-${f.h}">${hn.split(' ')[0]==='Almost'?'Almost certain':hn}</span><p>${ht}</p></div>
+   <div class="row"><span class="w">${esc(f.d[0])}</span><span class="d">${esc(f.d[1])}</span><span class="badge b-${f.d[2]}">${KINDS[f.d[2]][0]}</span><p>${esc(f.place)}</p></div>
+   ${f.told?`<div class="row"><span class="w">When the story is first told</span><span class="d">${esc(f.told[1])}</span><span class="badge b-${f.told[2]}">${KINDS[f.told[2]][0]}</span><p><button type="button" class="lk" data-y="${f.told[0]}">See the world at that time →</button></p></div>`:''}
+  </div>
+  ${(()=>{const T=f.tellings||(f.tr?[{r:f.r[0],t:f.tr}]:null);if(!T)return'';
+    return`<div><div class="sub">${T.length>1?'How the traditions tell it':'As the tradition tells it'}</div>${T.map(x=>{const rr=rel(x.r);return`<div class="trad"><div class="tw"><i style="background:${rr?.color||'#999'}"></i>${esc(rr?.name||'')}${x.src?` · ${esc(x.src)}`:''}${x.d?`<span class="badge b-${x.kind}">${esc(x.d)}</span>`:''}</div><p>${esc(x.t)}</p></div>`}).join('')}<p class="note2">Held in faith. History can say where and when the person lived; it can neither confirm nor rule out these accounts. The date on each telling is when it is first found.</p></div>`})()}
+  <div><div class="sub">How we know</div><p>${esc(f.k)}</p></div>
+  ${links?`<div><div class="sub">Line of influence (documented)</div><div class="lks">${links}</div></div>`:''}`;
+}
+function mythCard(){
+  return`<div class="k">Mythic time</div>
+  <h2>Some figures live in time that the calendar cannot hold</h2>
+  <p>Rama lives at the end of the Treta Yuga, hundreds of thousands of years ago by Puranic reckoning. Adam stands at creation, the Djang’kawu in the Dreaming, which is still present. Putting them on the historical timeline would either fake a date or treat the story as history.</p>
+  <p>So the globe has a second kind of time. Here the map turns sepia and shows these figures by the places their stories belong to, with no year. Each card gives two times: the time inside the story, and when the story is first attested, which does sit on the historical timeline.</p>
+  <ul class="steps">${F.filter(f=>f.myth).map(figRow).join('')}</ul>
+  <p class="note">Figures whose tradition gives a datable time, such as Abraham, Moses, Laozi or Emperor Jimmu, stay on the historical timeline at that date, marked as figures of tradition.</p>`;
+}
+function card(soft){
+  const r=R.find(x=>x.id===st.sel);let h;
+  const f=F.find(x=>x.id===st.fig);
+  if(f){if(soft&&lastCard==='f:'+f.id)return;lastCard='f:'+f.id;$('card').innerHTML=figCard(f);return}
+  if(st.myth&&!r){if(soft&&lastCard==='myth')return;lastCard='myth';$('card').innerHTML=mythCard();return}
+  if(!r){
+    if(soft&&lastCard==='intro')return;lastCard='intro';
+    h=`<div class="k">How to read this globe</div>
+    <h2>Every people has had a religion. Here is where, and how sure we are when each began</h2>
+    <p>Move the time slider or press play, from 3500 BCE to today. The globe shows world religions, the religions of the ancient world, and the traditions of indigenous peoples, many still practised. Pick one, on the globe or below it, to see how its beginning is dated and how it spread.</p>
+    <div class="keys">${Object.values(KINDS).map(([n,t],i)=>`<div><span class="badge b-${Object.keys(KINDS)[i]}">${n}</span><p>${t}</p></div>`).join('')}</div>
+    <div class="sub">Figures on the globe: did they live?</div>
+    <div class="keys">${Object.entries(HIST).map(([k,[n,t]])=>`<div><span class="badge m-badge m-${k}"><i class="mk m-${k}" style="--c:#8A6B2F"></i>${n.split(' ')[0]==='Almost'?'Almost certain':n}</span><p>${t}</p></div>`).join('')}</div>
+    <p class="note" style="margin-top:0">A dotted gold ring around a marker means the person may have lived, and their traditions also tell of them in sacred story (a virgin birth, an ascent to heaven). The card keeps the two apart, and gives each tradition's telling with the date it first appears.</p>
+    <p class="note">Each religion can carry more than one date: when its roots appear, and when it becomes a religion in its own right. That second question is often the theoretical one.</p>`;
+  }else{
+    lastCard=r.id+':'+st.year;
+    const rows=r.rows.map(x=>`<div class="row"><span class="w">${esc(x.w)}</span><span class="d">${esc(x.d)}</span><span class="badge b-${x.kind}">${KINDS[x.kind][0]}</span><p>${esc(x.t)}</p></div>`).join('');
+    const steps=r.steps.slice().sort((a,b)=>a.y-b.y).map(s=>`<li><button type="button" data-y="${s.y}" class="${s.y<=st.year?'on':''}"><b>${fmt(s.y)}</b><span>${esc(s.t)}</span></button></li>`).join('');
+    h=`<button type="button" class="back" id="back">← All religions</button>
+    <div class="k"><i style="background:${r.color}"></i>${esc(GROUPS.find(x=>x[0]===r.g)[1])}</div>
+    <h2>${esc(r.name)}</h2>
+    <p>${esc(r.intro)}</p>
+    <div class="rows">${rows}</div>
+    <div><div class="sub">How it spread · click a step to go there</div><ul class="steps">${steps}</ul></div>
+    ${(()=>{const fs=F.filter(f=>f.r.includes(r.id)).sort((a,b)=>(a.myth?-1e5:a.y0)-(b.myth?-1e5:b.y0));return fs.length?`<div><div class="sub">Figures</div><ul class="steps figs">${fs.map(figRow).join('')}</ul></div>`:''})()}
+    <p class="note">The areas on the globe are rough sketches for this prototype. In the real atlas each step would carry its own sources and certainty label.</p>`;
+  }
+  $('card').innerHTML=h;
+}
+$('card').addEventListener('click',e=>{
+  if(e.target.closest('#back')){if(st.fig){st.fig=null;card();return}return select(null,false)}
+  const fb=e.target.closest('[data-f]');if(fb)return selectFig(fb.dataset.f);
+  const rb=e.target.closest('[data-r]');if(rb){st.fig=null;return select(rb.dataset.r)}
+  const b=e.target.closest('[data-y]');if(b){stop();setYear(+b.dataset.y)}
+});
+
+/* loop */
+function frame(t){
+  if(playing){const dt=Math.min(100,t-lastT);lastT=t;let y=st.year+dt*.16;if(y>=2025){y=2025;stop()}setYear(y)}
+  if(anim)anim(t);
+  else if(!drag&&!reduce&&(st.spin||t-idle>9000)){st.spin=true;st.lon+=.035}
+  render();requestAnimationFrame(frame);
+}
+
+/* load the base map with progress */
+async function load(){
+  if(!gl){$('loading').textContent='This globe needs WebGL 2, which this browser does not offer.';return}
+  const res=await fetch('earth.jpg');const tot=+res.headers.get('Content-Length')||0;
+  const rd=res.body.getReader();const parts=[];let got=0;
+  for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;$('loading').textContent=`Loading the map… ${tot?Math.round(got/tot*100)+'%':(got/1e6).toFixed(1)+' MB'}`}
+  const img=await createImageBitmap(new Blob(parts,{type:'image/jpeg'}));
+  initGL(img);$('loading').remove();
+}
+$('mythbtn').onclick=()=>setMyth(!st.myth);
+setYear(st.year);legend();card();
+if(st.sel)select(st.sel);if(st.fig)selectFig(st.fig);else if(st.myth)setMyth(true);
+load().catch(e=>{$('loading').textContent='The map could not load.';console.error(e)});
+requestAnimationFrame(frame);
+}
+</script>
+</body>
+</html>

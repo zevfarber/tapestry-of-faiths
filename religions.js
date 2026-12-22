@@ -441,6 +441,42 @@ window.RELIGIONS=[
    {y:-3500,t:'Across the continent',a:[[-100,42,1500],[-120,45,800],[-80,37,800],[-110,57,1300]]},
    {y:1050,t:'Cahokia, the Mississippian ceremonial city',a:[[-90,38.6,250,1400]]},
    {y:1600,t:'Missions and colonisation; later laws banning ceremonies. Many traditions continue today',a:[]}]},
+ {id:'lak',g:'indigenous',parent:'naa',name:'Lakota religion',color:'#4F7F5A',origin:[-103.5,44],
+  intro:'The religion of the Lakota, the western people of the Očhéthi Šakówiŋ (Seven Council Fires, often called the Sioux). All that is holy and mysterious is wakȟáŋ, and the whole of it is Wakȟáŋ Tȟáŋka, the Great Mystery. Prayer is made with the sacred pipe, which White Buffalo Calf Woman brought to the people, and through the seven sacred rites. The prayer “Mitákuye Oyás’iŋ”, “all my relatives”, names the kinship of all beings.',
+  rows:[
+   {w:'Beginning',d:'No known beginning',kind:'unknown',t:'The Lakota trace their origins to the Black Hills, where in tradition the people emerged from Wind Cave. French records of the 1600s place the Sioux peoples around the upper Mississippi; Lakota winter counts record their arrival in the Black Hills in the later 1700s.'},
+   {w:'Ceremonies banned',d:'1883–1934',kind:'documented',t:'The US Code of Indian Offenses outlawed the Sun Dance and other rites; they were kept in secret until the ban eased in the 1930s. The American Indian Religious Freedom Act followed in 1978.'}],
+  thick:{
+   beings:[
+    ['Wakȟáŋ Tȟáŋka','The Great Mystery: all that is sacred, in one and in many, and not to be fully known.'],
+    ['Tȟuŋkášila','“Grandfather”, the name used in prayer for the sacred powers, and for the stone (Íŋyaŋ), the eldest of beings.'],
+    ['Ptesáŋwiŋ (White Buffalo Calf Woman)','The holy woman who brought the sacred pipe and taught the people how to pray with it.'],
+    ['Wakíŋyaŋ','The Thunder Beings of the west, who bring the storms and whose visions make a man a heyókȟa, a sacred clown.'],
+    ['Wí and Makȟá','The Sun, honoured in the Sun Dance, and the Earth, the grandmother of all.'],
+    ['Iktómi','The spider trickster, whose stories teach by his mistakes.']],
+   practice:[
+    ['The sacred pipe (čhaŋnúŋpa)','Smoked in prayer to the four directions, the sky and the earth; the original pipe bundle is kept on the Cheyenne River reservation.'],
+    ['Inípi','The purification rite in the sweat lodge, with heated stones as the grandfathers.'],
+    ['Haŋbléčheyapi','“Crying for a vision”: alone on a hill, fasting, to seek a vision.'],
+    ['Wiwáŋyaŋg Wačhípi (Sun Dance)','The summer gathering where dancers gaze at the sun and give their flesh in sacrifice for the people.'],
+    ['The other rites','Keeping of the soul, making of relatives (Huŋkápi), a girl’s coming of age, and the throwing of the ball: seven rites in all, as Black Elk taught them.']],
+   places:[
+    ['Ȟe Sápa (Black Hills)',-103.6,44.0,'The heart of everything that is. Guaranteed to the Lakota by the 1868 treaty, taken in 1877; the Supreme Court ruled in 1980 that they were taken illegally, and the Lakota have refused payment.'],
+    ['Matȟó Pahá (Bear Butte)',-103.43,44.48,'Mountain of prayer and vision quests for the Lakota, Cheyenne and other nations.'],
+    ['Wašú Niyá (Wind Cave)',-103.48,43.56,'In Lakota tradition, the place where the people came up from beneath the earth.'],
+    ['Matȟó Thípila (Bear Lodge)',-104.71,44.59,'The rock tower called Devils Tower, sacred to many Plains nations.'],
+    ['Wounded Knee',-102.36,43.14,'Where the US Army killed some 250–300 Lakota, many of them Ghost Dancers, on 29 December 1890.']],
+   texts:[
+    ['Oral tradition','Sacred stories and songs passed down by holy people and elders.'],
+    ['Winter counts (waníyetu wówapi)','Painted calendars on hide or cloth, one picture for each year’s main event.'],
+    ['Black Elk Speaks (1932) and The Sacred Pipe (1953)','Black Elk’s vision and teachings as recorded by John Neihardt and Joseph Epes Brown; how much the recorders shaped them is discussed.'],
+    ['James R. Walker’s records','Teachings of Oglala holy men recorded at Pine Ridge in 1896–1914.']]},
+  steps:[
+   {y:1650,t:'The Sioux peoples around the upper Mississippi, in French records',a:[[-94,46,300,1760]]},
+   {y:1760,t:'The Lakota move onto the Plains, reaching the Black Hills',a:[[-102,44.5,420]]},
+   {y:1880,t:'Confined to reservations; ceremonies outlawed',a:[[-101.5,43.8,250],[-101,45.8,120]]},
+   {y:1890,t:'The Ghost Dance and Wounded Knee',a:[[-102.4,43.1,60,1891]]},
+   {y:1970,t:'The Sun Dance and other rites practised openly again',a:[]}]},
  {id:'arc',g:'indigenous',name:'Arctic and Siberian traditions',color:'#6A8CA0',origin:[100,63],
   intro:'The traditions of the Arctic and Siberian peoples, the Sámi, the Ainu and the Inuit, in which shamans travel between worlds. The word “shaman” itself comes from the Evenki language of Siberia.',
   rows:[{w:'Beginning',d:'No known beginning',kind:'unknown',t:'Practised since before records. Most written accounts come from Russian and European travellers from the 17th century on.'}],

@@ -1,7 +1,7 @@
 # The Tapestry of Faiths: what goes up next
 
 Zev can suggest swaps, additions or a different order at any time: just say so in the thread, and the runs apply it.
-Three units a day (9:13, 14:13, 21:13 Israel time). Rewritten 21 Dec 2026, evening: named traditions first, to replace broad labels like "West African traditions" and give the globe depth.
+Six units a day until 4 Jan 2027 (0:13, 5:13, 9:13, 14:13, 17:13, 21:13 Israel time), then three a day (9:13, 14:13, 21:13). Rewritten 21 Dec 2026, evening: named traditions first, to replace broad labels like "West African traditions" and give the globe depth.
 
 ## Two kinds of unit
 - **Name it.** Split a broad label into a named tradition, with depth: its gods and sacred beings, its practice, its sacred places (clickable on the globe), its texts or oral corpus, 3-8 figures, and dated steps for where it is practised. The broad label shrinks as named traditions cover it, and is dropped once they do.

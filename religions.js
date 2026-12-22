@@ -529,7 +529,68 @@ window.RELIGIONS=[
    {w:'First written accounts',d:'11th century',kind:'documented',t:'Al-Bakri describes the sacred groves and royal rites of ancient Ghana.'}],
   steps:[
    {y:-3500,t:'The forest and savanna of West Africa',a:[[2,9,1100],[-8,10,800]]},
-   {y:1600,t:'Carried to the Americas by enslaved Africans (see the named traditions for Cuba and Brazil)',a:[[-72.5,19,200]]}]},
+   {y:1600,t:'Carried to the Americas by enslaved Africans (see the named traditions)',a:[]}]},
+ {id:'aka',g:'indigenous',parent:'waf',name:'Akan religion',color:'#B8862B',origin:[-1.62,6.69],
+  intro:'The religion of the Akan peoples of Ghana and Côte d’Ivoire, among them the Asante, Fante and Bono. Onyame, the supreme God, is honoured above the abosom, the deities who dwell in rivers, lakes and shrines, and Asase Yaa, the Earth. The ancestors are present in the blackened stools of the chiefs, and the Golden Stool holds the soul of the Asante nation.',
+  rows:[
+   {w:'Beginning',d:'No known beginning',kind:'unknown',t:'The Akan states grew from about the 14th century with the gold trade; the shrines and ancestor rites are older than any record.'},
+   {w:'First written accounts',d:'1602',kind:'documented',t:'The Dutch traveller Pieter de Marees describes the religion of the Gold Coast; Dutch and Danish traders write more in the following century.'}],
+  thick:{
+   beings:[
+    ['Onyame (Nyame)','The supreme God of the sky, creator of all, to whom libation is poured first.'],
+    ['Asase Yaa','The Earth, a goddess born on a Thursday, so that in many places no one farms on her day.'],
+    ['The abosom','Deities who are children of God, dwelling in rivers, lakes and shrines; Tano, god of the river Tano, is among the greatest.'],
+    ['The nsamanfo','The ancestors, who watch over the living and are fed at the stools.'],
+    ['Kwaku Ananse','The spider, through whom, in the stories, Nyame’s tales came to people.']],
+   practice:[
+    ['Libation','Schnapps or palm wine poured on the ground with prayers to God, the Earth and the ancestors.'],
+    ['Akwasidae','Every forty-two days, the chiefs feed the ancestors at the stool house.'],
+    ['Odwira','The yearly festival of purification and new yams.'],
+    ['The akɔmfo','Priests and priestesses through whom the abosom speak in dance and possession.']],
+   places:[
+    ['Kumasi',-1.62,6.69,'Capital of Asante and seat of the Asantehene and the Golden Stool (Sika Dwa Kofi).'],
+    ['Lake Bosomtwe',-1.41,6.5,'Sacred lake, the abode of a deity, where the souls of the dead come to greet Asase Yaa.'],
+    ['Tanoboase',-1.86,7.66,'Sacred grove and caves near the source of the Tano, the god’s home.']],
+   texts:[
+    ['Oral tradition and drum language','Histories, prayers and praise poetry, some sent on the talking drums.'],
+    ['Adinkra symbols','Stamped cloth symbols such as Gye Nyame, “except God”.']]},
+  steps:[
+   {y:1400,t:'The Bono state and the early Akan towns',a:[[-2,7.8,160]]},
+   {y:1600,t:'The Akan forest states',a:[[-1.6,6.4,280]]},
+   {y:1701,t:'Asante, united under the Golden Stool',a:[[-1.8,6.8,320]]},
+   {y:1730,t:'Akan traditions carried to Jamaica and Suriname by enslaved people',a:[[-77.3,18.1,90],[-55.2,4.8,80]]}]},
+ {id:'vod',g:'indigenous',parent:'waf',name:'Vodun',color:'#2E7D7A',origin:[2.09,6.36],
+  intro:'The religion of the Fon, Ewe and other Gbe-speaking peoples of Benin and Togo. The vodun are the powers of the world, sent by the creator pair Mawu-Lisa: Legba at the gate, Dan the serpent, Xevioso of thunder, Sakpata of the earth. Carried to Saint-Domingue, it became Haitian Vodou, and in Louisiana, Voodoo.',
+  rows:[
+   {w:'Beginning',d:'No known beginning',kind:'unknown',t:'Older than any record. The kingdom of Dahomey, founded in the early 17th century, made the royal vodun a state cult.'},
+   {w:'First written accounts',d:'1704',kind:'documented',t:'The Dutch merchant Willem Bosman describes the worship of the python at Whydah (Ouidah).'},
+   {w:'Recognised by the state',d:'1990s and 2003',kind:'documented',t:'In the 1990s Benin made 10 January a national Vodun day; Haiti recognised Vodou as a religion in 2003.'}],
+  thick:{
+   beings:[
+    ['Mawu-Lisa','The creator: Mawu the moon and Lisa the sun, female and male, the twin source of all.'],
+    ['Legba','Guardian of gates and crossroads, who opens the way between people and the vodun; Papa Legba in Haiti.'],
+    ['Dan (Dangbe)','The serpent, the rainbow that holds up the world; the python is his living form at Ouidah.'],
+    ['Xevioso (Heviosso)','The vodun of thunder and justice.'],
+    ['Sakpata','Vodun of the earth and of smallpox, both feared and honoured.'],
+    ['The lwa','In Haitian Vodou, the spirits served under Bondye, the good God: Legba, Ogou, Ezili, Danbala, Bawon Samdi and many more.']],
+   practice:[
+    ['Fa divination','Kin to Yoruba Ifá: a diviner reads one of 256 signs to know the will of the vodun.'],
+    ['Initiation in the convent','Novices are secluded and trained for months before they come out as the vodun’s own.'],
+    ['Possession and dance','The vodun or the lwa mount their servants to speak and bless.'],
+    ['Vèvè','In Haiti, sacred designs drawn in flour or cornmeal on the floor to call each lwa.']],
+   places:[
+    ['Ouidah',2.09,6.36,'Temple of the pythons and the Kpassè sacred forest; the yearly Vodun festival is held here each January.'],
+    ['Abomey',1.99,7.18,'Royal city of Dahomey, whose palaces held the shrines of the kings; a UNESCO World Heritage Site.'],
+    ['Bois Caïman',-72.2,19.7,'Where, in Haitian tradition, a Vodou ceremony in August 1791 began the slave revolt that made Haiti free.'],
+    ['Saut-d’Eau',-72.2,18.8,'Waterfall in Haiti, pilgrimage of Ezili and of the Virgin each July.']],
+   texts:[
+    ['Oral tradition','Songs, praise names and the verses of Fa.'],
+    ['Royal arts of Dahomey','Appliqué cloths and bas-reliefs that tell the kings’ deeds and their vodun.']]},
+  steps:[
+   {y:1600,t:'The Gbe peoples of the coast and the kingdom of Dahomey',a:[[1.8,7,200]]},
+   {y:1727,t:'Dahomey takes Ouidah; the python cult at the coast',a:[[2.1,6.4,60]]},
+   {y:1750,t:'In Saint-Domingue (Haiti), Vodou forms from Fon, Kongo and other traditions',a:[[-72.5,19,200]]},
+   {y:1800,t:'Voodoo in New Orleans',a:[[-90.07,29.95,80]]}]},
  {id:'yor',g:'indigenous',parent:'waf',name:'Yoruba religion (Ìṣẹ̀ṣe)',color:'#C2662D',origin:[4.56,7.48],
   intro:'The religion of the Yoruba of southwest Nigeria, Benin and Togo, which its followers call Ìṣẹ̀ṣe, “tradition”. It centres on the high God Olódùmarè, the òrìṣà who carry out the world’s work, the ancestors, and Ifá divination. Carried across the Atlantic, it lives on in Cuban Lukumí (Santería), Brazilian Candomblé and Trinidad Orisha.',
   rows:[

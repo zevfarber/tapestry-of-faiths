@@ -392,7 +392,42 @@ window.RELIGIONS=[
    {w:'First written accounts',d:'11th century',kind:'documented',t:'Al-Bakri describes the sacred groves and royal rites of ancient Ghana.'}],
   steps:[
    {y:-3500,t:'The forest and savanna of West Africa',a:[[2,9,1100],[-8,10,800]]},
-   {y:1600,t:'Carried to the Americas by enslaved Africans: Vodou, Santería, Candomblé',a:[[-72.5,19,200],[-79,22,250],[-40,-12,550]]}]},
+   {y:1600,t:'Carried to the Americas by enslaved Africans (see the named traditions for Cuba and Brazil)',a:[[-72.5,19,200]]}]},
+ {id:'yor',g:'indigenous',parent:'waf',name:'Yoruba religion (Ìṣẹ̀ṣe)',color:'#C2662D',origin:[4.56,7.48],
+  intro:'The religion of the Yoruba of southwest Nigeria, Benin and Togo, which its followers call Ìṣẹ̀ṣe, “tradition”. It centres on the high God Olódùmarè, the òrìṣà who carry out the world’s work, the ancestors, and Ifá divination. Carried across the Atlantic, it lives on in Cuban Lukumí (Santería), Brazilian Candomblé and Trinidad Orisha.',
+  rows:[
+   {w:'Roots',d:'Before records',kind:'unknown',t:'Ile-Ife was a great city by about 1000–1400 CE, and its bronze and terracotta heads of kings and sacred figures are dated by archaeology. How much older the òrìṣà cults are is not known.'},
+   {w:'First written accounts',d:'19th century',kind:'documented',t:'Missionaries and Yoruba Christian clergy describe òrìṣà worship from the 1840s; Samuel Johnson’s History of the Yorubas (finished 1897) records Oyo traditions.'},
+   {w:'Ifá recognised by UNESCO',d:'2005',kind:'documented',t:'The Ifá divination system was proclaimed a Masterpiece of the Oral and Intangible Heritage of Humanity.'}],
+  thick:{
+   beings:[
+    ['Olódùmarè','The supreme God, owner of the heavens and source of àṣẹ, the power that makes things happen. Approached through the òrìṣà rather than with shrines of his own.'],
+    ['Ọbàtálá','The òrìṣà of purity and coolness, dressed in white, who shapes human bodies in the womb.'],
+    ['Èṣù','Messenger and guardian of the crossroads, who carries offerings to heaven and tests people. Missionaries wrongly equated him with the devil.'],
+    ['Ògún','Òrìṣà of iron, hunters, war and the road; patron of smiths and, today, of drivers.'],
+    ['Ṣàngó','Òrìṣà of thunder and lightning, remembered as a king of Oyo; his symbol is the double axe.'],
+    ['Ọ̀ṣun','Òrìṣà of the Osun river, of sweet water, love and children.'],
+    ['Yemọja','Mother of many òrìṣà, of the Ogun river in Nigeria; in Cuba and Brazil, mother of the sea.'],
+    ['Ọ̀rúnmìlà','Òrìṣà of wisdom and witness of creation, who gave people Ifá.']],
+   practice:[
+    ['Ifá divination','A babaláwo casts a divining chain or palm nuts to find one of 256 odù, then recites its verses and prescribes an offering.'],
+    ['Ẹbọ (offering)','Sacrifice and gifts that open the way between people, òrìṣà and ancestors.'],
+    ['Initiation and possession','Devotees are initiated to a particular òrìṣà, who may “mount” them in festival dance.'],
+    ['Egúngún','Masquerades in which the ancestors return to visit and bless their descendants.']],
+   places:[
+    ['Ile-Ife',4.56,7.48,'Where, in Ife tradition, the earth was first spread on the waters; seat of the Ooni and the city of the òrìṣà.'],
+    ['Osun-Osogbo Sacred Grove',4.55,7.76,'Forest shrine of Ọ̀ṣun on the Osun river, with a great festival each August; a UNESCO World Heritage Site since 2005.'],
+    ['Oyo-Ile (Old Oyo)',4.0,8.95,'Capital of the Oyo empire and city of Ṣàngó, abandoned in the 1830s.'],
+    ['Salvador da Bahia',-38.5,-12.97,'Home of the oldest Candomblé houses, founded by African women priests in the 19th century.'],
+    ['Havana and Matanzas',-82.36,23.13,'Heartland of Lukumí (Santería), where the òrìṣà were paired with Catholic saints.']],
+   texts:[
+    ['Odù Ifá','A vast oral corpus: verses for each of the 256 odù, learned by heart over years of training.'],
+    ['Oríkì','Praise poetry for òrìṣà, kings and families.']]},
+  steps:[
+   {y:1000,t:'Ile-Ife and the Yoruba towns',a:[[4.4,7.6,220]]},
+   {y:1400,t:'The Oyo empire carries Ṣàngó’s cult north and west',a:[[3.6,8.6,260]]},
+   {y:1800,t:'Carried by enslaved Yoruba to Cuba, Brazil and Trinidad',a:[[-80.5,22.6,260],[-38.9,-12.6,260],[-61.3,10.5,60]]},
+   {y:1970,t:'Òrìṣà communities in the United States, such as Oyotunji village in South Carolina',a:[[-80.7,32.6,90],[-74,40.7,120]]}]},
  {id:'eaf',g:'indigenous',name:'East African traditions',color:'#B07A3A',origin:[37,3],
   intro:'The traditions of Nilotic and Cushitic peoples such as the Oromo, Maasai, Nuer and Dinka, including the Oromo sky god Waaqa.',
   rows:[{w:'Beginning',d:'No known beginning',kind:'unknown',t:'Older than any record; most written accounts begin with travellers and missionaries.'}],

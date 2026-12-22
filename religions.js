@@ -13,10 +13,14 @@ window.RELIGIONS=[
   intro:'The family of traditions that grew from the Vedic religion of north India, joined over time by many local and regional cults. It has no single founder or founding date.',
   rows:[
    {w:'Roots: the Vedic hymns',d:'c. 1500–1200 BCE',kind:'conventional',t:'The Rigveda was passed down orally and written much later. Its date comes from the language and from a treaty of the Mitanni kingdom (c. 1380 BCE) that names the Vedic gods Indra, Varuna and Mitra.'},
+   {w:'The oldest Upanishads',d:'c. 7th–5th century BCE',kind:'conventional',t:'The Brihadaranyaka and Chandogya Upanishads, dated by their language and their place before the Buddha’s time, teach that the self (ātman) is one with brahman, the ground of all.'},
    {w:'When does it become “Hinduism”?',d:'c. 300 BCE – 500 CE, or later',kind:'theoretical',t:'Temple worship of Vishnu, Shiva and the Goddess takes shape in this span. “Hindu” first meant the people beyond the Indus river; as the name of a religion it is mostly a 19th-century usage.'}],
   steps:[
    {y:-1500,t:'Vedic hymns composed in the Punjab',a:[[73.5,31.5,450]]},
+   {y:-1200,t:'The Kuru realm: the hymns are gathered and the great rituals set in order',a:[[77.3,29.8,260]]},
    {y:-1000,t:'Vedic culture moves east into the Ganges plain',a:[[80.5,27,550]]},
+   {y:-900,t:'Panchala, home of teachers such as Uddalaka Aruni',a:[[79.4,27.6,200]]},
+   {y:-800,t:'Videha in the east, where King Janaka hosts debates on the self',a:[[86,26.4,190]]},
    {y:-500,t:'Across north and central India',a:[[78,22.5,800]]},
    {y:-200,t:'The Deccan and the far south, joining older local worship',a:[[77.5,15,650],[78.5,10.5,400]]},
    {y:400,t:'Temples and kings in Southeast Asia',a:[[104,12.5,450,1350],[110.5,-7.3,350,1500]]},

@@ -73,6 +73,107 @@ window.RELIGIONS=[
    {y:-500,t:'Bihar, where Mahavira taught',a:[[85.4,25.4,250]]},
    {y:-300,t:'Monks move south to Karnataka (traditional account)',a:[[76.5,12.9,250]]},
    {y:1000,t:'Gujarat and Rajasthan, its strongholds ever since',a:[[73,23.5,350]]}]},
+ {id:'vai',g:'living',parent:'hin',name:'Vaishnava tradition',color:'#2F6FA8',origin:[77.8,23.5],
+  intro:'The stream of Hinduism devoted to Vishnu, who descends to the world in his avatars, above all Rama and Krishna, together with his consort Lakshmi. Its many schools (sampradāyas) teach bhakti, loving devotion, as the way to God.',
+  rows:[
+   {w:'First dated evidence',d:'c. 110 BCE',kind:'documented',t:'The Heliodorus pillar at Besnagar (Vidisha) records a Greek envoy who calls himself a bhāgavata, a devotee of Vāsudeva, god of gods.'},
+   {w:'Devotion in the Tamil south',d:'c. 6th–9th century CE',kind:'conventional',t:'The twelve Āḻvār poet-saints sing to Vishnu in Tamil; their hymns are gathered in the Nālāyira Divya Prabandham around the 10th century.'}],
+  thick:{
+   beings:[
+    ['Vishnu (Nārāyaṇa)','The preserver, who sleeps on the serpent Ananta on the cosmic ocean and descends in avatars when order (dharma) declines.'],
+    ['Lakshmi (Śrī)','Goddess of fortune and grace, Vishnu’s inseparable consort; in Śrīvaiṣṇava teaching she intercedes for the devotee.'],
+    ['Krishna','Avatar and, for many Vaishnavas, the supreme God himself: teacher of the Bhagavad Gita and the cowherd lover of Vrindavan.'],
+    ['Rama','Avatar and ideal king of Ayodhya, whose name is itself chanted as a prayer.'],
+    ['Radha','Krishna’s beloved among the cowherd women, in Gauḍīya teaching his own divine energy.']],
+   practice:[
+    ['Bhakti','Loving devotion: singing, chanting the divine names, and surrender (prapatti) to Vishnu’s grace.'],
+    ['Temple worship (pūjā)','The deity is present in the consecrated image, which is woken, bathed, fed and dressed each day.'],
+    ['Kīrtan and festivals','Congregational singing, and festivals such as Janmashtami, Rama Navami and the chariot festival at Puri.']],
+   places:[
+    ['Srirangam',78.69,10.86,'Temple of Ranganātha (Vishnu reclining), the first of the 108 Divya Desams and the seat of Ramanuja’s school.'],
+    ['Tirumala (Tirupati)',79.35,13.68,'Hill temple of Venkateśvara, among the most visited shrines in the world.'],
+    ['Vrindavan',77.7,27.58,'The forest of Krishna’s youth, rediscovered as a pilgrimage land by Chaitanya’s followers in the 16th century.'],
+    ['Puri',85.82,19.8,'Temple of Jagannātha, whose great chariot festival (Ratha Yatra) draws pilgrims each summer.'],
+    ['Pandharpur',75.33,17.68,'Shrine of Viṭhobā, goal of the Vārkarī pilgrimage of Maharashtra.']],
+   texts:[
+    ['Bhagavad Gita','Krishna’s teaching to Arjuna, part of the Mahābhārata.'],
+    ['Bhāgavata Purāṇa','The life of Krishna and the lore of devotion, usually dated to about the 9th–10th century CE.'],
+    ['Nālāyira Divya Prabandham','The 4,000 Tamil hymns of the Āḻvārs.'],
+    ['Rāmcaritmānas','Tulsidas’s Hindi retelling of the Ramayana (16th century).']]},
+  steps:[
+   {y:-150,t:'Devotees of Vāsudeva at Vidisha and Mathura',a:[[77.8,23.5,180],[77.7,27.5,150]]},
+   {y:600,t:'The Āḻvārs in the Tamil country',a:[[79,11,250]]},
+   {y:1100,t:'Ramanuja’s Śrīvaiṣṇava school at Srirangam; Madhva’s in Karnataka',a:[[78.7,10.9,200],[74.8,13.3,130]]},
+   {y:1300,t:'Vārkarī devotion in Maharashtra',a:[[75.3,18,200]]},
+   {y:1500,t:'Chaitanya in Bengal and Puri; Vrindavan and the Hindi bhakti poets',a:[[88,23.4,220],[85.8,19.8,120],[78.5,27,320]]},
+   {y:1966,t:'ISKCON carries Gauḍīya Vaishnavism to the West and the world',a:[[-74,40.7,90],[-0.1,51.5,70],[-118.3,34,70]]}]},
+ {id:'sha',g:'living',parent:'hin',name:'Shaiva tradition',color:'#6B5B95',origin:[79.5,13.6],
+  intro:'The stream of Hinduism devoted to Shiva, the ascetic lord of yoga and the dancer who destroys and renews the world, worshipped above all in the linga. It includes the Shaiva Siddhānta of the Tamil south, the non-dual Shaivism of Kashmir, and the Lingāyats of Karnataka.',
+  rows:[
+   {w:'Shiva as the supreme God in a text',d:'c. 4th–2nd century BCE',kind:'theoretical',t:'The Śvetāśvatara Upanishad praises Rudra-Śiva as the one God; its date is estimated from its language and content.'},
+   {w:'Early cult images',d:'c. 2nd–1st century BCE',kind:'conventional',t:'The Gudimallam linga in Andhra Pradesh, with a standing figure of Shiva carved on it, is dated by style and excavation.'},
+   {w:'The Nāyaṉmār',d:'c. 6th–9th century CE',kind:'conventional',t:'Sixty-three Tamil saints of Shiva; the hymns of three of them form the Tēvāram.'}],
+  thick:{
+   beings:[
+    ['Shiva','Mahādeva, the great god: ascetic on Mount Kailash, lord of the dance (Naṭarāja), destroyer and gracious giver of release.'],
+    ['Parvati','Daughter of the mountain and Shiva’s consort, who won him by her own austerities.'],
+    ['Ganesha','Elephant-headed son of Shiva and Parvati, remover of obstacles, honoured first in every rite.'],
+    ['Murugan (Skanda)','Shiva’s son, the youthful warrior god, beloved above all in the Tamil country.'],
+    ['Nandi','The bull, Shiva’s mount and gatekeeper, who faces the linga in his temples.']],
+   practice:[
+    ['Linga worship','The linga, Shiva’s aniconic form, is bathed with water, milk and leaves of the bilva tree.'],
+    ['Mahāśivarātri','The great night of Shiva, kept with fasting and a night-long vigil.'],
+    ['Initiation (dīkṣā)','In Shaiva Siddhānta and Kashmir Shaivism a guru’s initiation is held to free the soul from its bonds.'],
+    ['Asceticism','Shaiva renunciants, ash-smeared sādhus, gather in great numbers at the Kumbh Melā.']],
+   places:[
+    ['Varanasi (Kashi)',83.01,25.31,'Shiva’s own city on the Ganges, where to die is held to bring release; temple of Kāśī Viśvanātha.'],
+    ['Chidambaram',79.69,11.4,'Temple of Naṭarāja, Shiva as cosmic dancer, in the Tamil country.'],
+    ['Kedarnath',79.07,30.73,'Himalayan shrine, one of the twelve jyotirlingas.'],
+    ['Mount Kailash',81.31,31.07,'Shiva’s abode in Tibet, circled by Hindu, Buddhist, Jain and Bon pilgrims.'],
+    ['Pashupatinath',85.35,27.71,'Shiva as lord of creatures, on the Bagmati in Kathmandu, Nepal.']],
+   texts:[
+    ['Śaiva Āgamas','Scriptures of ritual, temple building and doctrine.'],
+    ['Tēvāram and Tiruvācakam','Tamil hymns of the Nāyaṉmār and of Māṇikkavācakar.'],
+    ['Vacanas','Free-verse sayings of Basava and the Lingāyat saints, in Kannada.'],
+    ['Tantrāloka','Abhinavagupta’s great work of Kashmir Shaivism.']]},
+  steps:[
+   {y:-150,t:'Early linga worship in the south and north',a:[[79.5,13.6,150],[83,25.3,200]]},
+   {y:150,t:'The Pāśupata ascetics in Gujarat, linked in tradition to Lakulīśa',a:[[73.2,22.1,200]]},
+   {y:600,t:'The Nāyaṉmār in the Tamil country; Shaiva kings in the south',a:[[79.3,11,260]]},
+   {y:850,t:'Non-dual Shaivism in Kashmir',a:[[74.8,34.1,150]]},
+   {y:1160,t:'Basava and the Lingāyats in Karnataka',a:[[75.6,16.2,220]]},
+   {y:1200,t:'Shaivism in Nepal and Sri Lanka’s Tamil north',a:[[85.3,27.7,120],[80.1,9.7,90]]}]},
+ {id:'sak',g:'living',parent:'hin',name:'Shakta tradition',color:'#B0303A',origin:[91.7,26.17],
+  intro:'The stream of Hinduism that worships the Goddess, Mahādevī, as the supreme power (śakti) of the universe: fierce as Durga and Kali, gracious as the mother of the world. Much of its practice grew within Tantra.',
+  rows:[
+   {w:'The Goddess as supreme',d:'c. 5th–6th century CE',kind:'conventional',t:'The Devī Māhātmya, part of the Mārkaṇḍeya Purāṇa, tells of the Goddess slaying the buffalo demon; its date comes from its language and setting.'},
+   {w:'Goddess temples and Tantra',d:'c. 7th–12th century CE',kind:'conventional',t:'Yoginī temples, Tantric texts and the network of Śakti Pīṭhas take shape, especially in the east and in the Himalaya.'}],
+  thick:{
+   beings:[
+    ['Mahādevī','The great Goddess, source of all gods, worshipped as the world’s mother and its power.'],
+    ['Durga','Warrior goddess riding a lion, who defeats the buffalo demon Mahiṣa.'],
+    ['Kali','The dark, fierce goddess of time and death, and a loving mother to her devotees.'],
+    ['Lalitā Tripurasundarī','The beautiful goddess of the Śrī Vidyā tradition, worshipped in the śrī yantra.'],
+    ['The Mahāvidyās','Ten wisdom goddesses, from Kali to Kamalā, in Tantric worship.']],
+   practice:[
+    ['Durga Puja and Navarātri','Nine nights of the Goddess in autumn, with great image festivals in Bengal.'],
+    ['Pilgrimage to the Śakti Pīṭhas','Shrines where, in the story, parts of the goddess Satī’s body fell to earth.'],
+    ['Tantric worship','Initiation, mantra, and worship of the Goddess in a diagram (yantra).']],
+   places:[
+    ['Kamakhya',91.71,26.17,'Hill temple near Guwahati, Assam, a chief seat of Tantric goddess worship; the Ambubachi festival marks her yearly menstruation.'],
+    ['Kalighat',88.34,22.52,'Temple of Kali in Kolkata.'],
+    ['Vaishno Devi',74.95,33.03,'Cave shrine of the Mother in the hills of Jammu.'],
+    ['Madurai',78.12,9.92,'Temple of Mīnākṣī, the goddess as queen, with Shiva as her consort.']],
+   texts:[
+    ['Devī Māhātmya','“The Glory of the Goddess”, recited in Durga worship.'],
+    ['Devī Bhāgavata Purāṇa','A Purana in which the Goddess is supreme.'],
+    ['Lalitā Sahasranāma','The thousand names of Lalitā.'],
+    ['Songs of Ramprasad Sen','18th-century Bengali songs to Kali, still sung today.']]},
+  steps:[
+   {y:500,t:'The Goddess as supreme in the Devī Māhātmya',a:[[80,24,350]]},
+   {y:800,t:'Kamakhya and Tantric goddess worship in the east',a:[[91.7,26.2,180],[88,23,200]]},
+   {y:1000,t:'Goddess shrines across the Himalaya and the south',a:[[75,33,120],[78.1,9.9,120]]},
+   {y:1750,t:'Kali devotion and Durga Puja in Bengal',a:[[88.3,22.8,220]]}]},
  {id:'bud',g:'living',name:'Buddhism',color:'#D4B020',origin:[84.9,24.7],
   intro:'The tradition founded on the teaching of Siddhartha Gautama, the Buddha, in northeast India.',
   rows:[

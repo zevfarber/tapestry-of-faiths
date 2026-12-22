@@ -24,13 +24,14 @@ p{margin:0}
 button{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--gold-2);outline-offset:3px}
 
-header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;padding:18px clamp(16px,3vw,36px) 8px;max-width:1400px;margin:0 auto}
+header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;padding:18px clamp(16px,3vw,36px) 8px;max-width:1600px;margin:0 auto}
 header h1{font-size:clamp(30px,3.6vw,46px);letter-spacing:-.015em}
 header h1 em{font-style:italic;font-weight:300;color:var(--gold-2)}
 header p{font-family:var(--sans);font-size:13px;color:var(--white-3)}
 header p b{color:var(--gold-2);font-weight:600}
 
-main{max-width:1400px;margin:0 auto;padding:0 clamp(16px,3vw,36px) 28px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(16px,2.5vw,32px);align-items:start}
+main{max-width:1600px;margin:0 auto;padding:0 clamp(16px,3vw,36px) 36px;display:grid;grid-template-columns:270px minmax(0,1.45fr) minmax(0,1fr);gap:clamp(16px,2vw,28px);align-items:start}
+.anch{grid-column:1;grid-row:1}.stage{grid-column:2;grid-row:1}aside#card{grid-column:3;grid-row:1}
 .stage{position:relative;aspect-ratio:1/1;max-height:min(78vh,820px);width:100%;margin-inline:auto;background:radial-gradient(circle at 50% 50%,rgba(201,162,92,.16),transparent 62%);touch-action:none;cursor:grab;user-select:none}
 .stage.drag{cursor:grabbing}
 canvas#globe{position:absolute;inset:0;width:100%;height:100%;display:block}
@@ -53,13 +54,14 @@ aside .k{font-family:var(--sans);font-size:12.5px;font-weight:600;color:#8A6B2F;
 aside .k i{width:12px;height:12px;border-radius:50%;display:inline-block}
 aside h2{font-size:clamp(28px,2.6vw,36px);color:var(--plate-ink)}
 aside p{font-size:16px;line-height:1.5;color:var(--plate-ink-2)}
+aside .as2{font-family:var(--sans);font-size:13.5px;color:var(--plate-ink-3)}
 .rows{display:flex;flex-direction:column;border-top:1px solid var(--plate-line)}
 .row{padding:11px 0;border-bottom:1px solid var(--plate-line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}
 .row .w{font-family:var(--sans);font-size:12.5px;font-weight:600;color:var(--plate-ink-3)}
 .row .d{font-family:var(--serif);font-size:19px;font-weight:500;color:var(--plate-ink);grid-column:1}
 .row p{grid-column:1/-1;font-size:15px}
 .badge{grid-row:1/3;grid-column:2;align-self:start;font-family:var(--sans);font-size:12px;font-weight:600;padding:4px 9px;border-radius:2px;border:1.5px solid currentColor;white-space:nowrap}
-.b-documented{color:#2F6B3A}.b-conventional{color:#8A6B2F}.b-theoretical{color:#9A3A2A;border-style:dashed}.b-unknown{color:#5E5A52;border-style:dotted}
+.b-kn-rec{color:#2F6B3A}.b-kn-mix{color:#8A6B2F}.b-kn-leg{color:#7A4A8A;border-style:dashed}.b-documented{color:#2F6B3A}.b-conventional{color:#8A6B2F}.b-theoretical{color:#9A3A2A;border-style:dashed}.b-unknown{color:#5E5A52;border-style:dotted}
 .steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
 .steps li button{all:unset;cursor:pointer;display:grid;grid-template-columns:76px minmax(0,1fr);gap:10px;padding:7px 4px;border-radius:2px;font-size:15px;line-height:1.35;color:var(--plate-ink-3);width:100%;box-sizing:border-box}
 .steps li button b{font-family:var(--sans);font-size:12.5px;font-weight:600;font-variant-numeric:tabular-nums;padding-top:2px}
@@ -91,15 +93,39 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;heigh
 input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--white);border:3px solid var(--gold)}
 .ticks{position:absolute;left:11px;right:11px;bottom:4px;height:18px;font-family:var(--sans);font-size:12px;color:var(--white-3)}
 .ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}.ticks span:first-child{transform:none}.ticks span:last-child{transform:translateX(-100%)}
-.legend{grid-column:1/-1;display:flex;flex-direction:column;gap:12px}.chips{display:flex;flex-wrap:wrap;gap:6px}.gh{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--gold-2);margin-bottom:6px}
+.eras{grid-column:1/-1;display:flex;gap:6px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:thin}
+.era{all:unset;cursor:pointer;flex:1 0 118px;box-sizing:border-box;padding:10px 12px;border:1px solid var(--line);border-radius:3px;background:var(--black-2);display:flex;flex-direction:column;gap:3px}
+.era b{font-family:var(--serif);font-size:16px;font-weight:500;line-height:1.2;color:var(--white)}
+.era span{font-family:var(--sans);font-size:12.5px;color:var(--white-3);font-variant-numeric:tabular-nums}
+.era:hover{border-color:var(--gold)}
+.era.on{border-color:var(--gold-2);background:var(--black-3)}.era.on b{color:var(--gold-2)}
+.era:focus-visible{outline:2px solid var(--gold-2)}
+/* anchors panel */
+.anch{background:var(--plate);color:var(--plate-ink);border:1px solid #3a3326;box-shadow:0 30px 60px rgba(0,0,0,.45);padding:18px 18px 16px;display:flex;flex-direction:column;gap:10px;max-height:min(78vh,820px);overflow-y:auto}
+.anch h3{font-size:25px;color:var(--plate-ink)}
+.anch .as{font-family:var(--sans);font-size:13px;color:var(--plate-ink-3);line-height:1.4}
+.anch .ag{font-family:var(--sans);font-size:12.5px;font-weight:600;color:#8A6B2F;margin:6px 0 2px;letter-spacing:.02em}
+.anch ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.anch li button{all:unset;cursor:pointer;display:flex;align-items:center;gap:9px;width:100%;box-sizing:border-box;padding:5px 6px;border-radius:2px;font-family:var(--serif);font-size:16.5px;line-height:1.25;color:var(--plate-ink)}
+.anch li button i{width:11px;height:11px;border-radius:50%;flex:none}
+.anch li button small{font-family:var(--sans);font-size:12px;color:var(--plate-ink-3)}
+.anch li button:hover{background:#F6EEDC}
+.anch li button[aria-pressed=true]{background:#E6D8B8;font-weight:600}
+.anch li button:focus-visible{outline:2px solid #A3772B}
+.anch li.kid button{padding-left:26px;font-size:15.5px}
+.anch .tog{all:unset;cursor:pointer;font-family:var(--sans);font-size:13px;font-weight:600;color:#8A6B2F;border:1px solid var(--plate-line);border-radius:999px;padding:6px 12px;align-self:flex-start;display:inline-flex;align-items:center;gap:7px}
+.anch .tog[aria-pressed=false]{opacity:.6}
+.anch .tog:focus-visible{outline:2px solid #A3772B}
+details.how{border-top:1px solid var(--plate-line);padding-top:10px}
+details.how summary{cursor:pointer;font-family:var(--sans);font-size:13.5px;font-weight:600;color:#8A6B2F;padding:4px 0}
+details.how[open] summary{margin-bottom:10px}
+details.how>div{display:flex;flex-direction:column;gap:12px}
 .chip{display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:5px 12px 5px 9px;border:1px solid var(--line);border-radius:999px;background:var(--black-2);cursor:pointer;font-family:var(--sans);font-size:13.5px;color:var(--white-2)}
 .chip i{width:12px;height:12px;border-radius:50%}
 .chip:hover{border-color:var(--gold);color:var(--white)}
 .chip[aria-pressed=true]{border-color:var(--gold-2);color:var(--white);background:var(--black-3)}
 .chip.off{opacity:.45}
 
-footer{max-width:1400px;margin:0 auto;padding:8px clamp(16px,3vw,36px) 32px;font-family:var(--sans);font-size:13px;color:var(--white-3);line-height:1.5}
-footer p+p{margin-top:6px}
 
 /* figures */
 .fig{all:unset;position:absolute;display:flex;align-items:center;gap:5px;transform:translate(-7px,-50%);pointer-events:auto;cursor:pointer;padding:3px 0;font-family:var(--serif);font-size:13.5px;font-weight:500;color:#1f1a10;white-space:nowrap;text-shadow:0 0 3px #f3ead6,0 0 6px #f3ead6,0 0 9px #f3ead6}
@@ -135,11 +161,20 @@ footer p+p{margin-top:6px}
 #mythbtn[aria-pressed=true]{background:var(--gold);color:var(--black);border-style:solid}
 body.myth #slider{opacity:.35}
 body.myth #year{font-style:italic;color:var(--gold-2)}
+@media(max-width:1200px){
+  main{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+  .stage{grid-column:1;grid-row:1}aside#card{grid-column:2;grid-row:1}
+  .time{grid-row:2}
+  .anch{grid-column:1/-1;grid-row:3;max-height:none;display:block;columns:3 240px;column-gap:28px}
+  .anch>*{break-inside:avoid}.anch .grp{break-inside:avoid;margin-bottom:8px}
+  .anch .tog{display:inline-flex;margin:4px 0 10px}
+}
 @media(max-width:900px){
   main{grid-template-columns:1fr}
-  .stage{max-height:none}
+  .stage{max-height:none;grid-column:1}
   .time{grid-row:2}
-  aside{grid-row:3}
+  aside#card{grid-column:1;grid-row:3}
+  .anch{grid-row:4;columns:2 200px}
 }
 @media(max-width:600px){
   .ticks span:nth-child(even){display:none}
@@ -156,6 +191,7 @@ body.myth #year{font-style:italic;color:var(--gold-2)}
 </header>
 
 <main>
+  <nav class="anch" id="anch" aria-label="Religions and figures at this time"></nav>
   <div class="stage" id="stage">
     <canvas id="globe" aria-label="Globe showing where religions were practised in the chosen year"></canvas>
     <div id="labels"></div>
@@ -176,17 +212,13 @@ body.myth #year{font-style:italic;color:var(--gold-2)}
       <input type="range" id="slider" min="-3500" max="2025" step="5" value="-500" aria-label="Year">
       <div class="ticks" id="ticks"></div>
     </div>
-    <div class="legend" id="legend" role="group" aria-label="Religions"></div>
+    <div class="eras" id="eras" role="group" aria-label="Eras"></div>
   </div>
 </main>
 
-<footer>
-  <p>Map: Natural Earth coastlines, rivers, lakes and shaded relief (public domain), drawn in the colours of an old atlas plate. Religion areas are hand-placed circles for this prototype only: they show the rough region and order of spread, not borders, majorities or numbers.</p>
-  <p>Date labels follow the Atlas brief: documented, conventional, theoretical, and unknown where no beginning can be dated.</p>
-</footer>
-
 <script src="religions.js"></script>
 <script src="figures.js"></script>
+<script src="eras.js"></script>
 <script>
 {
 /* ---------------- data ----------------
@@ -198,7 +230,7 @@ const KINDS={
   theoretical:['Theoretical','Scholars disagree widely. The date depends on which theory you hold.'],
   unknown:['Unknown','No known beginning, or beliefs we cannot read: older than any record, known from archaeology or later accounts.']
 };
-const R=window.RELIGIONS,GROUPS=window.GROUPS,F=window.FIGURES,HIST=window.HIST;
+const R=window.RELIGIONS,GROUPS=window.GROUPS,F=window.FIGURES,HIST=window.HIST,KNOW=window.KNOW||{},ERAS=window.ERAS||[];
 const rel=id=>R.find(x=>x.id===id);
 
 /* ---------------- state ---------------- */
@@ -442,7 +474,7 @@ function selectFig(id,fly=true){
     if(!f.myth){if(st.myth)setMyth(false);if(st.year<f.y0-25||st.year>f.y1+25){stop();setYear(Math.round((f.y0+f.y1)/2/5)*5)}}
     if(fly)flyTo(f.at[0],f.at[1]);
   }
-  card();
+  card();legend();
 }
 function setMyth(on){
   st.myth=on;if(on)stop();
@@ -480,11 +512,50 @@ $('play').onclick=()=>{
 const ticks=[-3500,-2000,-1000,1,1000,2000];
 $('ticks').innerHTML=ticks.map(y=>`<span style="left:${(y+3500)/5525*100}%">${y<0?-y+' BCE':y===1?'1 CE':y}</span>`).join('');
 
-/* legend */
+/* anchors: what is on the globe now */
+function region(r){if(r.reg)return r.reg;const [lo,la]=r.origin;
+  if(lo<-30&&lo>-140)return'The Americas';
+  if(lo<=-140||lo>=150||(lo>=110&&la<-10)||(lo>=92&&la<20))return'Southeast Asia and the Pacific';
+  if((la>=34&&lo<26)||(la>=42&&lo<45))return'Europe';
+  if(la>=55||(lo>=66&&lo<92&&la>=37))return'Central and North Asia';
+  if(lo>=92)return'East Asia';
+  if(lo>=62&&la<37)return'South Asia';
+  if(la<30&&lo<52&&!(lo>34&&la>12))return'Africa';
+  return'Middle East';}
+const REGS=['Middle East','Africa','Europe','South Asia','East Asia','Central and North Asia','Southeast Asia and the Pacific','The Americas'];
+const eraOf=y=>ERAS.find(e=>y>=e.y0&&y<e.y1)||ERAS[ERAS.length-1];
+let lastAnch='';
 function legend(){
-  $('legend').innerHTML=`<div class="grp"><button type="button" class="chip" id="figtog" aria-pressed="${st.figs}"><i class="mk m-hist" style="--c:#C9A25C"></i>Show religious figures</button></div>`+GROUPS.map(([g,gn])=>`<div class="grp"><div class="gh">${esc(gn)}</div><div class="chips">${R.filter(r=>r.g===g).map(r=>{const on=areas(r,st.year).length>0;return`<button type="button" class="chip${on?'':' off'}" data-id="${r.id}" aria-pressed="${st.sel===r.id}"><i style="background:${r.color}"></i>${esc(r.name)}</button>`}).join('')}</div></div>`).join('');
+  const fs=visFigs();
+  if(st.myth){
+    const key='myth'+st.figs+st.fig;if(key===lastAnch)return;lastAnch=key;
+    $('anch').innerHTML=`<h3>Mythic time</h3><p class="as">Figures whose stories are set before the calendar. Pick one to open it.</p>
+    <ul>${F.filter(f=>f.myth).map(f=>`<li><button type="button" data-f="${f.id}" aria-pressed="${st.fig===f.id}"><i class="mk m-${f.h}" style="--c:${rel(f.r[0])?.color||'#555'}"></i>${esc(f.name)}</button></li>`).join('')}</ul>`;
+    eras();return;
+  }
+  const act=R.filter(r=>areas(r,st.year).length>0);
+  const key=st.year+'|'+act.map(r=>r.id).join()+'|'+fs.map(f=>f.id).join()+'|'+st.sel+st.fig+st.figs;
+  if(key===lastAnch)return;lastAnch=key;
+  const by={};for(const r of act){if(r.parent&&act.some(x=>x.id===r.parent))continue;(by[region(r)]??=[]).push(r)}
+  const item=(r,kid)=>`<li${kid?' class="kid"':''}><button type="button" data-id="${r.id}" aria-pressed="${st.sel===r.id}"><i style="background:${r.color}"></i>${esc(r.name)}</button></li>`;
+  const kids=r=>act.filter(x=>x.parent===r.id).map(x=>item(x,1)).join('');
+  const livingFigs=F.filter(f=>!f.myth&&st.year>=f.y0-25&&st.year<=f.y1+25);
+  $('anch').innerHTML=`<div><h3>The world in ${fmt(st.year)}</h3>
+   <p class="as">${act.length} religions on the globe${livingFigs.length?`, ${livingFigs.length} figure${livingFigs.length>1?'s':''} of this time`:''}. Pick one to open it.</p></div>
+   ${REGS.filter(g=>by[g]).map(g=>`<div class="grp"><div class="ag">${g}</div><ul>${by[g].map(r=>item(r)+kids(r)).join('')}</ul></div>`).join('')}
+   <div class="grp"><div class="ag">Figures of this time</div>
+   ${livingFigs.length?`<ul>${livingFigs.map(f=>`<li><button type="button" data-f="${f.id}" aria-pressed="${st.fig===f.id}"><i class="mk m-${f.h}" style="--c:${rel(f.r[0])?.color||'#555'}"></i>${esc(f.name)}</button></li>`).join('')}</ul>`:`<p class="as">None on the globe yet for these years.</p>`}
+   <button type="button" class="tog" id="figtog" aria-pressed="${st.figs}">${st.figs?'Hide':'Show'} figures on the globe</button></div>`;
+  eras();
 }
-$('legend').addEventListener('click',e=>{if(e.target.closest('#figtog')){st.figs=!st.figs;return legend()}const b=e.target.closest('.chip');if(b)select(st.sel===b.dataset.id?null:b.dataset.id)});
+$('anch').addEventListener('click',e=>{if(e.target.closest('#figtog')){st.figs=!st.figs;lastAnch='';return legend()}
+  const fb=e.target.closest('[data-f]');if(fb)return selectFig(fb.dataset.f);
+  const b=e.target.closest('[data-id]');if(b)select(st.sel===b.dataset.id?null:b.dataset.id)});
+let lastEra='';
+function eras(){const cur=st.myth?'':eraOf(st.year).id;const key=cur+ERAS.length;if(key===lastEra)return;lastEra=key;
+  $('eras').innerHTML=ERAS.map(e=>`<button type="button" class="era${e.id===cur?' on':''}" data-at="${e.at}" aria-pressed="${e.id===cur}"><b>${esc(e.short)}</b><span>${fmt(e.y0)} – ${e.y1>=2025?'today':fmt(e.y1)}</span></button>`).join('');
+  const on=$('eras').querySelector('.on');if(on&&on.scrollIntoView&&$('eras').scrollWidth>$('eras').clientWidth)$('eras').scrollLeft=on.offsetLeft-$('eras').clientWidth/2+on.offsetWidth/2;}
+$('eras').addEventListener('click',e=>{const b=e.target.closest('[data-at]');if(b){stop();st.sel=null;st.fig=null;setYear(+b.dataset.at)}});
 
 /* card */
 let lastCard='';
@@ -500,6 +571,7 @@ function figCard(f){
   <p>${esc(f.t)}</p>
   <div class="rows">
    <div class="row"><span class="w">Did they live?</span><span class="d">${hn}</span><span class="badge m-badge m-${f.h}">${hn.split(' ')[0]==='Almost'?'Almost certain':hn}</span><p>${ht}</p></div>
+   ${f.kn&&KNOW[f.kn]?`<div class="row"><span class="w">What do we know of them?</span><span class="d">${KNOW[f.kn][0]}</span><span class="badge b-kn-${f.kn}">${KNOW[f.kn][0]}</span><p>${esc(f.kt||KNOW[f.kn][1])}</p></div>`:''}
    <div class="row"><span class="w">${esc(f.d[0])}</span><span class="d">${esc(f.d[1])}</span><span class="badge b-${f.d[2]}">${KINDS[f.d[2]][0]}</span><p>${esc(f.place)}</p></div>
    ${f.told?`<div class="row"><span class="w">When the story is first told</span><span class="d">${esc(f.told[1])}</span><span class="badge b-${f.told[2]}">${KINDS[f.told[2]][0]}</span><p><button type="button" class="lk" data-y="${f.told[0]}">See the world at that time →</button></p></div>`:''}
   </div>
@@ -522,15 +594,21 @@ function card(soft){
   if(f){if(soft&&lastCard==='f:'+f.id)return;lastCard='f:'+f.id;$('card').innerHTML=figCard(f);return}
   if(st.myth&&!r){if(soft&&lastCard==='myth')return;lastCard='myth';$('card').innerHTML=mythCard();return}
   if(!r){
-    if(soft&&lastCard==='intro')return;lastCard='intro';
-    h=`<div class="k">How to read this globe</div>
-    <h2>Every people has had a religion. Here is where, and how sure we are when each began</h2>
-    <p>Move the time slider or press play, from 3500 BCE to today. The globe shows world religions, the religions of the ancient world, and the traditions of indigenous peoples, many still practised. Pick one, on the globe or below it, to see how its beginning is dated and how it spread.</p>
+    const E=eraOf(st.year);if(soft&&lastCard==='era:'+E.id)return;lastCard='era:'+E.id;
+    h=`<div class="k">The world in ${fmt(E.y0)} – ${E.y1>=2025?'today':fmt(E.y1)}</div>
+    <h2>${esc(E.name)}</h2>
+    <p>${esc(E.t)}</p>
+    <p class="as2">Every people has had a religion. Move through time with the slider or the eras below; pick a religion or a figure on the globe or in the list to open it.</p>
+    <details class="how"><summary>How to read this globe</summary><div>
+    <div class="sub">When did each religion begin?</div>
     <div class="keys">${Object.values(KINDS).map(([n,t],i)=>`<div><span class="badge b-${Object.keys(KINDS)[i]}">${n}</span><p>${t}</p></div>`).join('')}</div>
-    <div class="sub">Figures on the globe: did they live?</div>
+    <div class="sub">Figures: did they live?</div>
     <div class="keys">${Object.entries(HIST).map(([k,[n,t]])=>`<div><span class="badge m-badge m-${k}"><i class="mk m-${k}" style="--c:#8A6B2F"></i>${n.split(' ')[0]==='Almost'?'Almost certain':n}</span><p>${t}</p></div>`).join('')}</div>
-    <p class="note" style="margin-top:0">A dotted gold ring around a marker means the person may have lived, and their traditions also tell of them in sacred story (a virgin birth, an ascent to heaven). The card keeps the two apart, and gives each tradition's telling with the date it first appears.</p>
-    <p class="note">Each religion can carry more than one date: when its roots appear, and when it becomes a religion in its own right. That second question is often the theoretical one.</p>`;
+    <div class="sub">Figures: what do we know of them?</div>
+    <div class="keys">${Object.entries(KNOW).map(([k,[n,t]])=>`<div><span class="badge b-kn-${k}">${n}</span><p>${t}</p></div>`).join('')}</div>
+    <p class="note2">The two questions are separate. A king named Gilgamesh may have lived, but what we know of him is epic. A dotted gold ring around a marker means the traditions also tell of the person in sacred story; the card keeps each tradition’s telling apart, with the date it first appears.</p>
+    <p class="note2">The map is drawn from Natural Earth coastlines, rivers and relief (public domain) in the colours of an old atlas plate. Religion areas are hand-placed for this prototype: they show the rough region and order of spread, not borders or numbers.</p>
+    </div></details>`;
   }else{
     lastCard=r.id+':'+st.year;
     const rows=r.rows.map(x=>`<div class="row"><span class="w">${esc(x.w)}</span><span class="d">${esc(x.d)}</span><span class="badge b-${x.kind}">${KINDS[x.kind][0]}</span><p>${esc(x.t)}</p></div>`).join('');

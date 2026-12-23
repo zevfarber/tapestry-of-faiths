@@ -255,7 +255,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 184 | Name it | Aymara religion | Pachamama, the achachilas, Alasitas and Ekeko | added 24 Dec 2026 |
 | 185 | Name it | Korean new religions | the Unification Church, Daesun Jinrihoe, Won Buddhism | added 24 Dec 2026 |
 | 186 | Name it | Ahom religion of Assam | the Tai Ahom gods, Me-Dam-Me-Phi, the Buranjis | added 24 Dec 2026 |
-| 187 | Name it | The New Church | Swedenborg's followers, the General Church, Bryn Athyn | queued |
+| 187 | Name it | The New Church | Swedenborg's followers, the General Church, Bryn Athyn | added 24 Dec 2026 |
 | 188 | Name it | Heathenry | modern Germanic paganism, Ásatrú in Iceland, the debates within it | queued |
 
 ## Round 16 (drafted 23 Dec 2026; open to swaps)

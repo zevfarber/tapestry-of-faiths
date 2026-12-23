@@ -262,7 +262,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
 | 189 | Name it | Kharijites and the early theology schools | the Kharijites, the Muʿtazila, al-Ashʿari and al-Maturidi | added 24 Dec 2026 |
-| 190 | Name it | The Qarmatians | Hamdan Qarmat, the state of Bahrayn, the Black Stone taken from Mecca | queued |
+| 190 | Name it | The Qarmatians | Hamdan Qarmat, the state of Bahrayn, the Black Stone taken from Mecca | added 24 Dec 2026 |
 | 191 | Name it | Hasidism and its courts | the Baal Shem Tov, Chabad, Breslov, Satmar, Ger | queued |
 | 192 | Name it | The Lithuanian yeshivas and Musar | the Vilna Gaon, Volozhin, Israel Salanter | queued |
 | 193 | Name it | Peoples of western Siberia | Khanty and Mansi, Nenets, the bear feast | queued |

@@ -249,7 +249,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 178 | Name it | Mazdakism | Mazdak, Kavad I, the Khurramites after him | added 23 Dec 2026 |
 | 179 | Name it | Nabataean religion | Dushara and al-Uzza, Petra, Hegra | added 23 Dec 2026 |
 | 180 | Name it | Hurrian religion | Teshub and Hebat, Kumarbi, the Kingship in Heaven | added 23 Dec 2026 |
-| 181 | Name it | Montanists, Novatianists and Donatists | Montanus and the prophetesses, Novatian, Donatus | queued |
+| 181 | Name it | Montanists, Novatianists and Donatists | Montanus and the prophetesses, Novatian, Donatus | added 23 Dec 2026 |
 | 182 | Name it | Altai Burkhanism and Tuvan religion | Chet Chelpan, Ak Jang, Tuvan shamans | queued |
 | 183 | Name it | Kogi and Arhuaco religion | the mamos, Aluna, the Sierra Nevada de Santa Marta | queued |
 | 184 | Name it | Aymara religion | Pachamama, the achachilas, Alasitas and Ekeko | queued |

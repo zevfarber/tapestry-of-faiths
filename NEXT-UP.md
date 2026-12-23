@@ -168,7 +168,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 117 | Name it | Sufi orders | Qadiriyya, Naqshbandiyya, Mevlevi, Bektashi, Tijaniyya, the Mourides (Amadou Bamba) | added 23 Dec 2026 |
 | 118 | Name it | Amazigh religion and the Guanches | ancient North African gods, Ammon of Siwa, the Guanche Achamán and the Canary Islands | added 23 Dec 2026 |
 | 119 | Name it | Himalayan traditions | Kiranti Mundhum, Lepcha, Newar Buddhism, the Kalasha context | added 23 Dec 2026 |
-| 120 | Name it | Armenian and Georgian religion before Christianity | Aramazd, Anahit, Vahagn; Armazi; Garni temple | queued |
+| 120 | Name it | Armenian and Georgian religion before Christianity | Aramazd, Anahit, Vahagn; Armazi; Garni temple | added 23 Dec 2026 |
 | 121 | Name it | Black churches of the United States | Richard Allen and the AME Church (1816), Black Baptists, spirituals, the civil rights movement | queued |
 | 122 | Name it | Islam among African Americans | the Moorish Science Temple (1913), the Nation of Islam, Malcolm X, W. D. Mohammed | queued |
 | 123 | Name it | Jain communities | Digambara and Shvetambara, Sthanakvasi, Terapanth; Kundakunda, Hemachandra | queued |

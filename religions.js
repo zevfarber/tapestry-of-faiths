@@ -1072,6 +1072,32 @@ window.RELIGIONS=[
    {y:-1500,t:'The Cameroon highlands',a:[[11,5,500]]},
    {y:-500,t:'The Congo basin and the Great Lakes',a:[[22,-3,1200],[31,-1,500]]},
    {y:300,t:'Southern Africa',a:[[30,-16,900],[29,-26,500]]}]},
+ {id:'kon',g:'indigenous',parent:'ban',name:'Kongo religion',color:'#6E4B8B',origin:[14.24,-6.27],
+  intro:'The religion of the BaKongo of the lower Congo river, in today’s Angola and the two Congos. Nzambi a Mpungu is the high God; the living deal more often with the bakulu, the ancestors, the bisimbi, spirits of water and land, and the power held in minkisi, sacred objects made and worked by ritual experts, the banganga. From 1491 Kongo’s kings were Catholic, and Kongo Christianity and Kongo religion grew together. Through the Atlantic slave trade Kongo ways reached Cuba, Haiti and Brazil.',
+  rows:[
+   {w:'The king of Kongo baptised',d:'1491',kind:'documented',t:'Nzinga a Nkuwu was baptised as João I, after Portuguese ships reached the Congo in 1483.'},
+   {w:'The Antonian movement',d:'1704–1706',kind:'documented',t:'Kimpa Vita taught that St Anthony spoke through her and called for the ruined capital to be restored; she was burned in 1706.'},
+   {w:'The Kongo cosmogram',d:'20th-century reading',kind:'theoretical',t:'A cross in a circle (dikenga, yowa) read as the sun’s path and the border (kalunga) between the living and the dead. This reading, by Kongo scholar Fu-Kiau and art historian Robert Farris Thompson, is influential and also debated.'}],
+  thick:{
+   beings:[
+    ['Nzambi a Mpungu','The high God, creator of all.'],
+    ['Bakulu','The ancestors, who live in the land of the dead beneath the water (kalunga) and watch over the clan.'],
+    ['Bisimbi','Spirits of springs, rivers, rocks and forests, who guard the land.'],
+    ['Minkisi','Sacred objects that hold a spirit’s power, made and activated by a nganga; the nail-studded nkisi nkondi seals oaths and hunts wrongdoers.']],
+   practice:[
+    ['Banganga','Ritual experts who heal, divine and make minkisi.'],
+    ['Graves','Graves decorated with broken pottery and objects of the dead, a practice also found in the American South.'],
+    ['Kindoki','Belief in harmful spiritual power, and rites to undo it.']],
+   places:[
+    ['Mbanza Kongo',14.24,-6.27,'Capital of the kingdom, called São Salvador from the 16th century; a World Heritage Site since 2017.'],
+    ['Nkamba',14.73,-5.25,'Where Simon Kimbangu began healing in 1921; now the holy city of the Kimbanguist church.'],
+    ['Matanzas, Cuba',-81.58,23.04,'A centre of Palo, the Cuban religion built from Kongo ways.']],
+   texts:[
+    ['Oral tradition','Proverbs, clan histories and the knowledge of the banganga.'],
+    ['Letters of Afonso I','Letters the king wrote to Portugal in the 1510s–1540s, kept in Portuguese archives.']]},
+  steps:[
+   {y:1400,t:'The kingdom of Kongo on the lower Congo',a:[[14.5,-5.8,330]]},
+   {y:1800,t:'Kongo ways in Cuba (Palo) and Haiti (the Petwo rites of Vodou)',a:[[-81.6,23,150],[-72.5,18.8,110]]}]},
  {id:'sho',g:'indigenous',parent:'ban',name:'Shona religion',color:'#8C6A2A',origin:[30.93,-20.27],
   intro:'The religion of the Shona of Zimbabwe. Mwari, the high God, speaks at shrines in the Matobo Hills. Closer to daily life are the ancestors (vadzimu), and the mhondoro, spirits of past chiefs who guard the land and speak through mediums. Ceremonies of song, mbira music and beer call the spirits among the living.',
   rows:[

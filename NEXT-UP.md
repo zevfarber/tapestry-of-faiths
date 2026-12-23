@@ -49,3 +49,19 @@ Six units a day until 4 Jan 2027 (0:13, 5:13, 9:13, 14:13, 17:13, 21:13 Israel t
 
 ## Later rounds
 Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kongo, Maasai, Oromo Waaqeffanna, Haudenosaunee, Anishinaabe Midewiwin, Inuit, Mapuche, Guaraní, Amazonian peoples by name, Igorot, Dayak, Toraja, Pacific islands by name); then ideas and concepts; then books and canons.
+
+## Round 3 (drafted 23 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 33 | Name it | Ainu religion, from "Arctic and Siberian traditions" | the kamuy, Kamuy Fuchi of the hearth, inau, iyomante (sending back the bear), the kotan; Hokkaido and Sakhalin; figure: Chiri Yukie and the Ainu yukar | queued |
+| 34 | Period | Judaism, medieval (1040 - 1500 CE) | Rashi, the Tosafists, Ibn Gabirol, Judah Halevi, Ibn Ezra, Nahmanides, Moses de León and the Zohar, Gersonides, Hasdai Crescas; Ashkenaz, Sefarad, Provence | queued |
+| 35 | Name it | Bon, from "Buddhism" and Tibetan religion | Tonpa Shenrab, Mount Kailash, Zhangzhung, Menri monastery; Shardza Tashi Gyaltsen | queued |
+| 36 | Period | Sufism (750 - 1300 CE) | Rabi'a al-Adawiyya, al-Junayd, al-Hallaj, al-Qushayri, al-Ghazali, Abd al-Qadir al-Jilani, Ibn Arabi, Rumi (already in), the first orders | queued |
+| 37 | Name it | Greek religion by sanctuary | Delphi and the Pythia, Olympia, Eleusis and the Mysteries, Dodona, Epidaurus; the Panathenaia; figures: Hesiod, Pindar, Pausanias | queued |
+| 38 | Name it | Guaraní and Tupi religion, from "Amazonian and South American traditions" | Ñande Ru, Tupã, the Land without Evil (yvy marã'eỹ), the shaman-prophets (karaí); the Jesuit reductions | queued |
+| 39 | Period | Christianity, early medieval West (600 - 1100 CE) | Columba, Bede, Boniface, Alcuin, Cyril and Methodius, Hildegard (1098), Anselm; the conversions of the Franks, Saxons and Slavs | queued |
+| 40 | Name it | Canaanite religion by city: Ugarit | El, Baal, Asherah, Anat, Mot; the Baal Cycle tablets; Ugarit, Byblos, Tyre and Sidon; figures: Ilimilku the scribe | queued |
+| 41 | Name it | Ethiopian Orthodox Tewahedo | Aksum and the Ark tradition, Lalibela, the Kebra Nagast, Ge'ez liturgy; Frumentius, Ezana, Yared, Lalibela, Zara Yaqob | queued |
+| 42 | Period | Hinduism, Bhakti in the south (600 - 1000 CE) | the Alvars and Nayanars: Andal, Nammalvar, Appar, Sambandar, Manikkavacakar, Karaikkal Ammaiyar; Shankara (already in); Srirangam, Chidambaram | queued |
+| 43 | Name it | Balinese Hinduism (Agama Hindu Dharma) | Sang Hyang Widhi, Besakih, the subak water temples, Galungan, Nyepi; Majapahit roots | queued |
+| 44 | Period | Christianity, Reformations (1517 - 1650) | Luther (already in), Zwingli, Calvin, Menno Simons, Cranmer, Ignatius of Loyola, Teresa of Ávila; Trent, the Peace of Westphalia | queued |

@@ -240,7 +240,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 173 | Name it | Ryukyuan religion | noro priestesses, utaki groves, the kingdom's high priestess | added 23 Dec 2026 |
 | 174 | Name it | Olmec and early Mesoamerica | San Lorenzo, La Venta, the were-jaguar, colossal heads | added 23 Dec 2026 |
 | 175 | Name it | The Bábí movement | the Báb, Táhirih, the Badasht gathering | added 23 Dec 2026 |
-| 176 | Name it | Pietism and the Moravians | Spener, Francke, Zinzendorf, Herrnhut | queued |
+| 176 | Name it | Pietism and the Moravians | Spener, Francke, Zinzendorf, Herrnhut | added 23 Dec 2026 |
 
 ## Round 15 (drafted 23 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |

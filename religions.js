@@ -894,6 +894,57 @@ window.RELIGIONS=[
    {y:-1500,t:'The Cameroon highlands',a:[[11,5,500]]},
    {y:-500,t:'The Congo basin and the Great Lakes',a:[[22,-3,1200],[31,-1,500]]},
    {y:300,t:'Southern Africa',a:[[30,-16,900],[29,-26,500]]}]},
+ {id:'sho',g:'indigenous',parent:'ban',name:'Shona religion',color:'#8C6A2A',origin:[30.93,-20.27],
+  intro:'The religion of the Shona of Zimbabwe. Mwari, the high God, speaks at shrines in the Matobo Hills. Closer to daily life are the ancestors (vadzimu), and the mhondoro, spirits of past chiefs who guard the land and speak through mediums. Ceremonies of song, mbira music and beer call the spirits among the living.',
+  rows:[
+   {w:'Great Zimbabwe',d:'c. 1100–1450',kind:'conventional',t:'The stone city is dated by archaeology. Its carved soapstone birds and enclosures suggest a religious role for its kings, but what its people believed is inferred.'},
+   {w:'The spirit mediums lead a rising',d:'1896–97',kind:'documented',t:'Mediums of the mhondoro Nehanda and Kaguvi helped lead the First Chimurenga against British rule; both were hanged in 1898.'}],
+  thick:{
+   beings:[
+    ['Mwari','The high God, creator and giver of rain, approached through the oracle shrines of the Matobo Hills.'],
+    ['Vadzimu','The family ancestors, who protect their descendants and must be honoured.'],
+    ['Mhondoro','“Lions”: spirits of founding chiefs who own the land and bring rain, speaking through chosen mediums (svikiro).'],
+    ['Ngozi','Restless avenging spirits of those wronged, who must be appeased.']],
+   practice:[
+    ['Bira','All-night ceremony with mbira music and dance in which ancestors possess their mediums.'],
+    ['N’anga','Healers and diviners who find the spiritual causes of illness and misfortune.'],
+    ['Rain rites','Requests to the mhondoro and to Mwari for rain at the start of the season.']],
+   places:[
+    ['Great Zimbabwe',30.93,-20.27,'The stone city of the Shona kings, now a national symbol and World Heritage Site.'],
+    ['Matonjeni (Matobo Hills)',28.5,-20.55,'Shrines where the voice of Mwari speaks from the rocks.'],
+    ['Mazowe valley',31.1,-17.2,'Country of the Nehanda medium in the 1896 rising.']],
+   texts:[
+    ['Oral tradition','Praise poetry, clan histories and the words of the spirits through mediums.']]},
+  steps:[
+   {y:1100,t:'Great Zimbabwe and the plateau',a:[[30.9,-20,250]]},
+   {y:1450,t:'The Mutapa kingdom in the north',a:[[31.2,-17,300]]},
+   {y:1896,t:'The mediums lead the First Chimurenga',a:[]}]},
+ {id:'zul',g:'indigenous',parent:'ban',name:'Zulu religion',color:'#6E4B8C',origin:[31.3,-28.3],
+  intro:'The religion of the Zulu of South Africa. uNkulunkulu, the first ancestor, made people, and the Lord of the Sky sends lightning. Daily religion turns on the amadlozi, the ancestors, who are honoured with offerings and the slaughter of cattle and speak through dreams and through the izangoma, diviners they have called.',
+  rows:[
+   {w:'Beginning',d:'No known beginning',kind:'unknown',t:'Nguni-speaking peoples lived in this region for centuries before the Zulu kingdom formed around 1816–1820.'},
+   {w:'First full record',d:'1868–70',kind:'documented',t:'Henry Callaway published The Religious System of the Amazulu, Zulu speakers’ own accounts with translation. Whether uNkulunkulu was a supreme God before missionaries came is debated.'}],
+  thick:{
+   beings:[
+    ['uNkulunkulu','“The very old one”, the first ancestor who came from the reeds and brought forth people and cattle.'],
+    ['iNkosi yeZulu','The Lord of the Sky, whose anger is lightning.'],
+    ['Amadlozi','The ancestors, present in the homestead and its cattle, who must be honoured and consulted.'],
+    ['Nomkhubulwane','The princess of the sky, goddess of rain and fertility, honoured by girls and women.']],
+   practice:[
+    ['Ukuthwasa','The calling of a sangoma: an illness from the ancestors, followed by long training.'],
+    ['Offerings','Beer and slaughtered cattle or goats for the ancestors at weddings, births and crises, at the umsamo, the back of the hut.'],
+    ['Umkhosi','First-fruits festivals once led by the king; the Reed Dance (Umkhosi woMhlanga) was revived in the 1980s.']],
+   places:[
+    ['eMakhosini',31.23,-28.33,'The valley of the kings, burial place of Zulu rulers.'],
+    ['Ekuphakameni',30.95,-29.68,'Isaiah Shembe’s holy village at Inanda, founded about 1910.'],
+    ['Nhlangakazi',30.63,-29.38,'Holy mountain of the Nazaretha church, climbed by pilgrims each January.']],
+   texts:[
+    ['Izibongo','Praise poems for kings, clans and ancestors.'],
+    ['Callaway’s records','Zulu speakers’ own words on their religion, written down in the 1860s.']]},
+  steps:[
+   {y:1500,t:'Nguni chiefdoms between the Drakensberg and the sea',a:[[31,-28.5,250]]},
+   {y:1820,t:'The Zulu kingdom',a:[[31.3,-28,300]]},
+   {y:1910,t:'The Nazaretha church joins Zulu tradition and Christianity',a:[[30.95,-29.68,80]]}]},
  {id:'san',g:'indigenous',name:'San and Khoe traditions',color:'#C49A6C',origin:[22,-24],
   intro:'The traditions of the San and Khoe peoples of southern Africa, known for healing trance dances and a vast heritage of rock art.',
   rows:[{w:'Beginning',d:'Among the oldest known',kind:'unknown',t:'Rock art in southern Africa goes back tens of thousands of years. Its link to later San beliefs is a reasoned theory.'}],

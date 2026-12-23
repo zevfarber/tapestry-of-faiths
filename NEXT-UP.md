@@ -101,7 +101,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 ## Round 6 (drafted 23 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
-| 69 | Name it | Manichaeism | Mani, the Uyghur khaganate's conversion (762), Turfan, the Chinese "Religion of Light"; Augustine as a hearer | queued |
+| 69 | Name it | Manichaeism | Mani, the Uyghur khaganate's conversion (762), Turfan, the Chinese "Religion of Light"; Augustine as a hearer | added 23 Dec 2026 |
 | 70 | Name it | Minoan and Mycenaean religion | peak sanctuaries, Knossos, the snake goddess figurines, the Linear B gods; what is known and what is theory | queued |
 | 71 | Name it | Kushite and Nubian religion | Amun at Jebel Barkal, Apedemak, Meroë; Piye, Taharqa | queued |
 | 72 | Name it | San religion and rock art | ǀKaggen, the trance dance, Drakensberg and Cederberg art; the Bleek and Lloyd archive | queued |

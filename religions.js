@@ -590,13 +590,21 @@ window.RELIGIONS=[
  {id:'man',g:'ancient',name:'Manichaeism',color:'#6F8F3A',origin:[44.5,33],
   intro:'The religion founded by the prophet Mani in Sasanian Iraq, teaching a cosmic struggle of light and darkness. Once spread from North Africa to China, it is no longer practised.',
   rows:[
-   {w:'Mani’s mission',d:'240 CE',kind:'documented',t:'Mani’s own writings and the Cologne Mani Codex date his calling. He was executed in 274 or 277.'}],
+   {w:'Mani’s mission',d:'240 CE',kind:'documented',t:'Mani’s own writings and the Cologne Mani Codex date his calling. He was executed in 274 or 277.'},
+   {w:'Banned in Rome',d:'c. 302',kind:'documented',t:'Diocletian orders Manichaean leaders burned with their books as a Persian poison; Christian emperors later renew the bans.'},
+   {w:'The Uyghur conversion',d:'762',kind:'documented',t:'Bögü Qaghan takes Manichaean teachers home from Luoyang; the trilingual Karabalgasun inscription records it.'},
+   {w:'Banned in China',d:'843',kind:'documented',t:'The Tang turn on foreign religions; Manichaeism goes underground in the south as the Religion of Light, honouring Mani as a Buddha of Light.'},
+   {w:'Found again',d:'1900s–1990s',kind:'documented',t:'Manuscripts from Turfan (1902–14), Coptic books from Medinet Madi (1929), the Cologne Mani Codex (published from 1970) and the Kellis texts let Manichaeans speak for themselves.'}],
   steps:[
    {y:240,t:'Mesopotamia and Iran',a:[[46,33,350,900]]},
    {y:300,t:'Egypt and Roman North Africa, where Augustine was a follower',a:[[31,28,200,600],[9,36,200,500]]},
    {y:600,t:'Central Asia and the Silk Road',a:[[66,40,400,1000]]},
    {y:762,t:'State religion of the Uyghur khaganate',a:[[102,47,400,840],[89,43,300,1100]]},
-   {y:900,t:'Southern China, where it survives into the Ming',a:[[118.5,25,200,1600]]}]},
+   {y:900,t:'Southern China, where it survives into the Ming',a:[[118.5,25,200,1600]]}],
+ thick:{beings:[['The Father of Greatness','The ruler of the realm of Light, wholly separate from the realm of Darkness.'],['The Primal Man','Sent by the Father against Darkness, he was swallowed with his armour of light; the world was made to free that light.'],['Jesus the Splendour','A heavenly Jesus who wakes Adam to knowledge; Mani called himself an apostle of Jesus Christ.'],['The Light Nous','The divine Mind that comes to each believer and to Mani, his heavenly Twin.']],
+ practice:[['Elect and Hearers','The Elect lived celibate, vegetarian and poor, freeing the light in the food that Hearers gave them; Hearers hoped for rebirth as Elect.'],['The Bema','The great yearly feast for Mani’s death, before an empty throne.'],['Books and hymns','Mani wrote his own scriptures and the community was famous for beautiful books and painted hymn rolls.']],
+ places:[['Kocho (Gaochang), Turfan',89.53,42.86,'Uyghur city where German expeditions found Manichaean books and wall paintings.'],['Medinet Madi',30.64,29.19,'Egyptian village where a box of Coptic Manichaean codices was found in 1929.'],['Kellis, Dakhla oasis',29.1,25.52,'A Roman village whose houses held Manichaean letters and psalms of the 4th century.'],['Karabalgasun',102.66,47.43,'Uyghur capital on the Orkhon, with the inscription of the conversion.'],['Cao’an, Quanzhou',118.55,24.68,'A small temple with a stone image of Mani as Buddha of Light, from the 14th century.']],
+ texts:[['The Kephalaia','Teachings of Mani in Coptic, from Medinet Madi.'],['The Cologne Mani Codex','A tiny Greek book (c. 400) on Mani’s youth among the baptists.'],['The Compendium','A Chinese summary of the teaching presented to the Tang court in 731.']]}},
  {id:'isl',g:'living',name:'Islam',color:'#2F8A4F',origin:[39.8,21.4],
   intro:'The religion centred on the Qur’an and the Prophet Muhammad, which began in Mecca and Medina.',
   rows:[

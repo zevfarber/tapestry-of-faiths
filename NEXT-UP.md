@@ -109,7 +109,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 74 | Period | Islam in South and Southeast Asia (1200 - 1800) | Moinuddin Chishti, Nizamuddin Auliya, Akbar, Ahmad Sirhindi, the Wali Songo of Java; Ajmer, Delhi, Demak, Aceh | added 23 Dec 2026 |
 | 75 | Name it | The Indus civilisation | seals, the Great Bath of Mohenjo-daro, the "proto-Shiva" seal; what is known and what is theory | added 23 Dec 2026 |
 | 76 | Name it | Elam and Iran before Zoroaster | Inshushinak, Chogha Zanbil, Susa; Mithra and Anahita | added 23 Dec 2026 |
-| 77 | Period | Hinduism, Advaita and Tantra (700 - 1200 CE) | Shankara, Abhinavagupta, Matsyendranath, Gorakhnath; Kashmir, Sringeri, Khajuraho | queued |
+| 77 | Period | Hinduism, Advaita and Tantra (700 - 1200 CE) | Shankara, Abhinavagupta, Matsyendranath, Gorakhnath; Kashmir, Sringeri, Khajuraho | added 23 Dec 2026 |
 | 78 | Period | Christianity in Africa and Asia (1500 - 1900) | Afonso I of Kongo, Francis Xavier, Matteo Ricci, the Japanese martyrs, Samuel Ajayi Crowther | queued |
 | 79 | Name it | Native North American movements | Handsome Lake, the Ojibwe Midewiwin, Wovoka and the Ghost Dance (1889), the Native American Church | queued |
 | 80 | Period | Pentecostal and global Christianity (1900 - today) | Azusa Street (1906), William Seymour, Prophet Harris, Isaiah Shembe, Aladura churches | queued |

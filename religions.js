@@ -14,7 +14,11 @@ window.RELIGIONS=[
   rows:[
    {w:'Roots: the Vedic hymns',d:'c. 1500–1200 BCE',kind:'conventional',t:'The Rigveda was passed down orally and written much later. Its date comes from the language and from a treaty of the Mitanni kingdom (c. 1380 BCE) that names the Vedic gods Indra, Varuna and Mitra.'},
    {w:'The oldest Upanishads',d:'c. 7th–5th century BCE',kind:'conventional',t:'The Brihadaranyaka and Chandogya Upanishads, dated by their language and their place before the Buddha’s time, teach that the self (ātman) is one with brahman, the ground of all.'},
-   {w:'When does it become “Hinduism”?',d:'c. 300 BCE – 500 CE, or later',kind:'theoretical',t:'Temple worship of Vishnu, Shiva and the Goddess takes shape in this span. “Hindu” first meant the people beyond the Indus river; as the name of a religion it is mostly a 19th-century usage.'}],
+   {w:'When does it become “Hinduism”?',d:'c. 300 BCE – 500 CE, or later',kind:'theoretical',t:'Temple worship of Vishnu, Shiva and the Goddess takes shape in this span. “Hindu” first meant the people beyond the Indus river; as the name of a religion it is mostly a 19th-century usage.'},
+   {w:'Advaita Vedanta',d:'c. 700 – 750 CE',kind:'theoretical',t:'Shankara’s commentaries on the Upanishads, the Gita and the Brahma Sutras teach that the self and Brahman are one and the world of many things is appearance; Gaudapada’s verses on the Mandukya Upanishad come before him. His dates are argued.'},
+   {w:'The four seats of Shankara',d:'tradition; records from c. 14th century',kind:'theoretical',t:'Tradition says Shankara founded monasteries (mathas) at Sringeri, Dwarka, Puri and Jyotirmath; Sringeri’s close tie to the Vijayanagara kings from the 1340s is documented.'},
+   {w:'Tantra',d:'c. 6th – 12th century CE',kind:'conventional',t:'Texts called tantras, revealed by Shiva or the Goddess, teach initiation, mantra, ritual and yoga for liberation and power; they shaped Shaiva, Shakta, Buddhist and Jain practice alike.'},
+   {w:'The Nath yogis',d:'c. 11th – 13th century CE',kind:'conventional',t:'Ascetics tracing their line to Matsyendranath and Gorakhnath teach hatha yoga to perfect the body; their oldest dated works are later than the tradition’s founders.'}],
   steps:[
    {y:-1500,t:'Vedic hymns composed in the Punjab',a:[[73.5,31.5,450]]},
    {y:-1200,t:'The Kuru realm: the hymns are gathered and the great rituals set in order',a:[[77.3,29.8,260]]},
@@ -23,6 +27,7 @@ window.RELIGIONS=[
    {y:-800,t:'Videha in the east, where King Janaka hosts debates on the self',a:[[86,26.4,190]]},
    {y:-500,t:'Across north and central India',a:[[78,22.5,800]]},
    {y:-200,t:'The Deccan and the far south, joining older local worship',a:[[77.5,15,650],[78.5,10.5,400]]},
+   {y:800,t:'Advaita monasteries: Sringeri, Dwarka, Puri, Jyotirmath (by tradition)',a:[[75.25,13.42,60],[68.97,22.24,60],[85.83,19.8,60],[79.56,30.56,60]]},
    {y:400,t:'Temples and kings in Southeast Asia',a:[[104,12.5,450,1350],[110.5,-7.3,350,1500]]},
    {y:1880,t:'Communities in Fiji, Mauritius and the Caribbean',a:[[178,-17.8,200],[57.5,-20.2,120],[-61,10.5,150]]}]},
  {id:'jud',g:'living',name:'Judaism',color:'#4B57A6',origin:[35.2,31.8],
@@ -201,6 +206,8 @@ window.RELIGIONS=[
     ['Varanasi (Kashi)',83.01,25.31,'Shiva’s own city on the Ganges, where to die is held to bring release; temple of Kāśī Viśvanātha.'],
     ['Chidambaram',79.69,11.4,'Temple of Naṭarāja, Shiva as cosmic dancer, in the Tamil country.'],
     ['Kedarnath',79.07,30.73,'Himalayan shrine, one of the twelve jyotirlingas.'],
+    ['Khajuraho',79.92,24.85,'Temples of the Chandela kings, c. 950–1050, the Kandariya Mahadeva for Shiva among them; the Lakshmana temple’s inscription is dated 954.'],
+    ['Gorakhnath Math, Gorakhpur',83.36,26.78,'Chief seat of the Nath yogis.'],
     ['Mount Kailash',81.31,31.07,'Shiva’s abode in Tibet, circled by Hindu, Buddhist, Jain and Bon pilgrims.'],
     ['Pashupatinath',85.35,27.71,'Shiva as lord of creatures, on the Bagmati in Kathmandu, Nepal.']],
    texts:[
@@ -214,6 +221,7 @@ window.RELIGIONS=[
    {y:150,t:'The Pāśupata ascetics in Gujarat, linked in tradition to Lakulīśa',a:[[73.2,22.1,200]]},
    {y:600,t:'The Nāyaṉmār in the Tamil country; Shaiva kings in the south',a:[[79.3,11,260]]},
    {y:850,t:'Non-dual Shaivism in Kashmir',a:[[74.8,34.1,150]]},
+   {y:1100,t:'Nath yogis, from Gorakhpur to the Himalaya and Nepal',a:[[83.37,26.76,200],[85.3,27.7,120]]},
    {y:1160,t:'Basava and the Lingāyats in Karnataka',a:[[75.6,16.2,220]]},
    {y:1200,t:'Shaivism in Nepal and Sri Lanka’s Tamil north',a:[[85.3,27.7,120],[80.1,9.7,90]]}]},
  {id:'sak',g:'living',parent:'hin',name:'Shakta tradition',color:'#B0303A',origin:[91.7,26.17],

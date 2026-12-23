@@ -572,11 +572,36 @@ window.RELIGIONS=[
   intro:'The worship of Zeus, Hera, Athena, Apollo and the other Olympians, together with heroes and mystery cults, in the Greek cities.',
   rows:[
    {w:'First names of the gods',d:'c. 1400 BCE',kind:'documented',t:'Linear B tablets from Mycenaean palaces list offerings to Zeus, Hera and Poseidon.'},
+   {w:'The first Olympiad',d:'776 BCE',kind:'conventional',t:'The traditional start of the games for Zeus at Olympia, the base of later Greek dating; archaeology shows worship there earlier.'},
+   {w:'The oracle at Delphi',d:'8th century BCE – 4th century CE',kind:'conventional',t:'Apollo’s priestess, the Pythia, answered cities and individuals for over a thousand years.'},
+   {w:'The Derveni papyrus',d:'c. 340 BCE',kind:'documented',t:'A charred scroll from a tomb near Thessaloniki, commenting on an Orphic poem; the oldest surviving book in Europe.'},
    {w:'End of public worship',d:'391–392 CE',kind:'documented',t:'The emperor Theodosius bans sacrifice; some rites continue in private for generations.'}],
   steps:[
    {y:-2000,t:'Mainland Greece and the Aegean',a:[[23,38.5,350,450]]},
    {y:-750,t:'Colonies in Sicily, southern Italy and the Black Sea',a:[[15,38,250,450],[33,45,250,450],[29,40.5,200,450]]},
-   {y:-330,t:'Greek cults spread east with Alexander',a:[[36,35,350,450]]}]},
+   {y:-330,t:'Greek cults spread east with Alexander',a:[[36,35,350,450]]}],
+  thick:{
+   beings:[
+    ['The Olympians','Zeus, Hera, Poseidon, Demeter, Athena, Apollo, Artemis, Ares, Aphrodite, Hermes, Hephaestus, Dionysus (or Hestia).'],
+    ['Demeter and Persephone','Mother and daughter of the grain and the underworld, at the heart of the Eleusinian Mysteries.'],
+    ['Heroes','Great dead, such as Heracles, Theseus and Asclepius, worshipped at their tombs.'],
+    ['Nymphs and local gods','Spirits of springs, trees and mountains, and the gods of each city.']],
+   practice:[
+    ['Sacrifice','Animal offerings at an altar before the temple, shared as a feast.'],
+    ['Oracles','Questions put to the gods at Delphi, Dodona, Didyma and elsewhere.'],
+    ['Mysteries','Secret initiations, at Eleusis and of Dionysus and Orpheus, promising a better lot after death.'],
+    ['Festivals and games','The Panathenaia for Athena; the Olympic, Pythian, Isthmian and Nemean games for the gods.']],
+   places:[
+    ['Delphi',22.5,38.48,'Sanctuary of Apollo and his oracle, “the navel of the world”.'],
+    ['Olympia',21.63,37.64,'Sanctuary of Zeus and home of the Olympic games.'],
+    ['Eleusis',23.54,38.04,'Site of the Mysteries of Demeter and Persephone.'],
+    ['Dodona',20.79,39.55,'Oldest oracle of Zeus, read from the rustling of an oak.'],
+    ['Epidaurus',23.08,37.6,'Sanctuary of Asclepius, where the sick slept to be healed in dreams.'],
+    ['The Acropolis of Athens',23.73,37.97,'Temples of Athena, including the Parthenon.']],
+   texts:[
+    ['Homer and Hesiod','The Iliad, the Odyssey, the Theogony: the gods as the Greeks told of them.'],
+    ['The Homeric Hymns','Hymns to the gods, including Demeter and the founding of Eleusis.'],
+    ['Inscriptions','Sacred laws, calendars and dedications found at sanctuaries.']]}},
  {id:'rom',g:'ancient',name:'Roman religion',color:'#8B3A3A',origin:[12.5,41.9],
   intro:'The public cults of Rome: Jupiter, Juno, Minerva, Mars and the household gods, joined over time by gods from across the empire.',
   rows:[

@@ -760,6 +760,46 @@ window.RELIGIONS=[
  practice:[['Muharram and Ashura','Ten days of mourning for Husayn: gatherings (majalis), processions and passion plays (taʿziyeh).'],['Pilgrimage to the shrines','Ziyara to the tombs of the Imams and their kin; the Arbaʿeen walk to Karbala draws millions.'],['Following a marjaʿ','Twelvers choose a senior living jurist whose rulings they follow.']],
  places:[['Najaf',44.31,31.99,'The shrine of Imam Ali and the oldest great seminary.'],['Karbala',44.03,32.62,'The shrines of Husayn and his brother Abbas.'],['Mashhad',59.61,36.29,'Shrine of the eighth Imam, Ali al-Rida, the only Imam buried in Iran.'],['Qom',50.88,34.64,'Shrine of Fatima al-Maʿsuma, sister of the eighth Imam, and Iran’s seminary city.'],['Samarra',43.87,34.2,'Shrine of the tenth and eleventh Imams, where the twelfth was last seen; bombed in 2006 and rebuilt.'],['Al-Azhar, Cairo',31.26,30.05,'Founded by the Fatimids in 970–72; Sunni since Saladin.']],
  texts:[['Nahj al-Balagha','Sermons and letters of Ali, gathered by al-Sharif al-Radi (c. 1000).'],['Al-Kafi','Al-Kulayni’s collection of the sayings of the Imams, 10th century.'],['Al-Sahifa al-Sajjadiyya','Prayers of the fourth Imam, Ali Zayn al-Abidin.']]}},
+ {id:'hvo',g:'living',parent:'vod',name:'Haitian Vodou',color:'#2A6C80',origin:[-72.34,18.54],
+  intro:'The religion of most Haitians, formed in colonial Saint-Domingue from Fon, Yoruba, Kongo and other African traditions together with Catholic saints: service to the lwa, the spirits, under Bondye, the good God.',
+  rows:[
+   {w:'Formed under slavery',d:'18th century',kind:'conventional',t:'Enslaved people from many African nations joined their rites on the plantations; French laws banned their gatherings.'},
+   {w:'Bois Caïman',d:'14 August 1791',kind:'conventional',t:'A ceremony in the woods of the north is remembered as the start of the slave revolt that made Haiti free; what happened there is told in later sources and debated.'},
+   {w:'Campaigns against it',d:'1896, 1913, 1940–42',kind:'documented',t:'The Catholic Church and the state led “anti-superstition” drives, burning drums and sacred objects.'},
+   {w:'Recognised',d:'1987 and 2003',kind:'documented',t:'The 1987 constitution protects freedom of religion; a decree of 2003 recognised Vodou as a religion.'}],
+  steps:[
+   {y:1750,t:'Saint-Domingue (Haiti)',a:[[-72.5,19,200]]},
+   {y:1960,t:'Miami, New York and Montreal',a:[[-80.2,25.8,60],[-73.95,40.65,60],[-73.6,45.5,50]]}],
+ thick:{beings:[['Bondye','The good God, far above, who is not served directly.'],['Papa Legba','Keeper of the gate, who must open the way first in every service.'],['Ezili','Lwa of love: Ezili Freda, of luxury and longing, and Ezili Dantor, the fierce mother, often shown as the Black Madonna of Częstochowa.'],['Ogou','Lwa of iron and war, linked with St James.'],['Danbala','The serpent, father of the waters, linked with St Patrick.'],['The Gede','Spirits of the dead and of laughter, led by Baron Samedi.']],
+ practice:[['The service','Drums, songs and dance around the centre post (poto mitan) of the temple (ounfò), until a lwa mounts a servant.'],['Vèvè','Sacred designs traced on the ground in cornmeal to call each lwa.'],['Houngan and manbo','Priests and priestesses who lead a house and its initiates.']],
+ places:[['Bois Caïman',-72.2,19.69,'Where the ceremony of 1791 is held to have taken place.'],['Saut-d’Eau',-72.2,18.82,'Waterfall pilgrimage in July to the Virgin and Ezili.'],['Plaine-du-Nord',-72.27,19.68,'Pilgrimage to Ogou and St James each July.']]}},
+ {id:'cdb',g:'living',parent:'yor',name:'Candomblé',color:'#B05C3C',origin:[-38.5,-12.97],
+  intro:'The Afro-Brazilian religion of the orixás, born in Bahia from Yoruba (Ketu), Fon (Jeje) and Bantu (Angola) traditions, led above all by women in its terreiros, its temple-houses.',
+  rows:[
+   {w:'The first houses',d:'c. 1830s',kind:'conventional',t:'Casa Branca do Engenho Velho in Salvador, held to be the oldest terreiro, traces itself to African women priests; Gantois (1849) and Ilê Axé Opô Afonjá (1910) grew from it.'},
+   {w:'Police control',d:'until 1976',kind:'documented',t:'In Bahia terreiros had to register with the police to drum; the rule was ended in 1976.'},
+   {w:'A national monument',d:'1984',kind:'documented',t:'Casa Branca becomes the first Afro-Brazilian temple listed as national heritage.'},
+   {w:'Umbanda',d:'1908 (tradition)',kind:'conventional',t:'A related Brazilian religion joining orixás, Catholic saints, Spiritism and native spirits, said to begin with a séance of Zélio de Moraes in Niterói.'}],
+  steps:[
+   {y:1830,t:'Salvador da Bahia',a:[[-38.5,-12.97,90]]},
+   {y:1900,t:'Rio, Recife (Xangô) and São Luís (Tambor de Mina)',a:[[-43.2,-22.9,100],[-34.9,-8.05,70],[-44.3,-2.53,60]]},
+   {y:1960,t:'Across Brazil, Uruguay and Argentina',a:[[-47,-18,700],[-56.2,-34.9,80],[-58.4,-34.6,90]]}],
+ thick:{beings:[['The orixás','Oxalá, Iemanjá of the sea, Xangô, Ogum, Oxum, Oxóssi, Iansã and others, each with colours, foods, songs and a Catholic saint long paired with them.'],['Exu','The messenger who opens the way and is served first.']],
+ practice:[['The terreiro','A community of initiates under a mãe or pai de santo, with shrines for each orixá.'],['Initiation and the xirê','Long initiation in seclusion; public feasts where the orixás come down in dance.']],
+ places:[['Casa Branca do Engenho Velho',-38.49,-12.99,'The oldest terreiro, in Salvador.'],['The festival of Iemanjá, Rio Vermelho',-38.49,-13.01,'Offerings to the sea goddess every 2 February.']]}},
+ {id:'lcm',g:'living',parent:'yor',name:'Santería (Regla de Ocha, Lucumí)',color:'#8A5BA8',origin:[-82.36,23.1],
+  intro:'The Afro-Cuban religion of the orishas, carried by enslaved Yoruba (called Lucumí in Cuba), with Ifá divination and Catholic saints as the orishas’ other faces.',
+  rows:[
+   {w:'The cabildos',d:'17th–19th century',kind:'documented',t:'Spanish law let Africans of each nation form mutual-aid brotherhoods, cabildos, which kept their drums and rites.'},
+   {w:'Ifá in Cuba',d:'19th century',kind:'conventional',t:'Lucumí lineages of priests and diviners, babalawos, take shape in Havana, Regla and Matanzas.'},
+   {w:'Abroad',d:'after 1959',kind:'documented',t:'Cuban exiles bring it to Miami, New York and Puerto Rico.'},
+   {w:'The Hialeah case',d:'1993',kind:'documented',t:'The US Supreme Court strikes down a Florida city’s ban aimed at the Church of the Lukumi Babalu Aye’s animal offerings.'}],
+  steps:[
+   {y:1800,t:'Havana, Regla and Matanzas',a:[[-82.36,23.1,100],[-81.58,23.04,60]]},
+   {y:1960,t:'Miami, New York and Puerto Rico',a:[[-80.2,25.8,80],[-74,40.7,70],[-66.1,18.4,60]]},
+   {y:1990,t:'Venezuela and Mexico',a:[[-66.9,10.5,120],[-99.1,19.4,100]]}],
+ thick:{beings:[['The orishas','Obatalá, Changó, Yemayá, Ochún, Ogún, Elegguá and others; Ochún is linked with Cuba’s patroness, the Virgin of Charity of El Cobre.'],['Olodumare','The supreme God, far above, reached through the orishas.']],
+ practice:[['Initiation (asiento)','“Making the saint”: a week of rites by which the orisha is seated in the initiate’s head, followed by a year in white.'],['Divination','Cowrie shells (diloggún) and, for babalawos, Ifá with the palm nuts and chain.'],['Drums (batá) and bembé','Feasts where the orishas are called down with song and sacred drums.']]}},
 
 /* ============ ancient world ============ */
  {id:'egy',g:'ancient',name:'Egyptian religion',color:'#C98B2B',origin:[31.2,26.5],
@@ -1717,7 +1757,6 @@ window.RELIGIONS=[
   steps:[
    {y:1600,t:'The Gbe peoples of the coast and the kingdom of Dahomey',a:[[1.8,7,200]]},
    {y:1727,t:'Dahomey takes Ouidah; the python cult at the coast',a:[[2.1,6.4,60]]},
-   {y:1750,t:'In Saint-Domingue (Haiti), Vodou forms from Fon, Kongo and other traditions',a:[[-72.5,19,200]]},
    {y:1800,t:'Voodoo in New Orleans',a:[[-90.07,29.95,80]]}]},
  {id:'yor',g:'indigenous',parent:'waf',name:'Yoruba religion (Ìṣẹ̀ṣe)',color:'#C2662D',origin:[4.56,7.48],
   intro:'The religion of the Yoruba of southwest Nigeria, Benin and Togo, which its followers call Ìṣẹ̀ṣe, “tradition”. It centres on the high God Olódùmarè, the òrìṣà who carry out the world’s work, the ancestors, and Ifá divination. Carried across the Atlantic, it lives on in Cuban Lukumí (Santería), Brazilian Candomblé and Trinidad Orisha.',

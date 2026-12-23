@@ -90,7 +90,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 59 | Period | Jainism from Mahavira to Hemachandra (500 BCE - 1200 CE) | Bhadrabahu, Kundakunda, Haribhadra, Hemachandra; Digambara and Shvetambara; Shravanabelagola, Palitana, Mount Abu | added 23 Dec 2026 |
 | 60 | Name it | Hittite and Anatolian religion | the Storm god Tarhunt, the Sun goddess of Arinna, Telipinu; Hattusa, Yazılıkaya; Queen Puduhepa | added 23 Dec 2026 |
 | 61 | Period | Japanese Buddhism (600 - 1300 CE) | Prince Shōtoku, Saichō, Kūkai, Hōnen, Shinran, Dōgen, Nichiren; Nara, Mount Hiei, Mount Kōya | added 23 Dec 2026 |
-| 62 | Name it | Afro-Atlantic religions | Candomblé in Bahia, Santería (Lucumí) in Cuba, Haitian Vodou; the orishas and lwa in the Americas | queued |
+| 62 | Name it | Afro-Atlantic religions | Candomblé in Bahia, Santería (Lucumí) in Cuba, Haitian Vodou; the orishas and lwa in the Americas | added 23 Dec 2026 |
 | 63 | Period | Judaism, early modern to modern (1500 - 1948) | Joseph Karo, Isaac Luria, Shabbetai Tzvi, the Baal Shem Tov, the Vilna Gaon, Moses Mendelssohn, Abraham Geiger; Safed, Medzhybizh | queued |
 | 64 | Name it | Mississippian and Ancestral Puebloan sacred sites | Cahokia, Spiro, Chaco Canyon, Mesa Verde kivas; what archaeology shows and what is theory | queued |
 | 65 | Name it | Catholic and Orthodox Christianity as their own branches | Trent, Ignatius of Loyola, Teresa of Ávila, Francis Xavier; Moscow as the "Third Rome", Nil Sorsky | queued |

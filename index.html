@@ -113,6 +113,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 .anch li button[aria-pressed=true]{background:#E6D8B8;font-weight:600}
 .anch li button:focus-visible{outline:2px solid #A3772B}
 .anch li.kid button{padding-left:26px;font-size:15.5px}
+.anch li.kid2 button{padding-left:44px;font-size:15px}
 .anch .tog{all:unset;cursor:pointer;font-family:var(--sans);font-size:13px;font-weight:600;color:#8A6B2F;border:1px solid var(--plate-line);border-radius:999px;padding:6px 12px;align-self:flex-start;display:inline-flex;align-items:center;gap:7px}
 .anch .tog[aria-pressed=false]{opacity:.6}
 .anch .tog:focus-visible{outline:2px solid #A3772B}
@@ -587,8 +588,8 @@ function legend(){
   const key=st.year+'|'+act.map(r=>r.id).join()+'|'+fs.map(f=>f.id).join()+'|'+st.sel+st.fig+st.figs;
   if(key===lastAnch)return;lastAnch=key;
   const by={};for(const r of act){if(r.parent&&act.some(x=>x.id===r.parent))continue;(by[region(r)]??=[]).push(r)}
-  const item=(r,kid)=>`<li${kid?' class="kid"':''}><button type="button" data-id="${r.id}" aria-pressed="${st.sel===r.id}"><i style="background:${r.color}"></i>${esc(r.name)}</button></li>`;
-  const kids=r=>act.filter(x=>x.parent===r.id).map(x=>item(x,1)).join('');
+  const item=(r,kid)=>`<li${kid?` class="kid${kid>1?' kid2':''}"`:''}><button type="button" data-id="${r.id}" aria-pressed="${st.sel===r.id}"><i style="background:${r.color}"></i>${esc(r.name)}</button></li>`;
+  const kids=(r,d=1)=>act.filter(x=>x.parent===r.id).map(x=>item(x,d)+kids(x,d+1)).join('');
   const livingFigs=F.filter(f=>!f.myth&&st.year>=f.y0-25&&st.year<=f.y1+25);
   $('anch').innerHTML=`<div><h3>The world in ${fmt(st.year)}</h3>
    <p class="as">${act.length} religions on the globe${livingFigs.length?`, ${livingFigs.length} figure${livingFigs.length>1?'s':''} of this time`:''}. Pick one to open it.</p></div>

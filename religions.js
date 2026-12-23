@@ -278,10 +278,14 @@ window.RELIGIONS=[
   rows:[
    {w:'Jesus’ crucifixion',d:'c. 30–33 CE',kind:'conventional',t:'Worked out from the Gospels, Roman office-holders they name, and a brief notice in Tacitus.'},
    {w:'First Christian writings',d:'c. 50–60 CE',kind:'documented',t:'Paul’s letters to communities in Greece, Asia Minor and Rome.'},
+   {w:'Toleration',d:'313',kind:'documented',t:'Constantine and Licinius agreed at Milan to tolerate Christians, ending the Great Persecution that had begun in 303.'},
+   {w:'First council of the whole Church',d:'325',kind:'documented',t:'Constantine called the bishops to Nicaea, which declared the Son “of one substance” with the Father and set the date of Easter.'},
    {w:'When is it a separate religion?',d:'1st – 4th century',kind:'theoretical',t:'Scholars call it “the parting of the ways” and disagree on when it happened, and whether it happened at one time or place by place.'}],
   steps:[
    {y:30,t:'Jerusalem and Galilee',a:[[35.3,32.3,120]]},
+   {y:40,t:'Antioch, where, Acts says, the followers were first called Christians',a:[[36.16,36.2,110]]},
    {y:60,t:'Paul’s churches: Syria, Asia Minor, Greece, Rome',a:[[33,37.5,480],[22.5,39,250],[12.5,41.9,150]]},
+   {y:175,t:'Gaul (the martyrs of Lyon, 177) and Edessa, cradle of Syriac Christianity',a:[[4.83,45.76,140],[38.8,37.15,160]]},
    {y:200,t:'Egypt and North Africa',a:[[31,27,380],[9.5,35.5,380,750]]},
    {y:301,t:'Armenia, the first Christian kingdom (traditional date)',a:[[44.5,40,200]]},
    {y:330,t:'Aksum (Ethiopia)',a:[[39,12.5,380]]},

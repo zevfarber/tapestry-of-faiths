@@ -246,7 +246,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
 | 177 | Name it | Ajivikas and the śramaṇa schools | Makkhali Gosala, the Ajivikas, the materialists, the sceptics | added 23 Dec 2026 |
-| 178 | Name it | Mazdakism | Mazdak, Kavad I, the Khurramites after him | queued |
+| 178 | Name it | Mazdakism | Mazdak, Kavad I, the Khurramites after him | added 23 Dec 2026 |
 | 179 | Name it | Nabataean religion | Dushara and al-Uzza, Petra, Hegra | queued |
 | 180 | Name it | Hurrian religion | Teshub and Hebat, Kumarbi, the Kingship in Heaven | queued |
 | 181 | Name it | Montanists, Novatianists and Donatists | Montanus and the prophetesses, Novatian, Donatus | queued |

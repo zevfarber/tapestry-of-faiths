@@ -257,3 +257,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 186 | Name it | Ahom religion of Assam | the Tai Ahom gods, Me-Dam-Me-Phi, the Buranjis | queued |
 | 187 | Name it | The New Church | Swedenborg's followers, the General Church, Bryn Athyn | queued |
 | 188 | Name it | Heathenry | modern Germanic paganism, Ásatrú in Iceland, the debates within it | queued |
+
+## Round 16 (drafted 23 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 189 | Name it | Kharijites and the early theology schools | the Kharijites, the Muʿtazila, al-Ashʿari and al-Maturidi | queued |
+| 190 | Name it | The Qarmatians | Hamdan Qarmat, the state of Bahrayn, the Black Stone taken from Mecca | queued |
+| 191 | Name it | Hasidic courts | Chabad, Breslov, Satmar, Ger, the rebbe and his court | queued |
+| 192 | Name it | The Lithuanian yeshivas and Musar | the Vilna Gaon, Volozhin, Israel Salanter | queued |
+| 193 | Name it | Peoples of western Siberia | Khanty and Mansi, Nenets, the bear feast | queued |
+| 194 | Name it | Volga native religions | Mari and Udmurt sacred groves, Chuvash old faith | queued |
+| 195 | Name it | Ossetian and Circassian religion | Uatsdin, Adyghe Khabze, the Nart sagas | queued |
+| 196 | Name it | Kikuyu and Kamba religion | Ngai on Mount Kenya, the sacred fig trees, the elders | queued |
+| 197 | Name it | Khoekhoe and San religion | Tsui-Goab and Heitsi-Eibib, the trance dance, rock art | queued |
+| 198 | Name it | Bwiti and Fang religion | Bwiti, iboga, the Byeri reliquaries | queued |
+| 199 | Name it | Tongan and Samoan religion | Hikuleʻo, Tangaloa, the sacred Tuʻi Tonga | queued |
+| 200 | Name it | Amazonian shamanic traditions | Yanomami, Shipibo-Konibo, ayahuasca healing | queued |

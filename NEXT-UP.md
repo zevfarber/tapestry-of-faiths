@@ -161,3 +161,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 114 | Name it | Caribbean Afro-Protestant and Creole traditions | Revival Zion and Kumina in Jamaica, Spiritual Baptists of Trinidad, Garifuna dügü, Obeah | queued |
 | 115 | Name it | Hmong, Karen and highland Southeast Asian religion | Hmong shamanism and ancestor rites, Karen prophetic movements, the Zomi | queued |
 | 116 | Name it | Hellenistic mystery cults | Eleusis, Isis abroad, Cybele and Attis, Mithras; what the sources do and do not tell | queued |
+
+## Round 10 (drafted 23 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 117 | Name it | Sufi orders | Qadiriyya, Naqshbandiyya, Mevlevi, Bektashi, Tijaniyya, the Mourides (Amadou Bamba) | queued |
+| 118 | Name it | Amazigh religion and the Guanches | ancient North African gods, Ammon of Siwa, the Guanche Achamán and the Canary Islands | queued |
+| 119 | Name it | Himalayan traditions | Kiranti Mundhum, Lepcha, Newar Buddhism, the Kalasha context | queued |
+| 120 | Name it | Armenian and Georgian religion before Christianity | Aramazd, Anahit, Vahagn; Armazi; Garni temple | queued |
+| 121 | Name it | Black churches of the United States | Richard Allen and the AME Church (1816), Black Baptists, spirituals, the civil rights movement | queued |
+| 122 | Name it | Islam among African Americans | the Moorish Science Temple (1913), the Nation of Islam, Malcolm X, W. D. Mohammed | queued |
+| 123 | Name it | Jain communities | Digambara and Shvetambara, Sthanakvasi, Terapanth; Kundakunda, Hemachandra | queued |
+| 124 | Name it | Sikh panths | the Khalsa (1699), Udasis, Nirankaris, Namdharis, the Singh Sabha | queued |
+| 125 | Name it | Daoist schools | the Celestial Masters, Shangqing, Lingbao, Quanzhen (Wang Chongyang) | queued |
+| 126 | Name it | Shinto lines | Ise, Izumo, sect Shinto (Kurozumikyō, Konkōkyō), State Shinto and 1945 | queued |
+| 127 | Name it | Nubian Christianity | Nobadia, Makuria and Alwa, the Faras cathedral paintings, the end of the kingdoms | queued |
+| 128 | Name it | Mande religion | Komo and the power associations, Ci Wara, the Sunjata epic and its keepers | queued |

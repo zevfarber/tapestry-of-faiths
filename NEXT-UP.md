@@ -103,7 +103,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 |---|------|------|-----------------------------------------------------------|--------|
 | 69 | Name it | Manichaeism | Mani, the Uyghur khaganate's conversion (762), Turfan, the Chinese "Religion of Light"; Augustine as a hearer | added 23 Dec 2026 |
 | 70 | Name it | Minoan and Mycenaean religion | peak sanctuaries, Knossos, the snake goddess figurines, the Linear B gods; what is known and what is theory | added 23 Dec 2026 |
-| 71 | Name it | Kushite and Nubian religion | Amun at Jebel Barkal, Apedemak, Meroë; Piye, Taharqa | queued |
+| 71 | Name it | Kushite and Nubian religion | Amun at Jebel Barkal, Apedemak, Meroë; Piye, Taharqa | added 23 Dec 2026 |
 | 72 | Name it | San religion and rock art | ǀKaggen, the trance dance, Drakensberg and Cederberg art; the Bleek and Lloyd archive | queued |
 | 73 | Name it | Melanesian religion | spirit houses of the Sepik, ancestor skulls, the John Frum movement of Tanna and other "cargo" movements | queued |
 | 74 | Period | Islam in South and Southeast Asia (1200 - 1800) | Moinuddin Chishti, Nizamuddin Auliya, Akbar, Ahmad Sirhindi, the Wali Songo of Java; Ajmer, Delhi, Demak, Aceh | queued |

@@ -81,3 +81,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 54 | Period | Hinduism, Bhakti in the north (1400 - 1700 CE) | Ramananda, Kabir, Ravidas, Surdas, Vallabha, Eknath, Tukaram; Varanasi, Pandharpur | queued |
 | 55 | Name it | Vietnamese religion | the Mother Goddess religion (Đạo Mẫu), ancestor worship, the Hùng kings, Cao Đài (1926), Hòa Hảo (1939) | queued |
 | 56 | Period | New religions of the modern age (1800 - 1950) | Tenrikyo (Nakayama Miki), the Bábí and Baháʼí faiths, Cao Đài, Rastafari, Kimbanguism, Ahmadiyya; check which are in | queued |
+
+## Round 5 (drafted 23 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 57 | Name it | Shia Islam: Twelvers, Ismailis and Zaydis | Ali, Husayn at Karbala (680), Ja'far al-Sadiq, the Fatimids, the Safavids; Najaf, Karbala, Qom, Mashhad | queued |
+| 58 | Name it | Roman religion named | Jupiter on the Capitol, Vesta and the Vestals, the pontiffs, the Lares; Numa (tradition), Cicero, Julian; Ostia's Mithraea | queued |
+| 59 | Period | Jainism from Mahavira to Hemachandra (500 BCE - 1200 CE) | Bhadrabahu, Kundakunda, Haribhadra, Hemachandra; Digambara and Shvetambara; Shravanabelagola, Palitana, Mount Abu | queued |
+| 60 | Name it | Hittite and Anatolian religion | the Storm god Tarhunt, the Sun goddess of Arinna, Telipinu; Hattusa, Yazılıkaya; Queen Puduhepa | queued |
+| 61 | Period | Japanese Buddhism (600 - 1300 CE) | Prince Shōtoku, Saichō, Kūkai, Hōnen, Shinran, Dōgen, Nichiren; Nara, Mount Hiei, Mount Kōya | queued |
+| 62 | Name it | Afro-Atlantic religions | Candomblé in Bahia, Santería (Lucumí) in Cuba, Haitian Vodou; the orishas and lwa in the Americas | queued |
+| 63 | Period | Judaism, early modern to modern (1500 - 1948) | Joseph Karo, Isaac Luria, Shabbetai Tzvi, the Baal Shem Tov, the Vilna Gaon, Moses Mendelssohn, Abraham Geiger; Safed, Medzhybizh | queued |
+| 64 | Name it | Mississippian and Ancestral Puebloan sacred sites | Cahokia, Spiro, Chaco Canyon, Mesa Verde kivas; what archaeology shows and what is theory | queued |
+| 65 | Name it | Catholic and Orthodox Christianity as their own branches | Trent, Ignatius of Loyola, Teresa of Ávila, Francis Xavier; Moscow as the "Third Rome", Nil Sorsky | queued |
+| 66 | Name it | Pre-Islamic Arabia in depth | Almaqah at Marib, Dushara at Petra, al-Lat, Hubal at Mecca; Qataban, Hatra | queued |
+| 67 | Name it | Baltic religion in depth | Perkūnas, Dievas, Laima; Romuva; Mindaugas, Jogaila; the Teutonic crusades | queued |
+| 68 | Period | Neo-Confucianism and later Daoism (960 - 1700 CE) | Zhou Dunyi, Zhu Xi, Wang Yangming; Wang Chongyang and Quanzhen Daoism, Qiu Chuji; the White Cloud Temple | queued |

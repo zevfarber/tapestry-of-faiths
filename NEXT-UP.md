@@ -117,7 +117,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 ## Round 7 (drafted 23 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
-| 81 | Name it | Second Temple Jewish groups | Pharisees, Sadducees, Essenes and Qumran, Hillel and Shammai, Philo; Josephus as witness; movements or separate religions (left open) | queued |
+| 81 | Name it | Second Temple Jewish groups | Pharisees, Sadducees, Essenes and Qumran, Hillel and Shammai, Philo; Josephus as witness; movements or separate religions (left open) | added 23 Dec 2026 |
 | 82 | Name it | Theravada Buddhism in Sri Lanka, Burma and Thailand | Buddhaghosa, Anuradhapura, Anawrahta and Bagan, Sukhothai, the Shwedagon | queued |
 | 83 | Name it | Tibetan Buddhism | Padmasambhava, Atisha, Milarepa, Tsongkhapa, the Dalai Lamas; Samye, the Jokhang, the Potala | queued |
 | 84 | Name it | Protestant branches | Lutheran, Reformed, Anabaptist, Anglican, Methodist; Luther, Calvin, Menno Simons, Cranmer, John Wesley | queued |

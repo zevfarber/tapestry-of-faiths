@@ -714,7 +714,7 @@ window.FIGURES=[
   d:['Lived','1201–1274','documented'],
   t:'Philosopher, astronomer and Twelver theologian; served the Ismailis of Alamut, then the Mongol Hulagu, who built him the observatory at Maragha.',
   k:'His works and Persian histories.'},
- {id:'shah_ismail',name:'Shah Ismail I',r:['sia'],h:'hist',kn:'rec',at:[46.29,38.08],place:'Ardabil; Tabriz',y0:1487,y1:1524,
+ {id:'shah_ismail',name:'Shah Ismail I',r:['sia','alv'],h:'hist',kn:'rec',at:[46.29,38.08],place:'Ardabil; Tabriz',y0:1487,y1:1524,
   d:['Crowned at Tabriz','1501','documented'],
   t:'Young head of the Safavid Sufi order who conquered Iran and made Twelver Shiism its state religion; his Turkish poems speak of himself in near-divine terms.',
   k:'His poems, Persian chronicles, European and Ottoman reports.'},

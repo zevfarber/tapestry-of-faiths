@@ -97,3 +97,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 66 | Name it | Pre-Islamic Arabia in depth | Almaqah at Marib, Dushara at Petra, al-Lat, Hubal at Mecca; Qataban, Hatra | queued |
 | 67 | Name it | Baltic religion in depth | Perkūnas, Dievas, Laima; Romuva; Mindaugas, Jogaila; the Teutonic crusades | queued |
 | 68 | Period | Neo-Confucianism and later Daoism (960 - 1700 CE) | Zhou Dunyi, Zhu Xi, Wang Yangming; Wang Chongyang and Quanzhen Daoism, Qiu Chuji; the White Cloud Temple | queued |
+
+## Round 6 (drafted 23 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 69 | Name it | Manichaeism | Mani, the Uyghur khaganate's conversion (762), Turfan, the Chinese "Religion of Light"; Augustine as a hearer | queued |
+| 70 | Name it | Minoan and Mycenaean religion | peak sanctuaries, Knossos, the snake goddess figurines, the Linear B gods; what is known and what is theory | queued |
+| 71 | Name it | Kushite and Nubian religion | Amun at Jebel Barkal, Apedemak, Meroë; Piye, Taharqa | queued |
+| 72 | Name it | San religion and rock art | ǀKaggen, the trance dance, Drakensberg and Cederberg art; the Bleek and Lloyd archive | queued |
+| 73 | Name it | Melanesian religion | spirit houses of the Sepik, ancestor skulls, the John Frum movement of Tanna and other "cargo" movements | queued |
+| 74 | Period | Islam in South and Southeast Asia (1200 - 1800) | Moinuddin Chishti, Nizamuddin Auliya, Akbar, Ahmad Sirhindi, the Wali Songo of Java; Ajmer, Delhi, Demak, Aceh | queued |
+| 75 | Name it | The Indus civilisation | seals, the Great Bath of Mohenjo-daro, the "proto-Shiva" seal; what is known and what is theory | queued |
+| 76 | Name it | Elam and Iran before Zoroaster | Inshushinak, Chogha Zanbil, Susa; Mithra and Anahita | queued |
+| 77 | Period | Hinduism, Advaita and Tantra (700 - 1200 CE) | Shankara, Abhinavagupta, Matsyendranath, Gorakhnath; Kashmir, Sringeri, Khajuraho | queued |
+| 78 | Period | Christianity in Africa and Asia (1500 - 1900) | Afonso I of Kongo, Francis Xavier, Matteo Ricci, the Japanese martyrs, Samuel Ajayi Crowther | queued |
+| 79 | Name it | Native North American movements | Handsome Lake, the Ojibwe Midewiwin, Wovoka and the Ghost Dance (1889), the Native American Church | queued |
+| 80 | Period | Pentecostal and global Christianity (1900 - today) | Azusa Street (1906), William Seymour, Prophet Harris, Isaiah Shembe, Aladura churches | queued |

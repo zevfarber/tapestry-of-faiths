@@ -38,7 +38,7 @@ Six units a day until 4 Jan 2027 (0:13, 5:13, 9:13, 14:13, 17:13, 21:13 Israel t
 | 22 | Period | Judaism, rabbinic and geonic (70 - 1040 CE) | Akiva, Judah ha-Nasi, Rav and Shmuel, the Babylonian academies, Saadia Gaon, Hai Gaon; Yavne, Tiberias, Sura and Pumbedita | added 23 Dec 2026 |
 | 23 | Name it | Sámi religion, from "Arctic and Siberian traditions" | the noaidi, the sieidi stones, drums, Beaivi, Horagalles; Sápmi; conversion and drum burnings; figure: Lars Levi Laestadius | added 23 Dec 2026 |
 | 24 | Period | Christianity, Late Antiquity (325 - 600 CE) | Athanasius, the Cappadocians, Jerome, Ambrose, Antony and the desert monks, Ephrem, Benedict, Gregory the Great; Nicaea, Chalcedon; Syriac and Coptic churches | added 23 Dec 2026 |
-| 25 | Name it | Haudenosaunee religion, from "Native North American traditions" | Sky Woman, the Creator and the Great Law, the Longhouse, Midwinter ceremony; Onondaga; figures: the Peacemaker, Hiawatha, Handsome Lake | queued |
+| 25 | Name it | Haudenosaunee religion, from "Native North American traditions" | Sky Woman, the Creator and the Great Law, the Longhouse, Midwinter ceremony; Onondaga; figures: the Peacemaker, Hiawatha, Handsome Lake | added 23 Dec 2026 |
 | 26 | Name it | Shinto shrines by name | Amaterasu and Ise, Izumo, Inari and Fushimi, Hachiman, Kumano, kami and matsuri; figures: Motoori Norinaga, Hirata Atsutane | queued |
 | 27 | Period | Islam, Umayyad and early Abbasid (661 - 945 CE) | Husayn and Karbala, Hasan al-Basri, Ja'far al-Sadiq, Abu Hanifa, Malik, al-Shafi'i, Ibn Hanbal, Rabi'a, al-Bukhari | queued |
 | 28 | Name it | Mapuche religion | Ngenechen, the machi, the rewe, ngillatun; Wallmapu; figures: machi of record | queued |

@@ -702,6 +702,34 @@ window.RELIGIONS=[
     ['Oral tradition','Clan migration stories and the teachings of the ceremonial societies.']]},
   steps:[
    {y:1100,t:'The Hopi mesas',a:[[-110.4,35.85,90]]}]},
+ {id:'hau',g:'indigenous',parent:'naa',name:'Haudenosaunee religion',color:'#7D6B3D',origin:[-76.15,42.95],
+  intro:'The religion of the Haudenosaunee, “People of the Longhouse” (the Iroquois Confederacy): Mohawk, Oneida, Onondaga, Cayuga, Seneca and, since 1722, Tuscarora. The world began when Sky Woman fell from the Sky World onto the back of a great turtle; her grandsons, the Creator and his brother Flint, shaped it. Gatherings open with the Thanksgiving Address, greeting all of creation in turn, and the year follows ceremonies of planting, harvest and Midwinter. The Great Law of Peace binds the nations together.',
+  rows:[
+   {w:'The Great Law and the Confederacy',d:'c. 1142, c. 1450 or later',kind:'theoretical',t:'Oral tradition tells of the Peacemaker uniting five warring nations. Dates proposed by scholars range from the 12th century, tied to a solar eclipse, to the 15th or early 16th century.'},
+   {w:'The Code of Handsome Lake',d:'from 1799',kind:'documented',t:'The Seneca prophet’s visions gave rise to the Longhouse religion (Gaiwiio), recorded by Quaker observers at the time.'},
+   {w:'Sacred masks',d:'1995',kind:'documented',t:'The Grand Council asked that medicine-society masks not be shown or sold, because they are living beings. None are shown here.'}],
+  thick:{
+   beings:[
+    ['The Creator (Sapling, the Good Mind)','Grandson of Sky Woman, who made the good things of the earth.'],
+    ['Flint','His twin, who made the hard and difficult things.'],
+    ['Sky Woman','Who fell from the Sky World and from whom the people descend.'],
+    ['The Three Sisters','Corn, beans and squash, the sustainers of life.'],
+    ['The Thunderers (Hinon)','Grandfathers who bring rain.']],
+   practice:[
+    ['The Thanksgiving Address','Words that come before all else, thanking the people, the earth, waters, plants, animals, winds, sun, moon and Creator.'],
+    ['Midwinter ceremony','The great ceremony of the new year, held in the longhouse in January or February.'],
+    ['Seasonal ceremonies','Maple, planting, Strawberry, Green Corn and Harvest.'],
+    ['Wampum','Belts of shell beads that hold the Great Law and treaties, read aloud by their keepers.']],
+   places:[
+    ['Onondaga',-76.15,42.95,'Where the central council fire of the Confederacy burns.'],
+    ['Cold Spring Longhouse, Allegany',-78.89,42.06,'Where Handsome Lake had his first vision in 1799.'],
+    ['Six Nations of the Grand River',-80.1,43.07,'Largest Haudenosaunee community, settled in 1784.']],
+   texts:[
+    ['The Great Law (Gayanashagowa)','Recited over several days by speakers from the wampum.'],
+    ['The Code of Handsome Lake','Recited at the longhouse in the autumn.']]},
+  steps:[
+   {y:1150,t:'The Five Nations south of Lake Ontario (date of the founding debated)',a:[[-76,42.9,280]]},
+   {y:1784,t:'Six Nations of the Grand River in Canada',a:[[-80.1,43.07,60]]}]},
  {id:'lak',g:'indigenous',parent:'naa',name:'Lakota religion',color:'#4F7F5A',origin:[-103.5,44],
   intro:'The religion of the Lakota, the western people of the Očhéthi Šakówiŋ (Seven Council Fires, often called the Sioux). All that is holy and mysterious is wakȟáŋ, and the whole of it is Wakȟáŋ Tȟáŋka, the Great Mystery. Prayer is made with the sacred pipe, which White Buffalo Calf Woman brought to the people, and through the seven sacred rites. The prayer “Mitákuye Oyás’iŋ”, “all my relatives”, names the kinship of all beings.',
   rows:[

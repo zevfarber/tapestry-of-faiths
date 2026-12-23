@@ -854,7 +854,7 @@ window.RELIGIONS=[
   intro:'The traditions of the Arctic and Siberian peoples, the Sámi, the Ainu and the Inuit, in which shamans travel between worlds. The word “shaman” itself comes from the Evenki language of Siberia.',
   rows:[{w:'Beginning',d:'No known beginning',kind:'unknown',t:'Practised since before records. Most written accounts come from Russian and European travellers from the 17th century on.'}],
   steps:[
-   {y:-3500,t:'Siberia, the Sámi lands and the Ainu north',a:[[100,63,1700],[145,64,1000],[22,68,350,1000],[143,44,280]]},
+   {y:-3500,t:'Siberia, the Sámi lands and the Ainu north',a:[[100,63,1700],[145,64,1000],[22,68,350,1000],[143,44,280,1200]]},
    {y:-3500,t:'The North American Arctic and Greenland',a:[[-100,67,1500],[-45,70,500]]}]},
  {id:'inu',g:'indigenous',parent:'arc',name:'Inuit religion',color:'#4F8FB8',origin:[-81.8,69.4],
   intro:'The religion of the Inuit across the Arctic from Alaska to Greenland. Life depends on the animals, who give themselves to hunters who respect them; every creature has a soul, and many rules (tirigusuusiit) keep the balance. Nuliajuk, the sea woman, keeps the sea animals in her home under the sea and holds them back when rules are broken; the angakkuq, the shaman, travels to her to comb her hair and win them back. Most Inuit became Christian in the 19th and early 20th centuries; the old knowledge is now taught again as Inuit Qaujimajatuqangit.',
@@ -884,6 +884,34 @@ window.RELIGIONS=[
     ['Reports of the Fifth Thule Expedition','Rasmussen’s records of Iglulik, Netsilik and Caribou Inuit thought.']]},
   steps:[
    {y:1250,t:'The Thule people spread from Alaska across the Arctic to Greenland',a:[[-156,70,350],[-95,67,1100],[-48,68,600]]}]},
+ {id:'ain',g:'indigenous',parent:'arc',name:'Ainu religion',color:'#7E5A9B',origin:[142.5,43.2],
+  intro:'The religion of the Ainu of Hokkaido, Sakhalin and the Kuril islands. All things that act upon people are kamuy: the fire, the bear, the owl, the orca, the wind, even tools. Kamuy visit the human world in the guise of animals and are sent home with gifts and prayer, so that they will return. The hearth fire, Kamuy Fuchi, carries the people’s words to the other kamuy.',
+  rows:[
+   {w:'Ainu culture takes shape',d:'c. 13th century',kind:'conventional',t:'Archaeologists date the start of recognisable Ainu culture to after the Satsumon period.'},
+   {w:'Iyomante banned and restored',d:'1955; 2007',kind:'documented',t:'The Hokkaido government discouraged the bear-sending ceremony as cruel in 1955 and withdrew that notice in 2007.'},
+   {w:'Recognised as Indigenous',d:'2008; 2019',kind:'documented',t:'Japan’s Diet recognised the Ainu as an Indigenous people in 2008; a law of 2019 followed, and the Upopoy national museum opened in 2020.'}],
+  thick:{
+   beings:[
+    ['Kamuy Fuchi (Ape Huchi)','Grandmother Fire, goddess of the hearth and the first to be prayed to.'],
+    ['Kim-un Kamuy','The god of the mountains, who comes as a bear.'],
+    ['Kotan Kor Kamuy','The guardian of the village, the Blakiston’s fish owl.'],
+    ['Repun Kamuy','The god of the sea, the orca, who drives whales ashore.'],
+    ['Aynurakkur','The culture hero, half kamuy, half human, who taught the Ainu how to live.']],
+   practice:[
+    ['Inau','Willow sticks whittled into curled shavings, offered to the kamuy and carrying prayers.'],
+    ['Iyomante','The sending-back of a bear raised in the village, with feasting and prayer, so its spirit returns home with gifts.'],
+    ['Kamuynomi','Prayer at the hearth and the nusa altar outside the house, with sake offered from a prayer stick.'],
+    ['Yukar','Epic songs of heroes and kamuy yukar, songs in which the gods speak.']],
+   places:[
+    ['Nibutani',142.13,42.63,'Ainu village in the Saru river valley, a centre of revival.'],
+    ['Upopoy, Shiraoi',141.35,42.55,'National Ainu Museum and Park, opened in 2020.'],
+    ['Sakhalin',142.7,50,'Home of the Sakhalin Ainu until most were moved to Hokkaido after 1945.']],
+   texts:[
+    ['Oral tradition','Yukar, prayers and stories, in the Ainu language.'],
+    ['Ainu Shin’yōshū (1923)','Chiri Yukie’s collection of kamuy yukar, the first book by an Ainu author.']]},
+  steps:[
+   {y:1200,t:'Hokkaido, Sakhalin and the Kuril islands',a:[[142.5,43.6,300],[142.7,49,250]]},
+   {y:1900,t:'Hokkaido, under Japanese assimilation policy',a:[[142.5,43.4,280]]}]},
  {id:'smi',g:'indigenous',parent:'arc',name:'Sámi religion',color:'#5C7FA8',origin:[22,68.5],
   intro:'The religion of the Sámi of Sápmi, across the north of Norway, Sweden, Finland and the Kola peninsula. Every place and creature had its spirit; offerings were made at sieidi, sacred stones and rock formations; and the noaidi, with the help of the drum, travelled to other worlds to heal, find game and bring back souls. Christian missions in the 17th and 18th centuries took the drums and punished the noaidi; much of what we know was written down by the missionaries.',
   rows:[

@@ -53,7 +53,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 ## Round 3 (drafted 23 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
-| 33 | Name it | Ainu religion, from "Arctic and Siberian traditions" | the kamuy, Kamuy Fuchi of the hearth, inau, iyomante (sending back the bear), the kotan; Hokkaido and Sakhalin; figure: Chiri Yukie and the Ainu yukar | queued |
+| 33 | Name it | Ainu religion, from "Arctic and Siberian traditions" | the kamuy, Kamuy Fuchi of the hearth, inau, iyomante (sending back the bear), the kotan; Hokkaido and Sakhalin; figure: Chiri Yukie and the Ainu yukar | added 23 Dec 2026 |
 | 34 | Period | Judaism, medieval (1040 - 1500 CE) | Rashi, the Tosafists, Ibn Gabirol, Judah Halevi, Ibn Ezra, Nahmanides, Moses de León and the Zohar, Gersonides, Hasdai Crescas; Ashkenaz, Sefarad, Provence | queued |
 | 35 | Name it | Bon, from "Buddhism" and Tibetan religion | Tonpa Shenrab, Mount Kailash, Zhangzhung, Menri monastery; Shardza Tashi Gyaltsen | queued |
 | 36 | Period | Sufism (750 - 1300 CE) | Rabi'a al-Adawiyya, al-Junayd, al-Hallaj, al-Qushayri, al-Ghazali, Abd al-Qadir al-Jilani, Ibn Arabi, Rumi (already in), the first orders | queued |

@@ -263,7 +263,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 |---|------|------|-----------------------------------------------------------|--------|
 | 189 | Name it | Kharijites and the early theology schools | the Kharijites, the Muʿtazila, al-Ashʿari and al-Maturidi | queued |
 | 190 | Name it | The Qarmatians | Hamdan Qarmat, the state of Bahrayn, the Black Stone taken from Mecca | queued |
-| 191 | Name it | Hasidic courts | Chabad, Breslov, Satmar, Ger, the rebbe and his court | queued |
+| 191 | Name it | Hasidism and its courts | the Baal Shem Tov, Chabad, Breslov, Satmar, Ger | queued |
 | 192 | Name it | The Lithuanian yeshivas and Musar | the Vilna Gaon, Volozhin, Israel Salanter | queued |
 | 193 | Name it | Peoples of western Siberia | Khanty and Mansi, Nenets, the bear feast | queued |
 | 194 | Name it | Volga native religions | Mari and Udmurt sacred groves, Chuvash old faith | queued |

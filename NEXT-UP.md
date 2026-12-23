@@ -200,7 +200,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 141 | Name it | Tibetan schools | Nyingma, Sakya, Kagyu, Gelug, Jonang; Padmasambhava, Milarepa, the Dalai and Panchen Lamas | added 23 Dec 2026 |
 | 142 | Name it | Ismaili branches | the Fatimids, Alamut and the Nizaris, the Aga Khans, the Bohras | added 23 Dec 2026 |
 | 143 | Name it | Zaydis and the Twelver centres | the Zaydi imams of Yemen, Najaf and Qom, the marjaʿ system | added 23 Dec 2026 |
-| 144 | Name it | Islamic movements of South Asia | Deoband, the Barelvis, the Tablighi Jamaat | queued |
+| 144 | Name it | Islamic movements of South Asia | Deoband, the Barelvis, the Tablighi Jamaat | added 23 Dec 2026 |
 | 145 | Name it | Hindu reform movements | Brahmo Samaj, Arya Samaj, the Ramakrishna Mission, Swaminarayan | queued |
 | 146 | Name it | Sant and Baul traditions | Kabirpanth, Ravidassia, Radhasoami, the Bauls and Lalon | queued |
 | 147 | Name it | Medieval Christian dissent | Waldensians, Lollards, Hussites; Valdes, Wyclif, Hus | queued |

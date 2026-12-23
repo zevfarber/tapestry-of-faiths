@@ -592,7 +592,39 @@ window.RELIGIONS=[
    {y:-2600,t:'Caral on the coast of Peru',a:[[-77.5,-10.5,300]]},
    {y:-900,t:'Chavín de Huántar',a:[[-77,-9.5,400]]},
    {y:500,t:'Tiwanaku by Lake Titicaca',a:[[-69,-16.5,400]]},
-   {y:1438,t:'The Inca empire and the sun temple at Cusco',a:[[-72,-14,1300,1572]]}]},
+   {y:1572,t:'Andean practice, offerings to Pachamama and the huacas, lives on in villages alongside Catholicism',a:[[-71.5,-15,800]]}]},
+ {id:'inc',g:'ancient',parent:'and',name:'Inca state religion',color:'#9E3B2E',origin:[-71.98,-13.52],
+  intro:'The religion of Tawantinsuyu, the Inca empire, centred on Cusco. The Sapa Inca was the son of Inti, the Sun; Viracocha was honoured as creator; Pachamama, the earth, and the mountain spirits (apus) received offerings everywhere. Conquered peoples kept their own huacas, sacred places and beings, which were brought into the empire’s web of worship.',
+  rows:[
+   {w:'The Coricancha rebuilt',d:'mid-15th century',kind:'conventional',t:'Chroniclers credit Pachacuti with rebuilding the sun temple in Cusco; its fitted stone walls stand under the convent of Santo Domingo.'},
+   {w:'Capacocha offerings',d:'c. 1500',kind:'conventional',t:'Children were offered on high peaks in the empire’s greatest rite. The frozen remains found on Llullaillaco in 1999 date to about this time.'},
+   {w:'Pizarro’s men at Pachacamac',d:'1533',kind:'documented',t:'Hernando Pizarro entered the great coastal oracle shrine, which had been active for centuries before the Inca took it into their worship.'},
+   {w:'Taki Onqoy',d:'1560s',kind:'documented',t:'A movement in Huamanga taught that the huacas would rise and drive out the Spanish and their God; church inquiries put it down around 1570.'},
+   {w:'The ceque list',d:'recorded 1653',kind:'documented',t:'Bernabé Cobo’s list of some 328 huacas on 41 lines (ceques) radiating from the Coricancha, copied from an earlier survey.'}],
+  thick:{
+   beings:[
+    ['Inti','The Sun, divine ancestor of the Inca rulers, honoured with gold.'],
+    ['Viracocha','The creator, who rose from Lake Titicaca and made the sun, moon and people.'],
+    ['Pachamama','The earth mother, still given offerings across the Andes.'],
+    ['Mama Killa','The Moon, wife of Inti, honoured with silver.'],
+    ['Illapa','The thunder and weather god.'],
+    ['Huacas and apus','Sacred places, stones, springs, mummified ancestors and mountain lords.']],
+   practice:[
+    ['Inti Raymi','The festival of the Sun at the June solstice, revived at Cusco since 1944.'],
+    ['Capacocha','Offerings of children, textiles and gold on mountain summits, at great moments of state.'],
+    ['Royal mummies','Dead rulers were kept, fed and consulted as living presences.'],
+    ['Divination','Priests read the lungs of llamas and the fall of coca leaves.']],
+   places:[
+    ['Coricancha',-71.975,-13.52,'The temple of the Sun in Cusco, centre of the ceque system.'],
+    ['Pachacamac',-76.9,-12.26,'Oracle temple on the coast, south of Lima.'],
+    ['Island of the Sun',-69.17,-16.02,'On Lake Titicaca, where the sun was born in Inca tradition.'],
+    ['Llullaillaco',-68.54,-24.72,'Volcano on the Chile–Argentina border with a capacocha shrine at 6,700 m.']],
+   texts:[
+    ['Khipu','Knotted cords that kept records; whether they also held narrative is unknown.'],
+    ['Huarochirí Manuscript','A Quechua account of the gods and huacas of one province, c. 1600.']]},
+  steps:[
+   {y:1438,t:'Cusco and the Inca heartland',a:[[-72,-13.6,300]]},
+   {y:1471,t:'The empire across the Andes, from Ecuador to Chile',a:[[-72,-14,1300,1572]]}]},
 
 /* ============ indigenous and ancestral traditions ============ */
  {id:'naa',g:'indigenous',name:'Native North American traditions',color:'#8C5A3C',origin:[-100,40],

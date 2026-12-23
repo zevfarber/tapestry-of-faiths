@@ -3488,6 +3488,17 @@ window.RELIGIONS=[
     ['Reports of the Fifth Thule Expedition','Rasmussen’s records of Iglulik, Netsilik and Caribou Inuit thought.']]},
   steps:[
    {y:1250,t:'The Thule people spread from Alaska across the Arctic to Greenland',a:[[-156,70,350],[-95,67,1100],[-48,68,600]]}]},
+ {id:'ryu',g:'indigenous',name:'Ryukyuan religion',color:'#3E7EAE',origin:[127.83,26.17],
+  intro:'The religion of the Ryukyu Islands, centred on Okinawa, where women hold the priesthood. Village priestesses, the noro, served the gods of the sacred groves; above them stood the kingdom’s high priestess, the kikoe-ōgimi, often the king’s sister. The gods come from Niraikanai, a land beyond the sea, and sisters are held to protect their brothers with spiritual power.',
+  rows:[{w:'The Ryukyu kingdom',d:'1429 – 1879',kind:'documented',t:'Unified under the Shō dynasty, a trading kingdom between China and Japan.'},
+   {w:'A priesthood of women',d:'late 15th – 16th century',kind:'documented',t:'King Shō Shin organises the noro under the high priestess at Shuri.'},
+   {w:'The Omoro Sōshi',d:'1531 – 1623',kind:'documented',t:'The kingdom compiles a great collection of sacred songs.'},
+   {w:'Japanese rule and war',d:'1609; 1879; 1945',kind:'documented',t:'Satsuma’s invasion, annexation by Japan, and the Battle of Okinawa weaken the old institutions; the yuta, private shamans, and household rites continue.'}],
+  steps:[{y:1000,t:'The Ryukyu Islands',a:[[127.8,26.3,250],[124.2,24.4,120]]}],
+  thick:{beings:[['Amamikiyo','The goddess who made the islands, descending first at Kudaka.'],['The gods of Niraikanai','Who come from beyond the sea at festivals.'],['Hinukan','The hearth god of each home.'],['Onarigami','The spiritual power of sisters to guard their brothers.']],
+   practice:[['Noro','Village priestesses who lead seasonal rites.'],['Yuta','Shamans, mostly women, consulted about illness, the dead and fortune.'],['Utaki','Sacred groves, often with a stone and no building, closed to men in parts.'],['Ancestor rites','Turtleback family tombs and festivals such as Shīmī.']],
+   places:[['Sēfa-utaki',127.83,26.17,'The most sacred grove of the kingdom, where the high priestess was installed.'],['Kudaka Island',127.9,26.16,'The island of the gods, where Amamikiyo first came down.'],['Shuri',127.72,26.22,'The royal castle.']],
+   texts:[['Omoro Sōshi','The kingdom’s collection of sacred songs.'],['Chūzan Seikan','The first official history (1650), with the creation myth.']]}},
  {id:'ain',g:'indigenous',parent:'arc',name:'Ainu religion',color:'#7E5A9B',origin:[142.5,43.2],
   intro:'The religion of the Ainu of Hokkaido, Sakhalin and the Kuril islands. All things that act upon people are kamuy: the fire, the bear, the owl, the orca, the wind, even tools. Kamuy visit the human world in the guise of animals and are sent home with gifts and prayer, so that they will return. The hearth fire, Kamuy Fuchi, carries the people’s words to the other kamuy.',
   rows:[

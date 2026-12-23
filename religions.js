@@ -421,10 +421,48 @@ window.RELIGIONS=[
    {w:'First readable texts',d:'c. 300 BCE onward',kind:'documented',t:'Maya inscriptions name gods and rituals. Most of what we know of Aztec religion was written down after the Spanish conquest of 1521.'}],
   steps:[
    {y:-1500,t:'The Olmec heartland on the Gulf coast',a:[[-94.5,18,300]]},
-   {y:-500,t:'Oaxaca and the Maya lowlands',a:[[-96.7,17,220,1550],[-89.5,17,450]]},
+   {y:-500,t:'Oaxaca, home of the Zapotec; the Maya lowlands (see Maya religion)',a:[[-96.7,17,220,1550]]},
    {y:100,t:'Teotihuacan',a:[[-98.8,19.7,300,1550]]},
    {y:1325,t:'The Aztecs in the Valley of Mexico (see Aztec religion)',a:[]},
    {y:1550,t:'After the conquest, Maya and Nahua communities keep many rites',a:[]}]},
+ {id:'may',g:'ancient',parent:'mso',name:'Maya religion',color:'#2A9D8F',origin:[-89.62,17.22],
+  intro:'The religion of the Maya of southern Mexico and Central America. Classic Maya kings ruled as sacred lords who spoke with the gods and their ancestors, and carved the dates of their rites in stone. Time turned in great interlocking cycles. The Maya never vanished: highland daykeepers still count the sacred calendar today.',
+  rows:[
+   {w:'Earliest ceremonial centres',d:'c. 1000 BCE',kind:'conventional',t:'The ritual platform at Ceibal, Guatemala, is dated by radiocarbon.'},
+   {w:'The maize god painted',d:'c. 100 BCE',kind:'conventional',t:'The murals of San Bartolo, Guatemala, show the maize god and the creation of the world, two centuries before the Classic kings.'},
+   {w:'Writing deciphered',d:'1950s–1980s',kind:'documented',t:'Yuri Knorozov, Tatiana Proskouriakoff and others showed that the glyphs record language and real kings, so that Classic Maya rites can now be read in their own words.'}],
+  thick:{
+   beings:[
+    ['The maize god','The young lord of maize, who dies and is reborn from the earth as the crops are; kings dressed as him.'],
+    ['Chaak','God of rain and storms, who strikes the clouds with his axe of lightning.'],
+    ['K’awiil','God of lightning and abundance with a serpent for a foot, whose image kings held as a sceptre of power.'],
+    ['Itzamnaaj','The aged creator and first priest, inventor of writing, often shown as a celestial bird.'],
+    ['K’inich Ajaw','The sun god, the “sun-faced lord”, whose title kings took as their own.'],
+    ['The Hero Twins','Hunahpu and Xbalanque of the Popol Vuh, who defeat the lords of the underworld at the ballgame and rise as sun and moon.']],
+   practice:[
+    ['The calendars','The 260-day sacred count (tzolk’in) and the 365-day year, with the Long Count of days from a creation date in 3114 BCE.'],
+    ['Period endings','Kings set up stones and made offerings at the end of each k’atun (about 20 years); the 13th bak’tun ended in 2012.'],
+    ['Bloodletting and visions','Rulers and their wives drew their own blood as an offering, and in the smoke a vision serpent brought ancestors to speak.'],
+    ['The ballgame','A ritual game on stone courts that re-enacts the Hero Twins’ contest with the underworld.'],
+    ['Daykeepers','Today K’iche’ and other highland Maya daykeepers (ajq’ij) keep the 260-day count and pray at mountain shrines.']],
+   places:[
+    ['Tikal',-89.6237,17.2221,'Great city of the Petén forest, with temple-pyramids built over royal tombs.'],
+    ['Palenque',-92.046,17.4838,'Where K’inich Janaab Pakal’s tomb was found in the Temple of the Inscriptions in 1952.'],
+    ['Copán',-89.1411,14.8401,'City of sixteen kings in Honduras, whose stairway of glyphs tells their history.'],
+    ['Yaxchilan',-90.9658,16.8995,'On the Usumacinta river; its carved lintels show royal bloodletting.'],
+    ['Chichén Itzá',-88.5686,20.6843,'Northern city of Kukulkan, the feathered serpent, with the Sacred Cenote where offerings were thrown.'],
+    ['Momostenango',-91.408,15.044,'Highland town where daykeepers still celebrate the day 8 Batz’ of the sacred calendar.']],
+   texts:[
+    ['Inscriptions','Thousands of carved and painted texts naming kings, gods, rites and dates.'],
+    ['The codices','Four painted books survive, among them the Dresden Codex, with tables of Venus and eclipses.'],
+    ['Popol Vuh','The K’iche’ book of creation and the Hero Twins, written in the Latin alphabet about 1550 and copied by a friar about 1701.'],
+    ['Books of Chilam Balam','Yucatec Maya books of prophecy, history and ritual from colonial times.']]},
+  steps:[
+   {y:-1000,t:'The first ceremonial centres, such as Ceibal',a:[[-90.1,16.5,150,950]]},
+   {y:-300,t:'Great Preclassic cities such as El Mirador',a:[[-89.9,17.7,220,950]]},
+   {y:250,t:'The Classic kingdoms of the lowlands',a:[[-89.6,16.8,430,950]]},
+   {y:900,t:'The southern cities are abandoned; Chichén Itzá rises in the north',a:[[-88.8,20.4,230]]},
+   {y:1550,t:'Under Spanish rule, highland and Yucatec Maya keep the sacred calendar',a:[[-91.3,15.1,170]]}]},
  {id:'azt',g:'ancient',parent:'mso',name:'Aztec (Mexica) religion',color:'#7D3C98',origin:[-99.13,19.43],
   intro:'The religion of the Mexica of Tenochtitlan and the other Nahua peoples of central Mexico. The gods held the world in a balance that people kept with offerings, including their own blood and, at the great festivals, human lives. Time ran in sacred cycles, and the present world was the Fifth Sun.',
   rows:[

@@ -176,7 +176,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 125 | Name it | Daoist schools | the Celestial Masters, Shangqing, Lingbao, Quanzhen (Wang Chongyang) | added 23 Dec 2026 |
 | 126 | Name it | Shinto lines | Ise, Izumo, sect Shinto (Kurozumikyō, Konkōkyō), State Shinto and 1945 | added 23 Dec 2026 |
 | 127 | Name it | Nubian Christianity | Nobadia, Makuria and Alwa, the Faras cathedral paintings, the end of the kingdoms | added 23 Dec 2026 |
-| 128 | Name it | Mande religion | Komo and the power associations, Ci Wara, the Sunjata epic and its keepers | queued |
+| 128 | Name it | Mande religion | Komo and the power associations, Ci Wara, the Sunjata epic and its keepers | added 23 Dec 2026 |
 
 ## Round 11 (drafted 23 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |

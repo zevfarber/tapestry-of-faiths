@@ -172,7 +172,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 121 | Name it | Black churches of the United States | Richard Allen and the AME Church (1816), Black Baptists, spirituals, the civil rights movement | added 23 Dec 2026 |
 | 122 | Name it | Islam among African Americans | the Moorish Science Temple (1913), the Nation of Islam, Malcolm X, W. D. Mohammed | added 23 Dec 2026 |
 | 123 | Name it | Jain communities | Digambara and Shvetambara, Sthanakvasi, Terapanth; Kundakunda, Hemachandra | added 23 Dec 2026 |
-| 124 | Name it | Sikh panths | the Khalsa (1699), Udasis, Nirankaris, Namdharis, the Singh Sabha | queued |
+| 124 | Name it | Sikh panths | the Khalsa (1699), Udasis, Nirankaris, Namdharis, the Singh Sabha | added 23 Dec 2026 |
 | 125 | Name it | Daoist schools | the Celestial Masters, Shangqing, Lingbao, Quanzhen (Wang Chongyang) | queued |
 | 126 | Name it | Shinto lines | Ise, Izumo, sect Shinto (Kurozumikyō, Konkōkyō), State Shinto and 1945 | queued |
 | 127 | Name it | Nubian Christianity | Nobadia, Makuria and Alwa, the Faras cathedral paintings, the end of the kingdoms | queued |

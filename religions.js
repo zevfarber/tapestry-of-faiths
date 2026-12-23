@@ -388,11 +388,46 @@ window.RELIGIONS=[
   rows:[
    {w:'First descriptions',d:'98 CE',kind:'documented',t:'Tacitus describes the Germanic tribes in his Germania. The Norse myths were written down in Iceland in the 13th century, after conversion.'}],
   steps:[
-   {y:-1000,t:'Scandinavia and northern Germany',a:[[11,56,450,1100]]},
+   {y:-1000,t:'Scandinavia and northern Germany (from about 750, see Norse religion)',a:[[11,56,450,750]]},
    {y:0,t:'Across Germania',a:[[12,52,500,800]]},
-   {y:450,t:'Anglo-Saxon England, until the 7th century',a:[[-1,52.5,250,700]]},
-   {y:870,t:'Iceland, until the Althing accepts Christianity (1000)',a:[[-19,65,200,1000]]},
-   {y:1100,t:'Sweden is the last to convert, around 1100',a:[[16,60,350,1150]]}]},
+   {y:450,t:'Anglo-Saxon England, until the 7th century',a:[[-1,52.5,250,700]]}]},
+ {id:'nor',g:'ancient',parent:'ger',name:'Norse religion',color:'#34558B',origin:[17.63,59.9],
+  intro:'The religion of the Scandinavians of the Viking Age and before. The gods of the Æsir, Odin and Thor among them, and of the Vanir, Freyr and Freyja, were honoured at feasts and sacrifices in halls, groves and at great cult sites such as Uppsala. What we know of their myths was written down in Christian Iceland, two centuries after the conversion.',
+  rows:[
+   {w:'Runestones and court poetry',d:'9th–11th century',kind:'documented',t:'Runic inscriptions and the verses of skalds, many composed for pagan kings, are the closest sources to the old religion.'},
+   {w:'Iceland accepts Christianity',d:'999 or 1000',kind:'documented',t:'The Althing chose to become Christian, while allowing private sacrifice for a time; Ari Þorgilsson told the story about 120 years later.'},
+   {w:'The myths written down',d:'c. 1220–1270',kind:'documented',t:'Snorri Sturluson’s Prose Edda and the Codex Regius of the Poetic Edda, in Christian Iceland. How far they reflect pagan belief is debated.'},
+   {w:'Revived',d:'1973',kind:'documented',t:'Iceland recognised the Ásatrú Fellowship as a religion; other heathen groups have formed since.'}],
+  thick:{
+   beings:[
+    ['Odin','Chief of the Æsir, god of wisdom, poetry, magic and the warrior dead, who hung nine nights on the world tree to win the runes.'],
+    ['Thor','God of thunder and protector of gods and people, with his hammer Mjöllnir; widely worshipped, to judge from place names and hammer pendants.'],
+    ['Freyja','Goddess of the Vanir, of love and seiðr magic, who receives half of those who die in battle.'],
+    ['Freyr','God of the Vanir, of fertility, peace and good harvests, honoured with Thor and Odin at Uppsala.'],
+    ['Frigg','Odin’s wife, who knows the fates of all; she failed to save her son Baldr from death.'],
+    ['The Æsir and the Vanir','Two families of gods, who fought a war and made peace by exchanging hostages.']],
+   practice:[
+    ['Blót','Sacrifice and feast: animals were killed, their blood sprinkled, and the meat eaten together with toasts to the gods.'],
+    ['Seiðr','Trance magic to learn the future or change it, practised by seeresses (völur).'],
+    ['Burial','The dead were buried or burned with goods for the next life; kings and queens in ships, as at Oseberg (834).'],
+    ['Sacred places','Rites were held in halls, at outdoor altars (hörgr), in groves and by springs.']],
+   places:[
+    ['Gamla Uppsala',17.63,59.9,'Royal mounds and, in Adam of Bremen’s account (c. 1075), a temple of Thor, Odin and Freyr with a great sacrifice every nine years.'],
+    ['Lejre',11.97,55.6,'Royal seat on Zealand where, Thietmar of Merseburg wrote (c. 1015), men and animals were sacrificed every nine years.'],
+    ['Uppåkra',13.17,55.67,'In Skåne, a small wooden cult house, rebuilt several times over centuries, found with gold-foil figures and offerings.'],
+    ['Þingvellir',-21.13,64.26,'The assembly plain of Iceland, where the Althing accepted Christianity.']],
+   texts:[
+    ['Poetic Edda','Poems of the gods and heroes, such as the Völuspá, the seeress’s prophecy of the world’s beginning and end; in a manuscript of about 1270.'],
+    ['Prose Edda','Snorri Sturluson’s handbook of the myths for poets, written about 1220.'],
+    ['Skaldic verse','Court poems full of references to the myths.'],
+    ['Runestones','Such as the Rök stone (c. 800) with its riddling lore.']]},
+  steps:[
+   {y:750,t:'Scandinavia in the Viking Age',a:[[13,60,560,1100]]},
+   {y:865,t:'Norse settlers in England, Ireland and the Isles, soon Christian',a:[[-1.5,53.8,200,950],[-6.3,53.3,90,950]]},
+   {y:870,t:'Iceland, until the Althing accepts Christianity',a:[[-19,65,200,1000]]},
+   {y:985,t:'Greenland, settled under Erik the Red',a:[[-45.5,61.2,140,1000]]},
+   {y:1100,t:'Sweden is the last to convert',a:[[16,60,350,1150]]},
+   {y:1973,t:'Heathen revival, beginning with Iceland’s Ásatrú Fellowship',a:[[-21.9,64.1,70]]}]},
  {id:'sla',g:'ancient',name:'Slavic religion',color:'#7B6BA8',origin:[25,52],
   intro:'The religion of the Slavic peoples, with gods such as Perun and Veles.',
   rows:[{w:'First descriptions',d:'6th century CE',kind:'documented',t:'Procopius writes that the Slavs worship one god, maker of lightning. Most later accounts are by Christian writers.'}],

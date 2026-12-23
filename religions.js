@@ -811,6 +811,34 @@ window.RELIGIONS=[
    {y:1990,t:'Venezuela and Mexico',a:[[-66.9,10.5,120],[-99.1,19.4,100]]}],
  thick:{beings:[['The orishas','Obatalá, Changó, Yemayá, Ochún, Ogún, Elegguá and others; Ochún is linked with Cuba’s patroness, the Virgin of Charity of El Cobre.'],['Olodumare','The supreme God, far above, reached through the orishas.']],
  practice:[['Initiation (asiento)','“Making the saint”: a week of rites by which the orisha is seated in the initiate’s head, followed by a year in white.'],['Divination','Cowrie shells (diloggún) and, for babalawos, Ifá with the palm nuts and chain.'],['Drums (batá) and bembé','Feasts where the orishas are called down with song and sacred drums.']]}},
+ {id:'cat',g:'living',parent:'chr',name:'Catholic Christianity',color:'#A13D5A',origin:[12.45,41.9],
+  intro:'The Church in communion with the bishop of Rome, the pope: the Latin West after the split with the East, carried worldwide from the 16th century, today about half of all Christians.',
+  rows:[
+   {w:'East and West part',d:'1054',kind:'conventional',t:'The mutual excommunications of Rome’s legates and the patriarch of Constantinople became the symbol of a slow split.'},
+   {w:'The papal reform',d:'1075',kind:'documented',t:'Gregory VII claims the pope’s supremacy over bishops and kings, beginning the Investiture Controversy.'},
+   {w:'The Fourth Lateran Council',d:'1215',kind:'documented',t:'Under Innocent III it defines transubstantiation and requires yearly confession and communion.'},
+   {w:'Trent and the Jesuits',d:'1540–1563',kind:'documented',t:'The Society of Jesus is approved (1540); the Council of Trent answers the Reformation and reforms the clergy.'},
+   {w:'The First Vatican Council',d:'1870',kind:'documented',t:'Defines papal infallibility when the pope teaches ex cathedra on faith and morals.'},
+   {w:'The Second Vatican Council',d:'1962–1965',kind:'documented',t:'Mass in local languages, openness to other Christians and religions, and a new teaching on the Jews.'}],
+  steps:[
+   {y:1054,t:'Latin Christendom: western and central Europe',a:[[5,47,850]]},
+   {y:1530,t:'Spanish and Portuguese America',a:[[-100,20,750],[-60,-15,1300]]},
+   {y:1570,t:'The Philippines',a:[[122,12,400]]},
+   {y:1900,t:'Central Africa, India and East Asia',a:[[22,-3,900],[76,11,250],[127,37,150]]}]},
+ {id:'ort',g:'living',parent:'chr',name:'Eastern Orthodox Christianity',color:'#6A3E8E',origin:[28.98,41.01],
+  intro:'The family of self-governing churches of the Byzantine tradition, in communion with the patriarch of Constantinople: Greek, Russian, Serbian, Romanian, Bulgarian, Georgian and others.',
+  rows:[
+   {w:'East and West part',d:'1054',kind:'conventional',t:'For the Orthodox the break was sealed by the sack of Constantinople in 1204.'},
+   {w:'The Moscow patriarchate',d:'1589',kind:'documented',t:'The patriarch of Constantinople raises the metropolitan of Moscow to patriarch.'},
+   {w:'The Old Believers',d:'1666–1667',kind:'documented',t:'Patriarch Nikon’s reforms of books and rites to match the Greek split the Russian Church; those who kept the old rites were persecuted.'},
+   {w:'National churches',d:'19th century',kind:'documented',t:'As the Balkans leave Ottoman rule, Greece, Serbia, Romania and Bulgaria gain self-governing churches.'},
+   {w:'Under communism',d:'1917–1991',kind:'documented',t:'Churches closed and clergy killed in the Soviet Union, later across eastern Europe; after 1991 a great revival of building and baptism.'}],
+  steps:[
+   {y:1054,t:'Byzantium, the Balkans and Rus',a:[[28,40,450],[23,43,300],[32,53,600]]},
+   {y:1100,t:'Georgia',a:[[44,42,150]]},
+   {y:1589,t:'Muscovite Russia',a:[[45,57,1000]]},
+   {y:1800,t:'Siberia and Russian Alaska',a:[[100,60,1600],[-152,60,300]]},
+   {y:1950,t:'Diaspora churches in the Americas and Australia',a:[[-75,41,200],[145,-37.8,100]]}]},
 
 /* ============ ancient world ============ */
  {id:'egy',g:'ancient',name:'Egyptian religion',color:'#C98B2B',origin:[31.2,26.5],

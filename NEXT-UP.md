@@ -93,7 +93,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 62 | Name it | Afro-Atlantic religions | Candomblé in Bahia, Santería (Lucumí) in Cuba, Haitian Vodou; the orishas and lwa in the Americas | added 23 Dec 2026 |
 | 63 | Period | Judaism, early modern to modern (1500 - 1948) | Joseph Karo, Isaac Luria, Shabbetai Tzvi, the Baal Shem Tov, the Vilna Gaon, Moses Mendelssohn, Abraham Geiger; Safed, Medzhybizh | added 23 Dec 2026 |
 | 64 | Name it | Mississippian and Ancestral Puebloan sacred sites | Cahokia, Spiro, Chaco Canyon, Mesa Verde kivas; what archaeology shows and what is theory | added 23 Dec 2026 |
-| 65 | Name it | Catholic and Orthodox Christianity as their own branches | Trent, Ignatius of Loyola, Teresa of Ávila, Francis Xavier; Moscow as the "Third Rome", Nil Sorsky | queued |
+| 65 | Name it | Catholic and Orthodox Christianity as their own branches | Trent, Ignatius of Loyola, Teresa of Ávila, Francis Xavier; Moscow as the "Third Rome", Nil Sorsky | added 23 Dec 2026 |
 | 66 | Name it | Pre-Islamic Arabia in depth | Almaqah at Marib, Dushara at Petra, al-Lat, Hubal at Mecca; Qataban, Hatra | queued |
 | 67 | Name it | Baltic religion in depth | Perkūnas, Dievas, Laima; Romuva; Mindaugas, Jogaila; the Teutonic crusades | queued |
 | 68 | Period | Neo-Confucianism and later Daoism (960 - 1700 CE) | Zhou Dunyi, Zhu Xi, Wang Yangming; Wang Chongyang and Quanzhen Daoism, Qiu Chuji; the White Cloud Temple | queued |

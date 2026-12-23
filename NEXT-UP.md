@@ -113,3 +113,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 78 | Period | Christianity in Africa and Asia (1500 - 1900) | Afonso I of Kongo, Francis Xavier, Matteo Ricci, the Japanese martyrs, Samuel Ajayi Crowther | queued |
 | 79 | Name it | Native North American movements | Handsome Lake, the Ojibwe Midewiwin, Wovoka and the Ghost Dance (1889), the Native American Church | queued |
 | 80 | Period | Pentecostal and global Christianity (1900 - today) | Azusa Street (1906), William Seymour, Prophet Harris, Isaiah Shembe, Aladura churches | queued |
+
+## Round 7 (drafted 23 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 81 | Name it | Second Temple Jewish groups | Pharisees, Sadducees, Essenes and Qumran, Hillel and Shammai, Philo; Josephus as witness; movements or separate religions (left open) | queued |
+| 82 | Name it | Theravada Buddhism in Sri Lanka, Burma and Thailand | Buddhaghosa, Anuradhapura, Anawrahta and Bagan, Sukhothai, the Shwedagon | queued |
+| 83 | Name it | Tibetan Buddhism | Padmasambhava, Atisha, Milarepa, Tsongkhapa, the Dalai Lamas; Samye, the Jokhang, the Potala | queued |
+| 84 | Name it | Protestant branches | Lutheran, Reformed, Anabaptist, Anglican, Methodist; Luther, Calvin, Menno Simons, Cranmer, John Wesley | queued |
+| 85 | Name it | The Eastern churches | Coptic, Armenian, Syriac and the Church of the East; Gregory the Illuminator, Shenoute, the Xi'an Stele (781) | queued |
+| 86 | Name it | Druze, Yazidis, Mandaeans and Alawites | al-Hakim and Hamza ibn Ali, Sheikh Adi at Lalish, the Mandaean baptisms of the Tigris and Karun | queued |
+| 87 | Name it | Etruscan religion | Tinia, Uni, Menrva; reading livers (the Piacenza liver), the painted tombs of Tarquinia | queued |
+| 88 | Name it | Gnostic movements | Valentinus, Basilides, the Sethians, the Nag Hammadi find (1945); later Bogomils and Cathars | queued |
+| 89 | Name it | Northwest Coast religion | Kwakwaka'wakw, Haida and Tlingit; Raven, crest poles, the potlatch and its ban (1884-1951) | queued |
+| 90 | Name it | Siberian shamanism by people | Evenki (source of the word "shaman"), Sakha and the Ysyakh festival, Buryat shamans of Lake Baikal | queued |
+| 91 | Name it | Austronesian religion in Taiwan, the Philippines and Madagascar | anito and the babaylan, Taiwanese indigenous rites, Malagasy ancestors and the famadihana | queued |
+| 92 | Period | Zoroastrianism under the Sasanians and among the Parsis (224 - 1900) | Kartir's inscriptions, the Avesta written down, the migration to Gujarat, Udvada's fire | queued |

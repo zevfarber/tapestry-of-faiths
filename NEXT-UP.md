@@ -75,7 +75,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 48 | Period | Sikhism, the ten Gurus (1469 - 1708) | Guru Angad, Amar Das, Ram Das, Arjan (Adi Granth 1604), Hargobind, Tegh Bahadur, Gobind Singh; Amritsar, Anandpur | added 23 Dec 2026 |
 | 49 | Name it | Slavic religion named | Perun, Veles, Mokosh, Svarog, Svantevit at Arkona; Vladimir's pantheon in Kyiv (980), the baptism of Rus (988) | added 23 Dec 2026 |
 | 50 | Period | Islam in Africa and the Sahel (1000 - 1600 CE) | the Almoravids, Mansa Musa, Sonni Ali, Askia Muhammad, Ahmad Baba; Timbuktu, Djenné, Kilwa, Harar | added 23 Dec 2026 |
-| 51 | Name it | Korean Muism in depth | the mudang, the gut ritual, Hwanin and Hwanung, Dangun, shrines of the village gods; Mount Inwang | queued |
+| 51 | Name it | Korean Muism in depth | the mudang, the gut ritual, Hwanin and Hwanung, Dangun, shrines of the village gods; Mount Inwang | added 23 Dec 2026 |
 | 52 | Period | Christianity, Byzantine and Orthodox East (600 - 1500 CE) | John of Damascus, Theodore the Studite, Photios, Symeon the New Theologian, Gregory Palamas, Sergius of Radonezh; icons and iconoclasm, Mount Athos, 1054 | queued |
 | 53 | Name it | Egyptian religion by temple and era | Heliopolis, Memphis, Karnak, Abydos, Amarna, Philae; Imhotep, Hatshepsut, Akhenaten (check what is in), the last hieroglyphs at Philae (394 CE) | queued |
 | 54 | Period | Hinduism, Bhakti in the north (1400 - 1700 CE) | Ramananda, Kabir, Ravidas, Surdas, Vallabha, Eknath, Tukaram; Varanasi, Pandharpur | queued |

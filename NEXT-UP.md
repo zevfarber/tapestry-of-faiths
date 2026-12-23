@@ -221,7 +221,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 158 | Name it | Christianity in China and Korea | the Three-Self church, house churches, Korean Protestants and Catholics | added 23 Dec 2026 |
 | 159 | Name it | Philippine Christianity | Santo Niño of Cebu, the Aglipayans, Iglesia ni Cristo | added 23 Dec 2026 |
 | 160 | Name it | Peyote ways | the Native American Church, Quanah Parker, the Wixárika pilgrimage | added 23 Dec 2026 |
-| 161 | Name it | Andean coast before the Inca | Moche, Nazca, Chimú, Pachacamac | queued |
+| 161 | Name it | Andean coast before the Inca | Moche, Nazca, Chimú, Pachacamac | added 23 Dec 2026 |
 | 162 | Name it | Southeastern Native religion | Mississippian mounds, the Green Corn ceremony, Cherokee religion | queued |
 | 163 | Name it | Gnostic schools | Valentinus, Basilides, the Nag Hammadi books | queued |
 | 164 | Name it | Neoplatonism as religion | Plotinus, Porphyry, Iamblichus, Proclus, theurgy | queued |

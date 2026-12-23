@@ -24,7 +24,6 @@ window.RELIGIONS=[
    {y:-500,t:'Across north and central India',a:[[78,22.5,800]]},
    {y:-200,t:'The Deccan and the far south, joining older local worship',a:[[77.5,15,650],[78.5,10.5,400]]},
    {y:400,t:'Temples and kings in Southeast Asia',a:[[104,12.5,450,1350],[110.5,-7.3,350,1500]]},
-   {y:1500,t:'Bali keeps Hindu practice after Java turns to Islam',a:[[115.2,-8.4,120]]},
    {y:1880,t:'Communities in Fiji, Mauritius and the Caribbean',a:[[178,-17.8,200],[57.5,-20.2,120],[-61,10.5,150]]}]},
  {id:'jud',g:'living',name:'Judaism',color:'#4B57A6',origin:[35.2,31.8],
   intro:'The religion of the Jewish people, which grew from the worship of YHWH in ancient Israel and Judah.',
@@ -214,6 +213,36 @@ window.RELIGIONS=[
    {y:800,t:'Kamakhya and Tantric goddess worship in the east',a:[[91.7,26.2,180],[88,23,200]]},
    {y:1000,t:'Goddess shrines across the Himalaya and the south',a:[[75,33,120],[78.1,9.9,120]]},
    {y:1750,t:'Kali devotion and Durga Puja in Bengal',a:[[88.3,22.8,220]]}]},
+ {id:'bli',g:'living',parent:'hin',name:'Balinese Hinduism (Agama Hindu Dharma)',color:'#D06A2A',origin:[115.45,-8.37],
+  intro:'The religion of most people on Bali, joining Indian Shaiva and Buddhist traditions brought through Java with the island’s own worship of ancestors, mountains and water. Every village has its temples, every house its shrine; daily offerings of flowers and rice (canang) are laid for gods and for demons alike. Life follows a 210-day ritual calendar and the balance of Tri Hita Karana: harmony with God, with people and with nature.',
+  rows:[
+   {w:'Indian religions in Bali',d:'by the 9th–10th century',kind:'documented',t:'The earliest Balinese royal inscriptions and Buddhist clay tablets show Shaiva and Buddhist worship.'},
+   {w:'Majapahit refugees',d:'15th–16th century',kind:'conventional',t:'As Islam spread in Java, Hindu-Javanese priests, nobles and artists moved to Bali, in Balinese memory.'},
+   {w:'Recognised by Indonesia',d:'1959–1962',kind:'documented',t:'Balinese reformers organised the religion around one God, Sang Hyang Widhi, to meet the state’s requirement of belief in one God; it was recognised as an official religion.'}],
+  thick:{
+   beings:[
+    ['Sang Hyang Widhi Wasa','The one supreme God, with Brahma, Vishnu and Shiva as his aspects.'],
+    ['Dewi Sri','Goddess of rice and fertility.'],
+    ['Dewi Danu','Goddess of the crater lakes and their water.'],
+    ['Barong and Rangda','Protector lion and witch-queen, whose endless struggle is danced in the temples.'],
+    ['Ancestors and bhuta kala','The deified dead, and the unruly forces that must also be fed.']],
+   practice:[
+    ['Canang sari','Daily palm-leaf offerings of flowers, rice and incense.'],
+    ['Galungan and Kuningan','Every 210 days, when the ancestors visit their families.'],
+    ['Nyepi','The new year of the Saka calendar, a day of silence when the whole island stops.'],
+    ['Cremation (ngaben)','Freeing the soul for its next birth.'],
+    ['The subak','Farmers’ water temples that share irrigation among rice terraces.']],
+   places:[
+    ['Besakih',115.45,-8.37,'The “mother temple” on the slope of Gunung Agung.'],
+    ['Pura Ulun Danu Batur',115.36,-8.25,'Temple of the lake goddess at the head of the island’s water.'],
+    ['Tanah Lot',115.09,-8.62,'Sea temple on a rock off the west coast.'],
+    ['Uluwatu',115.08,-8.83,'Clifftop sea temple.']],
+   texts:[
+    ['Lontar manuscripts','Palm-leaf books in Old Javanese and Balinese.'],
+    ['Mantras of the pedanda','The high priests’ Sanskrit prayers.']]},
+  steps:[
+   {y:900,t:'Shaiva and Buddhist Bali',a:[[115.2,-8.4,90]]},
+   {y:1520,t:'Bali after Majapahit, with Balinese communities on Lombok',a:[[115.5,-8.4,130]]}]},
  {id:'bud',g:'living',name:'Buddhism',color:'#D4B020',origin:[84.9,24.7],
   intro:'The tradition founded on the teaching of Siddhartha Gautama, the Buddha, in northeast India.',
   rows:[

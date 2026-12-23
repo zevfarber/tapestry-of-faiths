@@ -229,7 +229,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 ## Round 14 (drafted 23 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
-| 165 | Name it | Saint Thomas Christians of Kerala | the Thomas tradition, the Synod of Diamper, the Malankara and Syro-Malabar churches | queued |
+| 165 | Name it | Saint Thomas Christians of Kerala | the Thomas tradition, the Synod of Diamper, the Malankara and Syro-Malabar churches | added 23 Dec 2026 |
 | 166 | Name it | Nichiren Buddhism | Nichiren, the Lotus Sutra and the daimoku, Soka Gakkai, Rissho Kosei-kai | queued |
 | 167 | Name it | Shingon and esoteric Buddhism in Japan | Kukai, Mount Koya, the mandalas of the two realms | queued |
 | 168 | Name it | Meitei religion of Manipur | Sanamahi, the maibi priestesses, Lai Haraoba | queued |

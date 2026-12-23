@@ -234,7 +234,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 167 | Name it | Shingon and esoteric Buddhism in Japan | Kukai, Mount Koya, the mandalas of the two realms | added 23 Dec 2026 |
 | 168 | Name it | Meitei religion of Manipur | Sanamahi, the maibi priestesses, Lai Haraoba | added 23 Dec 2026 |
 | 169 | Name it | Ayyavazhi | Vaikundar, the Akilattirattu, the pathis of south Tamil Nadu | added 23 Dec 2026 |
-| 170 | Name it | Yarsan (Ahl-e Haqq) | Sultan Sahak, the jam gatherings, the Kalam | queued |
+| 170 | Name it | Yarsan (Ahl-e Haqq) | Sultan Sahak, the jam gatherings, the Kalam | added 23 Dec 2026 |
 | 171 | Name it | Wahhabism and Salafism | Ibn Abd al-Wahhab, the Saudi alliance, modern Salafi currents | queued |
 | 172 | Name it | Mahdiyya and Sanusiyya | the Sudanese Mahdi, the Sanusi order of Libya | queued |
 | 173 | Name it | Ryukyuan religion | noro priestesses, utaki groves, the kingdom's high priestess | queued |

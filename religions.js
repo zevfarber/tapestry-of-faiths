@@ -389,11 +389,17 @@ window.RELIGIONS=[
   rows:[
    {w:'Confucius',d:'551–479 BCE',kind:'conventional',t:'The traditional dates. The Analects were compiled by his followers after his death.'},
    {w:'State orthodoxy',d:'136 BCE',kind:'documented',t:'Emperor Wu of Han makes the Confucian classics the basis of state learning.'},
+   {w:'Neo-Confucianism',d:'11th–12th century',kind:'documented',t:'Song thinkers, from Zhou Dunyi and the Cheng brothers to Zhu Xi, rebuild Confucian teaching around principle (li) and the cultivation of the mind, answering Buddhism and Daoism.'},
+   {w:'Zhu Xi’s Four Books in the exams',d:'1313',kind:'documented',t:'The Yuan dynasty makes Zhu Xi’s commentaries the standard for the civil examinations, as they remain until 1905.'},
+   {w:'Joseon Korea',d:'1392–1910',kind:'documented',t:'A dynasty built on Neo-Confucian rule: ancestral rites, academies (seowon) and the great debates of Yi Hwang and Yi I.'},
+   {w:'The examinations end',d:'1905',kind:'documented',t:'The Qing abolish the civil examinations, and with them the state’s training in the classics.'},
    {w:'Is it a religion?',d:'Debated',kind:'theoretical',t:'Some call it a philosophy or a way of life; others point to its temples, sacrifices and ancestor rites.'}],
   steps:[
    {y:-500,t:'Lu, the home state of Confucius',a:[[117,35.6,200]]},
    {y:-136,t:'Throughout the Han empire',a:[[112,32,950]]},
-   {y:600,t:'Korea, Japan and Vietnam',a:[[127.5,37,250],[137,36,300],[106,20.5,250]]}]},
+   {y:600,t:'Korea, Japan and Vietnam',a:[[127.5,37,250],[137,36,300],[106,20.5,250]]},
+   {y:1180,t:'The White Deer Grotto Academy, revived by Zhu Xi',a:[[115.97,29.53,50]]},
+   {y:1600,t:'Tokugawa Japan adopts Zhu Xi learning for its officials',a:[[139.7,35.7,150,1868]]}]},
  {id:'dao',g:'living',name:'Daoism',color:'#5E6A7D',origin:[104,30.6],
   intro:'The Chinese tradition of the Dao, the Way, with roots in the Daodejing and the Zhuangzi.',
   rows:[
@@ -402,7 +408,10 @@ window.RELIGIONS=[
    {w:'The Yellow Turbans',d:'184 CE',kind:'documented',t:'A separate movement, the Way of Great Peace, rose in revolt across eastern China; it was crushed, but helped bring down the Han.'},
    {w:'Shangqing (Highest Clarity)',d:'364–370 CE',kind:'documented',t:'Perfected beings revealed scriptures at night to the medium Yang Xi; Tao Hongjing later collected the original manuscripts.'},
    {w:'Lingbao (Numinous Treasure)',d:'c. 400 CE',kind:'conventional',t:'Scriptures of universal salvation, drawing on Buddhism, put in circulation by Ge Chaofu.'},
-   {w:'The first canon',d:'471 CE',kind:'documented',t:'Lu Xiujing presented a catalogue of Daoist scriptures in three “caverns”, the frame of every later Daoist canon.'}],
+   {w:'The first canon',d:'471 CE',kind:'documented',t:'Lu Xiujing presented a catalogue of Daoist scriptures in three “caverns”, the frame of every later Daoist canon.'},
+   {w:'Quanzhen (Complete Perfection)',d:'1167',kind:'documented',t:'Wang Chongyang founds a monastic order joining inner alchemy with Buddhist and Confucian teaching; under the Mongols it becomes the strongest school of the north.'},
+   {w:'The Ming canon',d:'1445',kind:'documented',t:'The Zhengtong Daozang, some 1,400 texts, printed with imperial support; still the main collection.'},
+   {w:'Two great orders',d:'from the 14th century',kind:'conventional',t:'Zhengyi, the married priests of the Celestial Master line at Mount Longhu, and celibate Quanzhen monks at the White Cloud Temple in Beijing.'}],
   steps:[
    {y:142,t:'The Celestial Masters in Sichuan',a:[[104,30.6,280]]},
    {y:190,t:'Zhang Lu’s Celestial Master state in Hanzhong',a:[[107,33.1,180]]},
@@ -410,6 +419,9 @@ window.RELIGIONS=[
    {y:364,t:'Revelations of Shangqing on Mount Mao',a:[[119.3,31.7,60]]},
    {y:400,t:'Across China, with temples and scriptures',a:[[112,31,800]]},
    {y:424,t:'Northern Wei: Kou Qianzhi’s Daoist state church, until 450',a:[[113,39,350,450]]},
+   {y:1167,t:'Quanzhen in Shandong',a:[[121.5,37.3,150]]},
+   {y:1222,t:'Quanzhen across north China under the Mongols',a:[[114,38,500]]},
+   {y:1412,t:'Wudang mountains: temples built for the god Zhenwu by the Yongle emperor',a:[[111,32.4,60]]},
    {y:1700,t:'Taiwan',a:[[121,23.7,130]]}],
   thick:{
    beings:[

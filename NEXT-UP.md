@@ -96,7 +96,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 65 | Name it | Catholic and Orthodox Christianity as their own branches | Trent, Ignatius of Loyola, Teresa of Ávila, Francis Xavier; Moscow as the "Third Rome", Nil Sorsky | added 23 Dec 2026 |
 | 66 | Name it | Pre-Islamic Arabia in depth | Almaqah at Marib, Dushara at Petra, al-Lat, Hubal at Mecca; Qataban, Hatra | added 23 Dec 2026 |
 | 67 | Name it | Baltic religion in depth | Perkūnas, Dievas, Laima; Romuva; Mindaugas, Jogaila; the Teutonic crusades | added 23 Dec 2026 |
-| 68 | Period | Neo-Confucianism and later Daoism (960 - 1700 CE) | Zhou Dunyi, Zhu Xi, Wang Yangming; Wang Chongyang and Quanzhen Daoism, Qiu Chuji; the White Cloud Temple | queued |
+| 68 | Period | Neo-Confucianism and later Daoism (960 - 1700 CE) | Zhou Dunyi, Zhu Xi, Wang Yangming; Wang Chongyang and Quanzhen Daoism, Qiu Chuji; the White Cloud Temple | added 23 Dec 2026 |
 
 ## Round 6 (drafted 23 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |

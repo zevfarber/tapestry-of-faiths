@@ -123,7 +123,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 84 | Name it | Protestant branches | Lutheran, Reformed, Anabaptist, Anglican, Methodist; Luther, Calvin, Menno Simons, Cranmer, John Wesley | added 23 Dec 2026 |
 | 85 | Name it | The Eastern churches | Coptic, Armenian, Syriac and the Church of the East; Gregory the Illuminator, Shenoute, the Xi'an Stele (781) | added 23 Dec 2026 |
 | 86 | Name it | Druze, Yazidis, Mandaeans and Alawites | al-Hakim and Hamza ibn Ali, Sheikh Adi at Lalish, the Mandaean baptisms of the Tigris and Karun | added 23 Dec 2026 |
-| 87 | Name it | Etruscan religion | Tinia, Uni, Menrva; reading livers (the Piacenza liver), the painted tombs of Tarquinia | queued |
+| 87 | Name it | Etruscan religion | Tinia, Uni, Menrva; reading livers (the Piacenza liver), the painted tombs of Tarquinia | added 23 Dec 2026 |
 | 88 | Name it | Gnostic movements | Valentinus, Basilides, the Sethians, the Nag Hammadi find (1945); later Bogomils and Cathars | queued |
 | 89 | Name it | Northwest Coast religion | Kwakwaka'wakw, Haida and Tlingit; Raven, crest poles, the potlatch and its ban (1884-1951) | queued |
 | 90 | Name it | Siberian shamanism by people | Evenki (source of the word "shaman"), Sakha and the Ysyakh festival, Buryat shamans of Lake Baikal | queued |

@@ -129,3 +129,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 90 | Name it | Siberian shamanism by people | Evenki (source of the word "shaman"), Sakha and the Ysyakh festival, Buryat shamans of Lake Baikal | queued |
 | 91 | Name it | Austronesian religion in Taiwan, the Philippines and Madagascar | anito and the babaylan, Taiwanese indigenous rites, Malagasy ancestors and the famadihana | queued |
 | 92 | Period | Zoroastrianism under the Sasanians and among the Parsis (224 - 1900) | Kartir's inscriptions, the Avesta written down, the migration to Gujarat, Udvada's fire | queued |
+
+## Round 8 (drafted 23 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 93 | Name it | Modern Hindu movements | Ram Mohan Roy and the Brahmo Samaj, Dayananda and the Arya Samaj, Ramakrishna, Vivekananda (Chicago, 1893), ISKCON | queued |
+| 94 | Name it | Modern Islamic movements | Ibn Abd al-Wahhab, Deoband and Bareilly, Muhammad Abduh, Hasan al-Banna; what each sought | queued |
+| 95 | Name it | Japanese new religions | Ōmoto, Sōka Gakkai, Risshō Kōseikai, Seichō-no-Ie; Deguchi Nao, Makiguchi | queued |
+| 96 | Name it | Korean new religions | Donghak and Cheondogyo (Choe Je-u, 1860), Jeungsanism, Won Buddhism | queued |
+| 97 | Name it | Chinese salvationist sects | the White Lotus, Luo Qing's teaching, the Eternal Mother, Yiguandao | queued |
+| 98 | Name it | Radical and restorationist Protestant movements | Quakers (George Fox), Shakers (Ann Lee), Seventh-day Adventists (Ellen White), Jehovah's Witnesses, Christian Science | queued |
+| 99 | Name it | Spiritism and Umbanda | Allan Kardec (1857), Brazilian Spiritism, Chico Xavier, Umbanda (1908) | queued |
+| 100 | Name it | Modern Pagan revivals | Wicca (Gerald Gardner), Ásatrú in Iceland (1972), Romuva, Rodnovery, Druidry | queued |
+| 101 | Name it | Thracian, Dacian and Scythian religion | Zalmoxis, the Thracian Rider, the Panagyurishte and Scythian gold, Herodotus' accounts | queued |
+| 102 | Name it | Zapotec, Mixtec and Teotihuacan | Monte Albán, Mitla, the Mixtec codices, the Feathered Serpent pyramid at Teotihuacan | queued |
+| 103 | Name it | Taíno and Muisca religion | cemís and the areíto, Ramón Pané's account (1498); Bochica, Lake Guatavita and the El Dorado rite | queued |
+| 104 | Name it | Jewish communities at the edges | Karaites (Anan ben David), Beta Israel, Bene Israel, the Jews of Kaifeng | queued |

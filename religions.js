@@ -203,7 +203,41 @@ window.RELIGIONS=[
    {y:-3500,t:'Neolithic cultures of the Yellow and Yangzi rivers',a:[[113,33,650]]},
    {y:-1250,t:'Shang kings consult their ancestors on oracle bones',a:[[114.3,36,350]]},
    {y:-200,t:'Across the Han empire',a:[[111,30,1000]]},
-   {y:1700,t:'Taiwan and the Chinese communities of Southeast Asia',a:[[121,23.7,130],[103.8,1.4,120]]}]},
+   {y:1700,t:'Taiwan and the Chinese communities of Southeast Asia',a:[[121,23.7,130],[103.8,1.4,120]]}],
+  thick:{
+   beings:[
+    ['The ancestors','Honoured at the family altar and in lineage halls, fed and told of family news, and asked for blessing.'],
+    ['The Jade Emperor (Yuhuang)','Ruler of heaven at the head of a divine bureaucracy that mirrors the imperial court; honoured by the Song emperors from 1015.'],
+    ['Tudigong','The earth god of each village, street or field, a humble local official of the unseen world.'],
+    ['The City Gods (Chenghuang)','Each walled city had its god, who judged the dead of his district as the magistrate judged the living.'],
+    ['The Kitchen God (Zao Jun)','Watches the household from the stove and reports on it to Heaven each New Year; his lips are sweetened before he goes.'],
+    ['Guan Di and Mazu','Two once-human figures who became among the most widely worshipped gods (see their cards and Mazu worship).']],
+   practice:[
+    ['Ancestor rites','Incense, food and paper offerings at home and at graves, above all at New Year and Qingming, the tomb-sweeping festival.'],
+    ['Temple festivals','Gods’ birthdays with opera, feasts and processions in which the god tours the neighbourhood.'],
+    ['Asking the gods','Throwing crescent blocks or drawing numbered sticks to receive a god’s answer.'],
+    ['Spirit mediums','In Taiwan, Fujian and Southeast Asia, mediums (tâng-ki) speak for gods in trance.']],
+   places:[
+    ['Mount Tai',117.1,36.25,'The eastern sacred mountain, where emperors made the feng and shan sacrifices to Heaven and Earth, and whose god rules the dead.'],
+    ['Xiezhou Guandi Temple',110.97,34.93,'The great temple to Guan Yu in his home district in Shanxi.'],
+    ['Meizhou island',119.12,25.07,'Fujian island of Mazu’s birth and her ancestral temple.'],
+    ['Dajia Jenn Lann Temple',120.62,24.35,'Taiwanese Mazu temple whose yearly nine-day pilgrimage draws hundreds of thousands.']],
+   texts:[
+    ['No single scripture','The gods are known through temple lore, festival practice and stories.'],
+    ['Morality books (shanshu)','Popular tracts such as the Treatise of the Most High on Action and Response (Song dynasty), on how deeds are rewarded.'],
+    ['Precious scrolls (baojuan)','Sung scriptures of popular sects and gods from the 15th century on.']]}},
+ {id:'maz',g:'living',parent:'chf',name:'Mazu worship',color:'#D1495B',origin:[119.12,25.07],
+  intro:'The worship of Mazu, goddess of the sea, who in tradition was a Fujian girl named Lin Moniang. Sailors and fishermen carried her cult along the coasts of China and across the seas; she is honoured in thousands of temples from Taiwan to Southeast Asia, and emperors gave her ever higher titles, up to Empress of Heaven (Tianhou).',
+  rows:[
+   {w:'First temple',d:'Late 10th century (traditional)',kind:'conventional',t:'Tradition places her death in 987 and her first shrine on Meizhou island; Song-era inscriptions record her cult from the 12th century.'},
+   {w:'Imperial honours',d:'1123 onward',kind:'documented',t:'The Song court granted her temple a name plaque in 1123; the Qing named her Empress of Heaven in 1684, after taking Taiwan.'},
+   {w:'World heritage',d:'2009',kind:'documented',t:'UNESCO inscribed Mazu belief and customs as Intangible Cultural Heritage of Humanity.'}],
+  steps:[
+   {y:990,t:'A shrine on Meizhou island',a:[[119.12,25.07,50]]},
+   {y:1150,t:'Along the Fujian coast and its trade ports',a:[[118.8,25.3,220]]},
+   {y:1400,t:'Along China’s coasts; honoured on Zheng He’s voyages',a:[[121.3,30.5,220],[113.5,22.6,180]]},
+   {y:1684,t:'Taiwan, where she becomes the island’s great goddess',a:[[120.9,23.7,140]]},
+   {y:1800,t:'Chinese communities of Southeast Asia, from Bangkok to Singapore',a:[[103.85,1.29,80],[101.7,3.1,80],[100.5,13.75,80],[106.7,10.8,70]]}]},
  {id:'con',g:'living',name:'Confucianism',color:'#7A6A2E',origin:[117,35.6],
   intro:'The tradition of Confucius and his followers: ritual, family duty and the cultivation of virtue, with state rites to Heaven and to Confucius himself.',
   rows:[

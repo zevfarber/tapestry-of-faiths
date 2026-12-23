@@ -834,6 +834,34 @@ window.RELIGIONS=[
   steps:[
    {y:-3500,t:'Siberia, the Sámi lands and the Ainu north',a:[[100,63,1700],[145,64,1000],[22,68,350,1000],[143,44,280]]},
    {y:-3500,t:'The North American Arctic and Greenland',a:[[-100,67,1500],[-45,70,500]]}]},
+ {id:'inu',g:'indigenous',parent:'arc',name:'Inuit religion',color:'#4F8FB8',origin:[-81.8,69.4],
+  intro:'The religion of the Inuit across the Arctic from Alaska to Greenland. Life depends on the animals, who give themselves to hunters who respect them; every creature has a soul, and many rules (tirigusuusiit) keep the balance. Nuliajuk, the sea woman, keeps the sea animals in her home under the sea and holds them back when rules are broken; the angakkuq, the shaman, travels to her to comb her hair and win them back. Most Inuit became Christian in the 19th and early 20th centuries; the old knowledge is now taught again as Inuit Qaujimajatuqangit.',
+  rows:[
+   {w:'The Thule migration',d:'c. 1200–1300',kind:'conventional',t:'Ancestors of today’s Inuit spread from Alaska across Arctic Canada to Greenland, dated by archaeology.'},
+   {w:'Missions',d:'1721–1920s',kind:'documented',t:'From Hans Egede in Greenland (1721) and the Moravians in Labrador (1771) to Anglican and Catholic missions in the central Arctic in the early 20th century.'},
+   {w:'Recorded from Inuit',d:'1883–1924',kind:'documented',t:'Franz Boas on Baffin Island (1883–84) and Knud Rasmussen’s Fifth Thule Expedition (1921–24) wrote down what angakkuit and elders told them.'}],
+  thick:{
+   beings:[
+    ['Nuliajuk (Sedna, Taleelayo)','The sea woman, mother of the sea animals, who lives at the bottom of the sea.'],
+    ['Sila','The air, weather and the world’s awareness; also a person’s mind.'],
+    ['Taqqiq','The Moon man, who watches over the keeping of rules and over fertility.'],
+    ['Tuurngait','Helping spirits of the angakkuq.'],
+    ['Souls of animals','Which return in new bodies if they are treated with respect.']],
+   practice:[
+    ['The angakkuq','Shaman who heals, finds game and journeys to Nuliajuk or the Moon in trance.'],
+    ['Rules of respect','Giving a seal fresh water to drink, keeping land and sea animals apart, sharing the catch.'],
+    ['Naming','A child given the name of a dead relative carries that person’s soul-name.'],
+    ['Tupilaq','In Greenland, a creature made in secret from bone and skin to harm an enemy; today carved figures in its likeness are an art form.']],
+   places:[
+    ['Igloolik',-81.8,69.4,'Where Rasmussen met the angakkuq Aua in 1922.'],
+    ['Baffin Island',-70,68,'Where Boas recorded the Sedna story.'],
+    ['Kalaallit Nunaat (Greenland)',-45,66,'Home of the tupilaq tradition.'],
+    ['Utqiaġvik (Barrow)',-156.8,71.3,'Iñupiat whaling town of northern Alaska.']],
+   texts:[
+    ['Oral tradition','Stories, songs and the rules passed down by elders.'],
+    ['Reports of the Fifth Thule Expedition','Rasmussen’s records of Iglulik, Netsilik and Caribou Inuit thought.']]},
+  steps:[
+   {y:1250,t:'The Thule people spread from Alaska across the Arctic to Greenland',a:[[-156,70,350],[-95,67,1100],[-48,68,600]]}]},
  {id:'smi',g:'indigenous',parent:'arc',name:'Sámi religion',color:'#5C7FA8',origin:[22,68.5],
   intro:'The religion of the Sámi of Sápmi, across the north of Norway, Sweden, Finland and the Kola peninsula. Every place and creature had its spirit; offerings were made at sieidi, sacred stones and rock formations; and the noaidi, with the help of the drum, travelled to other worlds to heal, find game and bring back souls. Christian missions in the 17th and 18th centuries took the drums and punished the noaidi; much of what we know was written down by the missionaries.',
   rows:[

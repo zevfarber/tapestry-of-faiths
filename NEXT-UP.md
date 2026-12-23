@@ -118,7 +118,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
 | 81 | Name it | Second Temple Jewish groups | Pharisees, Sadducees, Essenes and Qumran, Hillel and Shammai, Philo; Josephus as witness; movements or separate religions (left open) | added 23 Dec 2026 |
-| 82 | Name it | Theravada Buddhism in Sri Lanka, Burma and Thailand | Buddhaghosa, Anuradhapura, Anawrahta and Bagan, Sukhothai, the Shwedagon | queued |
+| 82 | Name it | Theravada Buddhism in Sri Lanka, Burma and Thailand | Buddhaghosa, Anuradhapura, Anawrahta and Bagan, Sukhothai, the Shwedagon | added 23 Dec 2026 |
 | 83 | Name it | Tibetan Buddhism | Padmasambhava, Atisha, Milarepa, Tsongkhapa, the Dalai Lamas; Samye, the Jokhang, the Potala | queued |
 | 84 | Name it | Protestant branches | Lutheran, Reformed, Anabaptist, Anglican, Methodist; Luther, Calvin, Menno Simons, Cranmer, John Wesley | queued |
 | 85 | Name it | The Eastern churches | Coptic, Armenian, Syriac and the Church of the East; Gregory the Illuminator, Shenoute, the Xi'an Stele (781) | queued |

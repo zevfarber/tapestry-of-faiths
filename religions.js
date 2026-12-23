@@ -655,7 +655,55 @@ window.RELIGIONS=[
  {id:'aus',g:'indigenous',name:'Aboriginal Australian traditions',color:'#C0582E',origin:[133,-24],
   intro:'The traditions of Aboriginal and Torres Strait Islander peoples, centred on the Dreaming: ancestral beings who shaped the land and the law, kept in song, ceremony and painting.',
   rows:[{w:'Beginning',d:'Among the oldest continuous traditions',kind:'unknown',t:'People have lived in Australia for at least 50,000 years and rock art there is tens of thousands of years old. How far back the Dreaming as we know it reaches is not known.'}],
+  thick:{places:[
+    ['Uluru',131.04,-25.34,'Sacred to the Aṉangu (Pitjantjatjara and Yankunytjatjara), whose ancestral beings’ tracks mark the rock. Handed back to them in 1985; the climb was closed in 2019 at their request.']]},
   steps:[{y:-3500,t:'The whole continent',a:[[134,-25,1700],[145,-19,700],[118,-25,800],[146,-36,500]]}]},
+ {id:'yol',g:'indigenous',parent:'aus',name:'Yolŋu religion',color:'#9C4A1A',origin:[136.4,-12.6],
+  intro:'The law and ceremony of the Yolŋu of northeast Arnhem Land. Everything, people, land, sea and ancestral beings, belongs to one of two halves of the world, Dhuwa or Yirritja. The ancestral beings travelled the country making it and its clans, and gave each clan its songs, dances and painted designs. Much of this knowledge is restricted; only what Yolŋu make public is shown here.',
+  rows:[
+   {w:'Beginning',d:'No known beginning',kind:'unknown',t:'Yolŋu hold that the law comes from the ancestral beings. Archaeology shows people in Arnhem Land for tens of thousands of years.'},
+   {w:'Macassan visitors',d:'c. 1700s–1907',kind:'conventional',t:'Trepang fishermen from Sulawesi came each year until Australia banned them; Yolŋu songs and ceremonies remember them.'},
+   {w:'Sacred designs before Parliament',d:'1963',kind:'documented',t:'The Yirrkala Bark Petitions, painted with clan designs, asked Parliament to protect Yolŋu land; they are now honoured as founding documents of land rights.'}],
+  thick:{
+   beings:[
+    ['Djang’kawu','Ancestral sisters (with a brother in some tellings) of the Dhuwa half, who came from the sea and made waterholes and clans.'],
+    ['The Wagilag sisters and Wititj','Two Dhuwa sisters swallowed by the great python Wititj, whose story underlies major ceremonies of the wet season.'],
+    ['Barama','Yirritja ancestor who came out of the water at Gängan with the designs and law of the Yirritja clans.'],
+    ['Bäru','The crocodile ancestor of Yirritja clans, who brought fire.']],
+   practice:[
+    ['Manikay and bunggul','Song cycles and dances that follow the ancestors’ journeys from place to place.'],
+    ['Miny’tji','Sacred clan designs painted on bodies, bark and hollow log coffins, which are title deeds to land as well as art.'],
+    ['Mortuary ceremonies','Songs that guide the dead back to their clan’s country; bones were once placed in painted hollow logs (larrakitj).'],
+    ['Garma','A gathering at Gulkula since 1999 where Yolŋu share public ceremony and knowledge with visitors.']],
+   places:[
+    ['Yalaŋbara',136.6,-12.4,'Beach on Arnhem Bay where the Djang’kawu came ashore.'],
+    ['Yirrkala',136.89,-12.25,'Community of the Bark Petitions and of the 1963 church panels painted with sacred designs.'],
+    ['Milingimbi',134.92,-12.1,'Island community of the central Yolŋu clans.']],
+   texts:[
+    ['Song cycles','The law is held in song, learned over a lifetime.'],
+    ['Yirrkala Bark Petitions and Church Panels','Painted documents of 1962–63 that set out clan law in public for the first time.']]},
+  steps:[{y:-3500,t:'Northeast Arnhem Land',a:[[136.2,-12.6,230]]}]},
+ {id:'arr',g:'indigenous',parent:'aus',name:'Arrernte religion',color:'#D4834A',origin:[133.88,-23.7],
+  intro:'The law of the Arrernte of Central Australia, around Mparntwe (Alice Springs). In the Altyerre, the Dreaming, ancestral beings shaped the ranges and waterholes, and they remain present in the land and in sacred objects and songs. Much of this knowledge is restricted; only what Arrernte people make public is shown here.',
+  rows:[
+   {w:'Beginning',d:'No known beginning',kind:'unknown',t:'Arrernte hold that the law comes from the Altyerre. People have lived in Central Australia for over 30,000 years.'},
+   {w:'First detailed accounts',d:'1899',kind:'documented',t:'Baldwin Spencer and Francis Gillen’s The Native Tribes of Central Australia, later followed by Carl and T. G. H. Strehlow’s work; their methods and conclusions are now debated, and some of what they published was secret.'},
+   {w:'Lutheran mission at Ntaria',d:'1877',kind:'documented',t:'Hermannsburg mission brought Christianity; many Western Arrernte became Lutheran while keeping ties to country.'}],
+  thick:{
+   beings:[
+    ['The caterpillar ancestors','Yeperenye, Ntyarlke and Utnerrengatye, whose journeys made the gaps and ridges of Mparntwe.'],
+    ['Altyerre','The Dreaming itself: the time of creation, which continues in the land and its law.']],
+   practice:[
+    ['Ceremony','Song, dance and body design re-enact the ancestors’ journeys and renew the life of the land.'],
+    ['Tjurunga','Sacred carved objects that hold ancestral power, kept and seen only by those with the right.'],
+    ['Looking after country','Caring for sacred sites is a religious duty; many sites are now protected by law.']],
+   places:[
+    ['Anthwerrke (Emily Gap)',133.94,-23.74,'Sacred site of the caterpillar Dreaming, with painted rock.'],
+    ['Mparntwe (Alice Springs)',133.88,-23.7,'The town lies on caterpillar country; hills and gaps mark the ancestors’ paths.'],
+    ['Ntaria (Hermannsburg)',132.78,-23.94,'Site of the Lutheran mission and home of the Namatjira family.']],
+   texts:[
+    ['Songs','Long song series tied to each ancestor’s path; some were recorded by T. G. H. Strehlow in Songs of Central Australia (1971).']]},
+  steps:[{y:-3500,t:'Central Australia around the MacDonnell Ranges',a:[[133.6,-23.7,260]]}]},
  {id:'mel',g:'indigenous',name:'Melanesian and Papuan traditions',color:'#8A6E9E',origin:[143,-6],
   intro:'The traditions of New Guinea and the islands of Melanesia: ancestors, spirit houses, initiations and exchange.',
   rows:[{w:'Beginning',d:'No known beginning',kind:'unknown',t:'New Guinea has been inhabited for over 40,000 years. Most written accounts begin in the 19th century.'}],

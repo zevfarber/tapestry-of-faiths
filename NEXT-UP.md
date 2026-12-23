@@ -203,7 +203,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 144 | Name it | Islamic movements of South Asia | Deoband, the Barelvis, the Tablighi Jamaat | added 23 Dec 2026 |
 | 145 | Name it | Hindu reform movements | Brahmo Samaj, Arya Samaj, the Ramakrishna Mission, Swaminarayan | added 23 Dec 2026 |
 | 146 | Name it | Sant and Baul traditions | Kabirpanth, Ravidassia, Radhasoami, the Bauls and Lalon | added 23 Dec 2026 |
-| 147 | Name it | Medieval Christian dissent | Waldensians, Lollards, Hussites; Valdes, Wyclif, Hus | queued |
+| 147 | Name it | Medieval Christian dissent | Waldensians, Lollards, Hussites; Valdes, Wyclif, Hus | added 23 Dec 2026 |
 | 148 | Name it | Eastern Catholic churches | Maronites, Ukrainian Greek Catholics, Chaldeans, Melkites | queued |
 | 149 | Name it | Unitarians and Universalists | Transylvania (Dávid Ferenc), the Socinians, American Unitarians | queued |
 | 150 | Name it | Sabbateans, Frankists and the Dönme | Sabbatai Zevi, Nathan of Gaza, Jacob Frank | queued |

@@ -177,3 +177,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 126 | Name it | Shinto lines | Ise, Izumo, sect Shinto (Kurozumikyō, Konkōkyō), State Shinto and 1945 | queued |
 | 127 | Name it | Nubian Christianity | Nobadia, Makuria and Alwa, the Faras cathedral paintings, the end of the kingdoms | queued |
 | 128 | Name it | Mande religion | Komo and the power associations, Ci Wara, the Sunjata epic and its keepers | queued |
+
+## Round 11 (drafted 23 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 129 | Name it | Alevis and Kızılbaş | the cem gathering, Haji Bektash, Shah Ismail's poems, Alevis in modern Turkey | queued |
+| 130 | Name it | Angkor and Khmer religion | Shaiva and Vaishnava kingship, Angkor Wat (12th century), Jayavarman VII and the Bayon, the turn to Theravada | queued |
+| 131 | Name it | Hindu-Buddhist Java | Borobudur, Prambanan, Majapahit, Kejawèn | queued |
+| 132 | Name it | Shugendō and Onmyōdō | En no Gyōja, mountain ascetics (yamabushi), Abe no Seimei, the 1872 ban | queued |
+| 133 | Name it | Shaiva Siddhanta and Kashmir Shaivism | the Tamil Nayanars, Abhinavagupta, the Pratyabhijna school | queued |
+| 134 | Name it | Latter Day Saint branches | Community of Christ, the Strangites, the fundamentalist groups, Brighamite growth | queued |
+| 135 | Name it | Orthodox churches of Eastern Europe | Saint Sava and Serbia, Bulgaria, Romania, autocephaly and the 2018–19 Ukrainian split | queued |
+| 136 | Name it | Catholic religious orders | Benedictines, Franciscans, Dominicans, Jesuits, Carmelites; Teresa of Ávila | queued |
+| 137 | Name it | Islam in China and Central Asia | the Hui, Sufi menhuan, Uyghur shrines, Bukhara and Samarkand | queued |
+| 138 | Name it | Western Desert and Kimberley Aboriginal religion | the Wandjina, Tjukurpa at Uluru, the Pintupi | queued |
+| 139 | Name it | Kongo Christianity and the Antonians | Afonso I, Kimpa Vita (1704–1706), Kongo Catholic kingship | queued |
+| 140 | Name it | Hellenistic Judaism | Alexandria, the Septuagint, Philo, Elephantine | queued |

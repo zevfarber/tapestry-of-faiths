@@ -1259,5 +1259,35 @@ window.RELIGIONS=[
  {id:'ama',g:'indigenous',name:'Amazonian and South American traditions',color:'#4C8C5A',origin:[-62,-5],
   intro:'The traditions of the peoples of the Amazon, the Gran Chaco and the far south, many of them shamanic, many still practised.',
   rows:[{w:'Beginning',d:'No known beginning',kind:'unknown',t:'Older than any record. Most written accounts begin with missionaries and travellers.'}],
-  steps:[{y:-3500,t:'The Amazon and the southern lowlands',a:[[-62,-5,1500],[-56,4,500],[-60,-24,800],[-69,-42,700]]}]}
+  steps:[{y:-3500,t:'The Amazon and the southern lowlands',a:[[-62,-5,1500],[-56,4,500],[-60,-24,800],[-69,-42,700]]}]},
+ {id:'mpu',g:'indigenous',parent:'ama',name:'Mapuche religion',color:'#3F7F6E',origin:[-72.6,-38.7],
+  intro:'The religion of the Mapuche, “people of the land”, of Wallmapu, their homeland on both sides of the southern Andes. Ngenechen, ruler of people, is prayed to with the ancestors and the forces of land and sky. The machi, most often women, heal with the kultrun drum and climb the carved rewe in trance; whole communities gather for the ngillatun, prayer for life and plenty.',
+  rows:[
+   {w:'Unconquered frontier',d:'1598–1641',kind:'documented',t:'After the battle of Curalaba (1598) the Spanish fell back to the Biobío river, and the Parliament of Quilín (1641) recognised Mapuche lands to the south.'},
+   {w:'First accounts of the machi',d:'17th century',kind:'documented',t:'Jesuit missionaries and the soldier Francisco Núñez de Pineda, a captive in 1629, describe machi and their rites.'},
+   {w:'Lands taken',d:'1861–1885',kind:'documented',t:'Chile’s “Pacification of Araucanía” and Argentina’s Conquest of the Desert took most Mapuche land.'},
+   {w:'Ngenechen',d:'debated',kind:'theoretical',t:'Some scholars think a single high god became more central through contact with Christianity; others see it as old. Mapuche speakers also name him in four aspects, old and young, man and woman.'}],
+  thick:{
+   beings:[
+    ['Ngenechen (Ngünechen)','Ruler of people, the high power, prayed to in the ngillatun.'],
+    ['Pillan','Powerful spirits of ancestors, volcanoes and thunder.'],
+    ['Ngen','Owner-spirits of forests, waters and stones, whose leave must be asked.'],
+    ['Kai Kai and Tren Tren','Serpents of the sea and the hills, whose battle in the great flood is a central story.'],
+    ['Wekufe','Harmful forces that cause illness.']],
+   practice:[
+    ['The machi','Healer and spiritual guide, called by dreams or illness; most machi today are women.'],
+    ['Rewe','A carved stepped trunk at the machi’s house, her ladder to the upper world.'],
+    ['Kultrun','The machi’s drum, its skin painted with the four directions and the world.'],
+    ['Ngillatun','Community prayer and sacrifice over several days for life, rain and harvest.'],
+    ['We Tripantu','The new year at the June solstice.']],
+   places:[
+    ['Wallmapu',-72.6,-38.7,'The Mapuche homeland, Araucanía and beyond.'],
+    ['Villarrica (Rukapillan) volcano',-71.94,-39.42,'“House of the Pillan”, a sacred mountain.'],
+    ['Lake Budi',-73.3,-38.85,'Coastal Lafkenche communities where ngillatun is held.']],
+   texts:[
+    ['Oral tradition','Prayers, the epew (stories) and the machi’s songs, in Mapudungun.'],
+    ['Lonco Pascual Coña’s testimony','A Mapuche elder’s account of his people’s life and rites, published in 1930.']]},
+  steps:[
+   {y:1500,t:'Wallmapu, south of the Biobío and across the Andes',a:[[-72,-38.5,350]]},
+   {y:1885,t:'Communities on reduced lands in Chile and Argentina',a:[[-72.6,-38.7,220]]}]},
 ];

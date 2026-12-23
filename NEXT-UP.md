@@ -205,7 +205,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 146 | Name it | Sant and Baul traditions | Kabirpanth, Ravidassia, Radhasoami, the Bauls and Lalon | added 23 Dec 2026 |
 | 147 | Name it | Medieval Christian dissent | Waldensians, Lollards, Hussites; Valdes, Wyclif, Hus | added 23 Dec 2026 |
 | 148 | Name it | Eastern Catholic churches | Maronites, Ukrainian Greek Catholics, Chaldeans, Melkites | added 23 Dec 2026 |
-| 149 | Name it | Unitarians and Universalists | Transylvania (Dávid Ferenc), the Socinians, American Unitarians | queued |
+| 149 | Name it | Unitarians and Universalists | Transylvania (Dávid Ferenc), the Socinians, American Unitarians | added 23 Dec 2026 |
 | 150 | Name it | Sabbateans, Frankists and the Dönme | Sabbatai Zevi, Nathan of Gaza, Jacob Frank | queued |
 | 151 | Name it | Chinese new religions | the Taiping, Yiguandao, Falun Gong | queued |
 | 152 | Name it | Sámi religion | the noaidi, sieidi stones, the drum, Laestadius | queued |

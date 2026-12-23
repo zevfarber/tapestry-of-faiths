@@ -213,7 +213,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 ## Round 13 (drafted 23 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
-| 153 | Name it | Finnic and Hungarian old religion | Ukko and the Kalevala songs, Lönnrot, the táltos | queued |
+| 153 | Name it | Finnic and Hungarian old religion | Ukko and the Kalevala songs, Lönnrot, the táltos | added 23 Dec 2026 |
 | 154 | Name it | Dayak and Toraja religion | Kaharingan, Aluk To Dolo, the great funerals | queued |
 | 155 | Name it | Nilotic religion | Dinka Nhialic and the spear-masters, Nuer Kwoth, Evans-Pritchard and Lienhardt | queued |
 | 156 | Name it | Medieval Ashkenaz | Rashi, the Tosafists, the Hasidei Ashkenaz, the 1096 massacres | queued |

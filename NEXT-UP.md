@@ -152,7 +152,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 105 | Name it | Caodaism and Hòa Hảo | Ngô Văn Chiêu and the Divine Eye, the Tây Ninh Holy See (1926), Huỳnh Phú Sổ (1939) | added 23 Dec 2026 |
 | 106 | Name it | East Asian Buddhist schools | Chan and Zen, Pure Land, Tiantai and Tendai, Huayan; Huineng, Shinran, Dōgen | added 23 Dec 2026 |
 | 107 | Name it | Russian dissenters | Old Believers (Avvakum, 1666 schism), Doukhobors, Molokans; migrations to Canada and the Caucasus | added 23 Dec 2026 |
-| 108 | Name it | Catholic devotions of the Americas | Guadalupe (the 1531 tradition and when it is first recorded), Aparecida, Señor de los Milagros, Day of the Dead | queued |
+| 108 | Name it | Catholic devotions of the Americas | Guadalupe (the 1531 tradition and when it is first recorded), Aparecida, Señor de los Milagros, Day of the Dead | added 23 Dec 2026 |
 | 109 | Name it | Modern Jewish movements | Reform (Geiger), Orthodox (Hirsch), Conservative, Reconstructionist (Kaplan), Zionism and religion | queued |
 | 110 | Name it | Bhakti communities of India | Gaudiya (Chaitanya), Pushtimarg (Vallabha), the Warkaris (Tukaram), Lingayats (Basava) as named traditions | queued |
 | 111 | Name it | Ibadi Islam | Oman, the Mzab valley, Jerba; Jabir ibn Zayd, the imamate of Oman | queued |

@@ -192,7 +192,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 137 | Name it | Islam in China and Central Asia | the Hui, Sufi menhuan, Uyghur shrines, Bukhara and Samarkand | added 23 Dec 2026 |
 | 138 | Name it | Western Desert and Kimberley Aboriginal religion | the Wandjina, Tjukurpa at Uluru, the Pintupi | added 23 Dec 2026 |
 | 139 | Name it | Kongo Christianity and the Antonians | Afonso I, Kimpa Vita (1704–1706), Kongo Catholic kingship | added 23 Dec 2026 |
-| 140 | Name it | Hellenistic Judaism | Alexandria, the Septuagint, Philo, Elephantine | queued |
+| 140 | Name it | Hellenistic Judaism | Alexandria, the Septuagint, Philo, Elephantine | added 23 Dec 2026 |
 
 ## Round 12 (drafted 23 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |

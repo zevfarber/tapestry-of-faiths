@@ -18,6 +18,10 @@ window.RELIGIONS=[
    {w:'Advaita Vedanta',d:'c. 700 – 750 CE',kind:'theoretical',t:'Shankara’s commentaries on the Upanishads, the Gita and the Brahma Sutras teach that the self and Brahman are one and the world of many things is appearance; Gaudapada’s verses on the Mandukya Upanishad come before him. His dates are argued.'},
    {w:'The four seats of Shankara',d:'tradition; records from c. 14th century',kind:'theoretical',t:'Tradition says Shankara founded monasteries (mathas) at Sringeri, Dwarka, Puri and Jyotirmath; Sringeri’s close tie to the Vijayanagara kings from the 1340s is documented.'},
    {w:'Tantra',d:'c. 6th – 12th century CE',kind:'conventional',t:'Texts called tantras, revealed by Shiva or the Goddess, teach initiation, mantra, ritual and yoga for liberation and power; they shaped Shaiva, Shakta, Buddhist and Jain practice alike.'},
+   {w:'The Brahmo Samaj',d:'1828',kind:'documented',t:'Ram Mohan Roy founds in Calcutta a society for the worship of one God from the Upanishads, against image worship and the burning of widows.'},
+   {w:'The Arya Samaj',d:'1875',kind:'documented',t:'Dayananda Saraswati founds in Bombay a movement to return to the Vedas alone, against idols, caste by birth and child marriage; it grows strongest in Punjab.'},
+   {w:'Vivekananda in Chicago',d:'1893',kind:'documented',t:'At the World’s Parliament of Religions, Ramakrishna’s disciple presents Vedanta as a universal religion; he founds the Ramakrishna Mission in 1897.'},
+   {w:'Gurus to the world',d:'1920 – 1970s',kind:'documented',t:'Yogananda in Los Angeles (1920), Ramana Maharshi’s ashram at Arunachala, Aurobindo at Pondicherry, Prabhupada’s ISKCON in New York (1966) and many more carry Hindu teaching abroad.'},
    {w:'The Nath yogis',d:'c. 11th – 13th century CE',kind:'conventional',t:'Ascetics tracing their line to Matsyendranath and Gorakhnath teach hatha yoga to perfect the body; their oldest dated works are later than the tradition’s founders.'}],
   steps:[
    {y:-1500,t:'Vedic hymns composed in the Punjab',a:[[73.5,31.5,450]]},
@@ -28,6 +32,7 @@ window.RELIGIONS=[
    {y:-500,t:'Across north and central India',a:[[78,22.5,800]]},
    {y:-200,t:'The Deccan and the far south, joining older local worship',a:[[77.5,15,650],[78.5,10.5,400]]},
    {y:800,t:'Advaita monasteries: Sringeri, Dwarka, Puri, Jyotirmath (by tradition)',a:[[75.25,13.42,60],[68.97,22.24,60],[85.83,19.8,60],[79.56,30.56,60]]},
+   {y:1893,t:'Vedanta societies in New York and San Francisco; Yogananda in Los Angeles (1920)',a:[[-74,40.7,60],[-122.4,37.8,50],[-118.3,34.1,50]]},
    {y:400,t:'Temples and kings in Southeast Asia',a:[[104,12.5,450,1350],[110.5,-7.3,350,1500]]},
    {y:1880,t:'Communities in Fiji, Mauritius and the Caribbean',a:[[178,-17.8,200],[57.5,-20.2,120],[-61,10.5,150]]}]},
  {id:'jud',g:'living',name:'Judaism',color:'#4B57A6',origin:[35.2,31.8],

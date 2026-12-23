@@ -432,6 +432,37 @@ window.RELIGIONS=[
    {y:1800,t:'Siberia and the rest of the Americas',a:[[90,58,1400],[-95,45,1500],[-62,-30,900]]},
    {y:1830,t:'Australia, New Zealand and the Pacific islands',a:[[145,-32,1100],[173,-41,400],[-160,-17,900]]},
    {y:1900,t:'Sub-Saharan Africa',a:[[25,-5,1500],[7,7,600],[30,-22,800]]}]},
+ {id:'eth',g:'living',parent:'chr',name:'Ethiopian Orthodox Tewahedo',color:'#B8862F',origin:[38.72,14.13],
+  intro:'The church of Ethiopia, one of the Oriental Orthodox churches, Christian since the kingdom of Aksum in the 4th century. Its liturgy is in Ge’ez; it keeps a wider Bible, including Enoch and Jubilees, fasts some two hundred days a year, keeps the Sabbath alongside Sunday, and every church holds a tabot, a consecrated tablet of the Ark. Tewahedo, “made one”, names its belief in the single united nature of Christ.',
+  rows:[
+   {w:'Aksum becomes Christian',d:'c. 340',kind:'documented',t:'King Ezana’s coins change from crescent and disc to the cross, and his inscriptions turn to “the Lord of Heaven”; Rufinus tells of Frumentius, made bishop by Athanasius.'},
+   {w:'The rock churches of Lalibela',d:'12th–13th century',kind:'conventional',t:'Eleven churches cut down into the rock, credited by tradition to King Lalibela as a new Jerusalem.'},
+   {w:'The Kebra Nagast',d:'early 14th century',kind:'documented',t:'The “Glory of the Kings” tells how Menelik, son of Solomon and the Queen of Sheba, brought the Ark of the Covenant to Ethiopia.'},
+   {w:'Its own patriarch',d:'1959',kind:'documented',t:'After sixteen centuries under bishops sent from Alexandria, the church gained its own patriarch.'}],
+  thick:{
+   beings:[
+    ['The Holy Trinity','One God in three persons.'],
+    ['Mary (Maryam)','Honoured above all saints, with many feasts.'],
+    ['The archangels Michael and Gabriel','Each honoured with a monthly feast.'],
+    ['Saints','The Nine Saints, Tekle Haymanot, Yared and many more.']],
+   practice:[
+    ['The tabot','A consecrated tablet in every church, carried in procession; only priests may see it.'],
+    ['Timkat','Epiphany (19 January), when the tabots go to water and the people renew their baptism.'],
+    ['Fasting','Over 180 days a year for the faithful, more for clergy.'],
+    ['Qene and zema','Sacred poetry and chant, said to come from Yared.']],
+   places:[
+    ['Aksum',38.72,14.13,'Church of St Mary of Zion, where tradition says the Ark is kept.'],
+    ['Lalibela',39.04,12.03,'The rock-hewn churches.'],
+    ['Debre Libanos',38.85,9.71,'Monastery of Tekle Haymanot.'],
+    ['Lake Tana',37.35,11.95,'Island monasteries with old manuscripts.']],
+   texts:[
+    ['The Ge’ez Bible','With 81 books, including Enoch and Jubilees, kept complete only in Ethiopia.'],
+    ['Kebra Nagast','The national epic of Solomon, Sheba and the Ark.'],
+    ['The Garima Gospels','Illuminated gospel books whose radiocarbon dates fall between about 330 and 650.']]},
+  steps:[
+   {y:340,t:'The kingdom of Aksum',a:[[38.8,14,280]]},
+   {y:1200,t:'The central highlands, from Lalibela south',a:[[39,11.5,420]]},
+   {y:1900,t:'Across the highlands of Ethiopia and Eritrea',a:[[39,10.5,550]]}]},
  {id:'man',g:'ancient',name:'Manichaeism',color:'#6F8F3A',origin:[44.5,33],
   intro:'The religion founded by the prophet Mani in Sasanian Iraq, teaching a cosmic struggle of light and darkness. Once spread from North Africa to China, it is no longer practised.',
   rows:[

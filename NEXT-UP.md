@@ -61,7 +61,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 38 | Name it | Guaraní and Tupi religion, from "Amazonian and South American traditions" | Ñande Ru, Tupã, the Land without Evil (yvy marã'eỹ), the shaman-prophets (karaí); the Jesuit reductions | added 23 Dec 2026 |
 | 39 | Period | Christianity, early medieval West (600 - 1100 CE) | Columba, Bede, Boniface, Alcuin, Cyril and Methodius, Hildegard (1098), Anselm; the conversions of the Franks, Saxons and Slavs | added 23 Dec 2026 |
 | 40 | Name it | Canaanite religion by city: Ugarit | El, Baal, Asherah, Anat, Mot; the Baal Cycle tablets; Ugarit, Byblos, Tyre and Sidon; figures: Ilimilku the scribe | added 23 Dec 2026 |
-| 41 | Name it | Ethiopian Orthodox Tewahedo | Aksum and the Ark tradition, Lalibela, the Kebra Nagast, Ge'ez liturgy; Frumentius, Ezana, Yared, Lalibela, Zara Yaqob | queued |
+| 41 | Name it | Ethiopian Orthodox Tewahedo | Aksum and the Ark tradition, Lalibela, the Kebra Nagast, Ge'ez liturgy; Frumentius, Ezana, Yared, Lalibela, Zara Yaqob | added 23 Dec 2026 |
 | 42 | Period | Hinduism, Bhakti in the south (600 - 1000 CE) | the Alvars and Nayanars: Andal, Nammalvar, Appar, Sambandar, Manikkavacakar, Karaikkal Ammaiyar; Shankara (already in); Srirangam, Chidambaram | queued |
 | 43 | Name it | Balinese Hinduism (Agama Hindu Dharma) | Sang Hyang Widhi, Besakih, the subak water temples, Galungan, Nyepi; Majapahit roots | queued |
 | 44 | Period | Christianity, Reformations (1517 - 1650) | Luther (already in), Zwingli, Calvin, Menno Simons, Cranmer, Ignatius of Loyola, Teresa of Ávila; Trent, the Peace of Westphalia | queued |

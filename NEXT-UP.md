@@ -280,7 +280,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 201 | Name it | Naxi Dongba and Yi Bimo religion | the dongba priests and their pictographic script, the bimo and their books | added 24 Dec 2026 |
 | 202 | Name it | Lemba and Abayudaya | Jewish identities in southern and eastern Africa, Semei Kakungulu | added 24 Dec 2026 |
 | 203 | Name it | Rain shrines of southern Africa | Mbona in Malawi, Mwari at the Matopos, the Rain Queen of Balobedu | added 24 Dec 2026 |
-| 204 | Name it | Sarna and Adivasi religion | Munda, Santal and Oraon, the sacred grove, Birsa Munda | queued |
+| 204 | Name it | Sarna and Adivasi religion | Munda, Santal and Oraon, the sacred grove, Birsa Munda | added 24 Dec 2026 |
 | 205 | Name it | Donyi-Polo of Arunachal | Sun and Moon worship of the Adi and Apatani, Talom Rukbo | queued |
 | 206 | Name it | Selk'nam and Yagán religion | the Hain ceremony, Martin Gusinde's record, Tierra del Fuego | queued |
 | 207 | Name it | Rarámuri and Yaqui religion | Onorúame, the Easter ceremonies, the deer dance | queued |

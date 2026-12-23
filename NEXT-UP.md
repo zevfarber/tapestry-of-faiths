@@ -107,7 +107,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 72 | Name it | San religion and rock art | ǀKaggen, the trance dance, Drakensberg and Cederberg art; the Bleek and Lloyd archive | added 23 Dec 2026 |
 | 73 | Name it | Melanesian religion | spirit houses of the Sepik, ancestor skulls, the John Frum movement of Tanna and other "cargo" movements | added 23 Dec 2026 |
 | 74 | Period | Islam in South and Southeast Asia (1200 - 1800) | Moinuddin Chishti, Nizamuddin Auliya, Akbar, Ahmad Sirhindi, the Wali Songo of Java; Ajmer, Delhi, Demak, Aceh | added 23 Dec 2026 |
-| 75 | Name it | The Indus civilisation | seals, the Great Bath of Mohenjo-daro, the "proto-Shiva" seal; what is known and what is theory | queued |
+| 75 | Name it | The Indus civilisation | seals, the Great Bath of Mohenjo-daro, the "proto-Shiva" seal; what is known and what is theory | added 23 Dec 2026 |
 | 76 | Name it | Elam and Iran before Zoroaster | Inshushinak, Chogha Zanbil, Susa; Mithra and Anahita | queued |
 | 77 | Period | Hinduism, Advaita and Tantra (700 - 1200 CE) | Shankara, Abhinavagupta, Matsyendranath, Gorakhnath; Kashmir, Sringeri, Khajuraho | queued |
 | 78 | Period | Christianity in Africa and Asia (1500 - 1900) | Afonso I of Kongo, Francis Xavier, Matteo Ricci, the Japanese martyrs, Samuel Ajayi Crowther | queued |

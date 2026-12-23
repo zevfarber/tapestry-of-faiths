@@ -1235,8 +1235,36 @@ window.RELIGIONS=[
    {w:'Beginning',d:'No known beginning',kind:'unknown',t:'Practised since long before any written record. Mounds and rock art are dated by archaeology; most written accounts start with European contact.'}],
   steps:[
    {y:-3500,t:'Across the continent',a:[[-100,42,1500],[-120,45,800],[-80,37,800],[-110,57,1300]]},
-   {y:1050,t:'Cahokia, the Mississippian ceremonial city',a:[[-90,38.6,250,1400]]},
    {y:1600,t:'Missions and colonisation; later laws banning ceremonies. Many traditions continue today',a:[]}]},
+ {id:'mis',g:'ancient',parent:'naa',name:'Mound-building traditions and Mississippian religion',color:'#9A6B4F',origin:[-90.06,38.66],
+  intro:'The ceremonial centres of the Eastern Woodlands, from the first earthworks to the Mississippian towns with their platform mounds, plazas and shared images of the Birdman and the cosmos. Known almost only from archaeology and from the peoples Europeans later met.',
+  rows:[
+   {w:'The first mounds',d:'c. 3500 BCE',kind:'conventional',t:'Watson Brake in Louisiana, dated by radiocarbon; Poverty Point’s great earthen rings follow around 1700–1100 BCE.'},
+   {w:'Hopewell',d:'c. 100 BCE – 500 CE',kind:'conventional',t:'Geometric earthworks in Ohio and offerings of copper, mica and shell traded across half the continent.'},
+   {w:'Cahokia',d:'c. 1050 – 1350',kind:'conventional',t:'A planned city with Monks Mound, the largest earthwork north of Mexico, a great plaza and circles of posts; burials in Mound 72 included many sacrificed people.'},
+   {w:'Shared sacred images',d:'c. 1200 – 1450',kind:'conventional',t:'Copper plates and engraved shells at Spiro, Etowah and Moundville show falcon-dancers, the Birdman and symbols of the layered cosmos; what they meant is reconstructed, partly from later Siouan and Muskogean stories, and is theory.'},
+   {w:'The Natchez',d:'early 18th century',kind:'documented',t:'French writers describe the last Mississippian-style chiefdom: a ruler called the Great Sun, a temple with an eternal fire on a mound, and the deaths that followed a ruler’s.'}],
+  steps:[
+   {y:-3500,t:'Watson Brake, the first known mounds',a:[[-92.13,32.37,40,-2800]]},
+   {y:-1700,t:'Poverty Point',a:[[-91.41,32.64,60,-1100]]},
+   {y:-100,t:'Hopewell earthworks of the Ohio valley',a:[[-83,39.3,250,500]]},
+   {y:1050,t:'Cahokia, the Mississippian ceremonial city',a:[[-90.06,38.66,220,1350]]},
+   {y:1150,t:'Mississippian towns from the Ohio to the Gulf: Moundville, Etowah, Spiro',a:[[-87.63,33.0,150,1450],[-84.81,34.13,100,1450],[-94.57,35.31,100,1450]]},
+   {y:1700,t:'The Natchez on the lower Mississippi, until 1731',a:[[-91.4,31.55,60,1731]]}],
+ thick:{places:[['Cahokia',-90.06,38.66,'Monks Mound, the Grand Plaza and “Woodhenge”, near today’s St Louis; a World Heritage Site.'],['Poverty Point',-91.41,32.64,'Six concentric earthen ridges and great mounds, built by hunter-gatherers.'],['Spiro',-94.57,35.31,'The Craig Mound held the richest collection of Mississippian sacred art, much of it looted in the 1930s.'],['Moundville',-87.63,33.0,'Twenty-nine mounds around a plaza in Alabama.'],['Serpent Mound',-83.43,39.03,'A great earthen serpent in Ohio; whether Adena (c. 300 BCE) or Fort Ancient (c. 1070 CE) is debated.']]}},
+ {id:'anp',g:'ancient',parent:'naa',name:'Ancestral Puebloan religion',color:'#C2A26B',origin:[-107.96,36.06],
+  intro:'The religion of the ancestors of the Hopi, Zuni and Rio Grande Pueblo peoples, known from their great houses, kivas and rock art; their descendants keep many of its ways.',
+  rows:[
+   {w:'Chaco Canyon',d:'c. 850 – 1150',kind:'conventional',t:'Great houses such as Pueblo Bonito, dated by tree rings, with great kivas and straight roads across the desert; many see Chaco as a centre of ceremony and pilgrimage (a theory).'},
+   {w:'Mesa Verde',d:'c. 1190 – 1280',kind:'conventional',t:'Cliff dwellings with kivas are built and, within a century, left.'},
+   {w:'The great move south',d:'c. 1280 – 1300',kind:'conventional',t:'The Four Corners are emptied in drought and unrest; people join the Hopi, Zuni and Rio Grande towns.'},
+   {w:'The katsina religion',d:'from c. 1300',kind:'theoretical',t:'Masked figures appear in rock art and kiva murals; many scholars date the spread of katsina ceremonies to this time.'}],
+  steps:[
+   {y:850,t:'Chaco Canyon and its great houses',a:[[-107.96,36.06,200,1150]]},
+   {y:1150,t:'Mesa Verde and the northern San Juan',a:[[-108.47,37.18,150,1285]]},
+   {y:1300,t:'The pueblos of the Hopi mesas, Zuni and the Rio Grande',a:[[-110.5,35.8,80],[-108.85,35.07,60],[-106.3,35.7,150]]}],
+ thick:{places:[['Pueblo Bonito, Chaco',-107.96,36.06,'Largest of the great houses, with some 650 rooms and dozens of kivas.'],['Fajada Butte',-107.9,36.03,'A spiral petroglyph lit by daggers of sunlight at the solstices; read as a sun calendar (theory).'],['Cliff Palace, Mesa Verde',-108.47,37.17,'About 150 rooms and 23 kivas under a cliff overhang.']],
+ practice:[['The kiva','Round, mostly underground rooms for ceremony, entered by a ladder through the roof; many have a small hole in the floor, the sipapu, the Hopi name for the place of emergence.']]}},
  {id:'din',g:'indigenous',parent:'naa',name:'Diné (Navajo) religion',color:'#A86B3C',origin:[-109.5,36.2],
   intro:'The religion of the Diné, the Navajo people, between their four sacred mountains. The Holy People (Diyin Dineʼé) shaped this world after the people emerged from the worlds below, and taught the ceremonies that restore hózhó: beauty, harmony and balance in all things. Much ceremonial knowledge is held by singers (hataałii) and is not for public display.',
   rows:[

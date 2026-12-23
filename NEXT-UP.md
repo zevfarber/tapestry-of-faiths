@@ -65,3 +65,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 42 | Period | Hinduism, Bhakti in the south (600 - 1000 CE) | the Alvars and Nayanars: Andal, Nammalvar, Appar, Sambandar, Manikkavacakar, Karaikkal Ammaiyar; Shankara (already in); Srirangam, Chidambaram | queued |
 | 43 | Name it | Balinese Hinduism (Agama Hindu Dharma) | Sang Hyang Widhi, Besakih, the subak water temples, Galungan, Nyepi; Majapahit roots | queued |
 | 44 | Period | Christianity, Reformations (1517 - 1650) | Luther (already in), Zwingli, Calvin, Menno Simons, Cranmer, Ignatius of Loyola, Teresa of Ávila; Trent, the Peace of Westphalia | queued |
+
+## Round 4 (drafted 23 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 45 | Name it | Mesopotamian religion by city | Enlil at Nippur, Inanna at Uruk, Nanna at Ur, Marduk at Babylon, Ashur; the akitu festival; figures: Enheduanna (if not in), Gudea, Nabonidus | queued |
+| 46 | Period | Buddhism, Mahayana and the Silk Road (100 - 800 CE) | Nagarjuna, Asanga, Vasubandhu, Kumarajiva, Faxian, Bodhidharma, Xuanzang, Shantideva; Gandhara, Dunhuang, Nalanda | queued |
+| 47 | Name it | Celtic religion named: Gaul, Britain and Ireland | Lugus, Taranis, Epona, Brigid, the Morrígan; druids; Newgrange as a later sacred site, Alesia, the Coligny calendar | queued |
+| 48 | Period | Sikhism, the ten Gurus (1469 - 1708) | Guru Angad, Amar Das, Ram Das, Arjan (Adi Granth 1604), Hargobind, Tegh Bahadur, Gobind Singh; Amritsar, Anandpur | queued |
+| 49 | Name it | Slavic religion named | Perun, Veles, Mokosh, Svarog, Svantevit at Arkona; Vladimir's pantheon in Kyiv (980), the baptism of Rus (988) | queued |
+| 50 | Period | Islam in Africa and the Sahel (1000 - 1600 CE) | the Almoravids, Mansa Musa, Sonni Ali, Askia Muhammad, Ahmad Baba; Timbuktu, Djenné, Kilwa, Harar | queued |
+| 51 | Name it | Korean Muism in depth | the mudang, the gut ritual, Hwanin and Hwanung, Dangun, shrines of the village gods; Mount Inwang | queued |
+| 52 | Period | Christianity, Byzantine and Orthodox East (600 - 1500 CE) | John of Damascus, Theodore the Studite, Photios, Symeon the New Theologian, Gregory Palamas, Sergius of Radonezh; icons and iconoclasm, Mount Athos, 1054 | queued |
+| 53 | Name it | Egyptian religion by temple and era | Heliopolis, Memphis, Karnak, Abydos, Amarna, Philae; Imhotep, Hatshepsut, Akhenaten (check what is in), the last hieroglyphs at Philae (394 CE) | queued |
+| 54 | Period | Hinduism, Bhakti in the north (1400 - 1700 CE) | Ramananda, Kabir, Ravidas, Surdas, Vallabha, Eknath, Tukaram; Varanasi, Pandharpur | queued |
+| 55 | Name it | Vietnamese religion | the Mother Goddess religion (Đạo Mẫu), ancestor worship, the Hùng kings, Cao Đài (1926), Hòa Hảo (1939) | queued |
+| 56 | Period | New religions of the modern age (1800 - 1950) | Tenrikyo (Nakayama Miki), the Bábí and Baháʼí faiths, Cao Đài, Rastafari, Kimbanguism, Ahmadiyya; check which are in | queued |

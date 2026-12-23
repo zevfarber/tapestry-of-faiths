@@ -22,7 +22,7 @@ Six units a day until 4 Jan 2027 (0:13, 5:13, 9:13, 14:13, 17:13, 21:13 Israel t
 | 10 | Name it | Chinese popular religion: named cults | Mazu, Guan Yu, the Kitchen God, the City Gods, the Jade Emperor, ancestor halls; Meizhou island, Mount Tai; figures: Lin Moniang (Mazu), Guan Yu | added 23 Dec 2026 |
 | 11 | Period | Buddhism, early sangha to Ashoka (450 - 100 BCE) | Ananda, Mahakashyapa, Shariputra, Mahaprajapati, Moggaliputta Tissa, Mahinda, Sanghamitta; the councils of Rajagriha and Vaishali | added 23 Dec 2026 |
 | 12 | Name it | Yolŋu and Arrernte, from "Aboriginal Australian traditions" | Yolŋu: Djang'kawu, Wagilag sisters, bark-painting and song cycles; Arrernte: Altyerre, Uluru (Aṉangu), Mparntwe (Alice Springs) | added 23 Dec 2026 |
-| 13 | Name it | Māori and Hawaiian religion, from "Polynesian religion" | Ranginui and Papatūānuku, Tāne, marae; Hawaiian Kāne, Kū, Lono, Pele, heiau, kapu; figures: Pāʻao (tradition), Kamehameha I, Kaʻahumanu ending kapu (1819) | queued |
+| 13 | Name it | Māori and Hawaiian religion, from "Polynesian religion" | Ranginui and Papatūānuku, Tāne, marae; Hawaiian Kāne, Kū, Lono, Pele, heiau, kapu; figures: Pāʻao (tradition), Kamehameha I, Kaʻahumanu ending kapu (1819) | added 23 Dec 2026 |
 | 14 | Name it | Shona and Zulu religion, from "Bantu traditions" | Shona: Mwari, the mhondoro spirit mediums, Great Zimbabwe, the Matopos shrines, Nehanda; Zulu: uNkulunkulu, amadlozi, izangoma; figures: Mbuya Nehanda, Isaiah Shembe | queued |
 | 15 | Period | Christianity, apostolic to Nicaea (30 - 325 CE) | Peter, James the brother of Jesus, Mary Magdalene, Ignatius of Antioch, Polycarp, Justin Martyr, Irenaeus, Origen, Tertullian, Perpetua, Antony of Egypt, Constantine | queued |
 | 16 | Name it | Diné (Navajo) and Hopi religion | Diné: the Holy People, Changing Woman, the Blessingway, the four sacred mountains; Hopi: the katsinam, kivas, the Snake Dance, Oraibi | queued |
@@ -30,6 +30,22 @@ Six units a day until 4 Jan 2027 (0:13, 5:13, 9:13, 14:13, 17:13, 21:13 Israel t
 | 18 | Period | Islam, Prophet and Rashidun (610 - 661 CE) | Khadija, Abu Bakr, Umar, Uthman, Aisha, Fatima, Bilal, Salman the Persian, Abu Dharr | queued |
 | 19 | Name it | Inca state religion and Andean practice | Inti, Viracocha, Pachamama, the huacas and ceques of Cusco, Coricancha, capacocha; Pachacamac oracle; Taki Onqoy (1560s) | queued |
 | 20 | Name it | Tengrism and Mongolian shamanism, from "Steppe religion and Tengri" | Tengri, Umay, Eje, the ovoo cairns; Burkhan Khaldun; figures: Kököchü (Teb Tengri), Chinggis Khan | queued |
+
+## Round 2 (drafted 23 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 21 | Name it | Kongo religion, from "Bantu traditions" | Nzambi a Mpungu, the bisimbi and bakulu, minkisi, the Kongo cosmogram, the banganga; Mbanza Kongo; Afonso I, Kimpa Vita; on to Palo and Haitian Vodou | queued |
+| 22 | Period | Judaism, rabbinic and geonic (70 - 1040 CE) | Akiva, Judah ha-Nasi, Rav and Shmuel, the Babylonian academies, Saadia Gaon, Hai Gaon; Yavne, Tiberias, Sura and Pumbedita | queued |
+| 23 | Name it | Sámi religion, from "Arctic and Siberian traditions" | the noaidi, the sieidi stones, drums, Beaivi, Horagalles; Sápmi; conversion and drum burnings; figure: Lars Levi Laestadius | queued |
+| 24 | Period | Christianity, Late Antiquity (325 - 600 CE) | Athanasius, the Cappadocians, Jerome, Ambrose, Antony and the desert monks, Ephrem, Benedict, Gregory the Great; Nicaea, Chalcedon; Syriac and Coptic churches | queued |
+| 25 | Name it | Haudenosaunee religion, from "Native North American traditions" | Sky Woman, the Creator and the Great Law, the Longhouse, Midwinter ceremony; Onondaga; figures: the Peacemaker, Hiawatha, Handsome Lake | queued |
+| 26 | Name it | Shinto shrines by name | Amaterasu and Ise, Izumo, Inari and Fushimi, Hachiman, Kumano, kami and matsuri; figures: Motoori Norinaga, Hirata Atsutane | queued |
+| 27 | Period | Islam, Umayyad and early Abbasid (661 - 945 CE) | Husayn and Karbala, Hasan al-Basri, Ja'far al-Sadiq, Abu Hanifa, Malik, al-Shafi'i, Ibn Hanbal, Rabi'a, al-Bukhari | queued |
+| 28 | Name it | Mapuche religion | Ngenechen, the machi, the rewe, ngillatun; Wallmapu; figures: machi of record | queued |
+| 29 | Period | Daoism, Celestial Masters to Shangqing (142 - 600 CE) | Zhang Daoling, Ge Hong, Yang Xi, Tao Hongjing, Kou Qianzhi, Lu Xiujing; Mount Mao, Mount Longhu | queued |
+| 30 | Name it | Inuit religion | Sedna (Nuliajuk), the angakkuq, the soul and the hunt, tupilaq; Nunavut and Greenland; figure: Uvavnuk (song of record) | queued |
+| 31 | Period | Zoroastrianism, Achaemenid to Sasanian (550 BCE - 651 CE) | Cyrus, Darius I, Kartir, Adurbad Mahraspandan, Mani's rivals; Naqsh-e Rustam, Takht-e Soleyman; the Avesta written down | queued |
+| 32 | Name it | Maasai and Oromo Waaqeffanna, from "East African traditions" | Enkai, the laibon, Mount Ol Doinyo Lengai; Waaqa, the Gadaa system, the qaalluu, Irreecha | queued |
 
 ## Later rounds
 Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kongo, Maasai, Oromo Waaqeffanna, Haudenosaunee, Anishinaabe Midewiwin, Inuit, Mapuche, Guaraní, Amazonian peoples by name, Igorot, Dayak, Toraja, Pacific islands by name); then ideas and concepts; then books and canons.

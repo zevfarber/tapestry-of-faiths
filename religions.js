@@ -718,9 +718,67 @@ window.RELIGIONS=[
   steps:[
    {y:-900,t:'Tonga and Samoa',a:[[-173,-16,500]]},
    {y:900,t:'Eastern Polynesia: Tahiti and the Marquesas',a:[[-145,-15,900]]},
-   {y:1000,t:'Hawaii',a:[[-156,20.5,400]]},
+   {y:1000,t:'Hawaii (see Hawaiian religion)',a:[]},
    {y:1200,t:'Rapa Nui',a:[[-109.4,-27.1,120]]},
-   {y:1280,t:'Aotearoa (New Zealand), the Māori',a:[[174,-40,550]]}]},
+   {y:1280,t:'Aotearoa (see Māori religion)',a:[]}]},
+ {id:'mao',g:'indigenous',parent:'pol',name:'Māori religion',color:'#5E8C3A',origin:[175.6,-39.2],
+  intro:'The religion of the Māori of Aotearoa New Zealand. All things are joined by whakapapa, genealogy, going back to the sky father Ranginui and the earth mother Papatūānuku, whom their son Tāne pushed apart to let in the light. Life is ordered by tapu, sacred restriction, and noa, its release, and by mana, spiritual authority. Tohunga, experts in sacred knowledge, led the rites.',
+  rows:[
+   {w:'Arrival in Aotearoa',d:'c. 1250–1300',kind:'conventional',t:'Dated by radiocarbon and by the ash of the Kaharoa eruption (c. 1314); the voyaging canoes are remembered in tribal tradition.'},
+   {w:'Christian missions',d:'1814 onward',kind:'documented',t:'Samuel Marsden preached at Oihi in the Bay of Islands on Christmas Day 1814; many Māori became Christian from the 1830s, and later founded faiths of their own.'},
+   {w:'Tohunga Suppression Act',d:'1907–1962',kind:'documented',t:'The law outlawed tohunga who claimed healing or prophetic powers; it was repealed in 1962.'}],
+  thick:{
+   beings:[
+    ['Ranginui and Papatūānuku','Sky father and earth mother, who lay locked together in darkness until their children parted them.'],
+    ['Tāne','God of forests and birds, who separated his parents and shaped the first woman, Hineahuone, from earth.'],
+    ['Tangaroa','God of the sea and all that lives in it.'],
+    ['Tūmatauenga','God of war and of people.'],
+    ['Rongo','God of cultivated food and of peace.'],
+    ['Hine-nui-te-pō','Great lady of the night, who receives the dead.']],
+   practice:[
+    ['Tapu and noa','The sacred and its restrictions, and the rites that lift them.'],
+    ['Karakia','Chants and prayers for every undertaking, from planting to building a canoe.'],
+    ['The marae','The open ground before the meeting house where guests are welcomed and the dead are mourned (tangihanga).'],
+    ['Whare wānanga','Schools where tohunga passed on sacred knowledge.']],
+   places:[
+    ['Te Rerenga Wairua (Cape Reinga)',172.68,-34.43,'Where the spirits of the dead leap into the sea from an ancient pōhutukawa tree on their way to Hawaiki.'],
+    ['Tongariro',175.63,-39.2,'Sacred mountain of Ngāti Tūwharetoa, given in 1887 by Te Heuheu Tūkino IV to become a national park so that it would not be sold.'],
+    ['Parihaka',173.92,-39.29,'Settlement of the prophets Te Whiti and Tohu, centre of peaceful resistance until troops invaded in 1881.']],
+   texts:[
+    ['Whakapapa and karakia','Genealogies and chants held in memory by tohunga and elders.'],
+    ['Written traditions','From the 1840s Māori scholars wrote down their tribes’ teachings in manuscripts.']]},
+  steps:[
+   {y:1280,t:'Aotearoa, settled by voyagers from eastern Polynesia',a:[[174,-40,550]]},
+   {y:1867,t:'Māori faiths of their own: Ringatū, then Parihaka and Rātana',a:[]}]},
+ {id:'hwi',g:'indigenous',parent:'pol',name:'Hawaiian religion',color:'#1B6F8A',origin:[-155.5,19.6],
+  intro:'The religion of the Hawaiian Islands, centred on the four great gods Kāne, Kū, Lono and Kanaloa, on Pele of the volcano, and on family guardian spirits (ʻaumakua). The ʻai kapu, a system of sacred restrictions, ordered society until it was overthrown in 1819. Hula and chant still carry much of the old religion.',
+  rows:[
+   {w:'Settlement',d:'c. 1000 CE',kind:'conventional',t:'Dated by radiocarbon; voyagers came from the Marquesas and Tahiti.'},
+   {w:'The kapu overthrown',d:'November 1819',kind:'documented',t:'After Kamehameha I’s death, his son Liholiho ate publicly with the queens Kaʻahumanu and Keōpūolani, and the temples were ordered destroyed; Christian missionaries arrived in 1820.'},
+   {w:'The Kumulipo printed',d:'1889',kind:'documented',t:'King Kalākaua published this creation chant of over 2,000 lines; Queen Liliʻuokalani translated it in 1897.'}],
+  thick:{
+   beings:[
+    ['Kāne','God of life, light and fresh water, ancestor of chiefs and people.'],
+    ['Kū','God of war, of the forest and of fishing; his image Kūkaʻilimoku went with Kamehameha into battle.'],
+    ['Lono','God of rain, farming and peace, honoured in the Makahiki season.'],
+    ['Kanaloa','God of the ocean, often paired with Kāne.'],
+    ['Pele','Goddess of fire and the volcano, who lives in Halemaʻumaʻu crater on Kīlauea.']],
+   practice:[
+    ['The ʻai kapu','Rules of the sacred: men and women ate apart, and breaking a chief’s kapu could mean death.'],
+    ['Heiau','Stone temple platforms; the luakini temples of Kū received human sacrifice in war.'],
+    ['Makahiki','Four months of harvest and games under Lono, when war was forbidden.'],
+    ['Hula and oli','Dance and chant as offerings to the gods, above all to Pele and Laka.']],
+   places:[
+    ['Puʻukoholā Heiau',-155.82,20.03,'Temple of Kū built by Kamehameha in 1790–91 before he united the islands.'],
+    ['Kīlauea',-155.29,19.41,'Home of Pele.'],
+    ['Puʻuhonua o Hōnaunau',-155.91,19.42,'Place of refuge where those who broke kapu could be absolved.'],
+    ['Kealakekua Bay',-155.92,19.48,'Site of the heiau of Lono where Captain Cook was received during the Makahiki of 1779.']],
+   texts:[
+    ['The Kumulipo','Creation chant tracing the world and the royal line from the night.'],
+    ['Oral tradition','Chants, genealogies and stories, written down by Hawaiian scholars such as Samuel Kamakau and David Malo in the 19th century.']]},
+  steps:[
+   {y:1000,t:'The Hawaiian Islands',a:[[-156,20.5,400,1830]]},
+   {y:1819,t:'The kapu overthrown; the old rites go on in hula and family practice',a:[[-156,20.5,200]]}]},
  {id:'waf',g:'indigenous',name:'West African traditions',color:'#D08C3C',origin:[4,8],
   intro:'The religions of the Yoruba, Akan, Igbo, Fon, Mande and many other peoples: a high god, many deities such as the Yoruba orisha, ancestors and divination such as Ifá.',
   rows:[

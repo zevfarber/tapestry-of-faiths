@@ -141,7 +141,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 98 | Name it | Radical and restorationist Protestant movements | Quakers (George Fox), Shakers (Ann Lee), Seventh-day Adventists (Ellen White), Jehovah's Witnesses, Christian Science | added 23 Dec 2026 |
 | 99 | Name it | Spiritism and Umbanda | Allan Kardec (1857), Brazilian Spiritism, Chico Xavier, Umbanda (1908) | added 23 Dec 2026 |
 | 100 | Name it | Modern Pagan revivals | Wicca (Gerald Gardner), Ásatrú in Iceland (1972), Romuva, Rodnovery, Druidry | added 23 Dec 2026 |
-| 101 | Name it | Thracian, Dacian and Scythian religion | Zalmoxis, the Thracian Rider, the Panagyurishte and Scythian gold, Herodotus' accounts | queued |
+| 101 | Name it | Thracian, Dacian and Scythian religion | Zalmoxis, the Thracian Rider, the Panagyurishte and Scythian gold, Herodotus' accounts | added 23 Dec 2026 |
 | 102 | Name it | Zapotec, Mixtec and Teotihuacan | Monte Albán, Mitla, the Mixtec codices, the Feathered Serpent pyramid at Teotihuacan | queued |
 | 103 | Name it | Taíno and Muisca religion | cemís and the areíto, Ramón Pané's account (1498); Bochica, Lake Guatavita and the El Dorado rite | queued |
 | 104 | Name it | Jewish communities at the edges | Karaites (Anan ben David), Beta Israel, Bene Israel, the Jews of Kaifeng | queued |

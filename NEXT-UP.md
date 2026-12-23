@@ -209,3 +209,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 150 | Name it | Sabbateans, Frankists and the Dönme | Sabbatai Zevi, Nathan of Gaza, Jacob Frank | queued |
 | 151 | Name it | Chinese new religions | the Taiping, Yiguandao, Falun Gong | queued |
 | 152 | Name it | Sámi religion | the noaidi, sieidi stones, the drum, Laestadius | queued |
+
+## Round 13 (drafted 23 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 153 | Name it | Finnic and Hungarian old religion | Ukko and the Kalevala songs, Lönnrot, the táltos | queued |
+| 154 | Name it | Dayak and Toraja religion | Kaharingan, Aluk To Dolo, the great funerals | queued |
+| 155 | Name it | Nilotic religion | Dinka Nhialic and the spear-masters, Nuer Kwoth, Evans-Pritchard and Lienhardt | queued |
+| 156 | Name it | Medieval Ashkenaz | Rashi, the Tosafists, the Hasidei Ashkenaz, the 1096 massacres | queued |
+| 157 | Name it | Safed and Lurianic Kabbalah | Isaac Luria, Joseph Karo, Moses Cordovero | queued |
+| 158 | Name it | Christianity in China and Korea | the Three-Self church, house churches, Korean Protestants and Catholics | queued |
+| 159 | Name it | Philippine Christianity | Santo Niño of Cebu, the Aglipayans, Iglesia ni Cristo | queued |
+| 160 | Name it | Peyote ways | the Native American Church, Quanah Parker, the Wixárika pilgrimage | queued |
+| 161 | Name it | Andean coast before the Inca | Moche, Nazca, Chimú, Pachacamac | queued |
+| 162 | Name it | Southeastern Native religion | Mississippian mounds, the Green Corn ceremony, Cherokee religion | queued |
+| 163 | Name it | Gnostic schools | Valentinus, Basilides, the Nag Hammadi books | queued |
+| 164 | Name it | Neoplatonism as religion | Plotinus, Porphyry, Iamblichus, Proclus, theurgy | queued |

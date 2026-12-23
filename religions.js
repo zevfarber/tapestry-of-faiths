@@ -182,10 +182,16 @@ window.RELIGIONS=[
   intro:'The tradition founded on the teaching of Siddhartha Gautama, the Buddha, in northeast India.',
   rows:[
    {w:'Founder: the Buddha’s death',d:'c. 480 – 400 BCE',kind:'conventional',t:'Older reckonings gave 544 or 483 BCE. Most scholars now place it around 400 BCE, working back from the reign of Ashoka.'},
+   {w:'The first split',d:'c. 4th–3rd century BCE',kind:'theoretical',t:'Tradition tells of a Second Council at Vaishali about a century after the Buddha, after which the Sthaviras (Elders) and the Mahasanghikas (Great Community) parted. The accounts differ on the cause and the date.'},
+   {w:'Relics of the great disciples',d:'c. 2nd century BCE',kind:'conventional',t:'Stone caskets inscribed with the names of Sariputta and Moggallana were found in stupas near Sanchi in 1851; they show the disciples honoured by then.'},
    {w:'First dated evidence',d:'c. 260 BCE',kind:'documented',t:'Ashoka’s edicts, carved in stone across India, speak of the Buddha, his teaching and the monastic community.'}],
   steps:[
    {y:-450,t:'The Ganges plain, where the Buddha taught',a:[[84,25.5,300,1250]]},
+   {y:-400,t:'After the Buddha’s death: the First Council at Rajagriha, in tradition',a:[[85.42,25.03,120,1250]]},
+   {y:-350,t:'The Second Council at Vaishali; the first split of the sangha follows',a:[[85.13,25.99,120,1250]]},
+   {y:-300,t:'West to Mathura and Avanti',a:[[77.7,27.5,150,1200],[75.8,23.2,160,1200]]},
    {y:-250,t:'Ashoka spreads it across India and to Sri Lanka',a:[[78,21,950,1200],[80.7,7.8,200]]},
+   {y:-200,t:'Great stupas at Sanchi, Bharhut and Amaravati',a:[[80.36,16.57,150,1300]]},
    {y:0,t:'Gandhara and the Silk Road',a:[[70,35.5,480,1000],[75,40,420,1000]]},
    {y:100,t:'China',a:[[113,33,750]]},
    {y:400,t:'Korea',a:[[127.5,37,280]]},

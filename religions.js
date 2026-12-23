@@ -740,6 +740,37 @@ window.RELIGIONS=[
   steps:[
    {y:-3500,t:'Herders of the Eurasian steppe',a:[[62,48,1100,1000],[95,47,900]]},
    {y:1000,t:'Western Turks turn to Islam; Mongols keep Tengri beside Buddhism',a:[]}]},
+ {id:'mon',g:'indigenous',parent:'ste',name:'Mongolian Tengrism and shamanism',color:'#4E7A96',origin:[106.9,47.9],
+  intro:'The religion of the Mongols: Möngke Tengri, the Eternal Blue Sky, above; Etügen, the earth mother, below; and between them the spirits of mountains, rivers and ancestors. Shamans (böö, and udgan for women) travel to the spirits for healing and guidance, and travellers circle the stone ovoo cairns on passes and summits. Since the 16th century it has lived beside Tibetan Buddhism.',
+  rows:[
+   {w:'The Secret History of the Mongols',d:'13th century',kind:'documented',t:'The oldest Mongolian narrative, telling of Chinggis Khan’s prayers on Burkhan Khaldun and of the shaman Kököchü. Its date of writing (1228, 1240 or 1252) is debated.'},
+   {w:'“By the power of Eternal Heaven”',d:'1246',kind:'documented',t:'Güyük Khan’s letter to Pope Innocent IV, still in the Vatican archives, opens in the name of Eternal Heaven.'},
+   {w:'Altan Khan meets Sonam Gyatso',d:'1578',kind:'documented',t:'The Mongol ruler gives the Tibetan lama the title Dalai Lama, and Buddhism spreads among the Mongols; shamans are suppressed in the following century.'},
+   {w:'Purges and revival',d:'1930s; since 1990',kind:'documented',t:'Under communism both lamas and shamans were persecuted; after 1990 shamanism and the worship of Tengri returned in public.'}],
+  thick:{
+   beings:[
+    ['Möngke Tengri','The Eternal Blue Sky, the highest power, who grants fortune and rule.'],
+    ['Etügen (Eje)','The earth mother, who gives fertility and receives offerings.'],
+    ['The 99 tengri','Sky beings of the west and east, benevolent and wrathful.'],
+    ['Ongon','Ancestor and helper spirits, once kept as small images in the ger.'],
+    ['Lords of the land (gazriin ezen)','Spirits of mountains, springs and rivers.']],
+   practice:[
+    ['Shamans (böö, udgan)','Who enter trance with drum and costume to meet the spirits.'],
+    ['Ovoo','Stone cairns where travellers walk around three times and leave stones, blue scarves (khadag) and milk.'],
+    ['Milk offerings','Mare’s milk sprinkled to the sky and the four directions.'],
+    ['Naadam','The summer festival of wrestling, archery and horse racing, with older ritual roots.']],
+   places:[
+    ['Burkhan Khaldun',108.73,48.76,'Sacred mountain in the Khentii range where Chinggis Khan took refuge and prayed.'],
+    ['Lake Khövsgöl',100.5,51.0,'Lake in the north, home of Darkhad and Tsaatan shamans.'],
+    ['Erdene Zuu',102.84,47.2,'Monastery founded at Karakorum in 1585, the first great sign of the Buddhist turn.']],
+   texts:[
+    ['The Secret History of the Mongols','Chronicle of Chinggis Khan’s family and rise, 13th century.'],
+    ['Oral tradition','Shamans’ invocations and lineage songs.']]},
+  steps:[
+   {y:1206,t:'The Mongol empire rises under Chinggis Khan',a:[[103,47,900]]},
+   {y:1240,t:'Mongol rule from China to Russia; the khans honour Eternal Heaven and tolerate all faiths',a:[[75,47,1800,1368]]},
+   {y:1580,t:'Buddhism becomes the main religion; shamanism continues, above all in the north',a:[[100.5,50.5,450]]},
+   {y:1990,t:'Revival across Mongolia and Buryatia',a:[[104,48,700]]}]},
  {id:'kor',g:'indigenous',name:'Korean Muism',color:'#B0476B',origin:[127.5,37.5],
   intro:'The tradition of Korean shamans, the mudang, who hold rites called gut for the spirits and the dead.',
   rows:[{w:'First descriptions',d:'3rd century CE',kind:'documented',t:'Chinese histories describe heaven rites in the early Korean kingdoms. Roots are older.'}],

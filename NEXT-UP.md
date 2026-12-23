@@ -144,7 +144,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 101 | Name it | Thracian, Dacian and Scythian religion | Zalmoxis, the Thracian Rider, the Panagyurishte and Scythian gold, Herodotus' accounts | added 23 Dec 2026 |
 | 102 | Name it | Zapotec, Mixtec and Teotihuacan | Monte Albán, Mitla, the Mixtec codices, the Feathered Serpent pyramid at Teotihuacan | added 23 Dec 2026 |
 | 103 | Name it | Taíno and Muisca religion | cemís and the areíto, Ramón Pané's account (1498); Bochica, Lake Guatavita and the El Dorado rite | added 23 Dec 2026 |
-| 104 | Name it | Jewish communities at the edges | Karaites (Anan ben David), Beta Israel, Bene Israel, the Jews of Kaifeng | queued |
+| 104 | Name it | Jewish communities at the edges | Karaites (Anan ben David), Beta Israel, Bene Israel, the Jews of Kaifeng | added 23 Dec 2026 |
 
 ## Round 9 (drafted 23 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |

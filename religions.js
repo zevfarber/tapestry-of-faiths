@@ -606,11 +606,22 @@ window.RELIGIONS=[
   intro:'The religion founded on the teaching of Guru Nanak and the nine Gurus who followed him, in the Punjab.',
   rows:[
    {w:'Guru Nanak (1469–1539)',d:'c. 1499 CE',kind:'conventional',t:'His life is documented; the year of his call, after three days in the river at Sultanpur, comes from the later janamsakhi accounts.'},
-   {w:'The Khalsa founded',d:'1699 CE',kind:'documented',t:'Guru Gobind Singh creates the Khalsa at Anandpur.'}],
+   {w:'The Adi Granth',d:'1604 CE',kind:'documented',t:'Guru Arjan gathers the hymns of the Gurus, with those of Kabir, Ravidas, Namdev, Farid and others, and installs the book in the Harmandir at Amritsar.'},
+   {w:'Two Gurus executed',d:'1606 and 1675 CE',kind:'documented',t:'Guru Arjan dies in Mughal custody at Lahore (the emperor Jahangir writes of ordering it in his memoirs), and Guru Tegh Bahadur is beheaded in Delhi under Aurangzeb.'},
+   {w:'The Khalsa founded',d:'1699 CE',kind:'documented',t:'Guru Gobind Singh creates the Khalsa at Anandpur.'},
+   {w:'The book becomes the Guru',d:'1708 CE',kind:'conventional',t:'Before his death at Nanded, Guru Gobind Singh names the scripture, the Guru Granth Sahib, as Guru for all time; Sikh sources of the 18th century record it.'}],
   steps:[
    {y:1499,t:'Guru Nanak teaches in the Punjab, later settling at Kartarpur',a:[[75,31.5,140]]},
+   {y:1550,t:'Guru Angad at Khadur and Guru Amar Das at Goindwal',a:[[75.13,31.4,60,1700]]},
+   {y:1580,t:'Ramdaspur, later Amritsar, founded around its pool',a:[[74.88,31.62,50]]},
+   {y:1665,t:'Guru Tegh Bahadur founds Anandpur in the hills',a:[[76.5,31.24,50]]},
    {y:1700,t:'Across the Punjab',a:[[75.5,31,300]]},
-   {y:1900,t:'Communities in Britain, Canada and East Africa',a:[[-1.5,52.5,140],[-123,49.2,120],[37,-1,150]]}]},
+   {y:1708,t:'Nanded on the Godavari, where Guru Gobind Singh died',a:[[77.32,19.15,40]]},
+   {y:1900,t:'Communities in Britain, Canada and East Africa',a:[[-1.5,52.5,140],[-123,49.2,120],[37,-1,150]]}],
+ thick:{beings:[['Ik Oankar, Waheguru','The One, beyond form and birth, whose name is truth; the opening words of the Guru Granth Sahib. Sikhs call God Waheguru, “Wondrous Lord”.'],['The Guru','The ten Gurus, from Nanak to Gobind Singh, are held to carry one light; since 1708 the Guru is the scripture and the community of the Khalsa.']],
+ practice:[['Langar','The free kitchen where all sit in rows and eat the same food, whatever their caste; Sikh tradition credits Guru Amar Das with making it the rule before meeting the Guru.'],['Kirtan and Ardas','Singing the hymns of the scripture to set ragas, and the standing prayer that remembers the Gurus and the martyrs.'],['Amrit and the five Ks','Initiation into the Khalsa with sweetened water stirred by a double-edged sword; the initiated keep uncut hair, a comb, a steel bangle, a short sword and cotton undershorts.'],['Remembering the Name','Naam simran, keeping God’s name in mind, while living as a householder and sharing what one earns.']],
+ places:[['Kartarpur',75.02,32.09,'The village by the Ravi where Guru Nanak settled and died; now in Pakistan, reached by a corridor opened in 2019.'],['Goindwal',75.15,31.37,'Seat of Guru Amar Das, with a stepwell of eighty-four steps.'],['Harmandir Sahib, Amritsar',74.88,31.62,'The Golden Temple, built under Guru Arjan in the pool of Ramdaspur, with the Akal Takht of Guru Hargobind facing it.'],['Anandpur Sahib',76.5,31.24,'Founded by Guru Tegh Bahadur; here Guru Gobind Singh created the Khalsa in 1699.'],['Gurdwara Sis Ganj, Delhi',77.23,28.66,'Where Guru Tegh Bahadur was beheaded in 1675.'],['Hazur Sahib, Nanded',77.32,19.15,'Where Guru Gobind Singh died in 1708; one of the five takhts.']],
+ texts:[['Guru Granth Sahib','The scripture and living Guru: 1,430 pages in the standard printing, hymns of six Gurus and fifteen bhagats of other traditions, in Gurmukhi script.'],['The Kartarpur pothi','The manuscript Sikh tradition holds to be Guru Arjan’s Adi Granth of 1604, kept by the Sodhi family of Kartarpur near Jalandhar.'],['Dasam Granth','Writings attributed to Guru Gobind Singh, compiled in the 18th century; how much is his is debated among Sikhs.'],['The janamsakhis','Life stories of Guru Nanak from the 17th century on, mixing memory and legend.']]}},
 
 /* ============ ancient world ============ */
  {id:'egy',g:'ancient',name:'Egyptian religion',color:'#C98B2B',origin:[31.2,26.5],

@@ -265,11 +265,39 @@ window.RELIGIONS=[
   intro:'The Chinese tradition of the Dao, the Way, with roots in the Daodejing and the Zhuangzi.',
   rows:[
    {w:'Roots: Laozi and the Daodejing',d:'text by c. 300 BCE',kind:'documented',t:'Laozi himself is a figure of tradition, placed in the 6th century BCE. Bamboo slips from Guodian (c. 300 BCE) show the Daodejing taking shape.'},
-   {w:'As an organised religion',d:'142 CE',kind:'conventional',t:'The Way of the Celestial Masters dates its founding to a revelation from Laozi to Zhang Daoling in 142. The date comes from the movement’s own tradition.'}],
+   {w:'As an organised religion',d:'142 CE',kind:'conventional',t:'The Way of the Celestial Masters dates its founding to a revelation from Laozi to Zhang Daoling in 142. The date comes from the movement’s own tradition.'},
+   {w:'The Yellow Turbans',d:'184 CE',kind:'documented',t:'A separate movement, the Way of Great Peace, rose in revolt across eastern China; it was crushed, but helped bring down the Han.'},
+   {w:'Shangqing (Highest Clarity)',d:'364–370 CE',kind:'documented',t:'Perfected beings revealed scriptures at night to the medium Yang Xi; Tao Hongjing later collected the original manuscripts.'},
+   {w:'Lingbao (Numinous Treasure)',d:'c. 400 CE',kind:'conventional',t:'Scriptures of universal salvation, drawing on Buddhism, put in circulation by Ge Chaofu.'},
+   {w:'The first canon',d:'471 CE',kind:'documented',t:'Lu Xiujing presented a catalogue of Daoist scriptures in three “caverns”, the frame of every later Daoist canon.'}],
   steps:[
    {y:142,t:'The Celestial Masters in Sichuan',a:[[104,30.6,280]]},
+   {y:190,t:'Zhang Lu’s Celestial Master state in Hanzhong',a:[[107,33.1,180]]},
+   {y:317,t:'Southern China: northern refugees bring the Celestial Masters to the lower Yangzi',a:[[119,31.5,300]]},
+   {y:364,t:'Revelations of Shangqing on Mount Mao',a:[[119.3,31.7,60]]},
    {y:400,t:'Across China, with temples and scriptures',a:[[112,31,800]]},
-   {y:1700,t:'Taiwan',a:[[121,23.7,130]]}]},
+   {y:424,t:'Northern Wei: Kou Qianzhi’s Daoist state church, until 450',a:[[113,39,350,450]]},
+   {y:1700,t:'Taiwan',a:[[121,23.7,130]]}],
+  thick:{
+   beings:[
+    ['The Dao','The Way, nameless source of all things.'],
+    ['The Three Pure Ones','The highest deities, emanations of the Dao; Laozi deified as the Lord on High.'],
+    ['Perfected beings (zhenren)','Immortals of the heavens who reveal scriptures and guide adepts.'],
+    ['The officers of Heaven, Earth and Water','To whom early Celestial Masters wrote confessions of sin.']],
+   practice:[
+    ['Registers and petitions','Initiates receive registers of spirit generals and send written petitions to the heavenly bureaux.'],
+    ['Jiao and zhai','Great rites of offering and of fasting and repentance, performed by priests.'],
+    ['Inner cultivation','Meditation, visualisation of the body’s gods, breathing and diet to nourish life.'],
+    ['Alchemy','Elixirs of immortality, outer (from minerals) and later inner (within the body).']],
+   places:[
+    ['Mount Heming',103.5,30.7,'In Sichuan, where Laozi appeared to Zhang Daoling in 142 in tradition.'],
+    ['Mount Mao (Maoshan)',119.3,31.7,'Centre of Shangqing Daoism.'],
+    ['Mount Longhu',116.97,28.1,'Seat of the Celestial Masters from the Song dynasty, held by Zhang Daoling’s line.'],
+    ['Louguan',108.2,34.05,'Where Laozi is said to have given the Daodejing; a great northern Daoist centre.']],
+   texts:[
+    ['The Daodejing and the Zhuangzi','The classics of the Way.'],
+    ['Shangqing and Lingbao scriptures','The revealed scriptures of the 4th–5th centuries.'],
+    ['The Daozang','The Daoist canon; the surviving edition was printed in 1445.']]}},
  {id:'shi',g:'living',name:'Shinto',color:'#C23B3B',origin:[135.8,34.5],
   intro:'The worship of the kami, the gods and spirits of Japan, at shrines across the islands.',
   rows:[

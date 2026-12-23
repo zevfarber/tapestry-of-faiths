@@ -182,7 +182,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
 | 129 | Name it | Alevis and Kızılbaş | the cem gathering, Haji Bektash, Shah Ismail's poems, Alevis in modern Turkey | added 23 Dec 2026 |
-| 130 | Name it | Angkor and Khmer religion | Shaiva and Vaishnava kingship, Angkor Wat (12th century), Jayavarman VII and the Bayon, the turn to Theravada | queued |
+| 130 | Name it | Angkor and Khmer religion | Shaiva and Vaishnava kingship, Angkor Wat (12th century), Jayavarman VII and the Bayon, the turn to Theravada | added 23 Dec 2026 |
 | 131 | Name it | Hindu-Buddhist Java | Borobudur, Prambanan, Majapahit, Kejawèn | queued |
 | 132 | Name it | Shugendō and Onmyōdō | En no Gyōja, mountain ascetics (yamabushi), Abe no Seimei, the 1872 ban | queued |
 | 133 | Name it | Shaiva Siddhanta and Kashmir Shaivism | the Tamil Nayanars, Abhinavagupta, the Pratyabhijna school | queued |

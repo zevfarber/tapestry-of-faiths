@@ -45,7 +45,7 @@ Six units a day until 4 Jan 2027 (0:13, 5:13, 9:13, 14:13, 17:13, 21:13 Israel t
 | 29 | Period | Daoism, Celestial Masters to Shangqing (142 - 600 CE) | Zhang Daoling, Ge Hong, Yang Xi, Tao Hongjing, Kou Qianzhi, Lu Xiujing; Mount Mao, Mount Longhu | added 23 Dec 2026 |
 | 30 | Name it | Inuit religion | Sedna (Nuliajuk), the angakkuq, the soul and the hunt, tupilaq; Nunavut and Greenland; figure: Uvavnuk (song of record) | added 23 Dec 2026 |
 | 31 | Period | Zoroastrianism, Achaemenid to Sasanian (550 BCE - 651 CE) | Cyrus, Darius I, Kartir, Adurbad Mahraspandan, Mani's rivals; Naqsh-e Rustam, Takht-e Soleyman; the Avesta written down | added 23 Dec 2026 |
-| 32 | Name it | Maasai and Oromo Waaqeffanna, from "East African traditions" | Enkai, the laibon, Mount Ol Doinyo Lengai; Waaqa, the Gadaa system, the qaalluu, Irreecha | queued |
+| 32 | Name it | Maasai and Oromo Waaqeffanna, from "East African traditions" | Enkai, the laibon, Mount Ol Doinyo Lengai; Waaqa, the Gadaa system, the qaalluu, Irreecha | added 23 Dec 2026 |
 
 ## Later rounds
 Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kongo, Maasai, Oromo Waaqeffanna, Haudenosaunee, Anishinaabe Midewiwin, Inuit, Mapuche, Guaraní, Amazonian peoples by name, Igorot, Dayak, Toraja, Pacific islands by name); then ideas and concepts; then books and canons.

@@ -1246,6 +1246,50 @@ window.RELIGIONS=[
   intro:'The traditions of Nilotic and Cushitic peoples such as the Oromo, Maasai, Nuer and Dinka, including the Oromo sky god Waaqa.',
   rows:[{w:'Beginning',d:'No known beginning',kind:'unknown',t:'Older than any record; most written accounts begin with travellers and missionaries.'}],
   steps:[{y:-3500,t:'The Horn of Africa and the Nile and Rift lands',a:[[37,4,900],[30,8,600]]}]},
+ {id:'maa',g:'indigenous',parent:'eaf',name:'Maasai religion',color:'#8C3B3B',origin:[36.5,-2.5],
+  intro:'The religion of the Maasai of the Rift Valley in Kenya and Tanzania. Enkai (Engai) is God, who gave cattle to the Maasai; prayers rise to Enkai through the day, from elders, women and children. The oloiboni, a hereditary ritual expert and prophet, divines and blesses; life moves through age-sets, from boyhood to warriorhood to eldership, each marked by ceremony.',
+  rows:[
+   {w:'In the Rift Valley',d:'by the 17th–18th century',kind:'theoretical',t:'Maasai oral history and linguistics place their move south into the Rift between the 15th and 18th centuries.'},
+   {w:'The great laibon',d:'19th century',kind:'documented',t:'Mbatiany and his sons Lenana and Senteu, whose rivalry divided the Maasai as the British and Germans arrived.'}],
+  thick:{
+   beings:[
+    ['Enkai (Engai)','God, who is both one and two: the black (kind, rain-giving) and the red (angry).'],
+    ['The ancestors','Remembered through the age-sets and the clans.']],
+   practice:[
+    ['Oloiboni (laibon)','Ritual expert and prophet who divines with stones from a gourd and gives protective medicines.'],
+    ['Age-sets','Each generation of men is initiated together and passes through the grades as a body.'],
+    ['Eunoto','The ceremony in which warriors become junior elders.'],
+    ['Prayer and blessing','Elders bless with milk and grass; women pray together for children and rain.']],
+   places:[
+    ['Ol Doinyo Lengai',35.91,-2.76,'The “Mountain of God”, an active volcano in Tanzania.'],
+    ['Ngong Hills',36.63,-1.4,'Where Mbatiany is remembered to have lived.']],
+   texts:[
+    ['Oral tradition','Prayers, songs and the histories of the age-sets.']]},
+  steps:[
+   {y:1700,t:'The Rift Valley of Kenya and Tanzania',a:[[36.3,-2.2,320]]}]},
+ {id:'oro',g:'indigenous',parent:'eaf',name:'Oromo religion (Waaqeffanna)',color:'#2E7D8C',origin:[39.5,8.5],
+  intro:'The religion of the Oromo of Ethiopia and Kenya, now often called Waaqeffanna. Waaqa, the one God of the sky, created all things; the ayyaana are his presence in each being and day. Society was ordered by the Gadaa system, in which age-grades take power for eight years each; the qaalluu, hereditary ritual leaders, bless the Gadaa and keep the peace of Waaqa (nagaa). Most Oromo today are Muslim or Christian, and Waaqeffanna has revived since the 1990s.',
+  rows:[
+   {w:'The Oromo expansion',d:'from the 1520s',kind:'documented',t:'The Oromo spread north and east from the southern highlands; the monk Bahrey described them and their Gadaa in 1593.'},
+   {w:'Gadaa recognised',d:'2016',kind:'documented',t:'UNESCO listed the Gadaa system as intangible cultural heritage.'},
+   {w:'Irreecha in public',d:'since the 1990s',kind:'documented',t:'The thanksgiving at Lake Harsadi at Bishoftu draws very large crowds each year.'}],
+  thick:{
+   beings:[
+    ['Waaqa','The one God of the sky, creator, just and merciful.'],
+    ['Ayyaana','Spirits or aspects of Waaqa in people, things and days.'],
+    ['Lafa','The earth, Waaqa’s partner in some prayers.']],
+   practice:[
+    ['Gadaa','Age-grade government: each grade rules for eight years, then hands over power in a ceremony.'],
+    ['Qaalluu','Ritual leaders who bless, judge and keep the law of Waaqa; the Abbaa Muudaa received pilgrims from all Oromo lands.'],
+    ['Irreecha','Thanksgiving with fresh grass and flowers at lakes and on mountains, after the rains and in spring.'],
+    ['The odaa','A great sycamore fig under which the Gadaa assembly meets.']],
+   places:[
+    ['Hora Harsadi (Bishoftu)',38.98,8.75,'Lake where Irreecha is held each autumn.']],
+   texts:[
+    ['Oral tradition','Prayers, the laws of the Gadaa (seera) and genealogies.']]},
+  steps:[
+   {y:1400,t:'The southern Ethiopian highlands',a:[[39.3,6,250]]},
+   {y:1600,t:'Across central, western and eastern Ethiopia and northern Kenya',a:[[38.5,8.3,550]]}]},
  {id:'ban',g:'indigenous',name:'Bantu traditions',color:'#A0703A',origin:[11,5],
   intro:'The religions of the Bantu-speaking peoples of central, eastern and southern Africa: a creator god, ancestors, spirit mediums and healers.',
   rows:[{w:'Beginning',d:'No known beginning',kind:'unknown',t:'They spread with the Bantu languages from the Cameroon region from about 1000 BCE. Great Zimbabwe (13th–15th century) is a major ritual site.'}],

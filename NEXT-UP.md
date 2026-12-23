@@ -216,7 +216,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 153 | Name it | Finnic and Hungarian old religion | Ukko and the Kalevala songs, Lönnrot, the táltos | added 23 Dec 2026 |
 | 154 | Name it | Dayak and Toraja religion | Kaharingan, Aluk To Dolo, the great funerals | added 23 Dec 2026 |
 | 155 | Name it | Nilotic religion | Dinka Nhialic and the spear-masters, Nuer Kwoth, Evans-Pritchard and Lienhardt | added 23 Dec 2026 |
-| 156 | Name it | Medieval Ashkenaz | Rashi, the Tosafists, the Hasidei Ashkenaz, the 1096 massacres | queued |
+| 156 | Name it | Medieval Ashkenaz | Rashi, the Tosafists, the Hasidei Ashkenaz, the 1096 massacres | added 23 Dec 2026 |
 | 157 | Name it | Safed and Lurianic Kabbalah | Isaac Luria, Joseph Karo, Moses Cordovero | queued |
 | 158 | Name it | Christianity in China and Korea | the Three-Self church, house churches, Korean Protestants and Catholics | queued |
 | 159 | Name it | Philippine Christianity | Santo Niño of Cebu, the Aglipayans, Iglesia ni Cristo | queued |

@@ -266,7 +266,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 191 | Name it | Hasidism and its courts | the Baal Shem Tov, Chabad, Breslov, Satmar, Ger | added 24 Dec 2026 |
 | 192 | Name it | The Lithuanian yeshivas and Musar | the Vilna Gaon, Volozhin, Israel Salanter | added 24 Dec 2026 |
 | 193 | Name it | Peoples of western Siberia | Khanty and Mansi, Nenets, the bear feast | added 24 Dec 2026 |
-| 194 | Name it | Volga native religions | Mari and Udmurt sacred groves, Chuvash old faith | queued |
+| 194 | Name it | Volga native religions | Mari and Udmurt sacred groves, Chuvash old faith | added 24 Dec 2026 |
 | 195 | Name it | Ossetian and Circassian religion | Uatsdin, Adyghe Khabze, the Nart sagas | queued |
 | 196 | Name it | Kikuyu and Kamba religion | Ngai on Mount Kenya, the sacred fig trees, the elders | queued |
 | 197 | Name it | Khoekhoe and San religion | Tsui-Goab and Heitsi-Eibib, the trance dance, rock art | queued |

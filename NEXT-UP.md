@@ -186,7 +186,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 131 | Name it | Hindu-Buddhist Java | Borobudur, Prambanan, Majapahit, Kejawèn | added 23 Dec 2026 |
 | 132 | Name it | Shugendō and Onmyōdō | En no Gyōja, mountain ascetics (yamabushi), Abe no Seimei, the 1872 ban | added 23 Dec 2026 |
 | 133 | Name it | Shaiva Siddhanta and Kashmir Shaivism | the Tamil Nayanars, Abhinavagupta, the Pratyabhijna school | added 23 Dec 2026 |
-| 134 | Name it | Latter Day Saint branches | Community of Christ, the Strangites, the fundamentalist groups, Brighamite growth | queued |
+| 134 | Name it | Latter Day Saint branches | Community of Christ, the Strangites, the fundamentalist groups, Brighamite growth | added 23 Dec 2026 |
 | 135 | Name it | Orthodox churches of Eastern Europe | Saint Sava and Serbia, Bulgaria, Romania, autocephaly and the 2018–19 Ukrainian split | queued |
 | 136 | Name it | Catholic religious orders | Benedictines, Franciscans, Dominicans, Jesuits, Carmelites; Teresa of Ávila | queued |
 | 137 | Name it | Islam in China and Central Asia | the Hui, Sufi menhuan, Uyghur shrines, Bukhara and Samarkand | queued |

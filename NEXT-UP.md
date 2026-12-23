@@ -73,7 +73,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 46 | Period | Buddhism, Mahayana and the Silk Road (100 - 800 CE) | Nagarjuna, Asanga, Vasubandhu, Kumarajiva, Faxian, Bodhidharma, Xuanzang, Shantideva; Gandhara, Dunhuang, Nalanda | added 23 Dec 2026 |
 | 47 | Name it | Celtic religion named: Gaul, Britain and Ireland | Lugus, Taranis, Epona, Brigid, the Morrígan; druids; Newgrange as a later sacred site, Alesia, the Coligny calendar | added 23 Dec 2026 |
 | 48 | Period | Sikhism, the ten Gurus (1469 - 1708) | Guru Angad, Amar Das, Ram Das, Arjan (Adi Granth 1604), Hargobind, Tegh Bahadur, Gobind Singh; Amritsar, Anandpur | added 23 Dec 2026 |
-| 49 | Name it | Slavic religion named | Perun, Veles, Mokosh, Svarog, Svantevit at Arkona; Vladimir's pantheon in Kyiv (980), the baptism of Rus (988) | queued |
+| 49 | Name it | Slavic religion named | Perun, Veles, Mokosh, Svarog, Svantevit at Arkona; Vladimir's pantheon in Kyiv (980), the baptism of Rus (988) | added 23 Dec 2026 |
 | 50 | Period | Islam in Africa and the Sahel (1000 - 1600 CE) | the Almoravids, Mansa Musa, Sonni Ali, Askia Muhammad, Ahmad Baba; Timbuktu, Djenné, Kilwa, Harar | queued |
 | 51 | Name it | Korean Muism in depth | the mudang, the gut ritual, Hwanin and Hwanung, Dangun, shrines of the village gods; Mount Inwang | queued |
 | 52 | Period | Christianity, Byzantine and Orthodox East (600 - 1500 CE) | John of Damascus, Theodore the Studite, Photios, Symeon the New Theologian, Gregory Palamas, Sergius of Radonezh; icons and iconoclasm, Mount Athos, 1054 | queued |

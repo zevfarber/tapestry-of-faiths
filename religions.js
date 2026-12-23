@@ -563,10 +563,34 @@ window.RELIGIONS=[
   intro:'The worship of El, Baal, Asherah, Astarte and Melqart in the Levant, carried across the Mediterranean by Phoenician sailors.',
   rows:[
    {w:'First texts',d:'c. 1400–1200 BCE',kind:'documented',t:'The tablets of Ugarit tell the myths of Baal and El.'},
-   {w:'Roots',d:'Before records',kind:'unknown',t:'Temples in the Levant go back to the Bronze Age, but the gods worshipped there before Ugarit are mostly inferred.'}],
+   {w:'Roots',d:'Before records',kind:'unknown',t:'Temples in the Levant go back to the Bronze Age, but the gods worshipped there before Ugarit are mostly inferred.'},
+   {w:'Ugarit destroyed',d:'c. 1185 BCE',kind:'conventional',t:'The city falls in the collapse at the end of the Bronze Age; its tablets, baked in the fire, survive.'},
+   {w:'YHWH and Asherah',d:'c. 800 BCE',kind:'documented',t:'Inscriptions at Kuntillet Ajrud in Sinai bless “by YHWH and his Asherah”, showing Israelite and Canaanite worship overlapping.'},
+   {w:'The tophet of Carthage',d:'8th–2nd century BCE',kind:'theoretical',t:'Urns of infant and animal bones beneath stelae to Baal Hammon and Tanit. Whether they show child sacrifice, as Greek, Roman and biblical writers claimed, or a cemetery for children who died young is debated.'}],
   steps:[
    {y:-3000,t:'The Levant coast and inland',a:[[36,33.8,260,300]]},
-   {y:-800,t:'Phoenician colonies: Carthage, Cyprus, Sicily, Spain',a:[[10.3,36.8,220,300],[33,35,120,200],[-6,36.5,150,0]]}]},
+   {y:-800,t:'Phoenician colonies: Carthage, Cyprus, Sicily, Spain',a:[[10.3,36.8,220,300],[33,35,120,200],[-6,36.5,150,0]]}],
+  thick:{
+   beings:[
+    ['El','Father of the gods, the aged king, “creator of creatures”.'],
+    ['Baal (Hadad)','The storm god, who defeats Sea (Yam) and Death (Mot) and brings the rain.'],
+    ['Asherah (Athirat)','Mother of the gods, El’s consort.'],
+    ['Anat and Astarte','Warrior goddesses; Anat rescues Baal from Death.'],
+    ['Melqart, Eshmun, Tanit','City gods of Tyre and Sidon, and Carthage’s great goddess.']],
+   practice:[
+    ['Sacrifice and feasts','Offerings listed in the Ugarit ritual texts.'],
+    ['The marzeah','A religious banqueting club, also known from the Bible.'],
+    ['High places and standing stones','Open-air shrines with stone pillars (massebot).'],
+    ['Royal ancestor cult','The dead kings, the rapi’uma, invoked at Ugarit.']],
+   places:[
+    ['Ugarit (Ras Shamra)',35.78,35.6,'City whose tablets preserve the myths; temples of Baal and of Dagan.'],
+    ['Byblos',35.65,34.12,'Ancient temple city of the Lady of Byblos.'],
+    ['Tyre',35.2,33.27,'City of Melqart, mother city of Carthage.'],
+    ['Carthage',10.32,36.85,'Phoenician city in Africa, with the tophet of Baal Hammon and Tanit.']],
+   texts:[
+    ['The Baal Cycle, Kirta and Aqhat','Epic poems on clay tablets in Ugaritic alphabetic cuneiform.'],
+    ['Phoenician inscriptions','Dedications and royal texts across the Mediterranean.'],
+    ['Philo of Byblos','A Greek retelling of a Phoenician history of the gods, kept in quotations by Eusebius.']]}},
  {id:'ana',g:'ancient',name:'Anatolian religions',color:'#93774F',origin:[34.6,40],
   intro:'The religions of the Hittites, Hurrians and Phrygians in Anatolia, famous for the “thousand gods of Hatti” and later for the Mother Goddess Cybele.',
   rows:[{w:'First texts',d:'c. 1650 BCE',kind:'documented',t:'The Hittite archives at Hattusa include rituals, prayers and treaties sworn by the gods.'}],

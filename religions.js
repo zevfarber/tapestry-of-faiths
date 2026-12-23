@@ -423,8 +423,42 @@ window.RELIGIONS=[
    {y:-1500,t:'The Olmec heartland on the Gulf coast',a:[[-94.5,18,300]]},
    {y:-500,t:'Oaxaca and the Maya lowlands',a:[[-96.7,17,220,1550],[-89.5,17,450]]},
    {y:100,t:'Teotihuacan',a:[[-98.8,19.7,300,1550]]},
-   {y:1325,t:'The Aztec capital Tenochtitlan',a:[[-99,19.5,500,1550]]},
+   {y:1325,t:'The Aztecs in the Valley of Mexico (see Aztec religion)',a:[]},
    {y:1550,t:'After the conquest, Maya and Nahua communities keep many rites',a:[]}]},
+ {id:'azt',g:'ancient',parent:'mso',name:'Aztec (Mexica) religion',color:'#7D3C98',origin:[-99.13,19.43],
+  intro:'The religion of the Mexica of Tenochtitlan and the other Nahua peoples of central Mexico. The gods held the world in a balance that people kept with offerings, including their own blood and, at the great festivals, human lives. Time ran in sacred cycles, and the present world was the Fifth Sun.',
+  rows:[
+   {w:'Tenochtitlan founded',d:'1325 (traditional)',kind:'conventional',t:'Mexica tradition dates the founding to when the wanderers saw an eagle on a cactus on an island in Lake Texcoco; archaeology fits the early 14th century.'},
+   {w:'Spanish conquest',d:'1521',kind:'documented',t:'Tenochtitlan fell to Cortés and his Indigenous allies; the temples were destroyed and public worship banned.'},
+   {w:'The Templo Mayor rediscovered',d:'1978',kind:'documented',t:'Electricity workers found the great Coyolxauhqui stone in Mexico City, and the temple’s foundations were excavated.'}],
+  thick:{
+   beings:[
+    ['Huitzilopochtli','The Mexica’s own god of the sun and war, who led them to their island; born armed from Coatlicue to defeat his sister Coyolxauhqui.'],
+    ['Tlaloc','God of rain and of the mountains’ waters, whose shrine shared the summit of the Templo Mayor.'],
+    ['Quetzalcoatl','The feathered serpent, god of wind, learning and the priesthood, who in myth brought maize and remade humankind.'],
+    ['Tezcatlipoca','“Smoking mirror”, the powerful, unseen lord of night and fate, rival of Quetzalcoatl.'],
+    ['Coatlicue','“Serpent skirt”, the earth mother, whose great statue was dug up in Mexico City in 1790.'],
+    ['Xipe Totec','“Our lord the flayed one”, god of spring renewal and of goldsmiths.']],
+   practice:[
+    ['The calendars','A 260-day sacred count (tōnalpōhualli) and a 365-day year meshed into a 52-year cycle.'],
+    ['The New Fire','At the end of each 52-year cycle all fires were put out until priests kindled a new one on the Hill of the Star; the last was in 1507.'],
+    ['Offerings and sacrifice','Incense, flowers, food and the offerer’s own blood; at major festivals, war captives were sacrificed, as Spanish accounts and excavations both show.'],
+    ['The eighteen feasts','Each 20-day month of the year had its festival for particular gods.']],
+   places:[
+    ['Templo Mayor',-99.1318,19.4352,'The twin-temple pyramid of Huitzilopochtli and Tlaloc at the heart of Tenochtitlan.'],
+    ['Teotihuacan',-98.8435,19.6925,'Already a ruin, revered as the place where the gods made the Fifth Sun.'],
+    ['Cholula',-98.3019,19.0576,'The great pyramid and pilgrimage city of Quetzalcoatl.'],
+    ['Mount Tlaloc',-98.716,19.411,'Summit shrine where rulers came each year to pray for rain.'],
+    ['Malinalco',-99.494,18.952,'Temple carved into the living rock, for the eagle and jaguar warriors.']],
+   texts:[
+    ['Painted books','Screenfold books of the calendar and the gods; most were burned, and a few from central Mexico survive.'],
+    ['The Florentine Codex','Nahua scholars’ account of their own culture, in Nahuatl and Spanish, compiled with Bernardino de Sahagún and finished about 1577.'],
+    ['Legend of the Suns','A Nahuatl text of 1558 telling of the four worlds before this one.']]},
+  steps:[
+   {y:1325,t:'Tenochtitlan on its island in Lake Texcoco',a:[[-99.13,19.43,60,1550]]},
+   {y:1428,t:'The Triple Alliance of Tenochtitlan, Texcoco and Tlacopan',a:[[-99,19.5,180,1550]]},
+   {y:1500,t:'An empire from coast to coast, paying tribute to the gods of Tenochtitlan',a:[[-97.8,18.8,420,1550]]},
+   {y:1550,t:'Temples destroyed; Nahua communities keep many rites under Catholic forms',a:[]}]},
  {id:'and',g:'ancient',name:'Andean religion',color:'#B5651D',origin:[-77.5,-10.9],
   intro:'The religions of the Andes, from Caral and Chavín to the Inca, with sacred places called huacas, the sun god Inti and Pachamama, the earth.',
   rows:[

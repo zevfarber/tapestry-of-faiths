@@ -177,6 +177,7 @@ window.RELIGIONS=[
     ['Tantrāloka','Abhinavagupta’s great work of Kashmir Shaivism.']]},
   steps:[
    {y:-150,t:'Early linga worship in the south and north',a:[[79.5,13.6,150],[83,25.3,200]]},
+   {y:600,t:'The Nāyaṉmār sing at the temples of the Tamil country',a:[[79.3,10.9,240]]},
    {y:150,t:'The Pāśupata ascetics in Gujarat, linked in tradition to Lakulīśa',a:[[73.2,22.1,200]]},
    {y:600,t:'The Nāyaṉmār in the Tamil country; Shaiva kings in the south',a:[[79.3,11,260]]},
    {y:850,t:'Non-dual Shaivism in Kashmir',a:[[74.8,34.1,150]]},

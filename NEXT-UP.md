@@ -136,7 +136,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 93 | Name it | Modern Hindu movements | Ram Mohan Roy and the Brahmo Samaj, Dayananda and the Arya Samaj, Ramakrishna, Vivekananda (Chicago, 1893), ISKCON | added 23 Dec 2026 |
 | 94 | Name it | Modern Islamic movements | Ibn Abd al-Wahhab, Deoband and Bareilly, Muhammad Abduh, Hasan al-Banna; what each sought | added 23 Dec 2026 |
 | 95 | Name it | Japanese new religions | Ōmoto, Sōka Gakkai, Risshō Kōseikai, Seichō-no-Ie; Deguchi Nao, Makiguchi | added 23 Dec 2026 |
-| 96 | Name it | Korean new religions | Donghak and Cheondogyo (Choe Je-u, 1860), Jeungsanism, Won Buddhism | queued |
+| 96 | Name it | Korean new religions | Donghak and Cheondogyo (Choe Je-u, 1860), Jeungsanism, Won Buddhism | added 23 Dec 2026 |
 | 97 | Name it | Chinese salvationist sects | the White Lotus, Luo Qing's teaching, the Eternal Mother, Yiguandao | queued |
 | 98 | Name it | Radical and restorationist Protestant movements | Quakers (George Fox), Shakers (Ann Lee), Seventh-day Adventists (Ellen White), Jehovah's Witnesses, Christian Science | queued |
 | 99 | Name it | Spiritism and Umbanda | Allan Kardec (1857), Brazilian Spiritism, Chico Xavier, Umbanda (1908) | queued |

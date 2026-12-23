@@ -232,7 +232,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 165 | Name it | Saint Thomas Christians of Kerala | the Thomas tradition, the Synod of Diamper, the Malankara and Syro-Malabar churches | added 23 Dec 2026 |
 | 166 | Name it | Nichiren Buddhism | Nichiren, the Lotus Sutra and the daimoku, Soka Gakkai, Rissho Kosei-kai | added 23 Dec 2026 |
 | 167 | Name it | Shingon and esoteric Buddhism in Japan | Kukai, Mount Koya, the mandalas of the two realms | added 23 Dec 2026 |
-| 168 | Name it | Meitei religion of Manipur | Sanamahi, the maibi priestesses, Lai Haraoba | queued |
+| 168 | Name it | Meitei religion of Manipur | Sanamahi, the maibi priestesses, Lai Haraoba | added 23 Dec 2026 |
 | 169 | Name it | Ayyavazhi | Vaikundar, the Akilattirattu, the pathis of south Tamil Nadu | queued |
 | 170 | Name it | Yarsan (Ahl-e Haqq) | Sultan Sahak, the jam gatherings, the Kalam | queued |
 | 171 | Name it | Wahhabism and Salafism | Ibn Abd al-Wahhab, the Saudi alliance, modern Salafi currents | queued |

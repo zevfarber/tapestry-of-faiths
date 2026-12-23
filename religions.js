@@ -436,7 +436,8 @@ window.RELIGIONS=[
    {w:'Council of Chalcedon',d:'451',kind:'documented',t:'Defined Christ as one person in two natures. The Coptic, Syriac, Armenian and Ethiopian churches rejected it and became the Oriental Orthodox churches; the Church of the East in Persia had gone its own way after Ephesus (431).'},
    {w:'Clovis baptised',d:'c. 496–508',kind:'conventional',t:'The Frankish king takes Catholic baptism at Reims, joining the Franks to the Roman church rather than to the Arian Christianity of other Germanic kings.'},
    {w:'Charlemagne crowned emperor',d:'800',kind:'documented',t:'Pope Leo III crowns him in Rome on Christmas Day; Carolingian scholars copy and correct the Bible and the liturgy.'},
-   {w:'East and West part',d:'1054',kind:'conventional',t:'Papal legates and the patriarch of Constantinople excommunicate each other, a symbolic date for a split that grew over centuries.'}],
+   {w:'East and West part',d:'1054',kind:'conventional',t:'Papal legates and the patriarch of Constantinople excommunicate each other, a symbolic date for a split that grew over centuries.'},
+   {w:'The Council of Trent',d:'1545–1563',kind:'documented',t:'The Catholic Church answers the Reformation: it reaffirms its teaching and reforms the training of priests and bishops.'}],
   steps:[
    {y:30,t:'Jerusalem and Galilee',a:[[35.3,32.3,120]]},
    {y:40,t:'Antioch, where, Acts says, the followers were first called Christians',a:[[36.16,36.2,110]]},
@@ -462,6 +463,36 @@ window.RELIGIONS=[
    {y:1800,t:'Siberia and the rest of the Americas',a:[[90,58,1400],[-95,45,1500],[-62,-30,900]]},
    {y:1830,t:'Australia, New Zealand and the Pacific islands',a:[[145,-32,1100],[173,-41,400],[-160,-17,900]]},
    {y:1900,t:'Sub-Saharan Africa',a:[[25,-5,1500],[7,7,600],[30,-22,800]]}]},
+ {id:'pro',g:'living',parent:'chr',name:'Protestant Christianity',color:'#6E5A8A',origin:[12.65,51.87],
+  intro:'The churches that came out of the 16th-century Reformation in Western Europe: Lutheran, Reformed (Calvinist), Anglican and Anabaptist, and later Baptists, Methodists, Pentecostals and many more. They share the authority of Scripture over tradition, salvation by grace through faith, worship in the people’s own language, and the priesthood of all believers, while differing widely on sacraments and church order.',
+  rows:[
+   {w:'Luther’s Ninety-five Theses',d:'1517',kind:'documented',t:'Luther’s challenge to the sale of indulgences, spread by the printing press; the traditional start of the Reformation.'},
+   {w:'The Augsburg Confession',d:'1530',kind:'documented',t:'The Lutheran statement of faith presented to Emperor Charles V.'},
+   {w:'Geneva and the Reformed churches',d:'1536–1564',kind:'documented',t:'Calvin’s Institutes and his work in Geneva shape the Reformed churches of Switzerland, France, the Netherlands, Scotland and Hungary.'},
+   {w:'The Peace of Augsburg',d:'1555',kind:'documented',t:'Each German prince may choose Lutheran or Catholic faith for his land; Reformed and Anabaptists are left out.'},
+   {w:'The Peace of Westphalia',d:'1648',kind:'documented',t:'Ends the Thirty Years’ War and adds the Reformed to the recognised churches of the Empire.'}],
+  thick:{
+   beings:[
+    ['God the Trinity','As in all mainstream Christianity.'],
+    ['Christ alone','The one mediator; Protestants generally reject the invocation of saints.']],
+   practice:[
+    ['Preaching','The sermon on Scripture at the centre of worship.'],
+    ['Two sacraments','Baptism and the Lord’s Supper, understood very differently by Lutherans, Reformed and Anabaptists.'],
+    ['Congregational singing','Luther’s chorales, the Reformed metrical psalms, later hymns.'],
+    ['Bible in the vernacular','Luther’s German Bible (1534), Tyndale’s English, the King James Bible (1611).']],
+   places:[
+    ['Wittenberg',12.65,51.87,'Where Luther taught and the Reformation began.'],
+    ['Zurich',8.54,47.37,'Where Zwingli began the Swiss Reformation in 1519.'],
+    ['Geneva',6.14,46.2,'Calvin’s city, “the Protestant Rome”.'],
+    ['Canterbury',1.08,51.28,'Seat of the Church of England after the break with Rome in 1534.']],
+   texts:[
+    ['The Bible','Old and New Testaments, without the Apocrypha as Scripture.'],
+    ['Confessions','The Augsburg Confession, the Heidelberg Catechism, the Thirty-Nine Articles, the Schleitheim Confession.']]},
+  steps:[
+   {y:1520,t:'Saxony, Switzerland and the free cities',a:[[12,51.5,220],[8,47.2,120]]},
+   {y:1540,t:'Scandinavia, northern Germany and England',a:[[14,59,700],[10,53,300],[-1.5,52.5,300]]},
+   {y:1560,t:'Scotland, the Netherlands, and Reformed communities in France and Hungary',a:[[-4,56.5,200],[5.3,52.2,150],[2.5,46,250,1685],[21.6,47.5,200]]},
+   {y:1620,t:'English and Dutch colonies in North America',a:[[-72,42,350]]}]},
  {id:'eth',g:'living',parent:'chr',name:'Ethiopian Orthodox Tewahedo',color:'#B8862F',origin:[38.72,14.13],
   intro:'The church of Ethiopia, one of the Oriental Orthodox churches, Christian since the kingdom of Aksum in the 4th century. Its liturgy is in Ge’ez; it keeps a wider Bible, including Enoch and Jubilees, fasts some two hundred days a year, keeps the Sabbath alongside Sunday, and every church holds a tabot, a consecrated tablet of the Ark. Tewahedo, “made one”, names its belief in the single united nature of Christ.',
   rows:[

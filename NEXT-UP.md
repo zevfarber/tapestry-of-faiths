@@ -26,7 +26,7 @@ Six units a day until 4 Jan 2027 (0:13, 5:13, 9:13, 14:13, 17:13, 21:13 Israel t
 | 14 | Name it | Shona and Zulu religion, from "Bantu traditions" | Shona: Mwari, the mhondoro spirit mediums, Great Zimbabwe, the Matopos shrines, Nehanda; Zulu: uNkulunkulu, amadlozi, izangoma; figures: Mbuya Nehanda, Isaiah Shembe | added 23 Dec 2026 |
 | 15 | Period | Christianity, apostolic to Nicaea (30 - 325 CE) | Peter, James the brother of Jesus, Mary Magdalene, Ignatius of Antioch, Polycarp, Justin Martyr, Irenaeus, Origen, Tertullian, Perpetua, Antony of Egypt, Constantine | added 23 Dec 2026 |
 | 16 | Name it | Diné (Navajo) and Hopi religion | Diné: the Holy People, Changing Woman, the Blessingway, the four sacred mountains; Hopi: the katsinam, kivas, the Snake Dance, Oraibi | added 23 Dec 2026 |
-| 17 | Name it | Igbo religion and the Dogon | Igbo: Chukwu, Ala, the chi, Nri kingdom; Dogon: Amma, the Nommo, the Sigi festival, the Bandiagara cliffs | queued |
+| 17 | Name it | Igbo religion and the Dogon | Igbo: Chukwu, Ala, the chi, Nri kingdom; Dogon: Amma, the Nommo, the Sigi festival, the Bandiagara cliffs | added 23 Dec 2026 |
 | 18 | Period | Islam, Prophet and Rashidun (610 - 661 CE) | Khadija, Abu Bakr, Umar, Uthman, Aisha, Fatima, Bilal, Salman the Persian, Abu Dharr | queued |
 | 19 | Name it | Inca state religion and Andean practice | Inti, Viracocha, Pachamama, the huacas and ceques of Cusco, Coricancha, capacocha; Pachacamac oracle; Taki Onqoy (1560s) | queued |
 | 20 | Name it | Tengrism and Mongolian shamanism, from "Steppe religion and Tengri" | Tengri, Umay, Eje, the ovoo cairns; Burkhan Khaldun; figures: Kököchü (Teb Tengri), Chinggis Khan | queued |

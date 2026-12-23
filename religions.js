@@ -875,6 +875,55 @@ window.RELIGIONS=[
    {y:1600,t:'The Akan forest states',a:[[-1.6,6.4,280]]},
    {y:1701,t:'Asante, united under the Golden Stool',a:[[-1.8,6.8,320]]},
    {y:1730,t:'Akan traditions carried to Jamaica and Suriname by enslaved people',a:[[-77.3,18.1,90],[-55.2,4.8,80]]}]},
+ {id:'igb',g:'indigenous',parent:'waf',name:'Igbo religion (Odinani)',color:'#7A9A3A',origin:[7.03,6.0],
+  intro:'The religion of the Igbo of southeastern Nigeria, often called Odinani or Omenala. Chukwu, the great God, is far above; closer at hand are Ala, the earth, keeper of morality, the many alusi (deities), the ancestors, and each person’s chi, a personal spirit of destiny. For centuries the priest-kings of Nri held ritual authority across much of Igboland.',
+  rows:[
+   {w:'The Igbo-Ukwu bronzes',d:'9th–10th century',kind:'conventional',t:'Elaborate ritual bronzes and a burial of a priestly ruler, dated by radiocarbon, are often linked to the early Nri tradition.'},
+   {w:'Nri’s ritual authority ends',d:'1911',kind:'documented',t:'British officials forced the Eze Nri to give up his ritual powers.'},
+   {w:'The Arochukwu oracle destroyed',d:'1901–02',kind:'documented',t:'British forces blew up the shrine of Ibini Ukpabi, the oracle of the Aro.'}],
+  thick:{
+   beings:[
+    ['Chukwu','The great God and creator, source of all chi.'],
+    ['Ala (Ani)','The earth goddess, giver of fertility and keeper of morality; offences against her are “abominations”.'],
+    ['Amadioha','God of thunder and justice.'],
+    ['Chi','A personal spirit and destiny given to each person by Chukwu.'],
+    ['Ndichie','The ancestors, who watch over their descendants and may be reborn among them.']],
+   practice:[
+    ['Dibia','Diviner-healers who learn the will of the spirits.'],
+    ['Mbari','Houses of sculpture built for Ala as an offering, then left to decay.'],
+    ['Masquerades (mmanwu)','Masked spirits of the ancestors who appear at festivals and funerals.'],
+    ['New Yam festival (Iri ji)','Thanks to Ala and the ancestors at the harvest.']],
+   places:[
+    ['Nri',6.93,6.13,'Seat of the Eze Nri, priest-king who cleansed abominations and gave ritual titles.'],
+    ['Igbo-Ukwu',7.02,6.02,'Site of the bronzes.'],
+    ['Arochukwu',7.9,5.39,'Home of the oracle Ibini Ukpabi, consulted from across the region.']],
+   texts:[
+    ['Oral tradition','Proverbs, praise names and the lore of the dibia.']]},
+  steps:[
+   {y:900,t:'Igboland, with Nri’s ritual centre',a:[[7.2,5.9,200]]}]},
+ {id:'dog',g:'indigenous',parent:'waf',name:'Dogon religion',color:'#8B5A2B',origin:[-3.5,14.4],
+  intro:'The religion of the Dogon of the Bandiagara cliffs in Mali. Amma, the creator, made the world and the Nommo, spirits of water; the ancestors are honoured in shrines and through great mask ceremonies. The Hogon, an elder priest, serves Lebe, the ancestor of the earth.',
+  rows:[
+   {w:'Settlement of the cliffs',d:'c. 14th–15th century',kind:'conventional',t:'Dogon tradition tells of migration from the Mande lands; archaeology shows older peoples, the Tellem, at the cliffs before them.'},
+   {w:'The Sigi',d:'every 60 years; last 1967–73',kind:'documented',t:'A festival that passes from village to village over seven years to renew the world and honour the first ancestors.'},
+   {w:'Griaule’s accounts',d:'1931–1956',kind:'theoretical',t:'Marcel Griaule’s books, including the talks with Ogotemmêli, made Dogon cosmology famous. A later restudy (1991) found much of it, including claims about the star Sirius, not shared by other Dogon.'}],
+  thick:{
+   beings:[
+    ['Amma','The creator god, who made the world from a cosmic egg.'],
+    ['The Nommo','Twin spirits of water and the first ancestors’ teachers.'],
+    ['Lebe','The ancestor of the earth, served by the Hogon.'],
+    ['Binu','Spirits of ancestors honoured at clan shrines.']],
+   practice:[
+    ['The Hogon','An elder priest of Lebe who lives apart and keeps the purity of the community.'],
+    ['Masks (Awa society)','Masked dances, above all at the dama ceremony that sends the dead to the ancestors.'],
+    ['The Sigi','The sixty-year festival of renewal.']],
+   places:[
+    ['Bandiagara Escarpment',-3.6,14.35,'The cliffs where the villages stand; a World Heritage Site since 1989.'],
+    ['Sanga',-3.45,14.48,'Village where Griaule worked.']],
+   texts:[
+    ['Oral tradition','Myths and the secret language of the mask society.']]},
+  steps:[
+   {y:1400,t:'The Bandiagara cliffs and plateau',a:[[-3.5,14.4,130]]}]},
  {id:'vod',g:'indigenous',parent:'waf',name:'Vodun',color:'#2E7D7A',origin:[2.09,6.36],
   intro:'The religion of the Fon, Ewe and other Gbe-speaking peoples of Benin and Togo. The vodun are the powers of the world, sent by the creator pair Mawu-Lisa: Legba at the gate, Dan the serpent, Xevioso of thunder, Sakpata of the earth. Carried to Saint-Domingue, it became Haitian Vodou, and in Louisiana, Voodoo.',
   rows:[

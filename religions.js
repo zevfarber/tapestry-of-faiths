@@ -275,11 +275,38 @@ window.RELIGIONS=[
   rows:[
    {w:'First written myths',d:'712 and 720 CE',kind:'documented',t:'The Kojiki and the Nihon Shoki record the myths of the kami and the imperial line.'},
    {w:'Roots',d:'Before records',kind:'unknown',t:'Ritual objects from the Yayoi period (from c. 300 BCE) and older Jōmon figurines suggest early kami worship, but this is inferred from archaeology.'},
+   {w:'Kami and buddhas separated',d:'1868',kind:'documented',t:'The Meiji government ordered shrines and temples apart (shinbutsu bunri), and built State Shinto around the emperor.'},
+   {w:'The Shinto Directive',d:'1945',kind:'documented',t:'The Allied occupation ended state support for shrines; Shinto shrines became private religious bodies.'},
    {w:'When is “Shinto” a separate system?',d:'7th – 19th century',kind:'theoretical',t:'For most of history kami and buddhas were worshipped together. Some historians date a distinct Shinto to the Middle Ages; the state separated them by law in 1868.'}],
   steps:[
    {y:-3500,t:'Jōmon Japan: figurines and stone circles, beliefs unknown',a:[[138,37,550]]},
    {y:-300,t:'Yayoi rice farmers and their rituals',a:[[134,34.5,400]]},
-   {y:700,t:'Shrines across the islands, under the imperial court',a:[[137.5,36.5,600]]}]},
+   {y:700,t:'Shrines across the islands, under the imperial court',a:[[137.5,36.5,600]]},
+   {y:1870,t:'Shrines in Hokkaido as Japanese settlement spreads',a:[[143,43.5,250]]},
+   {y:1900,t:'State shrines in Taiwan and Korea under Japanese rule, until 1945',a:[[121,23.7,150,1945],[127,37.5,250,1945]]}],
+  thick:{
+   beings:[
+    ['Amaterasu Ōmikami','The sun goddess, ancestor of the imperial line, enshrined at Ise.'],
+    ['Ōkuninushi','Lord of the land, who gave up rule of Japan to Amaterasu’s line; enshrined at Izumo.'],
+    ['Inari','Kami of rice and prosperity, whose messengers are foxes; the most widely enshrined kami.'],
+    ['Hachiman','Kami of archers and warriors, identified with the emperor Ōjin and honoured also as a bodhisattva.'],
+    ['Susanoo','Storm god, Amaterasu’s unruly brother, who slew the eight-headed serpent.'],
+    ['Local kami','Spirits of mountains, rocks, trees, ancestors and great people; “eight million kami”.']],
+   practice:[
+    ['Purification (harae, misogi)','Washing hands and mouth at the shrine, and rites that remove pollution.'],
+    ['Matsuri','Festivals in which the kami ride through the streets in a portable shrine (mikoshi).'],
+    ['Torii and shimenawa','Gates and rice-straw ropes that mark sacred space.'],
+    ['Shikinen sengū','At Ise the main shrines are rebuilt every twenty years; the 62nd rebuilding was in 2013.']],
+   places:[
+    ['Ise Jingū',136.73,34.46,'The shrines of Amaterasu (Naikū) and of Toyouke, kami of food (Gekū).'],
+    ['Izumo Taisha',132.69,35.4,'Shrine of Ōkuninushi, where the kami gather in the tenth month.'],
+    ['Fushimi Inari Taisha',135.77,34.97,'Head Inari shrine, with thousands of red torii up Mount Inari; founded in 711 in tradition.'],
+    ['Usa Jingū',131.37,33.53,'Head shrine of Hachiman in Kyushu.'],
+    ['Kumano Sanzan',135.77,33.84,'Three great shrines in the mountains of the Kii peninsula, reached by the Kumano Kodō pilgrimage.'],
+    ['Itsukushima',132.32,34.3,'Shrine on the sea, with a torii standing in the water.']],
+   texts:[
+    ['Kojiki (712) and Nihon Shoki (720)','The myths of the kami and the early emperors.'],
+    ['Engishiki (927)','Court rules that list some 2,800 shrines and the norito prayers.']]}},
  {id:'chr',g:'living',name:'Christianity',color:'#8E3B76',origin:[35.2,31.8],
   intro:'The religion centred on Jesus of Nazareth, which began as a movement within Second Temple Judaism.',
   rows:[

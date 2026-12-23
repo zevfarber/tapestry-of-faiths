@@ -160,7 +160,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 113 | Name it | Kalasha and Nuristani religion | the Kalasha of Chitral, their festivals, Imra and the gods of Kafiristan before 1896 | added 23 Dec 2026 |
 | 114 | Name it | Caribbean Afro-Protestant and Creole traditions | Revival Zion and Kumina in Jamaica, Spiritual Baptists of Trinidad, Garifuna dügü, Obeah | added 23 Dec 2026 |
 | 115 | Name it | Hmong, Karen and highland Southeast Asian religion | Hmong shamanism and ancestor rites, Karen prophetic movements, the Zomi | added 23 Dec 2026 |
-| 116 | Name it | Hellenistic mystery cults | Eleusis, Isis abroad, Cybele and Attis, Mithras; what the sources do and do not tell | queued |
+| 116 | Name it | Hellenistic mystery cults | Eleusis, Isis abroad, Cybele and Attis, Mithras; what the sources do and do not tell | added 23 Dec 2026 |
 
 ## Round 10 (drafted 23 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |

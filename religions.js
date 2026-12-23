@@ -623,12 +623,40 @@ window.RELIGIONS=[
   intro:'The religion of Sumer, Akkad, Babylon and Assyria: Anu, Enlil, Enki, Inanna/Ishtar, and later Marduk and Ashur, each god at home in a city temple.',
   rows:[
    {w:'First temples',d:'c. 5000 BCE',kind:'conventional',t:'Excavated temples at Eridu, rebuilt on the same spot for millennia, are dated by archaeology.'},
-   {w:'First texts',d:'c. 3200 BCE',kind:'documented',t:'Archaic tablets from Uruk include lists of gods and offerings.'}],
+   {w:'First texts',d:'c. 3200 BCE',kind:'documented',t:'Archaic tablets from Uruk include lists of gods and offerings.'},
+   {w:'Marduk becomes king of the gods',d:'c. 1100 BCE',kind:'conventional',t:'The Enuma Elish, recited at the Babylonian new year, tells how Marduk defeated Tiamat and was made king; many scholars date it to the reign of Nebuchadnezzar I, who brought Marduk’s statue home from Elam.'},
+   {w:'The akitu festival',d:'1st millennium BCE',kind:'documented',t:'The twelve-day new year rite in Babylon, when the king took Marduk’s hand and the gods’ statues came in procession.'},
+   {w:'Babylon falls to Cyrus',d:'539 BCE',kind:'documented',t:'Nabonidus’s devotion to the moon god Sin had angered Marduk’s priests; Cyrus presents himself as Marduk’s choice.'}],
   steps:[
    {y:-3500,t:'Sumer, the cities of the southern plain',a:[[46,31.3,300,100]]},
    {y:-2300,t:'Akkad and the middle Euphrates',a:[[43.5,33.8,350,100]]},
    {y:-1800,t:'Assyria in the north',a:[[43.2,36.2,250,-600]]},
-   {y:100,t:'Last cuneiform tablets (c. 75 CE); the moon god of Harran is worshipped until the 11th century',a:[[39,36.9,100,1050]]}]},
+   {y:100,t:'Last cuneiform tablets (c. 75 CE); the moon god of Harran is worshipped until the 11th century',a:[[39,36.9,100,1050]]}],
+  thick:{
+   beings:[
+    ['Anu (An)','The sky, father of the gods, at home in Uruk.'],
+    ['Enlil','Lord Wind, king of the gods for the Sumerians, at Nippur.'],
+    ['Enki (Ea)','God of the sweet waters, wisdom and craft, at Eridu.'],
+    ['Inanna (Ishtar)','Goddess of love and war, the morning and evening star, at Uruk.'],
+    ['Nanna (Sin), Utu (Shamash)','Moon at Ur and Harran; Sun and justice at Larsa and Sippar.'],
+    ['Marduk and Ashur','City gods of Babylon and Assur who rose to rule the gods.']],
+   practice:[
+    ['The temple as the god’s house','Statues were fed, washed and clothed each day by priests.'],
+    ['Divination','Reading the livers of sheep, the stars and omens of every kind.'],
+    ['Lament and incantation','Priests sang to calm angry gods and drove out demons with spells.'],
+    ['Ziggurats','Stepped temple towers rising from the city.']],
+   places:[
+    ['Nippur',45.23,32.13,'City of Enlil, the religious centre of Sumer.'],
+    ['Uruk',45.64,31.32,'City of Anu and Inanna, with the Eanna temple.'],
+    ['Ur',46.1,30.96,'City of Nanna, with its great ziggurat.'],
+    ['Eridu',45.99,30.82,'City of Enki, the first city in Sumerian myth.'],
+    ['Babylon',44.42,32.54,'City of Marduk, with the Esagila temple and the Etemenanki ziggurat.'],
+    ['Assur',43.26,35.46,'City of the god Ashur.']],
+   texts:[
+    ['The Epic of Gilgamesh','From Sumerian poems to the standard Babylonian version.'],
+    ['Enuma Elish','The Babylonian creation epic.'],
+    ['Atrahasis','The story of the flood.'],
+    ['Hymns of Enheduanna','To Inanna, the earliest authored literature known.']]}},
  {id:'ela',g:'ancient',name:'Elamite religion',color:'#8A7A55',origin:[48.3,32.2],
   intro:'The religion of Elam in southwest Iran, with gods such as Inshushinak and Humban.',
   rows:[{w:'First texts',d:'c. 3000 BCE',kind:'documented',t:'Proto-Elamite tablets begin then, though most religious detail comes from later inscriptions.'}],

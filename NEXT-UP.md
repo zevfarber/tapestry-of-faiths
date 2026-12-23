@@ -69,7 +69,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 ## Round 4 (drafted 23 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
-| 45 | Name it | Mesopotamian religion by city | Enlil at Nippur, Inanna at Uruk, Nanna at Ur, Marduk at Babylon, Ashur; the akitu festival; figures: Enheduanna (if not in), Gudea, Nabonidus | queued |
+| 45 | Name it | Mesopotamian religion by city | Enlil at Nippur, Inanna at Uruk, Nanna at Ur, Marduk at Babylon, Ashur; the akitu festival; figures: Enheduanna (if not in), Gudea, Nabonidus | added 23 Dec 2026 |
 | 46 | Period | Buddhism, Mahayana and the Silk Road (100 - 800 CE) | Nagarjuna, Asanga, Vasubandhu, Kumarajiva, Faxian, Bodhidharma, Xuanzang, Shantideva; Gandhara, Dunhuang, Nalanda | queued |
 | 47 | Name it | Celtic religion named: Gaul, Britain and Ireland | Lugus, Taranis, Epona, Brigid, the Morrígan; druids; Newgrange as a later sacred site, Alesia, the Coligny calendar | queued |
 | 48 | Period | Sikhism, the ten Gurus (1469 - 1708) | Guru Angad, Amar Das, Ram Das, Arjan (Adi Granth 1604), Hargobind, Tegh Bahadur, Gobind Singh; Amritsar, Anandpur | queued |

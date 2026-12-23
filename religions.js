@@ -115,7 +115,10 @@ window.RELIGIONS=[
   intro:'The stream of Hinduism devoted to Vishnu, who descends to the world in his avatars, above all Rama and Krishna, together with his consort Lakshmi. Its many schools (sampradāyas) teach bhakti, loving devotion, as the way to God.',
   rows:[
    {w:'First dated evidence',d:'c. 110 BCE',kind:'documented',t:'The Heliodorus pillar at Besnagar (Vidisha) records a Greek envoy who calls himself a bhāgavata, a devotee of Vāsudeva, god of gods.'},
-   {w:'Devotion in the Tamil south',d:'c. 6th–9th century CE',kind:'conventional',t:'The twelve Āḻvār poet-saints sing to Vishnu in Tamil; their hymns are gathered in the Nālāyira Divya Prabandham around the 10th century.'}],
+   {w:'Devotion in the Tamil south',d:'c. 6th–9th century CE',kind:'conventional',t:'The twelve Āḻvār poet-saints sing to Vishnu in Tamil; their hymns are gathered in the Nālāyira Divya Prabandham around the 10th century.'},
+   {w:'The Jñāneśvarī',d:'1290 CE',kind:'conventional',t:'Jñāneśvar’s Marathi commentary on the Bhagavad Gita, dated by its own closing verses; it starts the Vārkarī poet-saints’ line.'},
+   {w:'Devotion in the north',d:'15th–17th century',kind:'conventional',t:'Poets sing to Rama and Krishna in the spoken languages: Kabir and Ravidas to God without form (nirguṇa), Surdas, Mirabai and Tulsidas to God with form (saguṇa). Many poems under their names were added later.'},
+   {w:'Vallabha’s Path of Grace',d:'c. 1490s',kind:'conventional',t:'Vallabha teaches the Puṣṭimārga, service to the child Krishna as Śrīnāthjī, which spread among the merchants of Gujarat and Rajasthan.'}],
   thick:{
    beings:[
     ['Vishnu (Nārāyaṇa)','The preserver, who sleeps on the serpent Ananta on the cosmic ocean and descends in avatars when order (dharma) declines.'],
@@ -132,7 +135,10 @@ window.RELIGIONS=[
     ['Tirumala (Tirupati)',79.35,13.68,'Hill temple of Venkateśvara, among the most visited shrines in the world.'],
     ['Vrindavan',77.7,27.58,'The forest of Krishna’s youth, rediscovered as a pilgrimage land by Chaitanya’s followers in the 16th century.'],
     ['Puri',85.82,19.8,'Temple of Jagannātha, whose great chariot festival (Ratha Yatra) draws pilgrims each summer.'],
-    ['Pandharpur',75.33,17.68,'Shrine of Viṭhobā, goal of the Vārkarī pilgrimage of Maharashtra.']],
+    ['Pandharpur',75.33,17.68,'Shrine of Viṭhobā, goal of the Vārkarī pilgrimage of Maharashtra.'],
+    ['Alandi and Dehu',73.85,18.7,'The samādhi of Jñāneśvar at Alandi and Tukaram’s village of Dehu, from which the palanquins set out each year on the walk to Pandharpur.'],
+    ['Nathdwara',73.82,24.93,'Temple of Śrīnāthjī, the Krishna image of Vallabha’s followers, brought here from Govardhan in 1672.'],
+    ['Majuli',94.2,26.95,'River island in the Brahmaputra with the satras, monasteries of Sankardev’s devotion, where his dance-dramas are still performed.']],
    texts:[
     ['Bhagavad Gita','Krishna’s teaching to Arjuna, part of the Mahābhārata.'],
     ['Bhāgavata Purāṇa','The life of Krishna and the lore of devotion, usually dated to about the 9th–10th century CE.'],
@@ -142,7 +148,9 @@ window.RELIGIONS=[
    {y:-150,t:'Devotees of Vāsudeva at Vidisha and Mathura',a:[[77.8,23.5,180],[77.7,27.5,150]]},
    {y:600,t:'The Āḻvārs in the Tamil country',a:[[79,11,250]]},
    {y:1100,t:'Ramanuja’s Śrīvaiṣṇava school at Srirangam; Madhva’s in Karnataka',a:[[78.7,10.9,200],[74.8,13.3,130]]},
-   {y:1300,t:'Vārkarī devotion in Maharashtra',a:[[75.3,18,200]]},
+   {y:1290,t:'Vārkarī devotion in Maharashtra',a:[[75.3,18,200]]},
+   {y:1450,t:'Ramananda’s followers and the sants of Varanasi',a:[[83,25.3,150]]},
+   {y:1500,t:'Sankardev’s devotion in Assam',a:[[92.5,26.4,180]]},
    {y:1500,t:'Chaitanya in Bengal and Puri; Vrindavan and the Hindi bhakti poets',a:[[88,23.4,220],[85.8,19.8,120],[78.5,27,320]]},
    {y:1966,t:'ISKCON carries Gauḍīya Vaishnavism to the West and the world',a:[[-74,40.7,90],[-0.1,51.5,70],[-118.3,34,70]]}]},
  {id:'sha',g:'living',parent:'hin',name:'Shaiva tradition',color:'#6B5B95',origin:[79.5,13.6],

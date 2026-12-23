@@ -68,13 +68,35 @@ window.RELIGIONS=[
   intro:'The religion founded on the teaching of Zarathustra, centred on Ahura Mazda, the Wise Lord.',
   rows:[
    {w:'Roots: Zarathustra',d:'c. 1500 – c. 500 BCE',kind:'theoretical',t:'Proposed dates span a thousand years. The Gathas, his hymns, are in a language close to that of the Rigveda, which leads many scholars to c. 1200–1000 BCE.'},
-   {w:'Royal worship of Ahura Mazda',d:'c. 520 BCE',kind:'documented',t:'Darius I credits Ahura Mazda in the Behistun inscription. Whether the Achaemenid kings were Zoroastrian in the later sense is debated.'}],
+   {w:'Royal worship of Ahura Mazda',d:'c. 520 BCE',kind:'documented',t:'Darius I credits Ahura Mazda in the Behistun inscription. Whether the Achaemenid kings were Zoroastrian in the later sense is debated.'},
+   {w:'Offerings at Persepolis',d:'509–494 BCE',kind:'documented',t:'The Persepolis Fortification Tablets record royal supplies for Ahura Mazda alongside Elamite and other gods, a mixed royal religion.'},
+   {w:'Kartir’s inscriptions',d:'late 3rd century CE',kind:'documented',t:'The Sasanian high priest records founding fire temples and persecuting Jews, Christians, Buddhists, Hindus, Manichaeans and others.'},
+   {w:'The Avesta written down',d:'5th–6th century CE',kind:'conventional',t:'A special alphabet was invented to write the long-memorised Avestan texts. The oldest surviving manuscript dates from 1323.'}],
   steps:[
    {y:-1000,t:'Eastern Iran and Central Asia',a:[[64,37,420,700]]},
    {y:-550,t:'The Persian Empire: Iran and beyond',a:[[53,32,850,700]]},
    {y:224,t:'State religion of the Sasanian Empire',a:[[47,35,500,700]]},
    {y:700,t:'After the Arab conquest, a shrinking minority around Yazd and Kerman',a:[[55,31,260]]},
-   {y:936,t:'The Parsis settle in Gujarat (traditional date)',a:[[72.8,20.5,180]]}]},
+   {y:936,t:'The Parsis settle in Gujarat (traditional date)',a:[[72.8,20.5,180]]}],
+  thick:{
+   beings:[
+    ['Ahura Mazda','The Wise Lord, creator of all that is good.'],
+    ['The Amesha Spentas','Six (with Ahura Mazda, seven) holy immortals: Good Mind, Best Truth, Desirable Dominion, Holy Devotion, Wholeness and Immortality.'],
+    ['Mithra and Anahita','Yazatas, beings worthy of worship: Mithra of the covenant and the sun, Anahita of the waters.'],
+    ['Angra Mainyu (Ahriman)','The Hostile Spirit, source of evil, to be defeated at the end of time.']],
+   practice:[
+    ['The sacred fire','Kept burning in fire temples as the sign of Ahura Mazda’s light and truth.'],
+    ['Good thoughts, good words, good deeds','The core of the ethic.'],
+    ['Sudreh and kusti','The sacred shirt and cord given at initiation, retied in daily prayer.'],
+    ['Purity laws','Keeping earth, water and fire from the pollution of death; the dead were exposed to birds.']],
+   places:[
+    ['Naqsh-e Rustam',52.87,29.99,'Rock tombs of Darius and his successors, Sasanian reliefs and the Ka’ba-ye Zartosht tower with Kartir’s inscription.'],
+    ['Takht-e Soleyman',47.24,36.6,'Site of Adur Gushnasp, one of the three great fires of the Sasanian empire.'],
+    ['Yazd',54.36,31.9,'Centre of Iran’s Zoroastrians, with the Atash Behram fire.'],
+    ['Udvada',72.87,20.48,'Home of the Iranshah fire of the Parsis in Gujarat.']],
+   texts:[
+    ['The Avesta','Gathas of Zarathustra and later hymns and liturgies, in Avestan.'],
+    ['Middle Persian books','The Denkard, Bundahishn and others, written down in the 9th–10th centuries.']]}},
  {id:'jai',g:'living',name:'Jainism',color:'#C0567A',origin:[85.4,25.4],
   intro:'The religion of the Jinas, teachers who conquered attachment, with a strict ethic of non-harm. Mahavira is the 24th Jina of the present age.',
   rows:[

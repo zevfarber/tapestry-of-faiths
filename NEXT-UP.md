@@ -40,7 +40,7 @@ Six units a day until 4 Jan 2027 (0:13, 5:13, 9:13, 14:13, 17:13, 21:13 Israel t
 | 24 | Period | Christianity, Late Antiquity (325 - 600 CE) | Athanasius, the Cappadocians, Jerome, Ambrose, Antony and the desert monks, Ephrem, Benedict, Gregory the Great; Nicaea, Chalcedon; Syriac and Coptic churches | added 23 Dec 2026 |
 | 25 | Name it | Haudenosaunee religion, from "Native North American traditions" | Sky Woman, the Creator and the Great Law, the Longhouse, Midwinter ceremony; Onondaga; figures: the Peacemaker, Hiawatha, Handsome Lake | added 23 Dec 2026 |
 | 26 | Name it | Shinto shrines by name | Amaterasu and Ise, Izumo, Inari and Fushimi, Hachiman, Kumano, kami and matsuri; figures: Motoori Norinaga, Hirata Atsutane | added 23 Dec 2026 |
-| 27 | Period | Islam, Umayyad and early Abbasid (661 - 945 CE) | Husayn and Karbala, Hasan al-Basri, Ja'far al-Sadiq, Abu Hanifa, Malik, al-Shafi'i, Ibn Hanbal, Rabi'a, al-Bukhari | queued |
+| 27 | Period | Islam, Umayyad and early Abbasid (661 - 945 CE) | Husayn and Karbala, Hasan al-Basri, Ja'far al-Sadiq, Abu Hanifa, Malik, al-Shafi'i, Ibn Hanbal, Rabi'a, al-Bukhari | added 23 Dec 2026 |
 | 28 | Name it | Mapuche religion | Ngenechen, the machi, the rewe, ngillatun; Wallmapu; figures: machi of record | queued |
 | 29 | Period | Daoism, Celestial Masters to Shangqing (142 - 600 CE) | Zhang Daoling, Ge Hong, Yang Xi, Tao Hongjing, Kou Qianzhi, Lu Xiujing; Mount Mao, Mount Longhu | queued |
 | 30 | Name it | Inuit religion | Sedna (Nuliajuk), the angakkuq, the soul and the hunt, tupilaq; Nunavut and Greenland; figure: Uvavnuk (song of record) | queued |

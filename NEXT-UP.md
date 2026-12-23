@@ -55,7 +55,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 |---|------|------|-----------------------------------------------------------|--------|
 | 33 | Name it | Ainu religion, from "Arctic and Siberian traditions" | the kamuy, Kamuy Fuchi of the hearth, inau, iyomante (sending back the bear), the kotan; Hokkaido and Sakhalin; figure: Chiri Yukie and the Ainu yukar | added 23 Dec 2026 |
 | 34 | Period | Judaism, medieval (1040 - 1500 CE) | Rashi, the Tosafists, Ibn Gabirol, Judah Halevi, Ibn Ezra, Nahmanides, Moses de León and the Zohar, Gersonides, Hasdai Crescas; Ashkenaz, Sefarad, Provence | added 23 Dec 2026 |
-| 35 | Name it | Bon, from "Buddhism" and Tibetan religion | Tonpa Shenrab, Mount Kailash, Zhangzhung, Menri monastery; Shardza Tashi Gyaltsen | queued |
+| 35 | Name it | Bon, from "Buddhism" and Tibetan religion | Tonpa Shenrab, Mount Kailash, Zhangzhung, Menri monastery; Shardza Tashi Gyaltsen | added 23 Dec 2026 |
 | 36 | Period | Sufism (750 - 1300 CE) | Rabi'a al-Adawiyya, al-Junayd, al-Hallaj, al-Qushayri, al-Ghazali, Abd al-Qadir al-Jilani, Ibn Arabi, Rumi (already in), the first orders | queued |
 | 37 | Name it | Greek religion by sanctuary | Delphi and the Pythia, Olympia, Eleusis and the Mysteries, Dodona, Epidaurus; the Panathenaia; figures: Hesiod, Pindar, Pausanias | queued |
 | 38 | Name it | Guaraní and Tupi religion, from "Amazonian and South American traditions" | Ñande Ru, Tupã, the Land without Evil (yvy marã'eỹ), the shaman-prophets (karaí); the Jesuit reductions | queued |

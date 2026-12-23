@@ -235,6 +235,37 @@ window.RELIGIONS=[
    {y:1050,t:'Theravada in Burma, then Thailand, Laos and Cambodia',a:[[97,20,420],[102,15,500]]},
    {y:1200,t:'Nearly gone from India after the fall of its monasteries',a:[]},
    {y:1578,t:'Mongolia',a:[[104,47,650]]}]},
+ {id:'bon',g:'living',name:'Bon (Yungdrung Bon)',color:'#5D4E8C',origin:[81.3,31.07],
+  intro:'The religion of Tibet that traces itself not to the Buddha Shakyamuni but to Tonpa Shenrab Miwoche, the teacher of Olmo Lungring, and to the ancient kingdom of Zhangzhung around Mount Kailash. Yungdrung (“eternal”) Bon shares much with Tibetan Buddhism, monasteries, a canon, Dzogchen meditation, yet holds its own lineages, deities and history. Bonpos circle sacred places anticlockwise.',
+  rows:[
+   {w:'Before Buddhism',d:'before the 7th century',kind:'theoretical',t:'Early Tibetan rites for kings and the dead were later called “bon”. How much of later Bon goes back to them is debated by scholars; Bonpos hold their teaching is far older than Buddhism in Tibet.'},
+   {w:'Zhangzhung conquered',d:'c. 644',kind:'conventional',t:'The Tibetan empire absorbed the western kingdom; Bon tradition remembers persecution under later kings.'},
+   {w:'Scriptures recovered',d:'1017',kind:'conventional',t:'Tradition dates the finding of hidden texts by Shenchen Luga, start of organised Yungdrung Bon with its own canon (Kangyur and Katen).'},
+   {w:'Menri monastery',d:'1405; refounded 1967',kind:'documented',t:'Founded in Tsang by Nyammé Sherab Gyaltsen; after 1959 its abbot’s seat was refounded in exile at Dolanji, India.'}],
+  thick:{
+   beings:[
+    ['Kuntu Zangpo','The primordial buddha, the ground of all.'],
+    ['Satrig Ersang','Great mother of wisdom.'],
+    ['Shenlha Okar','The god of compassion, white light.'],
+    ['Tonpa Shenrab','The teacher who brought Bon to the world.'],
+    ['Local spirits','Mountain gods, nagas (klu) and other beings of the land, honoured and pacified.']],
+   practice:[
+    ['Dzogchen','“Great Perfection” meditation, taught in the Zhangzhung Nyengyu lineage.'],
+    ['Anticlockwise circling','Of temples, stupas and sacred mountains.'],
+    ['Monastic study','Debate and a geshe degree, as in Buddhist monasteries.'],
+    ['Rituals for the land','Offerings, smoke (sang) and prayer flags to please the spirits of place.']],
+   places:[
+    ['Mount Kailash (Yungdrung Gutsek)',81.31,31.07,'“Nine-storey swastika mountain”, axis of the world for Bonpos.'],
+    ['Lake Manasarovar',81.45,30.67,'Sacred lake below Kailash.'],
+    ['Menri, Dolanji',77.1,30.88,'The main Bon monastery in exile, in Himachal Pradesh.'],
+    ['Dolpo',82.9,29.1,'Region of Nepal with old Bon villages and monasteries.']],
+   texts:[
+    ['The Bon Kangyur and Katen','The canon of words of Tonpa Shenrab and of later masters.'],
+    ['Zijid','The great biography of Tonpa Shenrab.']]},
+  steps:[
+   {y:600,t:'Zhangzhung in western Tibet, around Kailash',a:[[81.5,31.5,350]]},
+   {y:1050,t:'Across Tibet, strongest in the west and in Kham and Amdo',a:[[89,31,650],[100,32,300]]},
+   {y:1960,t:'Exile communities in India and Nepal',a:[[77.1,30.9,50],[82.9,29.1,90]]}]},
  {id:'chf',g:'living',name:'Chinese religion',color:'#A8553A',origin:[114.3,36.1],
   intro:'The worship of ancestors, Heaven, gods of place and craft, and many local deities that runs through Chinese history beside Confucianism, Daoism and Buddhism. Today it is often called Chinese folk religion.',
   rows:[

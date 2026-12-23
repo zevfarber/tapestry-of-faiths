@@ -469,6 +469,37 @@ window.RELIGIONS=[
    {y:1200,t:'North India and Bengal',a:[[76,28,550],[89.5,24,280]]},
    {y:1400,t:'Malaysia and Indonesia',a:[[106,-2,900]]},
    {y:1400,t:'The Balkans, under the Ottomans',a:[[21,42.5,330]]}]},
+ {id:'suf',g:'living',parent:'isl',name:'Sufism',color:'#3E9E6E',origin:[44.4,33.3],
+  intro:'The inward path of Islam: seeking closeness to God through remembrance (dhikr), discipline of the self and love. Early ascetics of Basra and Baghdad became the teachers of a tradition that, from the 12th century, gathered into orders (tariqas) with chains of masters reaching back to the Prophet, and spread Islam through lodges and saints’ shrines from Morocco to Indonesia.',
+  rows:[
+   {w:'The word “Sufi”',d:'8th–9th century',kind:'conventional',t:'Probably from suf, wool, the rough garment of ascetics. The Baghdad circle around al-Junayd gives the tradition its classic form.'},
+   {w:'The execution of al-Hallaj',d:'922',kind:'documented',t:'The mystic who cried “I am the Truth” was put to death in Baghdad; later Sufis argued over him for centuries.'},
+   {w:'Handbooks of the path',d:'10th–11th century',kind:'documented',t:'Al-Sarraj, al-Kalabadhi and al-Qushayri (Risala, 1045) set out Sufi teaching within Sunni law and theology; al-Ghazali’s Revival of the Religious Sciences joins them.'},
+   {w:'The orders',d:'12th–13th century',kind:'conventional',t:'The Qadiri, Suhrawardi, Chishti, Shadhili, Mevlevi and other orders form around founding masters, usually after their deaths.'}],
+  thick:{
+   beings:[
+    ['God (Allah)','The one Beloved, whose nearness is the goal of the path.'],
+    ['The Prophet','Source of every chain of initiation.'],
+    ['The friends of God (awliya)','Saints whose blessing (baraka) lives on at their tombs.']],
+   practice:[
+    ['Dhikr','Remembrance of God by repeating His names, aloud or silently.'],
+    ['Sama','Listening to music and poetry; the Mevlevi turn in it.'],
+    ['Master and disciple','The shaykh guides the murid along the stations of the path.'],
+    ['Ziyara','Visiting saints’ shrines and their festivals (urs).']],
+   places:[
+    ['Baghdad',44.4,33.3,'Home of al-Junayd, al-Hallaj and Abd al-Qadir al-Jilani.'],
+    ['Ajmer',74.63,26.46,'Shrine of Mu’in al-Din Chishti, among the most visited in South Asia.'],
+    ['Konya',32.5,37.87,'Tomb of Rumi and centre of the Mevlevi order.'],
+    ['Damascus',36.3,33.51,'Tomb of Ibn Arabi.']],
+   texts:[
+    ['The Risala of al-Qushayri','Classic handbook of the path.'],
+    ['The Revival of the Religious Sciences','Al-Ghazali’s great work.'],
+    ['The Meccan Revelations and Bezels of Wisdom','Ibn Arabi’s works.'],
+    ['The Masnavi','Rumi’s poem, “the Qur’an in Persian”.']]},
+  steps:[
+   {y:850,t:'Baghdad and Basra, and Khurasan',a:[[44.4,33,200],[58.8,36.2,250]]},
+   {y:1150,t:'Lodges and orders spread through the Islamic world',a:[[45,33,900],[-5,33,450]]},
+   {y:1230,t:'Into India with the Chishtis, and Anatolia',a:[[76,27,450],[32.5,38,300]]}]},
  {id:'sik',g:'living',name:'Sikhism',color:'#1F8FB0',origin:[75,31.5],
   intro:'The religion founded on the teaching of Guru Nanak and the nine Gurus who followed him, in the Punjab.',
   rows:[

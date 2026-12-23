@@ -193,3 +193,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 138 | Name it | Western Desert and Kimberley Aboriginal religion | the Wandjina, Tjukurpa at Uluru, the Pintupi | queued |
 | 139 | Name it | Kongo Christianity and the Antonians | Afonso I, Kimpa Vita (1704–1706), Kongo Catholic kingship | queued |
 | 140 | Name it | Hellenistic Judaism | Alexandria, the Septuagint, Philo, Elephantine | queued |
+
+## Round 12 (drafted 23 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 141 | Name it | Tibetan schools | Nyingma, Sakya, Kagyu, Gelug, Jonang; Padmasambhava, Milarepa, the Dalai and Panchen Lamas | queued |
+| 142 | Name it | Ismaili branches | the Fatimids, Alamut and the Nizaris, the Aga Khans, the Bohras | queued |
+| 143 | Name it | Zaydis and the Twelver centres | the Zaydi imams of Yemen, Najaf and Qom, the marjaʿ system | queued |
+| 144 | Name it | Islamic movements of South Asia | Deoband, the Barelvis, the Tablighi Jamaat | queued |
+| 145 | Name it | Hindu reform movements | Brahmo Samaj, Arya Samaj, the Ramakrishna Mission, Swaminarayan | queued |
+| 146 | Name it | Sant and Baul traditions | Kabirpanth, Ravidassia, Radhasoami, the Bauls and Lalon | queued |
+| 147 | Name it | Medieval Christian dissent | Waldensians, Lollards, Hussites; Valdes, Wyclif, Hus | queued |
+| 148 | Name it | Eastern Catholic churches | Maronites, Ukrainian Greek Catholics, Chaldeans, Melkites | queued |
+| 149 | Name it | Unitarians and Universalists | Transylvania (Dávid Ferenc), the Socinians, American Unitarians | queued |
+| 150 | Name it | Sabbateans, Frankists and the Dönme | Sabbatai Zevi, Nathan of Gaza, Jacob Frank | queued |
+| 151 | Name it | Chinese new religions | the Taiping, Yiguandao, Falun Gong | queued |
+| 152 | Name it | Sámi religion | the noaidi, sieidi stones, the drum, Laestadius | queued |

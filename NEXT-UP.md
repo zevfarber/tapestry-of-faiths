@@ -272,7 +272,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 197 | Name it | Khoekhoe and San religion | Tsui-Goab and Heitsi-Eibib, the trance dance, rock art | added 24 Dec 2026 |
 | 198 | Name it | Bwiti and Fang religion | Bwiti, iboga, the Byeri reliquaries | added 24 Dec 2026 |
 | 199 | Name it | Tongan and Samoan religion | Hikuleʻo, Tangaloa, the sacred Tuʻi Tonga | added 24 Dec 2026 |
-| 200 | Name it | Amazonian shamanic traditions | Yanomami, Shipibo-Konibo, ayahuasca healing | queued |
+| 200 | Name it | Amazonian shamanic traditions | Yanomami, Shipibo-Konibo, ayahuasca healing | added 24 Dec 2026 |
 
 ## Round 17 (drafted 24 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |

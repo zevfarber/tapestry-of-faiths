@@ -189,7 +189,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 134 | Name it | Latter Day Saint branches | Community of Christ, the Strangites, the fundamentalist groups, Brighamite growth | added 23 Dec 2026 |
 | 135 | Name it | Orthodox churches of Eastern Europe | Saint Sava and Serbia, Bulgaria, Romania, autocephaly and the 2018–19 Ukrainian split | added 23 Dec 2026 |
 | 136 | Name it | Catholic religious orders | Benedictines, Franciscans, Dominicans, Jesuits, Carmelites; Teresa of Ávila | added 23 Dec 2026 |
-| 137 | Name it | Islam in China and Central Asia | the Hui, Sufi menhuan, Uyghur shrines, Bukhara and Samarkand | queued |
+| 137 | Name it | Islam in China and Central Asia | the Hui, Sufi menhuan, Uyghur shrines, Bukhara and Samarkand | added 23 Dec 2026 |
 | 138 | Name it | Western Desert and Kimberley Aboriginal religion | the Wandjina, Tjukurpa at Uluru, the Pintupi | queued |
 | 139 | Name it | Kongo Christianity and the Antonians | Afonso I, Kimpa Vita (1704–1706), Kongo Catholic kingship | queued |
 | 140 | Name it | Hellenistic Judaism | Alexandria, the Septuagint, Philo, Elephantine | queued |

@@ -596,6 +596,61 @@ window.RELIGIONS=[
    {y:-3500,t:'Across the continent',a:[[-100,42,1500],[-120,45,800],[-80,37,800],[-110,57,1300]]},
    {y:1050,t:'Cahokia, the Mississippian ceremonial city',a:[[-90,38.6,250,1400]]},
    {y:1600,t:'Missions and colonisation; later laws banning ceremonies. Many traditions continue today',a:[]}]},
+ {id:'din',g:'indigenous',parent:'naa',name:'Diné (Navajo) religion',color:'#A86B3C',origin:[-109.5,36.2],
+  intro:'The religion of the Diné, the Navajo people, between their four sacred mountains. The Holy People (Diyin Dineʼé) shaped this world after the people emerged from the worlds below, and taught the ceremonies that restore hózhó: beauty, harmony and balance in all things. Much ceremonial knowledge is held by singers (hataałii) and is not for public display.',
+  rows:[
+   {w:'Arrival in the Southwest',d:'c. 1400–1500',kind:'theoretical',t:'Language ties the Diné to Athabaskan peoples of the north; archaeology and dating of their arrival are debated. In Diné teaching, the people emerged in this land.'},
+   {w:'The Long Walk',d:'1864–1868',kind:'documented',t:'The US Army forced some 9,000 Diné to Bosque Redondo in New Mexico; the Treaty of 1868 let them return home, an event remembered with ceremony.'},
+   {w:'First full record of the chants',d:'1887–1902',kind:'documented',t:'Washington Matthews published the Mountain Chant and Night Chant with Diné singers’ help.'}],
+  thick:{
+   beings:[
+    ['The Holy People (Diyin Dineʼé)','Powerful beings who made the world in its present form and gave the ceremonies.'],
+    ['Changing Woman (Asdzą́ą́ Nádleehé)','The most beloved of the Holy People, who grows old and young again with the seasons; she made the first Diné clans.'],
+    ['Monster Slayer and Born-for-Water','Changing Woman’s twin sons, who rid the world of monsters.'],
+    ['First Man and First Woman','Who came up from the lower worlds and set the world in order.']],
+   practice:[
+    ['Chantways','Ceremonies of several nights sung by a hataałii to heal and restore balance, such as the Blessingway and the Nightway.'],
+    ['Sandpaintings','Images of the Holy People made in coloured sand for a healing and erased when it ends.'],
+    ['Kinaaldá','A girl’s coming-of-age ceremony, which follows Changing Woman’s own.'],
+    ['The hogan','The traditional home, blessed as a sacred place, with its door facing east.']],
+   places:[
+    ['Sisnaajiní (Blanca Peak)',-105.49,37.58,'Sacred mountain of the east.'],
+    ['Tsoodził (Mount Taylor)',-107.61,35.24,'Sacred mountain of the south.'],
+    ['Dookʼoʼoosłííd (San Francisco Peaks)',-111.68,35.35,'Sacred mountain of the west.'],
+    ['Dibé Ntsaa (Hesperus Mountain)',-108.09,37.44,'Sacred mountain of the north.'],
+    ['Canyon de Chelly (Tséyiʼ)',-109.46,36.13,'Heart of Diné country, home of Holy People in tradition.']],
+   texts:[
+    ['Oral tradition','The emergence story and the chants, learned by singers over many years.']]},
+  steps:[
+   {y:1450,t:'Dinétah and the country between the four mountains',a:[[-108.4,36.3,260]]},
+   {y:1700,t:'Across the Colorado Plateau',a:[[-109.6,36.1,280]]},
+   {y:1864,t:'The Long Walk to Bosque Redondo',a:[[-104.4,34.4,60,1868]]}]},
+ {id:'hop',g:'indigenous',parent:'naa',name:'Hopi religion',color:'#B8A04A',origin:[-110.4,35.85],
+  intro:'The religion of the Hopi of northern Arizona, whose villages stand on three mesas. The year turns through ceremonies held in underground kivas and in the village plazas, where the katsinam, spirit beings of rain and life, come to dance between the winter solstice and midsummer. The Hopi ask that their ceremonies not be photographed; only public knowledge is shown here.',
+  rows:[
+   {w:'Oraibi founded',d:'c. 1100',kind:'conventional',t:'Dated by tree rings; among the oldest continuously lived-in towns in the United States.'},
+   {w:'The Pueblo Revolt',d:'1680',kind:'documented',t:'Hopi and other Pueblo peoples drove out the Spanish and their missionaries; the Hopi never again accepted a mission.'},
+   {w:'Oraibi divided',d:'1906',kind:'documented',t:'A split over accepting US schools and ways ended in a pushing contest; the losers left to found Hotevilla.'}],
+  thick:{
+   beings:[
+    ['The katsinam','Spirit beings of the clouds and the dead, who dwell in the San Francisco Peaks and come to the villages to bring rain.'],
+    ['Màasaw','Guardian of the earth and of death, who gave the Hopi this land to care for.'],
+    ['Spider Grandmother','Who helped the people emerge into this world and taught them how to live.'],
+    ['Taawa','The Sun.']],
+   practice:[
+    ['The ceremonial year','From Soyal at the winter solstice and Powamu (the Bean Dance) to Niman, when the katsinam return home in July.'],
+    ['Kivas','Underground chambers entered through the roof, where societies prepare and pray.'],
+    ['Katsina dolls (tihu)','Carved figures given to girls to teach them the katsinam.'],
+    ['The Snake Dance','Late-summer prayer for rain in which dancers carry snakes as messengers; it is now closed to outsiders.']],
+   places:[
+    ['Oraibi',-110.64,35.87,'Old Oraibi on Third Mesa.'],
+    ['Walpi',-110.39,35.83,'Village on the tip of First Mesa.'],
+    ['Sipapuni',-111.69,36.2,'In the Grand Canyon, the place where the people emerged into this world.'],
+    ['Nuvatukyaʼovi (San Francisco Peaks)',-111.68,35.35,'Home of the katsinam.']],
+   texts:[
+    ['Oral tradition','Clan migration stories and the teachings of the ceremonial societies.']]},
+  steps:[
+   {y:1100,t:'The Hopi mesas',a:[[-110.4,35.85,90]]}]},
  {id:'lak',g:'indigenous',parent:'naa',name:'Lakota religion',color:'#4F7F5A',origin:[-103.5,44],
   intro:'The religion of the Lakota, the western people of the Očhéthi Šakówiŋ (Seven Council Fires, often called the Sioux). All that is holy and mysterious is wakȟáŋ, and the whole of it is Wakȟáŋ Tȟáŋka, the Great Mystery. Prayer is made with the sacred pipe, which White Buffalo Calf Woman brought to the people, and through the seven sacred rites. The prayer “Mitákuye Oyás’iŋ”, “all my relatives”, names the kinship of all beings.',
   rows:[

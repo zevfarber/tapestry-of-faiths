@@ -273,3 +273,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 198 | Name it | Bwiti and Fang religion | Bwiti, iboga, the Byeri reliquaries | queued |
 | 199 | Name it | Tongan and Samoan religion | Hikuleʻo, Tangaloa, the sacred Tuʻi Tonga | queued |
 | 200 | Name it | Amazonian shamanic traditions | Yanomami, Shipibo-Konibo, ayahuasca healing | queued |
+
+## Round 17 (drafted 24 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 201 | Name it | Naxi Dongba and Yi Bimo religion | the dongba priests and their pictographic script, the bimo and their books | queued |
+| 202 | Name it | Lemba and Abayudaya | Jewish identities in southern and eastern Africa, Semei Kakungulu | queued |
+| 203 | Name it | Rain shrines of southern Africa | Mbona in Malawi, Mwari at the Matopos, the Rain Queen of Balobedu | queued |
+| 204 | Name it | Sarna and Adivasi religion | Munda, Santal and Oraon, the sacred grove, Birsa Munda | queued |
+| 205 | Name it | Donyi-Polo of Arunachal | Sun and Moon worship of the Adi and Apatani, Talom Rukbo | queued |
+| 206 | Name it | Selk'nam and Yagán religion | the Hain ceremony, Martin Gusinde's record, Tierra del Fuego | queued |
+| 207 | Name it | Rarámuri and Yaqui religion | Onorúame, the Easter ceremonies, the deer dance | queued |
+| 208 | Name it | Scientology | L. Ron Hubbard, Dianetics, the Sea Org, the debates over its status | queued |
+| 209 | Name it | Japanese new religions II | Seichō-no-Ie, Mahikari, Perfect Liberty Kyōdan | queued |
+| 210 | Name it | Brahma Kumaris | Lekhraj Kripalani, Mount Abu, a movement led by women | queued |
+| 211 | Name it | Restorationist churches | Churches of Christ, Christadelphians, Alexander Campbell | queued |
+| 212 | Name it | Iberian and Celtiberian religion | Endovelicus, Ataegina, the verraco statues, the Botorrita bronzes | queued |

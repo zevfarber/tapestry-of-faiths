@@ -277,7 +277,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 ## Round 17 (drafted 24 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
-| 201 | Name it | Naxi Dongba and Yi Bimo religion | the dongba priests and their pictographic script, the bimo and their books | queued |
+| 201 | Name it | Naxi Dongba and Yi Bimo religion | the dongba priests and their pictographic script, the bimo and their books | added 24 Dec 2026 |
 | 202 | Name it | Lemba and Abayudaya | Jewish identities in southern and eastern Africa, Semei Kakungulu | queued |
 | 203 | Name it | Rain shrines of southern Africa | Mbona in Malawi, Mwari at the Matopos, the Rain Queen of Balobedu | queued |
 | 204 | Name it | Sarna and Adivasi religion | Munda, Santal and Oraon, the sacred grove, Birsa Munda | queued |

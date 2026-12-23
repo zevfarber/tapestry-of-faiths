@@ -145,3 +145,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 102 | Name it | Zapotec, Mixtec and Teotihuacan | Monte Albán, Mitla, the Mixtec codices, the Feathered Serpent pyramid at Teotihuacan | queued |
 | 103 | Name it | Taíno and Muisca religion | cemís and the areíto, Ramón Pané's account (1498); Bochica, Lake Guatavita and the El Dorado rite | queued |
 | 104 | Name it | Jewish communities at the edges | Karaites (Anan ben David), Beta Israel, Bene Israel, the Jews of Kaifeng | queued |
+
+## Round 9 (drafted 23 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 105 | Name it | Caodaism and Hòa Hảo | Ngô Văn Chiêu and the Divine Eye, the Tây Ninh Holy See (1926), Huỳnh Phú Sổ (1939) | queued |
+| 106 | Name it | East Asian Buddhist schools | Chan and Zen, Pure Land, Tiantai and Tendai, Huayan; Huineng, Shinran, Dōgen | queued |
+| 107 | Name it | Russian dissenters | Old Believers (Avvakum, 1666 schism), Doukhobors, Molokans; migrations to Canada and the Caucasus | queued |
+| 108 | Name it | Catholic devotions of the Americas | Guadalupe (the 1531 tradition and when it is first recorded), Aparecida, Señor de los Milagros, Day of the Dead | queued |
+| 109 | Name it | Modern Jewish movements | Reform (Geiger), Orthodox (Hirsch), Conservative, Reconstructionist (Kaplan), Zionism and religion | queued |
+| 110 | Name it | Bhakti communities of India | Gaudiya (Chaitanya), Pushtimarg (Vallabha), the Warkaris (Tukaram), Lingayats (Basava) as named traditions | queued |
+| 111 | Name it | Ibadi Islam | Oman, the Mzab valley, Jerba; Jabir ibn Zayd, the imamate of Oman | queued |
+| 112 | Name it | Theosophy and modern esotericism | Blavatsky and Olcott (1875), Adyar, Rudolf Steiner's Anthroposophy, Gurdjieff | queued |
+| 113 | Name it | Kalasha and Nuristani religion | the Kalasha of Chitral, their festivals, Imra and the gods of Kafiristan before 1896 | queued |
+| 114 | Name it | Caribbean Afro-Protestant and Creole traditions | Revival Zion and Kumina in Jamaica, Spiritual Baptists of Trinidad, Garifuna dügü, Obeah | queued |
+| 115 | Name it | Hmong, Karen and highland Southeast Asian religion | Hmong shamanism and ancestor rites, Karen prophetic movements, the Zomi | queued |
+| 116 | Name it | Hellenistic mystery cults | Eleusis, Isis abroad, Cybele and Attis, Mithras; what the sources do and do not tell | queued |

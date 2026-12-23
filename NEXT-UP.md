@@ -224,7 +224,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 161 | Name it | Andean coast before the Inca | Moche, Nazca, Chimú, Pachacamac | added 23 Dec 2026 |
 | 162 | Name it | Southeastern Native religion | Mississippian mounds, the Green Corn ceremony, Cherokee religion | added 23 Dec 2026 |
 | 163 | Name it | Gnostic schools | Valentinus, Basilides, the Nag Hammadi books | added 23 Dec 2026 |
-| 164 | Name it | Neoplatonism as religion | Plotinus, Porphyry, Iamblichus, Proclus, theurgy | queued |
+| 164 | Name it | Neoplatonism as religion | Plotinus, Porphyry, Iamblichus, Proclus, theurgy | added 23 Dec 2026 |
 
 ## Round 14 (drafted 23 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |

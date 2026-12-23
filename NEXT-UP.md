@@ -270,7 +270,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 195 | Name it | Ossetian and Circassian religion | Uatsdin, Adyghe Khabze, the Nart sagas | added 24 Dec 2026 |
 | 196 | Name it | Kikuyu and Kamba religion | Ngai on Mount Kenya, the sacred fig trees, the elders | added 24 Dec 2026 |
 | 197 | Name it | Khoekhoe and San religion | Tsui-Goab and Heitsi-Eibib, the trance dance, rock art | added 24 Dec 2026 |
-| 198 | Name it | Bwiti and Fang religion | Bwiti, iboga, the Byeri reliquaries | queued |
+| 198 | Name it | Bwiti and Fang religion | Bwiti, iboga, the Byeri reliquaries | added 24 Dec 2026 |
 | 199 | Name it | Tongan and Samoan religion | Hikuleʻo, Tangaloa, the sacred Tuʻi Tonga | queued |
 | 200 | Name it | Amazonian shamanic traditions | Yanomami, Shipibo-Konibo, ayahuasca healing | queued |
 

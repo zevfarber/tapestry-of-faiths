@@ -30,7 +30,11 @@ window.RELIGIONS=[
   intro:'The religion of the Jewish people, which grew from the worship of YHWH in ancient Israel and Judah.',
   rows:[
    {w:'Roots: worship of YHWH in Israel',d:'by the 9th century BCE',kind:'documented',t:'The Mesha Stele (c. 840 BCE) mentions YHWH as the god of Israel. The Merneptah Stele (c. 1208 BCE) already names a people called Israel.'},
-   {w:'When does it become “Judaism”?',d:'539 BCE – 2nd century BCE',kind:'theoretical',t:'Some scholars place it in the Persian period, after the return from Babylon; others with the Hasmoneans, when “Ioudaismos” first appears as a word (2 Maccabees).'}],
+   {w:'When does it become “Judaism”?',d:'539 BCE – 2nd century BCE',kind:'theoretical',t:'Some scholars place it in the Persian period, after the return from Babylon; others with the Hasmoneans, when “Ioudaismos” first appears as a word (2 Maccabees).'},
+   {w:'The Second Temple destroyed',d:'70 CE',kind:'documented',t:'The Romans burn the Temple; worship without sacrifice, through prayer, study and the commandments, becomes the centre of Jewish life.'},
+   {w:'The Mishnah',d:'c. 200 CE',kind:'conventional',t:'Edited, in tradition, by Rabbi Judah ha-Nasi in Galilee; the first great code of rabbinic law.'},
+   {w:'The two Talmuds',d:'c. 400 and c. 500–600 CE',kind:'conventional',t:'The Jerusalem Talmud is completed in Galilee; the Babylonian Talmud, larger and later the more authoritative, in Babylonia. When and how the Babylonian Talmud was closed is debated.'},
+   {w:'The geonim',d:'c. 600–1040 CE',kind:'conventional',t:'Heads of the academies of Sura and Pumbedita answer questions from Jews across the world in responsa; the era ends with Hai Gaon’s death in 1038.'}],
   steps:[
    {y:-1000,t:'Israel and Judah in the hill country',a:[[35.2,31.9,130]]},
    {y:-586,t:'Exile to Babylon; a community stays there for 2,500 years',a:[[44.4,32.5,220]]},
@@ -41,6 +45,9 @@ window.RELIGIONS=[
    {y:-140,t:'The Hasmonean kingdom: Judea, then Galilee and Idumea',a:[[35.2,31.9,170]]},
    {y:-100,t:'Antioch and Syria',a:[[36.2,36.2,150]]},
    {y:-50,t:'Cyrene in Libya, until the revolt of 115–117 CE',a:[[21.9,32.8,160,117]]},
+   {y:135,t:'After the Bar Kokhba revolt, the rabbis’ centre moves to Galilee: Usha, Sepphoris, then Tiberias',a:[[35.4,32.8,60,1100]]},
+   {y:220,t:'Babylonia: the sages of Sura, Nehardea and later Pumbedita',a:[[44,32.6,160]]},
+   {y:880,t:'Kairouan and Fustat, links between the geonim and the West; the Cairo Geniza keeps their letters',a:[[10.1,35.7,90],[31.23,30.0,70]]},
    {y:30,t:'The royal house of Adiabene in northern Iraq converts (Josephus)',a:[[44,36.2,150,150]]},
    {y:-100,t:'Rome, Asia Minor and the Mediterranean ports',a:[[12.5,41.9,160],[29,38.5,280]]},
    {y:300,t:'Iberia (Sefarad), until the expulsion of 1492',a:[[-4,40,320,1492]]},

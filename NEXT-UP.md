@@ -35,7 +35,7 @@ Six units a day until 4 Jan 2027 (0:13, 5:13, 9:13, 14:13, 17:13, 21:13 Israel t
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
 | 21 | Name it | Kongo religion, from "Bantu traditions" | Nzambi a Mpungu, the bisimbi and bakulu, minkisi, the Kongo cosmogram, the banganga; Mbanza Kongo; Afonso I, Kimpa Vita; on to Palo and Haitian Vodou | added 23 Dec 2026 |
-| 22 | Period | Judaism, rabbinic and geonic (70 - 1040 CE) | Akiva, Judah ha-Nasi, Rav and Shmuel, the Babylonian academies, Saadia Gaon, Hai Gaon; Yavne, Tiberias, Sura and Pumbedita | queued |
+| 22 | Period | Judaism, rabbinic and geonic (70 - 1040 CE) | Akiva, Judah ha-Nasi, Rav and Shmuel, the Babylonian academies, Saadia Gaon, Hai Gaon; Yavne, Tiberias, Sura and Pumbedita | added 23 Dec 2026 |
 | 23 | Name it | Sámi religion, from "Arctic and Siberian traditions" | the noaidi, the sieidi stones, drums, Beaivi, Horagalles; Sápmi; conversion and drum burnings; figure: Lars Levi Laestadius | queued |
 | 24 | Period | Christianity, Late Antiquity (325 - 600 CE) | Athanasius, the Cappadocians, Jerome, Ambrose, Antony and the desert monks, Ephrem, Benedict, Gregory the Great; Nicaea, Chalcedon; Syriac and Coptic churches | queued |
 | 25 | Name it | Haudenosaunee religion, from "Native North American traditions" | Sky Woman, the Creator and the Great Law, the Longhouse, Midwinter ceremony; Onondaga; figures: the Peacemaker, Hiawatha, Handsome Lake | queued |

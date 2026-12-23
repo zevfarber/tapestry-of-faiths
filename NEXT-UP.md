@@ -86,7 +86,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
 | 57 | Name it | Shia Islam: Twelvers, Ismailis and Zaydis | Ali, Husayn at Karbala (680), Ja'far al-Sadiq, the Fatimids, the Safavids; Najaf, Karbala, Qom, Mashhad | added 23 Dec 2026 |
-| 58 | Name it | Roman religion named | Jupiter on the Capitol, Vesta and the Vestals, the pontiffs, the Lares; Numa (tradition), Cicero, Julian; Ostia's Mithraea | queued |
+| 58 | Name it | Roman religion named | Jupiter on the Capitol, Vesta and the Vestals, the pontiffs, the Lares; Numa (tradition), Cicero, Julian; Ostia's Mithraea | added 23 Dec 2026 |
 | 59 | Period | Jainism from Mahavira to Hemachandra (500 BCE - 1200 CE) | Bhadrabahu, Kundakunda, Haribhadra, Hemachandra; Digambara and Shvetambara; Shravanabelagola, Palitana, Mount Abu | queued |
 | 60 | Name it | Hittite and Anatolian religion | the Storm god Tarhunt, the Sun goddess of Arinna, Telipinu; Hattusa, Yazılıkaya; Queen Puduhepa | queued |
 | 61 | Period | Japanese Buddhism (600 - 1300 CE) | Prince Shōtoku, Saichō, Kūkai, Hōnen, Shinran, Dōgen, Nichiren; Nara, Mount Hiei, Mount Kōya | queued |

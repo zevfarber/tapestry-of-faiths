@@ -238,7 +238,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 171 | Name it | Wahhabism and Salafism | Ibn Abd al-Wahhab, the Saudi alliance, modern Salafi currents | added 23 Dec 2026 |
 | 172 | Name it | Mahdiyya and Sanusiyya | the Sudanese Mahdi, the Sanusi order of Libya | added 23 Dec 2026 |
 | 173 | Name it | Ryukyuan religion | noro priestesses, utaki groves, the kingdom's high priestess | added 23 Dec 2026 |
-| 174 | Name it | Olmec and early Mesoamerica | San Lorenzo, La Venta, the were-jaguar, colossal heads | queued |
+| 174 | Name it | Olmec and early Mesoamerica | San Lorenzo, La Venta, the were-jaguar, colossal heads | added 23 Dec 2026 |
 | 175 | Name it | The Bábí movement | the Báb, Táhirih, the Badasht gathering | queued |
 | 176 | Name it | Pietism and the Moravians | Spener, Francke, Zinzendorf, Herrnhut | queued |
 

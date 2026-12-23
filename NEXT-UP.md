@@ -225,3 +225,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 162 | Name it | Southeastern Native religion | Mississippian mounds, the Green Corn ceremony, Cherokee religion | queued |
 | 163 | Name it | Gnostic schools | Valentinus, Basilides, the Nag Hammadi books | queued |
 | 164 | Name it | Neoplatonism as religion | Plotinus, Porphyry, Iamblichus, Proclus, theurgy | queued |
+
+## Round 14 (drafted 23 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 165 | Name it | Saint Thomas Christians of Kerala | the Thomas tradition, the Synod of Diamper, the Malankara and Syro-Malabar churches | queued |
+| 166 | Name it | Nichiren Buddhism | Nichiren, the Lotus Sutra and the daimoku, Soka Gakkai, Rissho Kosei-kai | queued |
+| 167 | Name it | Shingon and esoteric Buddhism in Japan | Kukai, Mount Koya, the mandalas of the two realms | queued |
+| 168 | Name it | Meitei religion of Manipur | Sanamahi, the maibi priestesses, Lai Haraoba | queued |
+| 169 | Name it | Ayyavazhi | Vaikundar, the Akilattirattu, the pathis of south Tamil Nadu | queued |
+| 170 | Name it | Yarsan (Ahl-e Haqq) | Sultan Sahak, the jam gatherings, the Kalam | queued |
+| 171 | Name it | Wahhabism and Salafism | Ibn Abd al-Wahhab, the Saudi alliance, modern Salafi currents | queued |
+| 172 | Name it | Mahdiyya and Sanusiyya | the Sudanese Mahdi, the Sanusi order of Libya | queued |
+| 173 | Name it | Ryukyuan religion | noro priestesses, utaki groves, the kingdom's high priestess | queued |
+| 174 | Name it | Olmec and early Mesoamerica | San Lorenzo, La Venta, the were-jaguar, colossal heads | queued |
+| 175 | Name it | The Bábí movement | the Báb, Táhirih, the Badasht gathering | queued |
+| 176 | Name it | Pietism and the Moravians | Spener, Francke, Zinzendorf, Herrnhut | queued |

@@ -251,7 +251,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 180 | Name it | Hurrian religion | Teshub and Hebat, Kumarbi, the Kingship in Heaven | added 23 Dec 2026 |
 | 181 | Name it | Montanists, Novatianists and Donatists | Montanus and the prophetesses, Novatian, Donatus | added 23 Dec 2026 |
 | 182 | Name it | Altai Burkhanism and Tuvan religion | Chet Chelpan, Ak Jang, Tuvan shamans | added 23 Dec 2026 |
-| 183 | Name it | Kogi and Arhuaco religion | the mamos, Aluna, the Sierra Nevada de Santa Marta | queued |
+| 183 | Name it | Kogi and Arhuaco religion | the mamos, Aluna, the Sierra Nevada de Santa Marta | added 23 Dec 2026 |
 | 184 | Name it | Aymara religion | Pachamama, the achachilas, Alasitas and Ekeko | queued |
 | 185 | Name it | Korean new religions | the Unification Church, Daesun Jinrihoe, Won Buddhism | queued |
 | 186 | Name it | Ahom religion of Assam | the Tai Ahom gods, Me-Dam-Me-Phi, the Buranjis | queued |

@@ -175,7 +175,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 124 | Name it | Sikh panths | the Khalsa (1699), Udasis, Nirankaris, Namdharis, the Singh Sabha | added 23 Dec 2026 |
 | 125 | Name it | Daoist schools | the Celestial Masters, Shangqing, Lingbao, Quanzhen (Wang Chongyang) | added 23 Dec 2026 |
 | 126 | Name it | Shinto lines | Ise, Izumo, sect Shinto (Kurozumikyō, Konkōkyō), State Shinto and 1945 | added 23 Dec 2026 |
-| 127 | Name it | Nubian Christianity | Nobadia, Makuria and Alwa, the Faras cathedral paintings, the end of the kingdoms | queued |
+| 127 | Name it | Nubian Christianity | Nobadia, Makuria and Alwa, the Faras cathedral paintings, the end of the kingdoms | added 23 Dec 2026 |
 | 128 | Name it | Mande religion | Komo and the power associations, Ci Wara, the Sunjata epic and its keepers | queued |
 
 ## Round 11 (drafted 23 Dec 2026; open to swaps)

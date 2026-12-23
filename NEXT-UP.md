@@ -165,7 +165,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 ## Round 10 (drafted 23 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
-| 117 | Name it | Sufi orders | Qadiriyya, Naqshbandiyya, Mevlevi, Bektashi, Tijaniyya, the Mourides (Amadou Bamba) | queued |
+| 117 | Name it | Sufi orders | Qadiriyya, Naqshbandiyya, Mevlevi, Bektashi, Tijaniyya, the Mourides (Amadou Bamba) | added 23 Dec 2026 |
 | 118 | Name it | Amazigh religion and the Guanches | ancient North African gods, Ammon of Siwa, the Guanche Achamán and the Canary Islands | queued |
 | 119 | Name it | Himalayan traditions | Kiranti Mundhum, Lepcha, Newar Buddhism, the Kalasha context | queued |
 | 120 | Name it | Armenian and Georgian religion before Christianity | Aramazd, Anahit, Vahagn; Armazi; Garni temple | queued |

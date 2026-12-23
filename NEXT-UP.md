@@ -150,7 +150,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
 | 105 | Name it | Caodaism and Hòa Hảo | Ngô Văn Chiêu and the Divine Eye, the Tây Ninh Holy See (1926), Huỳnh Phú Sổ (1939) | added 23 Dec 2026 |
-| 106 | Name it | East Asian Buddhist schools | Chan and Zen, Pure Land, Tiantai and Tendai, Huayan; Huineng, Shinran, Dōgen | queued |
+| 106 | Name it | East Asian Buddhist schools | Chan and Zen, Pure Land, Tiantai and Tendai, Huayan; Huineng, Shinran, Dōgen | added 23 Dec 2026 |
 | 107 | Name it | Russian dissenters | Old Believers (Avvakum, 1666 schism), Doukhobors, Molokans; migrations to Canada and the Caucasus | queued |
 | 108 | Name it | Catholic devotions of the Americas | Guadalupe (the 1531 tradition and when it is first recorded), Aparecida, Señor de los Milagros, Day of the Dead | queued |
 | 109 | Name it | Modern Jewish movements | Reform (Geiger), Orthodox (Hirsch), Conservative, Reconstructionist (Kaplan), Zionism and religion | queued |

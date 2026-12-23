@@ -737,8 +737,37 @@ window.RELIGIONS=[
   intro:'The traditions of the Arctic and Siberian peoples, the Sámi, the Ainu and the Inuit, in which shamans travel between worlds. The word “shaman” itself comes from the Evenki language of Siberia.',
   rows:[{w:'Beginning',d:'No known beginning',kind:'unknown',t:'Practised since before records. Most written accounts come from Russian and European travellers from the 17th century on.'}],
   steps:[
-   {y:-3500,t:'Siberia, the Sámi lands and the Ainu north',a:[[100,63,1700],[145,64,1000],[22,68,350],[143,44,280]]},
+   {y:-3500,t:'Siberia, the Sámi lands and the Ainu north',a:[[100,63,1700],[145,64,1000],[22,68,350,1000],[143,44,280]]},
    {y:-3500,t:'The North American Arctic and Greenland',a:[[-100,67,1500],[-45,70,500]]}]},
+ {id:'smi',g:'indigenous',parent:'arc',name:'Sámi religion',color:'#5C7FA8',origin:[22,68.5],
+  intro:'The religion of the Sámi of Sápmi, across the north of Norway, Sweden, Finland and the Kola peninsula. Every place and creature had its spirit; offerings were made at sieidi, sacred stones and rock formations; and the noaidi, with the help of the drum, travelled to other worlds to heal, find game and bring back souls. Christian missions in the 17th and 18th centuries took the drums and punished the noaidi; much of what we know was written down by the missionaries.',
+  rows:[
+   {w:'Lapponia',d:'1673',kind:'documented',t:'Johannes Schefferus’s book, from priests’ reports, gives the first full account of Sámi religion and drums for Europe.'},
+   {w:'Drums seized and noaidi tried',d:'late 17th – 18th century',kind:'documented',t:'Swedish and Danish-Norwegian missions confiscated drums and burned many; about seventy survive, mostly in museums. In Sweden the noaidi Lars Nilsson was put to death in 1693.'},
+   {w:'The Laestadian revival',d:'from 1844',kind:'documented',t:'A Lutheran revival among the Sámi, which is still strong in the north.'}],
+  thick:{
+   beings:[
+    ['Beaivi','The Sun, mother of the Sámi in some tellings, honoured at midsummer.'],
+    ['Horagalles','The thunder god, with a hammer; his name is often linked to Thor.'],
+    ['Máttaráhkká and her daughters','The ancestral mother and Sáráhkká, Juksáhkká and Uksáhkká, who watch over birth and the home.'],
+    ['Leaibeolmmái','The alder man, lord of the hunt and wild animals.'],
+    ['Biegkegaellies','The wind man.']],
+   practice:[
+    ['The noaidi','A shaman who falls into trance to journey to the spirits and the dead.'],
+    ['The drum','A painted frame or bowl drum, its skin a map of the worlds, used with a pointer for divination.'],
+    ['Sieidi','Sacred stones and rocks where reindeer antlers, fish and other gifts were left.'],
+    ['Joik','Song that calls a person, animal or place into presence.'],
+    ['Bear ceremony','Rites around the killing of a bear, ending in the burial of its bones.']],
+   places:[
+    ['Sápmi',22,68.5,'The Sámi homeland across four countries.'],
+    ['Áhkká',17.7,67.6,'Mountain massif in Swedish Lapland, named for the old woman, a mother goddess.'],
+    ['Karesuando',22.48,68.44,'Where Laestadius preached from 1826 and the revival began.']],
+   texts:[
+    ['Oral tradition and joik','The living tradition.'],
+    ['Missionary accounts','17th- and 18th-century reports by priests and missionaries, written against the religion they describe.']]},
+  steps:[
+   {y:1000,t:'Sápmi, from the Norwegian coast to the Kola peninsula',a:[[22,68.5,450]]},
+   {y:1750,t:'After the missions, the old religion goes on in secret and in joik and custom',a:[[22,68.5,320]]}]},
  {id:'ste',g:'indigenous',name:'Steppe religion and Tengri',color:'#6B8E9E',origin:[90,47],
   intro:'The religion of the steppe peoples, Scythians, Xiongnu, Turks and Mongols, centred on Tengri, the Eternal Blue Sky, and the earth goddess Umay.',
   rows:[

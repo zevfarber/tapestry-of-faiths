@@ -80,7 +80,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 53 | Name it | Egyptian religion by temple and era | Heliopolis, Memphis, Karnak, Abydos, Amarna, Philae; Imhotep, Hatshepsut, Akhenaten (check what is in), the last hieroglyphs at Philae (394 CE) | added 23 Dec 2026 |
 | 54 | Period | Hinduism, Bhakti in the north (1400 - 1700 CE) | Ramananda, Kabir, Ravidas, Surdas, Vallabha, Eknath, Tukaram; Varanasi, Pandharpur | added 23 Dec 2026 |
 | 55 | Name it | Vietnamese religion | the Mother Goddess religion (Đạo Mẫu), ancestor worship, the Hùng kings, Cao Đài (1926), Hòa Hảo (1939) | added 23 Dec 2026 |
-| 56 | Period | New religions of the modern age (1800 - 1950) | Tenrikyo (Nakayama Miki), the Bábí and Baháʼí faiths, Cao Đài, Rastafari, Kimbanguism, Ahmadiyya; check which are in | queued |
+| 56 | Period | New religions of the modern age (1800 - 1950) | Tenrikyo (Nakayama Miki), the Bábí and Baháʼí faiths, Cao Đài, Rastafari, Kimbanguism, Ahmadiyya; check which are in | added 23 Dec 2026 |
 
 ## Round 5 (drafted 23 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |

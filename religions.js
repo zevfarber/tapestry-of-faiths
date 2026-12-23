@@ -647,6 +647,76 @@ window.RELIGIONS=[
  practice:[['Langar','The free kitchen where all sit in rows and eat the same food, whatever their caste; Sikh tradition credits Guru Amar Das with making it the rule before meeting the Guru.'],['Kirtan and Ardas','Singing the hymns of the scripture to set ragas, and the standing prayer that remembers the Gurus and the martyrs.'],['Amrit and the five Ks','Initiation into the Khalsa with sweetened water stirred by a double-edged sword; the initiated keep uncut hair, a comb, a steel bangle, a short sword and cotton undershorts.'],['Remembering the Name','Naam simran, keeping God’s name in mind, while living as a householder and sharing what one earns.']],
  places:[['Kartarpur',75.02,32.09,'The village by the Ravi where Guru Nanak settled and died; now in Pakistan, reached by a corridor opened in 2019.'],['Goindwal',75.15,31.37,'Seat of Guru Amar Das, with a stepwell of eighty-four steps.'],['Harmandir Sahib, Amritsar',74.88,31.62,'The Golden Temple, built under Guru Arjan in the pool of Ramdaspur, with the Akal Takht of Guru Hargobind facing it.'],['Anandpur Sahib',76.5,31.24,'Founded by Guru Tegh Bahadur; here Guru Gobind Singh created the Khalsa in 1699.'],['Gurdwara Sis Ganj, Delhi',77.23,28.66,'Where Guru Tegh Bahadur was beheaded in 1675.'],['Hazur Sahib, Nanded',77.32,19.15,'Where Guru Gobind Singh died in 1708; one of the five takhts.']],
  texts:[['Guru Granth Sahib','The scripture and living Guru: 1,430 pages in the standard printing, hymns of six Gurus and fifteen bhagats of other traditions, in Gurmukhi script.'],['The Kartarpur pothi','The manuscript Sikh tradition holds to be Guru Arjan’s Adi Granth of 1604, kept by the Sodhi family of Kartarpur near Jalandhar.'],['Dasam Granth','Writings attributed to Guru Gobind Singh, compiled in the 18th century; how much is his is debated among Sikhs.'],['The janamsakhis','Life stories of Guru Nanak from the 17th century on, mixing memory and legend.']]}},
+ {id:'bah',g:'living',name:'Bábí and Baháʼí Faith',color:'#C9A227',origin:[52.53,29.61],
+  intro:'The faith that grew from the Báb’s message in Shiraz in 1844 and from Baháʼu’lláh, whom Baháʼís hold to be the messenger of God for this age, teaching the oneness of God, of religion and of humanity.',
+  rows:[
+   {w:'The Báb’s declaration',d:'1844',kind:'documented',t:'In Shiraz, Sayyid Ali Muhammad declares himself the Báb, “the Gate”; his movement spreads across Iran and is crushed, and he is shot in Tabriz in 1850.'},
+   {w:'Baháʼu’lláh’s declaration',d:'1863',kind:'documented',t:'In the Ridván garden at Baghdad, on the eve of his exile, Baháʼu’lláh tells his companions he is the one the Báb foretold; most Bábís follow him.'},
+   {w:'Exile to Acre',d:'1868',kind:'documented',t:'The Ottomans send him to the prison city of Acre; he writes the Kitáb-i-Aqdas there (c. 1873) and dies at Bahjí in 1892.'},
+   {w:'The Universal House of Justice',d:'1963',kind:'documented',t:'The elected world governing body is first chosen; its seat is on Mount Carmel in Haifa.'}],
+  steps:[
+   {y:1844,t:'Iran',a:[[53,32.5,500]]},
+   {y:1853,t:'Exile to Baghdad, then Edirne',a:[[44.37,33.3,60,1863],[26.56,41.68,40,1868]]},
+   {y:1868,t:'Acre and Haifa',a:[[35.07,32.92,30]]},
+   {y:1912,t:'ʻAbduʼl-Bahá’s journeys: North America and Europe',a:[[-80,41,500],[2,48,300]]},
+   {y:1960,t:'Communities in India, Africa, the Pacific and the Americas',a:[[78,22,500],[28,-2,600],[-60,-15,600]]}],
+ thick:{places:[['Shrine of the Báb, Haifa',34.99,32.81,'His remains were buried on Mount Carmel in 1909; the terraced gardens open below it.'],['Bahjí, near Acre',35.09,32.94,'Shrine of Baháʼu’lláh, the holiest place for Baháʼís and the direction of their prayer.'],['Lotus Temple, Delhi',77.26,28.55,'House of worship opened in 1986, open to people of every faith.']],
+ texts:[['Kitáb-i-Íqán','The Book of Certitude (1861–62), on how God’s messengers succeed one another.'],['Kitáb-i-Aqdas','The Most Holy Book, the book of laws (c. 1873).'],['The Bayán','The Báb’s own book of laws (1847–48).']]}},
+ {id:'lds',g:'living',parent:'chr',name:'Latter Day Saint movement',color:'#4A6FA5',origin:[-77.2,43.05],
+  intro:'The churches that look to Joseph Smith as a prophet and to the Book of Mormon as scripture beside the Bible; the largest is the Church of Jesus Christ of Latter-day Saints, based in Salt Lake City.',
+  rows:[
+   {w:'The church organised',d:'6 April 1830',kind:'documented',t:'In Fayette, New York, weeks after the Book of Mormon was printed.'},
+   {w:'Joseph Smith killed',d:'1844',kind:'documented',t:'A mob shoots him in the jail at Carthage, Illinois; the movement splits, and most follow Brigham Young west.'},
+   {w:'Salt Lake Valley',d:'1847',kind:'documented',t:'The first pioneer company arrives in July; Utah becomes the movement’s heartland.'},
+   {w:'Plural marriage ended',d:'1890',kind:'documented',t:'The church’s Manifesto ends the practice; some small groups kept it.'}],
+  steps:[
+   {y:1830,t:'Western New York, then Kirtland, Ohio, and Missouri',a:[[-77.2,43.05,80,1838],[-81.36,41.63,50,1838]]},
+   {y:1839,t:'Nauvoo, Illinois',a:[[-91.39,40.55,60,1846]]},
+   {y:1847,t:'Utah and the Intermountain West',a:[[-111.9,40.7,350]]},
+   {y:1950,t:'Missions worldwide: Latin America, the Pacific, Europe',a:[[-80,-5,900],[-172,-14,300],[-99,19.4,250]]}],
+ thick:{texts:[['The Book of Mormon','Published 1830; Latter-day Saints hold it to be a translation of an ancient American record.'],['Doctrine and Covenants','Revelations to Joseph Smith and his successors.'],['The Pearl of Great Price','Including the Book of Abraham and Joseph Smith’s account of his first vision.']]}},
+ {id:'ten',g:'living',name:'Tenrikyo',color:'#B5452F',origin:[135.84,34.6],
+  intro:'The teaching of Nakayama Miki, in whom, followers believe, God the Parent, Tenri-Ō-no-Mikoto, revealed the path to the Joyous Life.',
+  rows:[
+   {w:'The revelation',d:'26 October 1838',kind:'documented',t:'During a healing rite at her home in Shoyashiki village, Nakayama Miki becomes, followers believe, the Shrine of God.'},
+   {w:'The Ofudesaki',d:'1869–1882',kind:'documented',t:'Her 1,711 verses, the Tip of the Writing Brush, set out the teaching.'},
+   {w:'Recognised',d:'1908; on its own 1970',kind:'documented',t:'The state recognised it as a sect of Shinto; in 1970 it declared itself a religion in its own right.'}],
+  steps:[
+   {y:1838,t:'Shoyashiki village, now Tenri city: the Jiba, place of human origin',a:[[135.84,34.6,50]]},
+   {y:1900,t:'Across Japan',a:[[137,36,450]]},
+   {y:1930,t:'Japanese emigrants carry it to Korea, Taiwan, Brazil and Hawaii',a:[[127,37,150],[-47,-23,200],[-157.9,21.3,60]]}]},
+ {id:'ras',g:'living',name:'Rastafari',color:'#3D8B4F',origin:[-76.8,18.0],
+  intro:'The movement born in Jamaica after the crowning of Haile Selassie I of Ethiopia in 1930, honouring him as the returned Messiah, Jah, and looking to Africa, Zion, as home.',
+  rows:[
+   {w:'The coronation',d:'2 November 1930',kind:'documented',t:'Ras Tafari Makonnen is crowned Emperor Haile Selassie I in Addis Ababa; Jamaican preachers see in it the fulfilment of prophecy.'},
+   {w:'The first preachers',d:'1932–1940',kind:'documented',t:'Leonard Howell, Joseph Hibbert and Archibald Dunkley preach in Jamaica; Howell founds the Pinnacle community in 1940 and is jailed more than once.'},
+   {w:'The emperor in Jamaica',d:'21 April 1966',kind:'documented',t:'Crowds meet Haile Selassie’s plane at Kingston; the day is still kept as Grounation Day.'},
+   {w:'Across the world',d:'1970s',kind:'documented',t:'Reggae, above all Bob Marley, carries Rastafari to Britain, Africa and beyond.'}],
+  steps:[
+   {y:1930,t:'Jamaica',a:[[-77.3,18.1,120]]},
+   {y:1948,t:'Shashamane in Ethiopia, land granted by the emperor',a:[[38.6,7.2,40]]},
+   {y:1970,t:'Britain, North America and Africa',a:[[-0.1,51.5,80],[-74,40.7,60],[31,-20,200]]}],
+ thick:{practice:[['Reasoning and Nyabinghi','Gatherings to talk and to drum, chant and pray; the Nyabinghi drums set the rhythm.'],['Ital living','Natural, often vegan, food; dreadlocks as a vow (after Numbers 6); the sacramental use of ganja.']]}},
+ {id:'kmb',g:'living',parent:'chr',name:'Kimbanguist Church',color:'#5A8FA3',origin:[14.73,-5.25],
+  intro:'The Church of Jesus Christ on Earth through His Special Envoy Simon Kimbangu, the largest of the African-founded churches.',
+  rows:[
+   {w:'The healing ministry',d:'April – September 1921',kind:'documented',t:'Simon Kimbangu heals and preaches at Nkamba; the Belgians arrest him, and he dies in prison in Élisabethville in 1951.'},
+   {w:'Underground',d:'1921–1959',kind:'documented',t:'His followers are deported across the colony, spreading the faith as they go.'},
+   {w:'Recognised',d:'24 December 1959',kind:'documented',t:'The colonial state recognises the church; it joins the World Council of Churches in 1969.'}],
+  steps:[
+   {y:1921,t:'Nkamba and the lower Congo',a:[[14.73,-5.25,100]]},
+   {y:1940,t:'Spread by deportees across the Belgian Congo',a:[[22,-3,700]]},
+   {y:1960,t:'Congo, Angola, Congo-Brazzaville',a:[[18,-6,600]]}]},
+ {id:'ahm',g:'living',parent:'isl',name:'Ahmadiyya',color:'#2F7A5F',origin:[75.4,31.82],
+  intro:'The movement founded by Mirza Ghulam Ahmad of Qadian, whom Ahmadis hold to be the promised Messiah and Mahdi. Ahmadis see themselves as Muslims; most other Muslims do not accept them as such, and in Pakistan they are barred by law from calling themselves Muslim.',
+  rows:[
+   {w:'The pledge',d:'1889',kind:'documented',t:'Mirza Ghulam Ahmad takes the first pledges of allegiance at Ludhiana.'},
+   {w:'The split',d:'1914',kind:'documented',t:'The Lahore Ahmadiyya movement, which sees him as a reformer rather than a prophet, separates from the Qadian community.'},
+   {w:'Pakistan declares them non-Muslim',d:'1974',kind:'documented',t:'A constitutional amendment; laws of 1984 forbid them to call themselves Muslims, and the head of the community moves to London.'}],
+  steps:[
+   {y:1889,t:'Qadian, in the Punjab',a:[[75.4,31.82,80]]},
+   {y:1920,t:'Missions in West Africa, Britain and Indonesia',a:[[-1,7.5,300],[-0.1,51.5,60],[107,-6.5,150]]},
+   {y:1948,t:'Rabwah, Pakistan, after Partition',a:[[72.92,31.75,70]]}]},
 
 /* ============ ancient world ============ */
  {id:'egy',g:'ancient',name:'Egyptian religion',color:'#C98B2B',origin:[31.2,26.5],

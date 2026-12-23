@@ -241,3 +241,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 174 | Name it | Olmec and early Mesoamerica | San Lorenzo, La Venta, the were-jaguar, colossal heads | queued |
 | 175 | Name it | The Bábí movement | the Báb, Táhirih, the Badasht gathering | queued |
 | 176 | Name it | Pietism and the Moravians | Spener, Francke, Zinzendorf, Herrnhut | queued |
+
+## Round 15 (drafted 23 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 177 | Name it | Ajivikas and the śramaṇa schools | Makkhali Gosala, the Ajivikas, the materialists, the sceptics | queued |
+| 178 | Name it | Mazdakism | Mazdak, Kavad I, the Khurramites after him | queued |
+| 179 | Name it | Nabataean religion | Dushara and al-Uzza, Petra, Hegra | queued |
+| 180 | Name it | Hurrian religion | Teshub and Hebat, Kumarbi, the Kingship in Heaven | queued |
+| 181 | Name it | Montanists, Novatianists and Donatists | Montanus and the prophetesses, Novatian, Donatus | queued |
+| 182 | Name it | Altai Burkhanism and Tuvan religion | Chet Chelpan, Ak Jang, Tuvan shamans | queued |
+| 183 | Name it | Kogi and Arhuaco religion | the mamos, Aluna, the Sierra Nevada de Santa Marta | queued |
+| 184 | Name it | Aymara religion | Pachamama, the achachilas, Alasitas and Ekeko | queued |
+| 185 | Name it | Korean new religions | the Unification Church, Daesun Jinrihoe, Won Buddhism | queued |
+| 186 | Name it | Ahom religion of Assam | the Tai Ahom gods, Me-Dam-Me-Phi, the Buranjis | queued |
+| 187 | Name it | The New Church | Swedenborg's followers, the General Church, Bryn Athyn | queued |
+| 188 | Name it | Heathenry | modern Germanic paganism, Ásatrú in Iceland, the debates within it | queued |

@@ -1503,6 +1503,32 @@ window.RELIGIONS=[
   intro:'The traditions of the peoples of the Amazon, the Gran Chaco and the far south, many of them shamanic, many still practised.',
   rows:[{w:'Beginning',d:'No known beginning',kind:'unknown',t:'Older than any record. Most written accounts begin with missionaries and travellers.'}],
   steps:[{y:-3500,t:'The Amazon and the southern lowlands',a:[[-62,-5,1500],[-56,4,500],[-60,-24,800],[-69,-42,700]]}]},
+ {id:'gua',g:'indigenous',parent:'ama',name:'Guaraní and Tupi religion',color:'#5E8C31',origin:[-55.5,-25.5],
+  intro:'The religion of the Tupi-Guaraní peoples of Paraguay, southern Brazil, Bolivia and Argentina, and once of the Brazilian coast. Ñande Ru, Our Father, made the world; the soul is a word that comes from the gods. Prophet-shamans, the karaí, sang and danced to lighten their bodies and led whole peoples in search of yvy marã’eỹ, the Land without Evil, where no one dies. Prayer-houses (opy) still gather the Mbyá and Kaiowá to sing each night.',
+  rows:[
+   {w:'Migrations of the prophets',d:'16th century',kind:'documented',t:'European chroniclers describe Tupi peoples moving great distances behind karaí who promised a land without death.'},
+   {w:'The Jesuit missions',d:'1609–1767',kind:'documented',t:'Jesuits gathered Guaraní into some thirty mission towns (reducciones) until the order was expelled; Guaraní words such as Tupã were used for the Christian God.'},
+   {w:'Recorded from Guaraní',d:'1914',kind:'documented',t:'Curt Nimuendajú published the Apapocúva Guaraní account of the world’s making and coming end.'}],
+  thick:{
+   beings:[
+    ['Ñande Ru (Ñanderuvusu)','Our Great Father, creator, who will one day end this world.'],
+    ['Tupã','The thunder, a powerful being; later the Guaraní name for the Christian God.'],
+    ['Ñande Sy','Our Mother.'],
+    ['The twins Kuarahy and Jasy','Sun and Moon, culture heroes of the Guaraní stories.']],
+   practice:[
+    ['The karaí or ñanderu','Prophet-shamans and prayer leaders.'],
+    ['The opy','The prayer house where people sing and dance through the night.'],
+    ['Soul-names','A child’s name is revealed by the shaman as the soul’s word from the gods.'],
+    ['Seeking the Land without Evil','Migrations and fasts to become light enough to reach it.']],
+   places:[
+    ['The Paraná and Paraguay rivers',-55.5,-25.5,'Heartland of the Guaraní.'],
+    ['São Miguel das Missões',-54.55,-28.55,'Ruins of a Jesuit-Guaraní mission town, a World Heritage Site.']],
+   texts:[
+    ['Oral tradition','Sacred songs and the Ayvu Rapyta, “foundation of the word”, of the Mbyá, written down in the 1940s.']]},
+  steps:[
+   {y:1000,t:'Tupi-Guaraní peoples of the Paraná basin and the Brazilian coast',a:[[-55,-25,450],[-42,-15,600]]},
+   {y:1610,t:'The Jesuit mission towns, until 1767',a:[[-55.5,-27.5,220,1767]]},
+   {y:1800,t:'Guaraní communities in Paraguay, Brazil, Argentina and Bolivia',a:[[-56,-24.5,400]]}]},
  {id:'mpu',g:'indigenous',parent:'ama',name:'Mapuche religion',color:'#3F7F6E',origin:[-72.6,-38.7],
   intro:'The religion of the Mapuche, “people of the land”, of Wallmapu, their homeland on both sides of the southern Andes. Ngenechen, ruler of people, is prayed to with the ancestors and the forces of land and sky. The machi, most often women, heal with the kultrun drum and climb the carved rewe in trance; whole communities gather for the ngillatun, prayer for life and plenty.',
   rows:[

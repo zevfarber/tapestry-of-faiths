@@ -77,7 +77,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 50 | Period | Islam in Africa and the Sahel (1000 - 1600 CE) | the Almoravids, Mansa Musa, Sonni Ali, Askia Muhammad, Ahmad Baba; Timbuktu, Djenné, Kilwa, Harar | added 23 Dec 2026 |
 | 51 | Name it | Korean Muism in depth | the mudang, the gut ritual, Hwanin and Hwanung, Dangun, shrines of the village gods; Mount Inwang | added 23 Dec 2026 |
 | 52 | Period | Christianity, Byzantine and Orthodox East (600 - 1500 CE) | John of Damascus, Theodore the Studite, Photios, Symeon the New Theologian, Gregory Palamas, Sergius of Radonezh; icons and iconoclasm, Mount Athos, 1054 | added 23 Dec 2026 |
-| 53 | Name it | Egyptian religion by temple and era | Heliopolis, Memphis, Karnak, Abydos, Amarna, Philae; Imhotep, Hatshepsut, Akhenaten (check what is in), the last hieroglyphs at Philae (394 CE) | queued |
+| 53 | Name it | Egyptian religion by temple and era | Heliopolis, Memphis, Karnak, Abydos, Amarna, Philae; Imhotep, Hatshepsut, Akhenaten (check what is in), the last hieroglyphs at Philae (394 CE) | added 23 Dec 2026 |
 | 54 | Period | Hinduism, Bhakti in the north (1400 - 1700 CE) | Ramananda, Kabir, Ravidas, Surdas, Vallabha, Eknath, Tukaram; Varanasi, Pandharpur | queued |
 | 55 | Name it | Vietnamese religion | the Mother Goddess religion (Đạo Mẫu), ancestor worship, the Hùng kings, Cao Đài (1926), Hòa Hảo (1939) | queued |
 | 56 | Period | New religions of the modern age (1800 - 1950) | Tenrikyo (Nakayama Miki), the Bábí and Baháʼí faiths, Cao Đài, Rastafari, Kimbanguism, Ahmadiyya; check which are in | queued |

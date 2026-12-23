@@ -127,7 +127,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 88 | Name it | Gnostic movements | Valentinus, Basilides, the Sethians, the Nag Hammadi find (1945); later Bogomils and Cathars | added 23 Dec 2026 |
 | 89 | Name it | Northwest Coast religion | Kwakwaka'wakw, Haida and Tlingit; Raven, crest poles, the potlatch and its ban (1884-1951) | added 23 Dec 2026 |
 | 90 | Name it | Siberian shamanism by people | Evenki (source of the word "shaman"), Sakha and the Ysyakh festival, Buryat shamans of Lake Baikal | added 23 Dec 2026 |
-| 91 | Name it | Austronesian religion in Taiwan, the Philippines and Madagascar | anito and the babaylan, Taiwanese indigenous rites, Malagasy ancestors and the famadihana | queued |
+| 91 | Name it | Austronesian religion in Taiwan, the Philippines and Madagascar | anito and the babaylan, Taiwanese indigenous rites, Malagasy ancestors and the famadihana | added 23 Dec 2026 |
 | 92 | Period | Zoroastrianism under the Sasanians and among the Parsis (224 - 1900) | Kartir's inscriptions, the Avesta written down, the migration to Gujarat, Udvada's fire | queued |
 
 ## Round 8 (drafted 23 Dec 2026; open to swaps)

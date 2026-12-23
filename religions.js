@@ -1551,6 +1551,17 @@ window.RELIGIONS=[
    {y:1950,t:'Diaspora churches in the Americas and Australia',a:[[-75,41,200],[145,-37.8,100]]}]},
 
 /* ============ ancient world ============ */
+ {id:'amz',g:'ancient',name:'Amazigh (Berber) religion and the Guanches',color:'#C2A06E',origin:[25.52,29.2],
+  intro:'The religion of the Amazigh peoples of North Africa before and alongside Islam, and of their kin the Guanches of the Canary Islands. The Amazigh left few written words about their gods, so we know them from rock art, tombs, Greek and Latin writers and inscriptions, and later Arabic and Spanish accounts.',
+  rows:[{w:'Rock art of the Sahara',d:'from c. 10,000 years ago',kind:'theoretical',t:'Paintings and engravings at Tassili n’Ajjer and across the Sahara show figures that many read as ritual or divine; their meaning and makers are debated.'},
+   {w:'Sun, moon and Ammon',d:'5th century BCE',kind:'documented',t:'Herodotus says all Libyans sacrifice to the sun and moon; the oracle of Ammon at Siwa, an Egyptian god honoured by Libyans, is famous across the Greek world, and Alexander consults it in 331 BCE.'},
+   {w:'The Moorish gods',d:'1st – 6th century CE',kind:'documented',t:'Latin inscriptions honour the Dii Mauri and local gods such as Ifru; the poet Corippus describes Gurzil, a bull god of the Laguatan carried into battle.'},
+   {w:'Kings’ tombs',d:'3rd century BCE – 5th century CE',kind:'documented',t:'The great round mausoleum of the Medracen in Algeria and the tomb at Abalessa that Tuareg tradition gives to Tin Hinan, their ancestral queen.'},
+   {w:'The Barghawata',d:'8th – 11th century',kind:'documented',t:'On the Atlantic plain of Morocco a Berber kingdom followed its own prophet, with a scripture in Berber, until the Almoravids ended it, as al-Bakri reports.'},
+   {w:'The Guanches',d:'to 1496',kind:'documented',t:'On Tenerife the Guanches honoured Achamán, the sky god, and Magec, the sun, feared Guayota in the volcano Teide, and embalmed their dead. Castile conquered the islands between 1402 and 1496; DNA from Guanche burials shows North African Amazigh ancestry.'}],
+  steps:[{y:-6000,t:'The Sahara and the Maghreb',a:[[5,27,1200]]},{y:-500,t:'Libya and the Maghreb; Siwa',a:[[5,32,1100],[25.52,29.2,60]]},{y:-500,t:'The Canary Islands',a:[[-15.5,28.3,200,1500]]},{y:700,t:'The Barghawata of the Atlantic plain',a:[[-7,33.5,150,1060]]}],
+  thick:{beings:[['Ammon','The ram-horned oracle god of Siwa.'],['Gurzil','Bull god of Tripolitania.'],['Achamán','Sky god of the Guanches of Tenerife.'],['Chaxiraxi','Guanche mother goddess; her cult later joined that of the Virgin of Candelaria.']],
+   places:[['Siwa oasis',25.52,29.2,'Temple of the oracle of Ammon.'],['Medracen',6.36,35.66,'Royal mausoleum, Algeria.'],['Abalessa',5.42,22.88,'Tomb linked with Tin Hinan.'],['Teide',-16.64,28.27,'Volcano of Tenerife, home of Guayota.'],['Tassili n’Ajjer',8.5,25.5,'Saharan rock art.']]}},
  {id:'egy',g:'ancient',name:'Egyptian religion',color:'#C98B2B',origin:[31.2,26.5],
   intro:'The worship of Ra, Osiris, Isis, Amun, Ptah and many other gods along the Nile, kept up for more than three thousand years.',
   rows:[

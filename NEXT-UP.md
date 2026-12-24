@@ -413,7 +413,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 302 | Name it | World renewal religion of the Yurok, Karuk and Hupa | the White Deerskin and Jump dances | added 24 Dec 2026 |
 | 303 | Name it | Miskito religion | the sukia, the Moravian church | added 24 Dec 2026 |
 | 304 | Name it | Kalinago religion | the boyé, Dominica's Kalinago Territory | added 24 Dec 2026 |
-| 305 | Name it | Innu religion | the shaking tent, Mishtapeu, the caribou | queued |
+| 305 | Name it | Innu religion | the shaking tent, Mishtapeu, the caribou | added 24 Dec 2026 |
 | 306 | Name it | Ute religion | the Bear Dance, the Sun Dance | queued |
 | 307 | Name it | Choctaw religion | Nanih Waiya, the bone-pickers | queued |
 | 308 | Name it | Osage religion | the Little Old Men, the In-Lon-Schka dances | queued |

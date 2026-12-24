@@ -400,7 +400,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 293 | Name it | Yolngu religion | the Wawilak Sisters, the Yirrkala bark petitions | added 24 Dec 2026 |
 | 294 | Name it | Tiwi religion | the Pukumani funeral poles, Purukuparli | added 24 Dec 2026 |
 | 295 | Name it | Shabak religion | the Buyruk, the Nineveh Plains | added 24 Dec 2026 |
-| 296 | Name it | Stundists and Russian Baptists | the Stundist awakening, Ivan Prokhanov | queued |
+| 296 | Name it | Stundists and Russian Baptists | the Stundist awakening, Ivan Prokhanov | added 24 Dec 2026 |
 
 ## Round 25 (drafted 24 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |

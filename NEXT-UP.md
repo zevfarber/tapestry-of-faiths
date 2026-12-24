@@ -548,3 +548,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 390 | Name it | Songye religion | the power figures | queued |
 | 391 | Name it | Hemba religion | the ancestor figures | queued |
 | 392 | Name it | Kanem-Bornu | early Islam in the Sahel, the mai kings | queued |
+
+## Round 33 (drafted 24 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 393 | Name it | Acholi religion | Jok, the chiefdoms | queued |
+| 394 | Name it | Gusii religion | Engoro, the ancestors | queued |
+| 395 | Name it | Luhya religion | Were, the circumcision rites | queued |
+| 396 | Name it | Iraqw religion | Looaa, the rites of the land | queued |
+| 397 | Name it | Datooga religion | Aseta, the burial mounds | queued |
+| 398 | Name it | Hamar religion | Barjo, the bull-leaping | queued |
+| 399 | Name it | Anuak religion | Jwok, the nobles and headmen | queued |
+| 400 | Name it | Tabwa religion | the moon, the ancestor figures | queued |
+| 401 | Name it | Mangbetu religion | Noro, the kingship | queued |
+| 402 | Name it | Bassari religion | the masks, the initiation | queued |
+| 403 | Name it | Kwele religion | the beete rite, the masks | queued |
+| 404 | Name it | Damara religion | ǂGamab, the ancestors | queued |

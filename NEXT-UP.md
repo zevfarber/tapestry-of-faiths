@@ -622,7 +622,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 439 | Name it | Gond religion | Persa Pen, the Pen gods | added 24 Dec 2026 |
 | 440 | Name it | Bhil religion | the Gavri dance-drama, the bhopa | added 24 Dec 2026 |
 | 441 | Name it | Toda religion | the sacred buffaloes, the dairy priests | added 24 Dec 2026 |
-| 442 | Name it | Kodava religion | Kaveri, the ancestors | queued |
+| 442 | Name it | Kodava religion | Kaveri, the ancestors | added 24 Dec 2026 |
 | 443 | Name it | Theyyam of Kerala | the gods who dance | queued |
 | 444 | Name it | Bhuta Kola of Tulunadu | the daiva spirits | queued |
 | 445 | Name it | Saora religion | the shamans, the ikon paintings | queued |

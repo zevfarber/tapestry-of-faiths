@@ -4259,7 +4259,7 @@ window.FIGURES=[
   d:['On Kiriwina','1915–1918','documented'],
   t:'Polish-British anthropologist whose long stay in the Trobriands made living among a people the method of the field; he wrote on their spirits, magic, gardens and the kula.',
   k:'His own books and diaries.'},
- {id:'kluskap',name:'Kluskap',r:['mik'],h:'trad',at:[-64.5,45.33],place:'Mi’kma’ki',myth:'The time of the making',
+ {id:'kluskap',name:'Kluskap',r:['mik','abn'],h:'trad',at:[-64.5,45.33],place:'Mi’kma’ki',myth:'The time of the making',
   d:['In tradition’s time','When the land was shaped','theoretical'],
   t:'In Mi’kmaq telling, the great culture hero who shaped the land, named the animals, taught the people and went away, promising to return.',
   k:'Mi’kmaq oral tradition, recorded by Silas Rand and others.',told:[1894,'In Rand’s Legends of the Micmacs, 1894','documented']},

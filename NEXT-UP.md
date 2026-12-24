@@ -458,7 +458,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 335 | Name it | Coast Salish religion | the spirit dance, the smokehouse, the First Salmon ceremony | added 24 Dec 2026 |
 | 336 | Name it | Hidatsa religion | the earth lodge bundles, the Naxpike | added 24 Dec 2026 |
 | 337 | Name it | Arikara religion | Mother Corn, the medicine lodge | added 24 Dec 2026 |
-| 338 | Name it | Abenaki religion | Gluskabe, the Wabanaki Confederacy | queued |
+| 338 | Name it | Abenaki religion | Gluskabe, the Wabanaki Confederacy | added 24 Dec 2026 |
 | 339 | Name it | Menominee religion | the Dream Dance drum, the Medicine Lodge | queued |
 | 340 | Name it | Ho-Chunk religion | the Medicine Lodge, the Winter Feast, Paul Radin | queued |
 | 341 | Name it | Potawatomi religion | the Drum Dance, the Trail of Death | queued |

@@ -297,7 +297,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 214 | Name it | Kachin and Wa religion | the nat spirits, the manau festival, the Wa skull posts | added 24 Dec 2026 |
 | 215 | Name it | Philistine, Moabite and Edomite religion | Dagon, Kemosh and the Mesha stele, Qaus | added 24 Dec 2026 |
 | 216 | Name it | Sogdian and Bactrian religion | Nana, the Oxus temple, the merchants' gods of the Silk Road | added 24 Dec 2026 |
-| 217 | Name it | Khitan, Tangut and Jurchen state religion | Liao Buddhism, the Western Xia, shamans of the Jin court | queued |
+| 217 | Name it | Khitan, Tangut and Jurchen state religion | Liao Buddhism, the Western Xia, shamans of the Jin court | added 24 Dec 2026 |
 | 218 | Name it | Nuragic Sardinia | sacred wells, giants' tombs, the bronze figurines, Mont'e Prama | queued |
 | 219 | Name it | Serer religion | Roog, the saltigues and their rain prophecies, the pangool | queued |
 | 220 | Name it | Gnawa and the Maghreb trance brotherhoods | the Gnawa lila, the Aissawa, the Hamadsha | queued |

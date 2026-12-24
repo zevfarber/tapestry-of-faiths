@@ -527,7 +527,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 374 | Name it | Chagga religion | Ruwa, the initiation on Kilimanjaro | added 24 Dec 2026 |
 | 375 | Name it | Kalenjin religion | Asis, the orkoiyot | added 24 Dec 2026 |
 | 376 | Name it | Makonde religion | the mapiko masks | added 24 Dec 2026 |
-| 377 | Name it | Nyakyusa religion | the ancestor rites, Monica Wilson | queued |
+| 377 | Name it | Nyakyusa religion | the ancestor rites, Monica Wilson | added 24 Dec 2026 |
 | 378 | Name it | Kissi religion | the pomdo stone figures, the ancestors | queued |
 | 379 | Name it | Ovambo religion | Kalunga, the sacred fire | queued |
 | 380 | Name it | Swazi religion | the Incwala, the sacred kingship | queued |

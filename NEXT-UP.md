@@ -353,3 +353,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 258 | Name it | Huastec and Totonac religion | El Tajín, the voladores, the Huastec goddess | queued |
 | 259 | Name it | Otomi religion | the paper spirits of San Pablito, Otontecuhtli | queued |
 | 260 | Name it | Warao religion | the wishiratu shamans, the moriche palm, Johannes Wilbert | queued |
+
+## Round 22 (drafted 24 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 261 | Name it | Shuar and Achuar religion | arutam visions, the tsantsa, Philippe Descola | queued |
+| 262 | Name it | Asháninka and Matsigenka religion | Pachakamaite, Juan Santos Atahualpa's rising, the Gran Pajonal | queued |
+| 263 | Name it | Huni Kuin and Yawanawa religion | nixi pae, the songs of the vine, kene designs | queued |
+| 264 | Name it | Xavante and Krahô religion | the wai'a rite, the log race, age sets | queued |
+| 265 | Name it | The Kuarup of the Upper Xingu | Mavutsinim, the memorial of the dead, the Villas-Bôas brothers | queued |
+| 266 | Name it | Hallelujah religion of Guiana | Bichiwung, the Makushi, Akawaio and Pemon prophets | queued |
+| 267 | Name it | Gran Chaco religions | Wichí, Qom and Ayoreo, the Qom Pentecostal revival | queued |
+| 268 | Name it | Early Jewish-Christian sects | Ebionites, Nazoraeans, Elchasai | queued |
+| 269 | Name it | Zurvanism | Zurvan father of the twins, Sasanian debates, Eznik's account | queued |
+| 270 | Name it | Pashupatas and Kapalikas | Lakulisha, the ash-smeared ascetics, the skull-bearers, Aghoris today | queued |
+| 271 | Name it | Satpanth and the Pranamis | the ginans of Pir Sadruddin, Imamshah, Prannath | queued |
+| 272 | Name it | Gurung, Tamang and Tharu religion | the pachyu and klehbri, the lama and the bombo, the Tharu guruwa | queued |

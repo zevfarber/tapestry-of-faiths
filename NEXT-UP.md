@@ -300,7 +300,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 217 | Name it | Khitan, Tangut and Jurchen state religion | Liao Buddhism, the Western Xia, shamans of the Jin court | added 24 Dec 2026 |
 | 218 | Name it | Nuragic Sardinia | sacred wells, giants' tombs, the bronze figurines, Mont'e Prama | added 24 Dec 2026 |
 | 219 | Name it | Serer religion | Roog, the saltigues and their rain prophecies, the pangool | added 24 Dec 2026 |
-| 220 | Name it | Gnawa and the Maghreb trance brotherhoods | the Gnawa lila, the Aissawa, the Hamadsha | queued |
+| 220 | Name it | Gnawa and the Maghreb trance brotherhoods | the Gnawa lila, the Aissawa, the Hamadsha | added 24 Dec 2026 |
 | 221 | Name it | Mahima Dharma and Satnami | Mahima Gosain, Bhima Bhoi, Guru Ghasidas | queued |
 | 222 | Name it | The Golden Dawn and Thelema | the Hermetic Order of the Golden Dawn, Aleister Crowley, the Book of the Law | queued |
 | 223 | Name it | Basque traditional religion | Mari of Anboto, the lamiak, what survives in folklore and what is reconstruction | queued |

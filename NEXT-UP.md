@@ -523,7 +523,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 370 | Name it | Baule religion | the spirit spouses, the Goli mask | added 24 Dec 2026 |
 | 371 | Name it | Ijo religion | the water spirits, Egbesu | added 24 Dec 2026 |
 | 372 | Name it | Ibibio religion | Abasi, the Ekpo society | added 24 Dec 2026 |
-| 373 | Name it | Lobi religion | the thila spirits, the dyoro initiation | queued |
+| 373 | Name it | Lobi religion | the thila spirits, the dyoro initiation | added 24 Dec 2026 |
 | 374 | Name it | Chagga religion | Ruwa, the initiation on Kilimanjaro | queued |
 | 375 | Name it | Kalenjin religion | Asis, the orkoiyot | queued |
 | 376 | Name it | Makonde religion | the mapiko masks | queued |

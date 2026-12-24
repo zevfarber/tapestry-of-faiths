@@ -648,3 +648,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 460 | Name it | Rodnovery | Slavic native faith revived | queued |
 | 461 | Name it | Hellenismos | Greek polytheism revived | queued |
 | 462 | Name it | Kemetism | Egyptian religion revived | queued |
+
+## Round 39 (drafted 24 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 463 | Name it | Romuva | Lithuanian Baltic faith revived | queued |
+| 464 | Name it | Dievturība | Latvian faith in Dievs revived | queued |
+| 465 | Name it | Estonian native faith | Maausk and Taarausk | queued |
+| 466 | Name it | Armenian native faith | Hetanism, Vahagn and the old gods revived | queued |
+| 467 | Name it | Kumina of Jamaica | the Kongo ancestors, the drums | queued |
+| 468 | Name it | Orisha faith of Trinidad | Shango, the palais, the Spiritual Baptists | queued |
+| 469 | Name it | Quimbanda | the exus and pombagiras | queued |
+| 470 | Name it | Batuque of Rio Grande do Sul | the orixás of southern Brazil | queued |
+| 471 | Name it | Tambor de Mina | the voduns of Maranhão | queued |
+| 472 | Name it | Q'eqchi' Maya religion | the Tzuultaq'a mountain lords | queued |
+| 473 | Name it | Seri (Comcaac) religion | the spirits of desert and sea | queued |
+| 474 | Name it | Heraka | the Zeliangrong reform, Jadonang and Gaidinliu | queued |

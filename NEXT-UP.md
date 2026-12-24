@@ -463,7 +463,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 340 | Name it | Ho-Chunk religion | the Medicine Lodge, the Winter Feast, Paul Radin | added 24 Dec 2026 |
 | 341 | Name it | Potawatomi religion | the Drum Dance, the Trail of Death | added 24 Dec 2026 |
 | 342 | Name it | Iban religion | Sengalang Burong, the Gawai festivals | added 24 Dec 2026 |
-| 343 | Name it | Mangyan religion | the ambahan poems, the Hanunó'o script | queued |
+| 343 | Name it | Mangyan religion | the ambahan poems, the Hanunó'o script | added 24 Dec 2026 |
 | 344 | Name it | Emberá religion | the jaibaná, the healing figures | queued |
 
 ## Round 29 (drafted 24 Dec 2026)

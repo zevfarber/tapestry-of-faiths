@@ -2565,7 +2565,7 @@ window.FIGURES=[
   d:['Unknown Mexico','1902','documented'],
   t:'Norwegian explorer who travelled the Sierra Madre in the 1890s and gave the first full account of Wixárika ceremonies and art.',
   k:'His books and collections.'},
- {id:'mooney',name:'James Mooney',r:['nac','chk','kio'],h:'hist',kn:'rec',at:[-98.2,35.1],place:'Washington; Oklahoma',y0:1861,y1:1921,
+ {id:'mooney',name:'James Mooney',r:['nac','chk','kio','npa'],h:'hist',kn:'rec',at:[-98.2,35.1],place:'Washington; Oklahoma',y0:1861,y1:1921,
   d:['Helps incorporate the Native American Church','1918','documented'],
   t:'Ethnologist of the Smithsonian who studied the Ghost Dance and the peyote rite, defended peyote before Congress and helped the church incorporate in Oklahoma.',
   k:'His reports and testimony.'},
@@ -5385,9 +5385,9 @@ window.FIGURES=[
   t:'Seneca leader who, after visions in 1799, taught a renewed way: give up alcohol and witchcraft, keep the old ceremonies, care for family and land.',
   tr:'Followers of the Longhouse religion honour him as a prophet sent by the Creator.',
   k:'Quaker journals of 1799 onward and the Code of Handsome Lake.'},
- {id:'wovoka',name:'Wovoka',r:['naa'],h:'hist',kn:'rec',at:[-119.2,39],place:'Nevada',y0:1856,y1:1932,
-  d:['Lived','c. 1856–1932 CE','documented'],
-  t:'Paiute prophet whose vision of renewal began the Ghost Dance, which spread across the Plains in 1889–90.',
+ {id:'wovoka',name:'Wovoka',r:['naa','npa'],h:'hist',kn:'rec',at:[-119.2,39],place:'Nevada',y0:1856,y1:1932,
+  d:['Ghost Dance vision','1889','documented'],
+  t:'Paiute prophet, also called Jack Wilson, whose vision of renewal began the Ghost Dance, which spread across the Plains in 1889–90. His birth year, about 1856, is approximate.',
   k:'Interviews by the ethnologist James Mooney and government records.'},
 
 /* ---------- mythic time: placed by story, not by year ---------- */

@@ -365,7 +365,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 266 | Name it | Hallelujah religion of Guiana | Bichiwung, the Makushi, Akawaio and Pemon prophets | added 24 Dec 2026 |
 | 267 | Name it | Gran Chaco religions | Wichí, Qom and Ayoreo, the Qom Pentecostal revival | added 24 Dec 2026 |
 | 268 | Name it | Early Jewish-Christian sects | Ebionites, Nazoraeans, Elchasai | added 24 Dec 2026 |
-| 269 | Name it | Zurvanism | Zurvan father of the twins, Sasanian debates, Eznik's account | queued |
+| 269 | Name it | Zurvanism | Zurvan father of the twins, Sasanian debates, Eznik's account | added 24 Dec 2026 |
 | 270 | Name it | Pashupatas and Kapalikas | Lakulisha, the ash-smeared ascetics, the skull-bearers, Aghoris today | queued |
 | 271 | Name it | Satpanth and the Pranamis | the ginans of Pir Sadruddin, Imamshah, Prannath | queued |
 | 272 | Name it | Gurung, Tamang and Tharu religion | the pachyu and klehbri, the lama and the bombo, the Tharu guruwa | queued |

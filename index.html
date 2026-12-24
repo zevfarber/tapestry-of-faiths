@@ -203,7 +203,7 @@ body.myth #year{font-style:italic;color:var(--gold-2)}
 <body>
 <header>
   <h1>The Tapestry of Faiths <em>through space and time</em></h1>
-  <p><b>Working prototype</b> · Prisma · areas are rough sketches, not researched borders</p>
+  <p><b>Working prototype</b> · Prisma · areas are rough sketches, not researched borders · <a href="people.html" style="color:var(--gold-2)">People through time →</a></p>
 </header>
 
 <main>
@@ -551,14 +551,14 @@ function watch(id){
 }
 let lastDrawn=-1e9;
 sl.addEventListener('input',()=>{stop();setYear(+sl.value,true)});
-let playing=false,lastT=0;
+let playing=false,lastT=0,autoLoop=false;
 const playI='M5 3l10 6-10 6z',pauseI='M4 3h3.5v12H4zM10.5 3H14v12h-3.5z';
-function stop(){playing=false;$('playicon').setAttribute('d',playI);$('play').setAttribute('aria-label','Play');$('cap').classList.remove('on')}
+function stop(){playing=false;autoLoop=false;$('playicon').setAttribute('d',playI);$('play').setAttribute('aria-label','Play');$('cap').classList.remove('on')}
 function start(){playing=true;playY=st.year;lastT=performance.now();$('playicon').setAttribute('d',pauseI);$('play').setAttribute('aria-label','Pause');lastCap='';caption()}
 $('play').onclick=()=>{
   if(playing)return stop();
   playEnd=2025;if(st.year>=2025)setYear(-3500);
-  start();
+  start();autoLoop=true;
 };
 const ticks=[-3500,-2000,-1000,1,1000,2000];
 $('ticks').innerHTML=ticks.map(y=>`<span style="left:${(y+3500)/5525*100}%">${y<0?-y+' BCE':y===1?'1 CE':y}</span>`).join('');
@@ -691,7 +691,7 @@ $('card').addEventListener('click',e=>{
 
 /* loop */
 function frame(t){
-  if(playing){const dt=Math.min(100,t-lastT);lastT=t;playY+=dt*st.spd/1000;let y=playY;if(y>=playEnd){y=playEnd;stop()}setYear(y)}
+  if(playing){const dt=Math.min(100,t-lastT);lastT=t;playY+=dt*st.spd/1000;let y=playY;if(y>=playEnd){if(autoLoop){y=-3500;playY=-3500}else{y=playEnd;stop()}}setYear(y)}
   if(anim)anim(t);
   else if(!drag&&!reduce&&(st.spin||t-idle>9000)){st.spin=true;st.lon+=.035}
   render();requestAnimationFrame(frame);
@@ -709,6 +709,8 @@ async function load(){
 $('mythbtn').onclick=()=>setMyth(!st.myth);
 setYear(st.year);legend();card();
 if(st.sel)select(st.sel);if(st.fig)selectFig(st.fig);else if(st.myth)setMyth(true);
+/* moving through time is the default: the years run and loop until the visitor picks a period, a year or a figure */
+if(!(prev&&typeof prev.year==='number')&&!st.sel&&!st.fig&&!st.myth){setYear(-3500);playEnd=2025;start();autoLoop=true}
 load().catch(e=>{$('loading').textContent='The map could not load.';console.error(e)});
 requestAnimationFrame(frame);
 }

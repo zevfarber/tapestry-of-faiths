@@ -3298,7 +3298,7 @@ window.FIGURES=[
   d:['Founds Donyi-Polo Yelam Kebang','1986','documented'],
   t:'Adi writer and teacher who led the revival of Donyi-Polo, wrote its prayers and hymns and gave it prayer halls and a shared form across the Tani peoples.',
   k:'His writings and the movement’s records.'},
- {id:'verrier_elwin',name:'Verrier Elwin',r:['dnp','srn','gnd'],h:'hist',kn:'rec',at:[91.88,25.57],place:'England; central India; Shillong',y0:1902,y1:1964,
+ {id:'verrier_elwin',name:'Verrier Elwin',r:['dnp','srn','gnd','sao'],h:'hist',kn:'rec',at:[91.88,25.57],place:'England; central India; Shillong',y0:1902,y1:1964,
   d:['A Philosophy for NEFA','1957','documented'],
   t:'English-born anthropologist, first a missionary, who lived among the Gond and other Adivasi and later, as Nehru’s adviser for the north-east frontier, argued that its peoples should keep their own ways and religions.',
   k:'His books and letters.'},

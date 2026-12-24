@@ -304,7 +304,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 221 | Name it | Mahima Dharma and Satnami | Mahima Gosain, Bhima Bhoi, Guru Ghasidas | added 24 Dec 2026 |
 | 222 | Name it | The Golden Dawn and Thelema | the Hermetic Order of the Golden Dawn, Aleister Crowley, the Book of the Law | added 24 Dec 2026 |
 | 223 | Name it | Basque traditional religion | Mari of Anboto, the lamiak, what survives in folklore and what is reconstruction | added 24 Dec 2026 |
-| 224 | Name it | Komo and the Mande power societies | the Komo, Kore and Ntomo societies, the blacksmiths | queued |
+| 224 | Name it | Komo and the Mande power societies | the Komo, Kore and Ntomo societies, the blacksmiths | added 24 Dec 2026 |
 
 ## Round 19 (drafted 24 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |

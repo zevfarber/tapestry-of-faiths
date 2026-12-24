@@ -282,7 +282,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 203 | Name it | Rain shrines of southern Africa | Mbona in Malawi, Mwari at the Matopos, the Rain Queen of Balobedu | added 24 Dec 2026 |
 | 204 | Name it | Sarna and Adivasi religion | Munda, Santal and Oraon, the sacred grove, Birsa Munda | added 24 Dec 2026 |
 | 205 | Name it | Donyi-Polo of Arunachal | Sun and Moon worship of the Adi and Apatani, Talom Rukbo | added 24 Dec 2026 |
-| 206 | Name it | Selk'nam and Yagán religion | the Hain ceremony, Martin Gusinde's record, Tierra del Fuego | queued |
+| 206 | Name it | Selk'nam and Yagán religion | the Hain ceremony, Martin Gusinde's record, Tierra del Fuego | added 24 Dec 2026 |
 | 207 | Name it | Rarámuri and Yaqui religion | Onorúame, the Easter ceremonies, the deer dance | queued |
 | 208 | Name it | Scientology | L. Ron Hubbard, Dianetics, the Sea Org, the debates over its status | queued |
 | 209 | Name it | Japanese new religions II | Seichō-no-Ie, Mahikari, Perfect Liberty Kyōdan | queued |

@@ -382,7 +382,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 279 | Name it | Mentawai and Nias religion | the sikerei, the megaliths and stone jumping | added 24 Dec 2026 |
 | 280 | Name it | Himba and Herero religion | the holy fire, Mukuru, the ancestors | added 24 Dec 2026 |
 | 281 | Name it | Mbuti and BaAka forest religion | the molimo, the forest as parent, Colin Turnbull | added 24 Dec 2026 |
-| 282 | Name it | Hadza religion | the epeme dance, the sun Ishoko | queued |
+| 282 | Name it | Hadza religion | the epeme dance, the sun Ishoko | added 24 Dec 2026 |
 | 283 | Name it | Abkhaz religion | the seven shrines, Dydrypsh | queued |
 | 284 | Name it | Chukchi and Koryak religion | the reindeer sacrifice, Kutkh the raven, Waldemar Bogoras | queued |
 

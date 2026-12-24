@@ -2460,7 +2460,7 @@ window.FIGURES=[
   d:['Killed by British forces','1929','documented'],
   t:'Son of Ngundeng, who inherited his spirit and led resistance until British forces destroyed the mound and killed him. The dates shown are his active years.',
   k:'British records and Nuer tradition.'},
- {id:'evans_pritchard',name:'E. E. Evans-Pritchard',r:['nue'],h:'hist',kn:'rec',at:[32,8.5],place:'Upper Nile; Oxford',y0:1902,y1:1973,
+ {id:'evans_pritchard',name:'E. E. Evans-Pritchard',r:['nue','zan'],h:'hist',kn:'rec',at:[32,8.5],place:'Upper Nile; Oxford',y0:1902,y1:1973,
   d:['Nuer Religion','1956','documented'],
   t:'British anthropologist whose studies of the Azande and the Nuer argued that their religion must be understood in its own terms; he became a Catholic in 1944.',
   k:'His books and field notes.'},

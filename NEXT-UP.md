@@ -658,7 +658,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 465 | Name it | Estonian native faith | Maausk and Taarausk | added 25 Dec 2026 |
 | 466 | Name it | Armenian native faith | Hetanism, Vahagn and the old gods revived | added 25 Dec 2026 |
 | 467 | Name it | Kumina of Jamaica | the Kongo ancestors, the drums | added 25 Dec 2026 |
-| 468 | Name it | Orisha faith of Trinidad | Shango, the palais, the Spiritual Baptists | queued |
+| 468 | Name it | Orisha faith of Trinidad | Shango, the palais, the Spiritual Baptists | added 25 Dec 2026 |
 | 469 | Name it | Quimbanda | the exus and pombagiras | queued |
 | 470 | Name it | Batuque of Rio Grande do Sul | the orixás of southern Brazil | queued |
 | 471 | Name it | Tambor de Mina | the voduns of Maranhão | queued |

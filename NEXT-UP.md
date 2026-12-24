@@ -477,7 +477,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 349 | Name it | Nuu-chah-nulth religion | the whalers' rites, the Tlukwana | added 24 Dec 2026 |
 | 350 | Name it | Mende religion | the Sande and Poro societies, the sowei mask | added 24 Dec 2026 |
 | 351 | Name it | Tumbuka religion | the vimbuza healing dance | added 24 Dec 2026 |
-| 352 | Name it | Chokwe religion | the mukanda initiation, Chibinda Ilunga | queued |
+| 352 | Name it | Chokwe religion | the mukanda initiation, Chibinda Ilunga | added 24 Dec 2026 |
 | 353 | Name it | Songhai religion | the holey spirits, the sorko, Jean Rouch | queued |
 | 354 | Name it | Amis religion | the Ilisin harvest festival, the kawas spirits | queued |
 | 355 | Name it | Bunun religion | the pasibutbut song, the hanitu spirits | queued |

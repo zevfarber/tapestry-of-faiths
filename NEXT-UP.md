@@ -399,7 +399,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 292 | Name it | Chamorro religion | the taotao mo'na, the latte stones, Diego Luis de San Vitores | added 24 Dec 2026 |
 | 293 | Name it | Yolngu religion | the Wawilak Sisters, the Yirrkala bark petitions | added 24 Dec 2026 |
 | 294 | Name it | Tiwi religion | the Pukumani funeral poles, Purukuparli | added 24 Dec 2026 |
-| 295 | Name it | Shabak religion | the Buyruk, the Nineveh Plains | queued |
+| 295 | Name it | Shabak religion | the Buyruk, the Nineveh Plains | added 24 Dec 2026 |
 | 296 | Name it | Stundists and Russian Baptists | the Stundist awakening, Ivan Prokhanov | queued |
 
 ## Round 25 (drafted 24 Dec 2026; open to swaps)

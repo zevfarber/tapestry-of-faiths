@@ -332,7 +332,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 241 | Name it | Lumpa Church and Maji Maji | Alice Lenshina, Kinjikitile and the war of 1905 | added 24 Dec 2026 |
 | 242 | Name it | Mahanubhava and the Varkari road | Chakradhar Swami, the Pandharpur pilgrimage | added 24 Dec 2026 |
 | 243 | Name it | UFO religions | the Aetherius Society, Raëlism, Heaven's Gate | added 24 Dec 2026 |
-| 244 | Name it | Lacandon Maya religion | Hachakyum, the god-pots, pilgrimage to Yaxchilan | queued |
+| 244 | Name it | Lacandon Maya religion | Hachakyum, the god-pots, pilgrimage to Yaxchilan | added 24 Dec 2026 |
 | 245 | Name it | Guaraní religion | Ñande Ru, the search for the Land without Evil, Curt Nimuendajú | queued |
 | 246 | Name it | Yupik and Aleut religion | masks and the Bladder Festival, the Orthodox missions | queued |
 | 247 | Name it | The Nur movement | Said Nursi's Risale-i Nur, Fethullah Gülen | queued |

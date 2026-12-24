@@ -499,3 +499,20 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 366 | Name it | Wichita religion | the grass lodge, the Deer Dance | queued |
 | 367 | Name it | Caddo religion | the Turkey Dance, the Ghost Dance | queued |
 | 368 | Name it | Ticuna religion | the pelazón initiation, Yoi and Ipi | queued |
+
+## Round 31 (drafted 24 Dec 2026)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 369 | Name it | Dagara religion | the Bagre myth, Jack Goody | queued |
+| 370 | Name it | Baule religion | the spirit spouses, the Goli mask | queued |
+| 371 | Name it | Ijo religion | the water spirits, Egbesu | queued |
+| 372 | Name it | Ibibio religion | Abasi, the Ekpo society | queued |
+| 373 | Name it | Lobi religion | the thila spirits, the dyoro initiation | queued |
+| 374 | Name it | Chagga religion | Ruwa, the initiation on Kilimanjaro | queued |
+| 375 | Name it | Kalenjin religion | Asis, the orkoiyot | queued |
+| 376 | Name it | Makonde religion | the mapiko masks | queued |
+| 377 | Name it | Nyakyusa religion | the ancestor rites, Monica Wilson | queued |
+| 378 | Name it | Kissi religion | the pomdo stone figures, the ancestors | queued |
+| 379 | Name it | Ovambo religion | Kalunga, the sacred fire | queued |
+| 380 | Name it | Swazi religion | the Incwala, the sacred kingship | queued |

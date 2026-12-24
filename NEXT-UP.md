@@ -677,7 +677,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 479 | Name it | Akha religion | the Akha way, the village gate | added 25 Dec 2026 |
 | 480 | Name it | Lahu religion | G'ui sha the creator, the prophet movements | added 25 Dec 2026 |
 | 481 | Name it | Lisu religion | the spirits, the turn to Christianity | added 25 Dec 2026 |
-| 482 | Name it | Iu Mien (Yao) religion | the Taoist ordinations, the ancestors | queued |
+| 482 | Name it | Iu Mien (Yao) religion | the Taoist ordinations, the ancestors | added 25 Dec 2026 |
 | 483 | Name it | Bori of the Hausa | the spirit possession cult | queued |
 | 484 | Name it | Ekpe society | the leopard society of the Cross River | queued |
 | 485 | Name it | Ijaw religion | the water spirits, Egbesu | queued |

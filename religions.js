@@ -5273,11 +5273,12 @@ window.RELIGIONS=[
   rows:[
    {w:'Beginning',d:'No known beginning',kind:'unknown',t:'Yolŋu hold that the law comes from the ancestral beings. Archaeology shows people in Arnhem Land for tens of thousands of years.'},
    {w:'Macassan visitors',d:'c. 1700s–1907',kind:'conventional',t:'Trepang fishermen from Sulawesi came each year until Australia banned them; Yolŋu songs and ceremonies remember them.'},
-   {w:'Sacred designs before Parliament',d:'1963',kind:'documented',t:'The Yirrkala Bark Petitions, painted with clan designs, asked Parliament to protect Yolŋu land; they are now honoured as founding documents of land rights.'}],
+   {w:'Sacred designs before Parliament',d:'1963',kind:'documented',t:'The Yirrkala Bark Petitions, painted with clan designs, asked Parliament to protect Yolŋu land; they are now honoured as founding documents of land rights.'},
+   {w:'Gove land case',d:'1971',kind:'documented',t:'In Milirrpum v Nabalco, Yolŋu clans asked the court to recognize their law over their land; the judge found they had a system of law but ruled that it gave no title Australian law could recognize, a ruling that pushed the Northern Territory land rights act of 1976.'}],
   thick:{
    beings:[
     ['Djang’kawu','Ancestral sisters (with a brother in some tellings) of the Dhuwa half, who came from the sea and made waterholes and clans.'],
-    ['The Wagilag sisters and Wititj','Two Dhuwa sisters swallowed by the great python Wititj, whose story underlies major ceremonies of the wet season.'],
+    ['The Wagilag (Wawilak) sisters and Wititj','Two Dhuwa sisters swallowed by the great python Wititj, whose story underlies major ceremonies of the wet season.'],
     ['Barama','Yirritja ancestor who came out of the water at Gängan with the designs and law of the Yirritja clans.'],
     ['Bäru','The crocodile ancestor of Yirritja clans, who brought fire.']],
    practice:[

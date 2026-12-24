@@ -845,6 +845,16 @@ window.RELIGIONS=[
   steps:[
    {y:900,t:'Shaiva and Buddhist Bali',a:[[115.2,-8.4,90]]},
    {y:1520,t:'Bali after Majapahit, with Balinese communities on Lombok',a:[[115.5,-8.4,130]]}]},
+ {id:'tgr',g:'living',parent:'hin',name:'Tengger religion',color:'#C07A3E',origin:[112.95,-7.94],
+  intro:'The religion of the Tenggerese, farmers of the high Tengger massif around the volcano Bromo in East Java, Indonesia. They keep a Hindu-Javanese tradition that goes back to the time of Majapahit, distinct from Balinese Hinduism, and since the 1970s they have been counted officially as Hindu. Their priests, the dukun, hold a hereditary office in each village and recite the old prayers and mantras for births, weddings, deaths and the rites of the year. The great rite is the Yadnya Kasada, on the fourteenth day of the month of Kasada: at night the people climb across the sea of sand to the rim of Bromo’s crater and throw offerings of vegetables, fruit, chickens and money into it. They tell that a couple, Roro Anteng and Joko Seger, ancestors of the Tenggerese, were granted children by the god of the mountain on condition that they give up the youngest, and that their son Kusuma went into the crater willingly, asking that his people make offerings there every year. The Karo festival honours the ancestors and renews the bonds of the community, and the Unan-unan purification is held every five years. Muslim Tenggerese live in some lower villages.',
+  rows:[{w:'Majapahit heritage',d:'From the 15th–16th century (traditions)',kind:'conventional',t:'Tenggerese tradition links its faith to the last Hindu-Buddhist kingdom of Java.'},
+   {w:'Counted as Hindu',d:'1970s',kind:'documented',t:'The Tengger religion is grouped officially with Indonesian Hinduism.'},
+   {w:'National park',d:'1982',kind:'documented',t:'Bromo Tengger Semeru becomes a national park.'}],
+  steps:[{y:1500,t:'The Tengger highlands',a:[[112.95,-7.94,35]]}],
+  thick:{beings:[['The god of Bromo','Who receives the Kasada offerings.'],['Roro Anteng and Joko Seger','Ancestors of the Tenggerese.'],['Kusuma','Their son who gave himself to the crater.']],
+   practice:[['Yadnya Kasada','Offerings thrown into Bromo’s crater.'],['The dukun','Hereditary village priests.'],['Karo','Festival of the ancestors.'],['Unan-unan','Purification every five years.']],
+   places:[['Mount Bromo',112.95,-7.94,'Sacred volcano and the Kasada rite.'],['Luhur Poten temple',112.94,-7.93,'Temple on the sea of sand below Bromo.']],
+   texts:[['Mantras of the dukun','Old Javanese prayers recited in the rites.']]}},
  {id:'bud',g:'living',name:'Buddhism',color:'#D4B020',origin:[84.9,24.7],
   intro:'The tradition founded on the teaching of Siddhartha Gautama, the Buddha, in northeast India.',
   rows:[

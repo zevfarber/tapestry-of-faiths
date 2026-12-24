@@ -341,7 +341,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 ## Round 21 (drafted 24 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
-| 249 | Name it | Pai Mārire and Rātana | Te Ua Haumēne and the niu pole, T. W. Rātana's healing mission | queued |
+| 249 | Name it | Pai Mārire and Rātana | Te Ua Haumēne and the niu pole, T. W. Rātana's healing mission | added 24 Dec 2026 |
 | 250 | Name it | Brethren and Irvingites | John Nelson Darby and dispensationalism, Edward Irving and the Catholic Apostolic Church | queued |
 | 251 | Name it | The Salvation Army | William and Catherine Booth, the war against sin, the Army abroad | queued |
 | 252 | Name it | Apache religion | Usen, the Gaan mountain spirits, the Sunrise Dance | queued |

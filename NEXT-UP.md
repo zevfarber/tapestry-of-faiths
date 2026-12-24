@@ -358,7 +358,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
 | 261 | Name it | Shuar and Achuar religion | arutam visions, the tsantsa, Philippe Descola | added 24 Dec 2026 |
-| 262 | Name it | Asháninka and Matsigenka religion | Pachakamaite, Juan Santos Atahualpa's rising, the Gran Pajonal | queued |
+| 262 | Name it | Asháninka and Matsigenka religion | Pachakamaite, Juan Santos Atahualpa's rising, the Gran Pajonal | added 24 Dec 2026 |
 | 263 | Name it | Huni Kuin and Yawanawa religion | nixi pae, the songs of the vine, kene designs | queued |
 | 264 | Name it | Xavante and Krahô religion | the wai'a rite, the log race, age sets | queued |
 | 265 | Name it | The Kuarup of the Upper Xingu | Mavutsinim, the memorial of the dead, the Villas-Bôas brothers | queued |

@@ -607,7 +607,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 429 | Name it | Tengger religion | Mount Bromo, the Kasada | added 24 Dec 2026 |
 | 430 | Name it | Bugis religion and the bissu | La Galigo, the bissu priests | added 24 Dec 2026 |
 | 431 | Name it | Ngada religion | the ngadhu and bhaga, the ancestors | added 24 Dec 2026 |
-| 432 | Name it | Kenyah and Kayan religion | the augury birds, the Bungan movement | queued |
+| 432 | Name it | Kenyah and Kayan religion | the augury birds, the Bungan movement | added 24 Dec 2026 |
 | 433 | Name it | Orang Asli religion | the thunder deity, the Temiar dream songs | queued |
 | 434 | Name it | Mah Meri religion | the moyang ancestors, the masks | queued |
 | 435 | Name it | Kaluli religion | the Gisaro, the spirit world | queued |

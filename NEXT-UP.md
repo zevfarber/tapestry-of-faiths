@@ -497,7 +497,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 364 | Name it | Nez Perce religion | the wéyekin guardian spirit, the 1877 war | added 24 Dec 2026 |
 | 365 | Name it | Dene religion | the prophet dances, the drum | added 24 Dec 2026 |
 | 366 | Name it | Wichita religion | the grass lodge, the Deer Dance | added 24 Dec 2026 |
-| 367 | Name it | Caddo religion | the Turkey Dance, the Ghost Dance | queued |
+| 367 | Name it | Caddo religion | the Turkey Dance, the Ghost Dance | added 24 Dec 2026 |
 | 368 | Name it | Ticuna religion | the pelazón initiation, Yoi and Ipi | queued |
 
 ## Round 31 (drafted 24 Dec 2026)

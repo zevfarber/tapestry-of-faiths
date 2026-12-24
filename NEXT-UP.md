@@ -624,7 +624,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 441 | Name it | Toda religion | the sacred buffaloes, the dairy priests | added 24 Dec 2026 |
 | 442 | Name it | Kodava religion | Kaveri, the ancestors | added 24 Dec 2026 |
 | 443 | Name it | Theyyam of Kerala | the gods who dance | added 24 Dec 2026 |
-| 444 | Name it | Bhuta Kola of Tulunadu | the daiva spirits | queued |
+| 444 | Name it | Bhuta Kola of Tulunadu | the daiva spirits | added 24 Dec 2026 |
 | 445 | Name it | Saora religion | the shamans, the ikon paintings | queued |
 | 446 | Name it | Warli religion | Palaghata, the wall paintings | queued |
 | 447 | Name it | Chakma Buddhism | Theravada in the Chittagong Hills | queued |

@@ -316,7 +316,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 229 | Name it | Konso and southern Ethiopian religion | the waga grave statues, the generation system, Dorze and Gamo | added 24 Dec 2026 |
 | 230 | Name it | Illyrian and Pannonian religion | Medaurus, Bindus, the serpent and the rider gods | added 24 Dec 2026 |
 | 231 | Name it | Kassite Babylonia | Shuqamuna and Shumaliya, the kudurru boundary stones, Marduk's rise | added 24 Dec 2026 |
-| 232 | Name it | Khlysty and Skoptsy | Russian ecstatic sects, Danila Filippovich, Kondraty Selivanov | queued |
+| 232 | Name it | Khlysty and Skoptsy | Russian ecstatic sects, Danila Filippovich, Kondraty Selivanov | added 24 Dec 2026 |
 | 233 | Name it | Jansenism | Port-Royal, Pascal, the convulsionaries of Saint-Médard | queued |
 | 234 | Name it | New Thought | Phineas Quimby, Unity, Religious Science, Divine Science | queued |
 | 235 | Name it | Japanese new religions III | Agonshū, Happy Science, Shinnyo-en | queued |

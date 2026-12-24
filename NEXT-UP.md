@@ -373,7 +373,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 ## Round 23 (drafted 24 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
-| 273 | Name it | Highland Maya religion today | the K'iche' daykeepers, the 260-day count, Maximón of Santiago Atitlán | queued |
+| 273 | Name it | Highland Maya religion today | the K'iche' daykeepers, the 260-day count, Maximón of Santiago Atitlán | added 24 Dec 2026 |
 | 274 | Name it | Mazatec religion | María Sabina, the mushroom vigil, R. Gordon Wasson | queued |
 | 275 | Name it | Naga religion | the morung, the Heraka of Jadonang and Rani Gaidinliu | queued |
 | 276 | Name it | Kond religion | Dharni Penu the earth goddess, the meriah and its suppression | queued |

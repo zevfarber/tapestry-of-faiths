@@ -380,7 +380,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 277 | Name it | Ifugao and Igorot religion | the rice terraces, the mumbaki priests, the bulul figures | added 24 Dec 2026 |
 | 278 | Name it | Batak religion | Mulajadi na Bolon, the datu's pustaha books, Parmalim | added 24 Dec 2026 |
 | 279 | Name it | Mentawai and Nias religion | the sikerei, the megaliths and stone jumping | added 24 Dec 2026 |
-| 280 | Name it | Himba and Herero religion | the holy fire, Mukuru, the ancestors | queued |
+| 280 | Name it | Himba and Herero religion | the holy fire, Mukuru, the ancestors | added 24 Dec 2026 |
 | 281 | Name it | Mbuti and BaAka forest religion | the molimo, the forest as parent, Colin Turnbull | queued |
 | 282 | Name it | Hadza religion | the epeme dance, the sun Ishoko | queued |
 | 283 | Name it | Abkhaz religion | the seven shrines, Dydrypsh | queued |

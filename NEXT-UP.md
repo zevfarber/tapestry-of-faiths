@@ -565,3 +565,18 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 402 | Name it | Bassari religion | the masks, the initiation | queued |
 | 403 | Name it | Kwele religion | the beete rite, the masks | queued |
 | 404 | Name it | Damara religion | ǂGamab, the ancestors | queued |
+
+## Round 34 (drafted 24 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 405 | Name it | Qiang religion | the white stones, the shibi priests | queued |
+| 406 | Name it | Tujia religion | the ancestors, the hand-waving dance | queued |
+| 407 | Name it | Tsou religion | the mayasvi rite, the men's house | queued |
+| 408 | Name it | Rukai religion | the hundred-pacer snake, the chiefly houses | queued |
+| 409 | Name it | Mishmi religion | the priests, the Reh festival | queued |
+| 410 | Name it | Somali Sufism | the saints' tombs, the orders | queued |
+| 411 | Name it | Ankole religion | Ruhanga, the royal drums | queued |
+| 412 | Name it | Kunama religion | the ancestors, the rain rites | queued |
+| 413 | Name it | Yombe religion | the nkisi, the phemba figures | queued |
+| 414 | Name it | Toposa religion | Akuj, the age sets | queued |

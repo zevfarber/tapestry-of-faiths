@@ -352,7 +352,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 257 | Name it | Purépecha religion | Curicaueri and Xaratanga, the Relación de Michoacán | added 24 Dec 2026 |
 | 258 | Name it | Huastec and Totonac religion | El Tajín, the voladores, the Huastec goddess | added 24 Dec 2026 |
 | 259 | Name it | Otomi religion | the paper spirits of San Pablito, Otontecuhtli | added 24 Dec 2026 |
-| 260 | Name it | Warao religion | the wishiratu shamans, the moriche palm, Johannes Wilbert | queued |
+| 260 | Name it | Warao religion | the wishiratu shamans, the moriche palm, Johannes Wilbert | added 24 Dec 2026 |
 
 ## Round 22 (drafted 24 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |

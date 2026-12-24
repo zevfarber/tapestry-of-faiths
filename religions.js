@@ -6752,6 +6752,16 @@ window.RELIGIONS=[
   steps:[
    {y:1400,t:'The kingdom of Kongo on the lower Congo',a:[[14.5,-5.8,330]]},
    {y:1800,t:'Kongo ways in Cuba (Palo) and Haiti (the Petwo rites of Vodou)',a:[[-81.6,23,150],[-72.5,18.8,110]]}]},
+ {id:'ymb',g:'indigenous',parent:'kon',name:'Yombe religion',color:'#7E4A5E',origin:[13.1,-5.2],
+  intro:'The religion of the Yombe, a Kongo people of the Mayombe forest north of the lower Congo, in today’s Democratic Republic of the Congo, Cabinda and the Republic of the Congo. They share the Kongo world: Nzambi as the high god, the dead living on in a land across the water, and the nganga, ritual experts who heal, divine and protect. The Yombe and their neighbours are known for minkisi, objects that hold a spirit’s power, made by a nganga with medicines, bilongo, packed into a figure or a container. The best known are the nkisi nkondi, carved hunters stuck with nails and blades, each one driven in to seal an oath, settle a dispute or call the spirit to strike at wrongdoers and witches. The Yombe also carved phemba, kneeling or seated figures of a woman with a child, among the finest works of Kongo art; scholars link them with motherhood, fertility and descent through the mother’s line, though their exact use is debated. Many minkisi were seized or destroyed by missionaries and colonial officers and now sit in museums abroad. Catholic and Protestant churches, and later Kimbanguism and other African churches, became strong in the region.',
+  rows:[{w:'In the Mayombe',d:'No firm date',kind:'unknown',t:'The Yombe belong to the Kongo world of the lower Congo.'},
+   {w:'Minkisi seized',d:'Late 19th – early 20th century',kind:'documented',t:'Missionaries and officials take or burn many minkisi; many go to Europe.'},
+   {w:'Phemba collected',d:'Late 19th – early 20th century',kind:'documented',t:'Most known phemba figures date from this period.'}],
+  steps:[{y:1700,t:'Mayombe forest (approximate)',a:[[13.1,-5.2,100]]}],
+  thick:{beings:[['Nzambi','The high god of the Kongo.'],['The dead','Living on in the land across the water.'],['Spirits of the minkisi','Called into objects by the nganga.']],
+   practice:[['Nkisi nkondi','Nail figures for oaths and justice.'],['Phemba','Figures of mother and child.'],['The nganga','Healer, diviner and maker of minkisi.']],
+   places:[['Mayombe forest',13.1,-5.2,'Homeland of the Yombe.'],['Boma',13.05,-5.85,'River port on the lower Congo.']],
+   texts:[['Oral traditions','Kept by elders and the nganga.']]}},
  {id:'sho',g:'indigenous',parent:'ban',name:'Shona religion',color:'#8C6A2A',origin:[30.93,-20.27],
   intro:'The religion of the Shona of Zimbabwe. Mwari, the high God, speaks at shrines in the Matobo Hills. Closer to daily life are the ancestors (vadzimu), and the mhondoro, spirits of past chiefs who guard the land and speak through mediums. Ceremonies of song, mbira music and beer call the spirits among the living.',
   rows:[

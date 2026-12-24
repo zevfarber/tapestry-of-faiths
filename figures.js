@@ -794,7 +794,7 @@ window.FIGURES=[
   d:['Latvju dainas','1894–1915','documented'],
   t:'Latvian folklorist who sorted and published hundreds of thousands of folk songs kept in a famous cabinet of slips, the Cabinet of Folksongs.',
   k:'His edition and archive.'},
- {id:'trinkunas',name:'Jonas Trinkūnas',r:['bal'],h:'hist',kn:'rec',at:[25.29,54.69],place:'Vilnius',y0:1939,y1:2014,
+ {id:'trinkunas',name:'Jonas Trinkūnas',r:['bal','rmu'],h:'hist',kn:'rec',at:[25.29,54.69],place:'Vilnius',y0:1939,y1:2014,
   d:['Founds Romuva','1967','conventional'],
   t:'Ethnologist who began reviving old festivals under Soviet rule, was persecuted for it, and became krivis, high priest, of Romuva.',
   k:'His writings and the movement’s records.'},

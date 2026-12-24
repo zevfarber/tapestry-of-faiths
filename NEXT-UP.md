@@ -520,7 +520,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
 | 369 | Name it | Dagara religion | the Bagre myth, Jack Goody | added 24 Dec 2026 |
-| 370 | Name it | Baule religion | the spirit spouses, the Goli mask | queued |
+| 370 | Name it | Baule religion | the spirit spouses, the Goli mask | added 24 Dec 2026 |
 | 371 | Name it | Ijo religion | the water spirits, Egbesu | queued |
 | 372 | Name it | Ibibio religion | Abasi, the Ekpo society | queued |
 | 373 | Name it | Lobi religion | the thila spirits, the dyoro initiation | queued |

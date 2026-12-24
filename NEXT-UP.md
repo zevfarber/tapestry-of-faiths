@@ -640,7 +640,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 452 | Name it | María Lionza cult | Sorte mountain, the three powers | added 24 Dec 2026 |
 | 453 | Name it | Espiritismo of Puerto Rico | Kardec, the mesa blanca | added 24 Dec 2026 |
 | 454 | Name it | Palo Monte | the nganga, the Kongo roots | added 24 Dec 2026 |
-| 455 | Name it | Tzotzil Maya religion | Chamula, the saints and the mountains | queued |
+| 455 | Name it | Tzotzil Maya religion | Chamula, the saints and the mountains | added 24 Dec 2026 |
 | 456 | Name it | Kallawaya healers | the medicine bundles, the Andean cosmos | queued |
 | 457 | Name it | Khakas religion | the kam shamans, the mountain spirits | queued |
 | 458 | Name it | Selkup religion | the shaman's drum, the three worlds | queued |

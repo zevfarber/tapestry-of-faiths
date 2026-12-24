@@ -474,7 +474,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 346 | Name it | Kiganda religion (Baganda) | the lubaale, Mukasa, the royal shrines | added 24 Dec 2026 |
 | 347 | Name it | Azande religion | the oracles, witchcraft, Evans-Pritchard | added 24 Dec 2026 |
 | 348 | Name it | Tsimshian religion | the halaayt, Txamsem, William Beynon | added 24 Dec 2026 |
-| 349 | Name it | Nuu-chah-nulth religion | the whalers' rites, the Tlukwana | queued |
+| 349 | Name it | Nuu-chah-nulth religion | the whalers' rites, the Tlukwana | added 24 Dec 2026 |
 | 350 | Name it | Mende religion | the Sande and Poro societies, the sowei mask | queued |
 | 351 | Name it | Tumbuka religion | the vimbuza healing dance | queued |
 | 352 | Name it | Chokwe religion | the mukanda initiation, Chibinda Ilunga | queued |

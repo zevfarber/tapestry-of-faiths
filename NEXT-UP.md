@@ -394,7 +394,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 287 | Name it | Venda religion | Lake Fundudzi, the domba python dance, the sacred forests | added 24 Dec 2026 |
 | 288 | Name it | Senufo religion and the Poro | the Poro initiation, the sacred grove, Ancient Mother | added 24 Dec 2026 |
 | 289 | Name it | Fijian religion | the bete priests, the vu ancestors, Degei the serpent god | added 24 Dec 2026 |
-| 290 | Name it | Tahitian religion | Oro and the Arioi, the marae of Taputapuatea | queued |
+| 290 | Name it | Tahitian religion | Oro and the Arioi, the marae of Taputapuatea | added 24 Dec 2026 |
 | 291 | Name it | Marquesan religion | the tapu, the tuhuka experts, the stone tiki | queued |
 | 292 | Name it | Chamorro religion | the taotao mo'na, the latte stones, Diego Luis de San Vitores | queued |
 | 293 | Name it | Yolngu religion | the Wawilak Sisters, the Yirrkala bark petitions | queued |

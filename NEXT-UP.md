@@ -312,7 +312,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 225 | Name it | Sotho-Tswana religion | Modimo, the initiation schools, Moshoeshoe and the missionaries | added 24 Dec 2026 |
 | 226 | Name it | Xhosa religion and the cattle-killing | Qamata, Ntsikana's hymn, Nongqawuse's prophecy of 1856 | added 24 Dec 2026 |
 | 227 | Name it | Rwanda and Burundi religion | Imana, kubandwa and Ryangombe, the Nyabingi cult | added 24 Dec 2026 |
-| 228 | Name it | Mossi and Tallensi religion | the Mogho Naaba, earth shrines and earth priests, Meyer Fortes on the ancestors | queued |
+| 228 | Name it | Mossi and Tallensi religion | the Mogho Naaba, earth shrines and earth priests, Meyer Fortes on the ancestors | added 24 Dec 2026 |
 | 229 | Name it | Konso and southern Ethiopian religion | the waga grave statues, the generation system, Dorze and Gamo | queued |
 | 230 | Name it | Illyrian and Pannonian religion | Medaurus, Bindus, the serpent and the rider gods | queued |
 | 231 | Name it | Kassite Babylonia | Shuqamuna and Shumaliya, the kudurru boundary stones, Marduk's rise | queued |

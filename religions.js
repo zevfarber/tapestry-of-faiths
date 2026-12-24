@@ -4596,6 +4596,18 @@ window.RELIGIONS=[
     ['Oral tradition','Clan migration stories and the teachings of the ceremonial societies.']]},
   steps:[
    {y:1100,t:'The Hopi mesas',a:[[-110.4,35.85,90]]}]},
+ {id:'zun',g:'indigenous',parent:'naa',name:'Zuni religion',color:'#B0704A',origin:[-108.85,35.07],
+  intro:'The religion of the A:shiwi, the Zuni of western New Mexico, who live at Halona:wa, the Middle Place the people reached after a long search when they came up from the worlds below. Their life is held by priesthoods and societies: the rain priests who fast and pray in retreat, the Bow priests of war, the medicine societies that heal, and the kachina society to which every boy is initiated. The kokko, the kachinas, live in a village under a lake to the west, where the dead also go, and come to Zuni as masked dancers bringing rain. At Shalako, in late autumn or early winter, six giant Shalako messengers come at night to bless the new houses of the year.',
+  rows:[{w:'Beginning',d:'No known beginning',kind:'unknown',t:'Zuni hold that the people came up from the worlds below and searched for the Middle Place. Archaeology shows Zuni towns in the valley long before Spanish contact.'},
+   {w:'Hawikku',d:'1539 – 1540',kind:'documented',t:'Esteban, scout of a Spanish expedition, is killed at the Zuni town of Hawikku; Coronado takes it the next year.'},
+   {w:'Revolt and Corn Mountain',d:'1680 – 1692',kind:'documented',t:'Zuni join the Pueblo Revolt and take refuge on Dowa Yalanne; afterwards they settle in the one town of Zuni.'},
+   {w:'Cushing at Zuni',d:'1879 – 1884',kind:'documented',t:'Frank Hamilton Cushing lives at Zuni, joins the Bow priesthood and writes about Zuni life.'},
+   {w:'War gods come home',d:'from 1978',kind:'documented',t:'Zuni begin to recover their Ahayu:da, carved war gods taken to museums and collections; dozens are returned.'}],
+  steps:[{y:1200,t:'Zuni valley',a:[[-108.85,35.07,60]]}],
+  thick:{beings:[['The kokko','Kachinas, who dwell with the dead under the lake to the west.'],['Shalako','Giant messengers of the rain priests.'],['Ahayu:da','The twin war gods.'],['Koyemshi','The mudhead clowns.']],
+   practice:[['Shalako','Night of blessing for the new houses.'],['Kachina initiation','Every boy enters the kachina society.'],['Rain priests’ retreats','Summer fasting and prayer for rain.']],
+   places:[['Dowa Yalanne',-108.78,35.04,'Corn Mountain, refuge in times of danger.'],['Zuni Salt Lake',-108.75,34.45,'Home of Salt Mother, a place of pilgrimage.'],['Hawikku',-108.97,34.93,'Ancestral town where the Spanish first came.']],
+   texts:[['Prayers and origin telling','Held orally; Ruth Bunzel recorded many prayers in the 1920s.']]}},
  {id:'hau',g:'indigenous',parent:'naa',name:'Haudenosaunee religion',color:'#7D6B3D',origin:[-76.15,42.95],
   intro:'The religion of the Haudenosaunee, “People of the Longhouse” (the Iroquois Confederacy): Mohawk, Oneida, Onondaga, Cayuga, Seneca and, since 1722, Tuscarora. The world began when Sky Woman fell from the Sky World onto the back of a great turtle; her grandsons, the Creator and his brother Flint, shaped it. Gatherings open with the Thanksgiving Address, greeting all of creation in turn, and the year follows ceremonies of planting, harvest and Midwinter. The Great Law of Peace binds the nations together.',
   rows:[

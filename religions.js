@@ -6504,6 +6504,15 @@ window.RELIGIONS=[
     ['Oral tradition','Prayers, songs and the histories of the age-sets.']]},
   steps:[
    {y:1700,t:'The Rift Valley of Kenya and Tanzania',a:[[36.3,-2.2,320]]}]},
+ {id:'smb',g:'indigenous',parent:'maa',name:'Samburu religion',color:'#A85A3E',origin:[37.0,1.2],
+  intro:'The religion of the Samburu, Maa-speaking cattle herders of north-central Kenya, close kin of the Maasai. Nkai is God, who gives rain and life, is present in sacred mountains such as Mount Nyiru and Mount Kulal, and is prayed to by the elders, whose blessing and curse carry Nkai’s force. Life is ordered by age sets: every dozen or so years a new set of young men is initiated and becomes moran (lmurran), warriors who live apart, keep strict food rules and wear ochre and long braided hair, while the elders hold authority and control marriage; the anthropologist Paul Spencer called this a gerontocracy in his study of 1965. A series of great ceremonies (ilmugit) carries each age set from initiation to elderhood, with the slaughter of oxen and blessings by the elders. Ritual experts (loibonok) of Maasai descent divine and make protective medicines. Many Samburu are now Christian, and the age sets and ceremonies continue strongly.',
+  rows:[{w:'Settlement of the north',d:'No firm date',kind:'unknown',t:'The Samburu have lived around the Lerok plateau and Mount Nyiru for centuries; dates rest on oral history.'},
+   {w:'Spencer’s study',d:'1957–1960 fieldwork; 1965 book',kind:'documented',t:'Paul Spencer records Samburu age sets and the power of the elders.'}],
+  steps:[{y:1800,t:'North-central Kenya (approximate)',a:[[37.0,1.4,150]]}],
+  thick:{beings:[['Nkai','God, giver of rain, present on sacred mountains.']],
+   practice:[['Age sets','Moran and elders, with initiations about every twelve to fifteen years.'],['Ilmugit','Ceremonies that move an age set through life.'],['Blessing by elders','Which carries Nkai’s force.']],
+   places:[['Mount Nyiru',36.85,2.15,'Sacred mountain.'],['Maralal',36.7,1.1,'Chief Samburu town.']],
+   texts:[['Oral tradition','Prayers and age-set histories.']]}},
  {id:'oro',g:'indigenous',parent:'eaf',name:'Oromo religion (Waaqeffanna)',color:'#2E7D8C',origin:[39.5,8.5],
   intro:'The religion of the Oromo of Ethiopia and Kenya, now often called Waaqeffanna. Waaqa, the one God of the sky, created all things; the ayyaana are his presence in each being and day. Society was ordered by the Gadaa system, in which age-grades take power for eight years each; the qaalluu, hereditary ritual leaders, bless the Gadaa and keep the peace of Waaqa (nagaa). Most Oromo today are Muslim or Christian, and Waaqeffanna has revived since the 1990s.',
   rows:[

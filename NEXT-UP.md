@@ -540,7 +540,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 382 | Name it | Sidama religion | Magano, the Fichee new year | added 24 Dec 2026 |
 | 383 | Name it | Gurage religion | Waq, the spirits of the land | added 24 Dec 2026 |
 | 384 | Name it | Turkana religion | Akuj, the diviners | added 24 Dec 2026 |
-| 385 | Name it | Samburu religion | Nkai, the age-set ceremonies | queued |
+| 385 | Name it | Samburu religion | Nkai, the age-set ceremonies | added 24 Dec 2026 |
 | 386 | Name it | Sukuma religion | the ancestors, the dance societies | queued |
 | 387 | Name it | Diola religion | the shrines, Alinsitowé Diatta | queued |
 | 388 | Name it | Temne religion | the chiefship, the Ragbenle society | queued |

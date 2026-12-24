@@ -575,7 +575,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 407 | Name it | Tsou religion | the mayasvi rite, the men's house | added 24 Dec 2026 |
 | 408 | Name it | Rukai religion | the hundred-pacer snake, the chiefly houses | added 24 Dec 2026 |
 | 409 | Name it | Mishmi religion | the priests, the Reh festival | added 24 Dec 2026 |
-| 410 | Name it | Somali Sufism | the saints' tombs, the orders | queued |
+| 410 | Name it | Somali Sufism | the saints' tombs, the orders | added 24 Dec 2026 |
 | 411 | Name it | Ankole religion | Ruhanga, the royal drums | queued |
 | 412 | Name it | Kunama religion | the ancestors, the rain rites | queued |
 | 413 | Name it | Yombe religion | the nkisi, the phemba figures | queued |

@@ -401,3 +401,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 294 | Name it | Tiwi religion | the Pukumani funeral poles, Purukuparli | queued |
 | 295 | Name it | Shabak religion | the Buyruk, the Nineveh Plains | queued |
 | 296 | Name it | Stundists and Russian Baptists | the Stundist awakening, Ivan Prokhanov | queued |
+
+## Round 25 (drafted 24 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 297 | Name it | Zuni religion | the kachinas of Zuni, Shalako, Frank Hamilton Cushing | queued |
+| 298 | Name it | Cheyenne and Arapaho religion | the Sacred Arrows, the Sun Dance, Sweet Medicine | queued |
+| 299 | Name it | Blackfoot religion | the medicine bundles, the Sun Dance, Napi | queued |
+| 300 | Name it | Kiowa religion | the Taime, the Kiowa calendars, the Ten Grandmothers | queued |
+| 301 | Name it | Tohono O'odham religion | I'itoi, the saguaro wine feast, Baboquivari | queued |
+| 302 | Name it | World renewal religion of the Yurok, Karuk and Hupa | the White Deerskin and Jump dances | queued |
+| 303 | Name it | Miskito religion | the sukia, the Moravian church | queued |
+| 304 | Name it | Kalinago religion | the boyé, Dominica's Kalinago Territory | queued |
+| 305 | Name it | Innu religion | the shaking tent, Mishtapeu, the caribou | queued |
+| 306 | Name it | Ute religion | the Bear Dance, the Sun Dance | queued |
+| 307 | Name it | Choctaw religion | Nanih Waiya, the bone-pickers | queued |
+| 308 | Name it | Osage religion | the Little Old Men, the In-Lon-Schka dances | queued |

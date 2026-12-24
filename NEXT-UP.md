@@ -455,7 +455,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 |---|------|------|-----------------------------------------------------------|--------|
 | 333 | Name it | Haida religion | Raven, the crest poles, Bill Reid | added 24 Dec 2026 |
 | 334 | Name it | Kwakwaka'wakw religion | the Hamatsa, the winter ceremonial, the potlatch ban | added 24 Dec 2026 |
-| 335 | Name it | Coast Salish religion | the spirit dance, the smokehouse, the First Salmon ceremony | queued |
+| 335 | Name it | Coast Salish religion | the spirit dance, the smokehouse, the First Salmon ceremony | added 24 Dec 2026 |
 | 336 | Name it | Hidatsa religion | the earth lodge bundles, the Naxpike | queued |
 | 337 | Name it | Arikara religion | Mother Corn, the medicine lodge | queued |
 | 338 | Name it | Abenaki religion | Gluskabe, the Wabanaki Confederacy | queued |

@@ -630,7 +630,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 447 | Name it | Chakma Buddhism | Theravada in the Chittagong Hills | added 24 Dec 2026 |
 | 448 | Name it | Banjara religion | Sevalal, the Teej | added 24 Dec 2026 |
 | 449 | Name it | Oraon (Kurukh) religion | Dharmes, the Tana Bhagats | added 24 Dec 2026 |
-| 450 | Name it | Muthappan of Kerala | the Parassinikkadavu shrine | queued |
+| 450 | Name it | Muthappan of Kerala | the Parassinikkadavu shrine | added 24 Dec 2026 |
 
 ## Round 38 (drafted 24 Dec 2026; open to swaps)
 

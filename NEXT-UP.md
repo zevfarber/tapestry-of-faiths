@@ -429,7 +429,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 314 | Name it | Nivkh religion | the bear festival, the masters of the taiga and sea, Lev Shternberg | added 24 Dec 2026 |
 | 315 | Name it | Nanai religion | the shamans of the Amur, the Sikachi-Alyan petroglyphs | added 24 Dec 2026 |
 | 316 | Name it | Kanak religion | the ancestors and the great houses, Jean-Marie Tjibaou | added 24 Dec 2026 |
-| 317 | Name it | Trobriand religion | the baloma spirits, Tuma, Bronisław Malinowski | queued |
+| 317 | Name it | Trobriand religion | the baloma spirits, Tuma, Bronisław Malinowski | added 24 Dec 2026 |
 | 318 | Name it | Asmat religion | the bis poles, the spirit canoes | queued |
 | 319 | Name it | Atayal religion | the Gaga, the rainbow bridge, facial tattoos | queued |
 | 320 | Name it | Wayuu religion | Maleiwa, dreams, the second burial | queued |

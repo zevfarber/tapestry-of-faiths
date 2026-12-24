@@ -46,6 +46,7 @@ canvas#globe{position:absolute;inset:0;width:100%;height:100%;display:block}
 .zoom{position:absolute;right:6px;bottom:6px;display:flex;flex-direction:column;gap:6px}
 .zoom button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(20,22,27,.8);font-size:22px;line-height:1;cursor:pointer}
 .zoom button:hover{border-color:var(--gold)}
+#spinb{font-size:22px;opacity:.6}#spinb.on{color:var(--gold);border-color:var(--gold);opacity:1}
 .hintline{position:absolute;left:6px;bottom:8px;font-family:var(--sans);font-size:12.5px;color:var(--white-3);max-width:60%}
 
 /* card: the map plate */
@@ -213,8 +214,8 @@ body.myth #year{font-style:italic;color:var(--gold-2)}
     <div id="labels"></div>
     <div id="loading">Loading the map…</div>
     <div class="cap" id="cap" aria-live="polite"></div>
-    <div class="hintline">Drag to turn the globe. Click a coloured area to open its religion.</div>
-    <div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button></div>
+    <div class="hintline">Drag to turn the globe. Click a coloured area to open its religion. The ⟳ button starts and stops the spin.</div>
+    <div class="zoom"><button type="button" id="spinb" class="on" aria-label="Stop spinning" title="Stop spinning">⟳</button><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button></div>
   </div>
 
   <aside id="card" aria-live="polite"></aside>
@@ -471,6 +472,8 @@ stage.addEventListener('pointerup',e=>{
 stage.addEventListener('wheel',e=>{e.preventDefault();setZoom(st.zoom*Math.exp(-e.deltaY*.0015))},{passive:false});
 LB.addEventListener('click',e=>{const b=e.target.closest('.fig');if(b&&e.detail===0)selectFig(b.dataset.fig)});
 const setZoom=z=>{st.zoom=Math.max(.8,Math.min(5,z))};
+let spinShown=null;function spinUI(){spinShown=st.spin;const b=$('spinb');b.classList.toggle('on',st.spin);const l=st.spin?'Stop spinning':'Spin the globe again';b.title=l;b.setAttribute('aria-label',l)}
+$('spinb').onclick=()=>{st.spin=!st.spin;anim=null;spinUI()};
 $('zin').onclick=()=>setZoom(st.zoom*1.35);$('zout').onclick=()=>setZoom(st.zoom/1.35);
 function pick(g){
   const p=w3(g.lon,g.lat);let best=null,bd=1e9;
@@ -693,7 +696,8 @@ $('card').addEventListener('click',e=>{
 function frame(t){
   if(playing){const dt=Math.min(100,t-lastT);lastT=t;playY+=dt*st.spd/1000;let y=playY;if(y>=playEnd){if(autoLoop){y=-3500;playY=-3500}else{y=playEnd;stop()}}setYear(y)}
   if(anim)anim(t);
-  else if(!drag&&!reduce&&(st.spin||t-idle>9000)){st.spin=true;st.lon+=.035}
+  else if(!drag&&st.spin){st.lon+=.035}
+  if(spinShown!==st.spin)spinUI();
   render();requestAnimationFrame(frame);
 }
 

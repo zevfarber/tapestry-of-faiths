@@ -449,3 +449,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 330 | Name it | Ket religion | Es and Khosedam, the Ket shamans | queued |
 | 331 | Name it | Bajau religion | the sea spirits, the mbo' ancestors | queued |
 | 332 | Name it | Dani religion | the ancestor spirits, the pig feast, the Baliem valley | queued |
+
+## Round 28 (drafted 24 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 333 | Name it | Haida religion | Raven, the crest poles, Bill Reid | queued |
+| 334 | Name it | Kwakwaka'wakw religion | the Hamatsa, the winter ceremonial, the potlatch ban | queued |
+| 335 | Name it | Coast Salish religion | the spirit dance, the smokehouse, the First Salmon ceremony | queued |
+| 336 | Name it | Hidatsa religion | the earth lodge bundles, the Naxpike | queued |
+| 337 | Name it | Arikara religion | Mother Corn, the medicine lodge | queued |
+| 338 | Name it | Abenaki religion | Gluskabe, the Wabanaki Confederacy | queued |
+| 339 | Name it | Menominee religion | the Dream Dance drum, the Medicine Lodge | queued |
+| 340 | Name it | Ho-Chunk religion | the Medicine Lodge, the Winter Feast, Paul Radin | queued |
+| 341 | Name it | Potawatomi religion | the Drum Dance, the Trail of Death | queued |
+| 342 | Name it | Iban religion | Sengalang Burong, the Gawai festivals | queued |
+| 343 | Name it | Mangyan religion | the ambahan poems, the Hanunó'o script | queued |
+| 344 | Name it | Emberá religion | the jaibaná, the healing figures | queued |

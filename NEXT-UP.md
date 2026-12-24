@@ -294,7 +294,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
 | 213 | Name it | Khasi, Garo and Bodo religion | Niam Khasi and the Seng Khasi, Songsarek, Bathouism and the siju plant | added 24 Dec 2026 |
-| 214 | Name it | Kachin and Wa religion | the nat spirits, the manau festival, the Wa skull posts | queued |
+| 214 | Name it | Kachin and Wa religion | the nat spirits, the manau festival, the Wa skull posts | added 24 Dec 2026 |
 | 215 | Name it | Philistine, Moabite and Edomite religion | Dagon, Kemosh and the Mesha stele, Qaus | queued |
 | 216 | Name it | Sogdian and Bactrian religion | Nana, the Oxus temple, the merchants' gods of the Silk Road | queued |
 | 217 | Name it | Khitan, Tangut and Jurchen state religion | Liao Buddhism, the Western Xia, shamans of the Jin court | queued |

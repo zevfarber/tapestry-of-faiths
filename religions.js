@@ -6270,6 +6270,16 @@ window.RELIGIONS=[
   steps:[
    {y:1000,t:'The Hawaiian Islands',a:[[-156,20.5,400,1830]]},
    {y:1819,t:'The kapu overthrown; the old rites go on in hula and family practice',a:[[-156,20.5,200]]}]},
+ {id:'tkp',g:'indigenous',parent:'pol',name:'Tikopia religion',color:'#4E6E9A',origin:[168.83,-12.3],
+  intro:'The religion of Tikopia, a small Polynesian island far out in the eastern Solomon Islands, known through the anthropologist Raymond Firth, who lived there in 1928–29 and returned many times. The island was ruled by four chiefs, the ariki, heads of the clans of Kafika, Tafua, Taumako and Fangarere, with the Ariki Kafika first among them. Each chief was the link between his people and the atua, the gods and the ancestral spirits of his line, and through them he held the power to make the land and sea fruitful. Twice a year, in the season of the trade wind and in the season of the monsoon, the chiefs and their elders carried out a long cycle of rites that Firth called the Work of the Gods: they reconsecrated the sacred canoes and temples, planted yams with ritual, made turmeric dye, and ended with great communal dances, all to secure food and well-being for the island. Christianity, brought by the Melanesian Mission, won part of the island from the early 20th century, and the last chiefs of the old religion turned to it in the mid-1950s after an epidemic. Firth’s books are the fullest record of a Polynesian religious cycle observed while it was still alive.',
+  rows:[{w:'Settlement of Tikopia',d:'Roughly 3,000 years ago',kind:'theoretical',t:'Archaeology shows a long, layered history; Polynesian speech and custom came to dominate later.'},
+   {w:'Firth’s fieldwork',d:'1928–1929',kind:'documented',t:'Raymond Firth records the Work of the Gods.'},
+   {w:'The last chiefs convert',d:'Mid-1950s',kind:'documented',t:'After an epidemic, the remaining chiefs of the old religion become Christian.'}],
+  steps:[{y:1000,t:'Tikopia',a:[[168.83,-12.3,15]]}],
+  thick:{beings:[['The atua','Gods and ancestral spirits of the clans.']],
+   practice:[['The Work of the Gods','Twice-yearly cycle of rites led by the chiefs.'],['Reconsecration of canoes and temples','Part of the cycle.'],['Turmeric making','A sacred task within the cycle.'],['Communal dances','Closing the cycle.']],
+   places:[['Tikopia',168.83,-12.3,'The island and its lake.']],
+   texts:[['Chants and formulas','Recited by chiefs and elders.']]}},
  {id:'waf',g:'indigenous',name:'West African traditions',color:'#D08C3C',origin:[4,8],
   intro:'The religions of the Yoruba, Akan, Igbo, Fon, Mande and many other peoples: a high god, many deities such as the Yoruba orisha, ancestors and divination such as Ifá.',
   rows:[

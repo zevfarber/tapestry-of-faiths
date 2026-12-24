@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The Tapestry of Faiths: gods and holy beings</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&family=Archivo:wght@400;500;600&display=swap">
+<style>
+:root{
+  --black:#0C0D10;--black-2:#14161B;--line:#2A2E37;
+  --white:#F3EFE7;--white-2:#C9C4BA;--white-3:#8E8A81;
+  --gold:#C9A25C;--gold-2:#E2C078;
+  --plate:#EFE6D2;--plate-ink:#2E2516;--plate-ink-3:#7A6643;--plate-line:#BFAE8A;
+  --serif:"Newsreader",Georgia,serif;--text:"Source Serif 4",Georgia,serif;--sans:"Archivo",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--black);color:var(--white);font:16px/1.5 var(--text);-webkit-font-smoothing:antialiased}
+header{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:22px 36px 10px;flex-wrap:wrap}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(28px,3.2vw,42px);margin:0;letter-spacing:-.015em}
+h1 em{font-style:italic;font-weight:300;color:var(--gold-2)}
+nav.tabs{display:flex;gap:6px;font-family:var(--sans);font-size:13px}
+nav.tabs a{color:var(--white-2);text-decoration:none;padding:6px 12px;border:1px solid var(--line);border-radius:16px}
+nav.tabs a.on{background:var(--gold);color:#1a1408;border-color:var(--gold)}
+.intro{padding:0 36px 8px;font-family:var(--sans);font-size:13.5px;color:var(--white-3);max-width:980px}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:8px 36px 16px;font-family:var(--sans);font-size:13px}
+.bar button{all:unset;cursor:pointer;padding:5px 11px;border:1px solid var(--line);border-radius:14px;color:var(--white-2)}
+.bar button.on{border-color:var(--gold);color:var(--gold-2)}
+.bar button small{color:var(--white-3);margin-left:4px}
+.bar input{background:var(--black-2);border:1px solid var(--line);color:var(--white);padding:5px 10px;border-radius:14px;font:inherit;width:200px}
+main{padding:0 36px 40px}
+.region{margin:0 0 22px}
+.region h2{font-family:var(--sans);font-size:12.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin:0 0 8px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.g{background:var(--plate);color:var(--plate-ink);border-left:5px solid var(--c);padding:10px 12px 11px;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.g b{font-family:var(--serif);font-size:18px;font-weight:600;display:block;line-height:1.15}
+.g .t{font-family:var(--sans);font-size:11.5px;color:var(--plate-ink-3);margin:2px 0 4px}
+.g p{margin:0;font-size:14px;line-height:1.35}
+.g .ty{font-family:var(--sans);font-size:10.5px;color:#8A6B2F;margin-top:6px}
+.empty{color:var(--white-3);font-family:var(--sans)}
+</style>
+</head>
+<body>
+<header>
+  <h1>The Tapestry of Faiths <em>gods and holy beings</em></h1>
+  <nav class="tabs"><a href="index.html">Globe</a><a href="people.html">People</a><a class="on" href="gods.html">Gods</a></nav>
+</header>
+<p class="intro">The gods, spirits and holy beings honoured in each tradition on the globe, set side by side. Pick a kind of being to compare it across the world: sky gods with sky gods, mothers of the earth with mothers of the earth. Draft: the kinds are sorted automatically from each description and will be checked by hand; links of syncretism (Zeus and Jupiter, Amun-Ra) are still to come.</p>
+<div class="bar" id="bar"></div>
+<main id="out"></main>
+<script src="religions.js"></script>
+<script>
+const R=window.RELIGIONS,RB=new Map(R.map(r=>[r.id,r]));
+const topOf=id=>{let r=RB.get(id);while(r&&r.parent&&RB.get(r.parent))r=RB.get(r.parent);return r};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const TYPES=[
+ ['Sky, creator and high gods',/\bsky\b|creator|made the world|maker|high god|supreme|heaven|great spirit|\bthe one god\b|\bGod\b/],
+ ['Storm, thunder and rain',/thunder|storm|lightning|\brain\b|weather/i],
+ ['Sun',/\bsun\b/i],['Moon',/\bmoon\b/i],
+ ['Earth, mothers and harvest',/earth|mother|fertil|harvest|\bcorn\b|grain|maize|rice/i],
+ ['Sea, rivers and waters',/\bsea\b|water|river|ocean|lake/i],
+ ['Tricksters and transformers',/trickster|transformer|culture hero/i],
+ ['Death, the dead and ancestors',/death|\bdead\b|underworld|ancestor/i],
+ ['War',/\bwar\b/i],['Healing',/heal/i],
+ ['Animals and the hunt',/animal|\bhunt|\bgame\b|bear|deer|buffalo|reindeer|whale|salmon/i]
+];
+const B=[];for(const r of R)for(const b of (r.thick?.beings||[])){const s=b[0]+' '+b[1];B.push({n:b[0],d:b[1],r,top:topOf(r.id),ty:TYPES.filter(([,rx])=>rx.test(s)).map(([k])=>k)})}
+const st={ty:0,q:''};
+function draw(){
+  const bar=document.getElementById('bar');
+  bar.innerHTML=TYPES.map(([k],i)=>`<button data-i="${i}" class="${st.ty===i?'on':''}">${k}<small>${B.filter(b=>b.ty.includes(k)).length}</small></button>`).join('')+`<button data-i="-1" class="${st.ty===-1?'on':''}">All<small>${B.length}</small></button><input id="q" placeholder="Find a god or tradition" value="${esc(st.q)}">`;
+  const k=st.ty>=0?TYPES[st.ty][0]:null;
+  let L=B.filter(b=>(!k||b.ty.includes(k))&&(!st.q||(b.n+' '+b.r.name).toLowerCase().includes(st.q)));
+  const G=new Map();for(const b of L){const t=b.top?.name||b.r.name;if(!G.has(t))G.set(t,[]);G.get(t).push(b)}
+  const keys=[...G.keys()].sort((a,b)=>G.get(b).length-G.get(a).length);
+  document.getElementById('out').innerHTML=keys.length?keys.map(t=>`<section class="region"><h2>${esc(t)}</h2><div class="grid">${G.get(t).map(b=>`<div class="g" style="--c:${b.r.color}"><b>${esc(b.n)}</b><div class="t">${esc(b.r.name)}</div><p>${esc(b.d)}</p><div class="ty">${esc(b.ty.join(' · '))}</div></div>`).join('')}</div></section>`).join(''):'<p class="empty">Nothing found.</p>';
+  const q=document.getElementById('q');q.oninput=e=>{st.q=e.target.value.toLowerCase();const pos=e.target.selectionStart;draw();const n=document.getElementById('q');n.focus();n.setSelectionRange(pos,pos)};
+}
+document.getElementById('bar').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.ty=+b.dataset.i;draw()});
+draw();
+</script>
+</body>
+</html>

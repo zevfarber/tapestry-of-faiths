@@ -490,7 +490,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 357 | Name it | Tiv religion | the akombo forces, tsav | added 24 Dec 2026 |
 | 358 | Name it | Bemba religion | Leza, the chisungu initiation, Audrey Richards | added 24 Dec 2026 |
 | 359 | Name it | Lozi religion | Nyambe, the Kuomboka | added 24 Dec 2026 |
-| 360 | Name it | Kuba religion | Woot, the nyim, the royal masks | queued |
+| 360 | Name it | Kuba religion | Woot, the nyim, the royal masks | added 24 Dec 2026 |
 | 361 | Name it | Bamileke religion | the ancestors' skulls, the secret societies | queued |
 | 362 | Name it | Paiwan religion | the five-year ceremony, the hundred-pacer snake | queued |
 | 363 | Name it | Tao (Yami) religion | the flying fish rites, the anito | queued |

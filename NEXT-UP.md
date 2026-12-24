@@ -330,7 +330,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 239 | Name it | California religions | the Kuksu cult of the Pomo and Patwin, the Chumash sky and rock art, the toloache initiation | added 24 Dec 2026 |
 | 240 | Name it | Amur peoples | Nivkh, Nanai and Udege, the bear festival, Lev Shternberg | added 24 Dec 2026 |
 | 241 | Name it | Lumpa Church and Maji Maji | Alice Lenshina, Kinjikitile and the war of 1905 | added 24 Dec 2026 |
-| 242 | Name it | Mahanubhava and the Varkari road | Chakradhar Swami, the Pandharpur pilgrimage | queued |
+| 242 | Name it | Mahanubhava and the Varkari road | Chakradhar Swami, the Pandharpur pilgrimage | added 24 Dec 2026 |
 | 243 | Name it | UFO religions | the Aetherius Society, Raëlism, Heaven's Gate | queued |
 | 244 | Name it | Lacandon Maya religion | Hachakyum, the god-pots, pilgrimage to Yaxchilan | queued |
 | 245 | Name it | Guaraní religion | Ñande Ru, the search for the Land without Evil, Curt Nimuendajú | queued |

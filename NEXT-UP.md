@@ -570,7 +570,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
-| 405 | Name it | Qiang religion | the white stones, the shibi priests | queued |
+| 405 | Name it | Qiang religion | the white stones, the shibi priests | added 24 Dec 2026 |
 | 406 | Name it | Tujia religion | the ancestors, the hand-waving dance | queued |
 | 407 | Name it | Tsou religion | the mayasvi rite, the men's house | queued |
 | 408 | Name it | Rukai religion | the hundred-pacer snake, the chiefly houses | queued |

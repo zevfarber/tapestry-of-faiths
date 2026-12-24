@@ -500,6 +500,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 367 | Name it | Caddo religion | the Turkey Dance, the Ghost Dance | added 24 Dec 2026 |
 | 368 | Name it | Ticuna religion | the pelazón initiation, Yoi and Ipi | added 24 Dec 2026 |
 
+## Gods first (Zev, 24 Dec 2026): build these before round 31
+
+Each unit fills the gods page for one pantheon: a record per god (name and other names, what they are god of, cult centres on the map, when first attested, family ties, and links of syncretism to gods of other peoples, each link labelled by kind: identification, fusion, borrowing, continuity), kept in gods.js.
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| G1 | Gods | Egyptian gods | the Ennead, Amun-Ra, Hathor, Thoth, Ptah, Sekhmet, local gods of the nomes | queued |
+| G2 | Gods | Mesopotamian gods | An, Enlil, Enki/Ea, Inanna/Ishtar, Nanna, Utu, Marduk, Ashur, Nabu, Ereshkigal, Nergal | queued |
+| G3 | Gods | Canaanite gods | El, Baal, Asherah, Anat, Astarte, Mot, Yam, Dagan, Resheph, Kothar, Shapash | queued |
+| G4 | Gods | Norse gods | Odin, Thor, Freyja, Freyr, Frigg, Loki, Tyr, Baldr, Heimdall, Njord, Skadi, Hel | queued |
+| G5 | Gods | Greek gods | the twelve Olympians, Hades, Persephone, Dionysus, Hekate, Asklepios | queued |
+| G6 | Gods | Roman gods | the Capitoline triad, Mars, Janus, Vesta, Quirinus, Ceres, gods from abroad | queued |
+
 ## Round 31 (drafted 24 Dec 2026)
 
 | # | Kind | Unit | Notes | Status |

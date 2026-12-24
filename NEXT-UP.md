@@ -328,7 +328,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 237 | Name it | Ndembu religion | Victor Turner, the Chihamba and Isoma rituals, the forest of symbols | added 24 Dec 2026 |
 | 238 | Name it | Lugbara religion | Adroa, the ancestor shrines, John Middleton | added 24 Dec 2026 |
 | 239 | Name it | California religions | the Kuksu cult of the Pomo and Patwin, the Chumash sky and rock art, the toloache initiation | added 24 Dec 2026 |
-| 240 | Name it | Amur peoples | Nivkh, Nanai and Udege, the bear festival, Lev Shternberg | queued |
+| 240 | Name it | Amur peoples | Nivkh, Nanai and Udege, the bear festival, Lev Shternberg | added 24 Dec 2026 |
 | 241 | Name it | Lumpa Church and Maji Maji | Alice Lenshina, Kinjikitile and the war of 1905 | queued |
 | 242 | Name it | Mahanubhava and the Varkari road | Chakradhar Swami, the Pandharpur pilgrimage | queued |
 | 243 | Name it | UFO religions | the Aetherius Society, Raëlism, Heaven's Gate | queued |

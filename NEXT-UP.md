@@ -433,3 +433,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 318 | Name it | Asmat religion | the bis poles, the spirit canoes | queued |
 | 319 | Name it | Atayal religion | the Gaga, the rainbow bridge, facial tattoos | queued |
 | 320 | Name it | Wayuu religion | Maleiwa, dreams, the second burial | queued |
+
+## Round 27 (drafted 24 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 321 | Name it | Mi'kmaq religion | Kluskap, the Mi'kmaq hieroglyphs, the Grand Council and St Anne | queued |
+| 322 | Name it | Wampanoag religion | Moshup, the powwaw, the praying towns | queued |
+| 323 | Name it | Seminole religion | the Green Corn Dance, the medicine bundles | queued |
+| 324 | Name it | Shoshone religion | the Sun Dance, the puha of the Great Basin | queued |
+| 325 | Name it | Northern Paiute religion and the Ghost Dance | Wovoka, the Round Dance, Wodziwob | queued |
+| 326 | Name it | Washat (the Dreamer religion) | Smohalla, the Plateau Seven Drums | queued |
+| 327 | Name it | Indian Shaker Church | John Slocum, Mary Slocum | queued |
+| 328 | Name it | Tlingit religion | the potlatch, the yéik spirits, the clan crests | queued |
+| 329 | Name it | Erzya and Moksha (Mordvin) religion | Inechkas, the Erzyan Mastor Ozks | queued |
+| 330 | Name it | Ket religion | Es and Khosedam, the Ket shamans | queued |
+| 331 | Name it | Bajau religion | the sea spirits, the mbo' ancestors | queued |
+| 332 | Name it | Dani religion | the ancestor spirits, the pig feast, the Baliem valley | queued |

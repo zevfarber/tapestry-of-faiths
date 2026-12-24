@@ -513,7 +513,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | G3b | Gods | Hurrian gods | Teshub, Hebat, Kumarbi, Shaushka, the Kumarbi cycle (what we know of it) | added 24 Dec 2026 |
 | G4 | Gods | Norse gods | Odin, Thor, Freyja, Freyr, Frigg, Loki, Tyr, Baldr, Heimdall, Njord, Skadi, Hel | added 24 Dec 2026 |
 | G5 | Gods | Greek gods | the twelve Olympians, Hades, Persephone, Dionysus, Hekate, Asklepios | added 24 Dec 2026 |
-| G6 | Gods | Roman gods | the Capitoline triad, Mars, Janus, Vesta, Quirinus, Ceres, gods from abroad | queued |
+| G6 | Gods | Roman gods | the Capitoline triad, Mars, Janus, Vesta, Quirinus, Ceres, gods from abroad | added 24 Dec 2026 |
 
 ## Round 31 (drafted 24 Dec 2026)
 

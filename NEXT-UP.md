@@ -628,7 +628,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 445 | Name it | Saora religion | the shamans, the ikon paintings | added 24 Dec 2026 |
 | 446 | Name it | Warli religion | Palaghata, the wall paintings | added 24 Dec 2026 |
 | 447 | Name it | Chakma Buddhism | Theravada in the Chittagong Hills | added 24 Dec 2026 |
-| 448 | Name it | Banjara religion | Sevalal, the Teej | queued |
+| 448 | Name it | Banjara religion | Sevalal, the Teej | added 24 Dec 2026 |
 | 449 | Name it | Oraon (Kurukh) religion | Dharmes, the Tana Bhagats | queued |
 | 450 | Name it | Muthappan of Kerala | the Parassinikkadavu shrine | queued |
 

@@ -406,7 +406,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
 | 297 | Name it | Zuni religion | the kachinas of Zuni, Shalako, Frank Hamilton Cushing | added 24 Dec 2026 |
-| 298 | Name it | Cheyenne and Arapaho religion | the Sacred Arrows, the Sun Dance, Sweet Medicine | queued |
+| 298 | Name it | Cheyenne and Arapaho religion | the Sacred Arrows, the Sun Dance, Sweet Medicine | added 24 Dec 2026 |
 | 299 | Name it | Blackfoot religion | the medicine bundles, the Sun Dance, Napi | queued |
 | 300 | Name it | Kiowa religion | the Taime, the Kiowa calendars, the Ten Grandmothers | queued |
 | 301 | Name it | Tohono O'odham religion | I'itoi, the saguaro wine feast, Baboquivari | queued |

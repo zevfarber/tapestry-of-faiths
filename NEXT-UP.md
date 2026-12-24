@@ -432,7 +432,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 317 | Name it | Trobriand religion | the baloma spirits, Tuma, Bronisław Malinowski | added 24 Dec 2026 |
 | 318 | Name it | Asmat religion | the bis poles, the spirit canoes | added 24 Dec 2026 |
 | 319 | Name it | Atayal religion | the Gaga, the rainbow bridge, facial tattoos | added 24 Dec 2026 |
-| 320 | Name it | Wayuu religion | Maleiwa, dreams, the second burial | queued |
+| 320 | Name it | Wayuu religion | Maleiwa, dreams, the second burial | added 24 Dec 2026 |
 
 ## Round 27 (drafted 24 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |

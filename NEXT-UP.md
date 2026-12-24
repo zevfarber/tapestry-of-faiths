@@ -481,7 +481,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 353 | Name it | Songhai religion | the holey spirits, the sorko, Jean Rouch | added 24 Dec 2026 |
 | 354 | Name it | Amis religion | the Ilisin harvest festival, the kawas spirits | added 24 Dec 2026 |
 | 355 | Name it | Bunun religion | the pasibutbut song, the hanitu spirits | added 24 Dec 2026 |
-| 356 | Name it | Luo religion | Nyasaye, the jok spirits | queued |
+| 356 | Name it | Luo religion | Nyasaye, the jok spirits | added 24 Dec 2026 |
 
 ## Round 30 (drafted 24 Dec 2026)
 

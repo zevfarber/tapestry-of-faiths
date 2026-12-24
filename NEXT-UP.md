@@ -369,3 +369,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 270 | Name it | Pashupatas and Kapalikas | Lakulisha, the ash-smeared ascetics, the skull-bearers, Aghoris today | queued |
 | 271 | Name it | Satpanth and the Pranamis | the ginans of Pir Sadruddin, Imamshah, Prannath | queued |
 | 272 | Name it | Gurung, Tamang and Tharu religion | the pachyu and klehbri, the lama and the bombo, the Tharu guruwa | queued |
+
+## Round 23 (drafted 24 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 273 | Name it | Highland Maya religion today | the K'iche' daykeepers, the 260-day count, Maximón of Santiago Atitlán | queued |
+| 274 | Name it | Mazatec religion | María Sabina, the mushroom vigil, R. Gordon Wasson | queued |
+| 275 | Name it | Naga religion | the morung, the Heraka of Jadonang and Rani Gaidinliu | queued |
+| 276 | Name it | Kond religion | Dharni Penu the earth goddess, the meriah and its suppression | queued |
+| 277 | Name it | Ifugao and Igorot religion | the rice terraces, the mumbaki priests, the bulul figures | queued |
+| 278 | Name it | Batak religion | Mulajadi na Bolon, the datu's pustaha books, Parmalim | queued |
+| 279 | Name it | Mentawai and Nias religion | the sikerei, the megaliths and stone jumping | queued |
+| 280 | Name it | Himba and Herero religion | the holy fire, Mukuru, the ancestors | queued |
+| 281 | Name it | Mbuti and BaAka forest religion | the molimo, the forest as parent, Colin Turnbull | queued |
+| 282 | Name it | Hadza religion | the epeme dance, the sun Ishoko | queued |
+| 283 | Name it | Abkhaz religion | the seven shrines, Dydrypsh | queued |
+| 284 | Name it | Chukchi and Koryak religion | the reindeer sacrifice, Kutkh the raven, Waldemar Bogoras | queued |

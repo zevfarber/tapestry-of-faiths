@@ -479,7 +479,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 351 | Name it | Tumbuka religion | the vimbuza healing dance | added 24 Dec 2026 |
 | 352 | Name it | Chokwe religion | the mukanda initiation, Chibinda Ilunga | added 24 Dec 2026 |
 | 353 | Name it | Songhai religion | the holey spirits, the sorko, Jean Rouch | added 24 Dec 2026 |
-| 354 | Name it | Amis religion | the Ilisin harvest festival, the kawas spirits | queued |
+| 354 | Name it | Amis religion | the Ilisin harvest festival, the kawas spirits | added 24 Dec 2026 |
 | 355 | Name it | Bunun religion | the pasibutbut song, the hanitu spirits | queued |
 | 356 | Name it | Luo religion | Nyasaye, the jok spirits | queued |
 

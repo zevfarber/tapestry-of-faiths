@@ -646,7 +646,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 458 | Name it | Selkup religion | the shaman's drum, the three worlds | added 24 Dec 2026 |
 | 459 | Name it | Yukaghir religion | the hunting spirits, the ancestors | added 25 Dec 2026 |
 | 460 | Name it | Rodnovery | Slavic native faith revived | added 25 Dec 2026 |
-| 461 | Name it | Hellenismos | Greek polytheism revived | queued |
+| 461 | Name it | Hellenismos | Greek polytheism revived | added 25 Dec 2026 |
 | 462 | Name it | Kemetism | Egyptian religion revived | queued |
 
 ## Round 39 (drafted 24 Dec 2026; open to swaps)

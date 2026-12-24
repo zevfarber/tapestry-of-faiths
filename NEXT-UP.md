@@ -631,3 +631,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 448 | Name it | Banjara religion | Sevalal, the Teej | queued |
 | 449 | Name it | Oraon (Kurukh) religion | Dharmes, the Tana Bhagats | queued |
 | 450 | Name it | Muthappan of Kerala | the Parassinikkadavu shrine | queued |
+
+## Round 38 (drafted 24 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 451 | Name it | Winti of Suriname | the Afro-Surinamese gods, the ancestors | queued |
+| 452 | Name it | María Lionza cult | Sorte mountain, the three powers | queued |
+| 453 | Name it | Espiritismo of Puerto Rico | Kardec, the mesa blanca | queued |
+| 454 | Name it | Palo Monte | the nganga, the Kongo roots | queued |
+| 455 | Name it | Tzotzil Maya religion | Chamula, the saints and the mountains | queued |
+| 456 | Name it | Kallawaya healers | the medicine bundles, the Andean cosmos | queued |
+| 457 | Name it | Khakas religion | the kam shamans, the mountain spirits | queued |
+| 458 | Name it | Selkup religion | the shaman's drum, the three worlds | queued |
+| 459 | Name it | Yukaghir religion | the hunting spirits, the ancestors | queued |
+| 460 | Name it | Rodnovery | Slavic native faith revived | queued |
+| 461 | Name it | Hellenismos | Greek polytheism revived | queued |
+| 462 | Name it | Kemetism | Egyptian religion revived | queued |

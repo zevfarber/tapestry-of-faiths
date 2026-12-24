@@ -537,7 +537,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
 | 381 | Name it | Borana religion | Waaqa, the Gada system | added 24 Dec 2026 |
-| 382 | Name it | Sidama religion | Magano, the Fichee new year | queued |
+| 382 | Name it | Sidama religion | Magano, the Fichee new year | added 24 Dec 2026 |
 | 383 | Name it | Gurage religion | Waq, the spirits of the land | queued |
 | 384 | Name it | Turkana religion | Akuj, the diviners | queued |
 | 385 | Name it | Samburu religion | Nkai, the age-set ceremonies | queued |

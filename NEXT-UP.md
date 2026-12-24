@@ -656,7 +656,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 463 | Name it | Romuva | Lithuanian Baltic faith revived | added 25 Dec 2026 |
 | 464 | Name it | Dievturība | Latvian faith in Dievs revived | added 25 Dec 2026 |
 | 465 | Name it | Estonian native faith | Maausk and Taarausk | added 25 Dec 2026 |
-| 466 | Name it | Armenian native faith | Hetanism, Vahagn and the old gods revived | queued |
+| 466 | Name it | Armenian native faith | Hetanism, Vahagn and the old gods revived | added 25 Dec 2026 |
 | 467 | Name it | Kumina of Jamaica | the Kongo ancestors, the drums | queued |
 | 468 | Name it | Orisha faith of Trinidad | Shango, the palais, the Spiritual Baptists | queued |
 | 469 | Name it | Quimbanda | the exus and pombagiras | queued |

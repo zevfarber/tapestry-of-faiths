@@ -482,3 +482,20 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 354 | Name it | Amis religion | the Ilisin harvest festival, the kawas spirits | queued |
 | 355 | Name it | Bunun religion | the pasibutbut song, the hanitu spirits | queued |
 | 356 | Name it | Luo religion | Nyasaye, the jok spirits | queued |
+
+## Round 30 (drafted 24 Dec 2026)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 357 | Name it | Tiv religion | the akombo forces, tsav | queued |
+| 358 | Name it | Bemba religion | Leza, the chisungu initiation, Audrey Richards | queued |
+| 359 | Name it | Lozi religion | Nyambe, the Kuomboka | queued |
+| 360 | Name it | Kuba religion | Woot, the nyim, the royal masks | queued |
+| 361 | Name it | Bamileke religion | the ancestors' skulls, the secret societies | queued |
+| 362 | Name it | Paiwan religion | the five-year ceremony, the hundred-pacer snake | queued |
+| 363 | Name it | Tao (Yami) religion | the flying fish rites, the anito | queued |
+| 364 | Name it | Nez Perce religion | the wéyekin guardian spirit, the 1877 war | queued |
+| 365 | Name it | Dene religion | the prophet dances, the drum | queued |
+| 366 | Name it | Wichita religion | the grass lodge, the Deer Dance | queued |
+| 367 | Name it | Caddo religion | the Turkey Dance, the Ghost Dance | queued |
+| 368 | Name it | Ticuna religion | the pelazón initiation, Yoi and Ipi | queued |

@@ -336,7 +336,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 245 | Name it | Guaraní religion | Ñande Ru, the search for the Land without Evil, Curt Nimuendajú | added 24 Dec 2026 |
 | 246 | Name it | Yupik and Aleut religion | masks and the Bladder Festival, the Orthodox missions | added 24 Dec 2026 |
 | 247 | Name it | The Nur movement | Said Nursi's Risale-i Nur, Fethullah Gülen | added 24 Dec 2026 |
-| 248 | Name it | Komi and Permian religion | Stephen of Perm, Yen and Omöl | queued |
+| 248 | Name it | Komi and Permian religion | Stephen of Perm, Yen and Omöl | added 24 Dec 2026 |
 
 ## Round 21 (drafted 24 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |

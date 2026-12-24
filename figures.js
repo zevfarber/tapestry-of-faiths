@@ -4151,7 +4151,7 @@ window.FIGURES=[
   d:['The Chukchee','1904 – 1909','documented'],
   t:'Russian revolutionary exiled to the north-east, who became an ethnographer and wrote the great study of Chukchi life and religion for the Jesup North Pacific Expedition.',
   k:'His books.'},
- {id:'jochelson',name:'Waldemar Jochelson',r:['ckk'],h:'hist',kn:'rec',at:[163.0,61.0],place:'Vilnius; exile in Yakutia; Kamchatka; New York',y0:1855,y1:1937,
+ {id:'jochelson',name:'Waldemar Jochelson',r:['ckk','yuk'],h:'hist',kn:'rec',at:[163.0,61.0],place:'Vilnius; exile in Yakutia; Kamchatka; New York',y0:1855,y1:1937,
   d:['The Koryak','1908','documented'],
   t:'Russian revolutionary turned ethnographer who studied the Koryak, Yukaghir and others for the Jesup North Pacific Expedition.',
   k:'His books.'},

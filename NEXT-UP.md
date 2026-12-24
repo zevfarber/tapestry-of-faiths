@@ -579,7 +579,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 411 | Name it | Ankole religion | Ruhanga, the royal drums | added 24 Dec 2026 |
 | 412 | Name it | Kunama religion | the ancestors, the rain rites | added 24 Dec 2026 |
 | 413 | Name it | Yombe religion | the nkisi, the phemba figures | added 24 Dec 2026 |
-| 414 | Name it | Toposa religion | Akuj, the age sets | queued |
+| 414 | Name it | Toposa religion | Akuj, the age sets | added 24 Dec 2026 |
 
 ## Round 35 (drafted 24 Dec 2026; open to swaps)
 

@@ -440,7 +440,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 321 | Name it | Mi'kmaq religion | Kluskap, the Mi'kmaq hieroglyphs, the Grand Council and St Anne | added 24 Dec 2026 |
 | 322 | Name it | Wampanoag religion | Moshup, the powwaw, the praying towns | added 24 Dec 2026 |
 | 323 | Name it | Seminole religion | the Green Corn Dance, the medicine bundles | added 24 Dec 2026 |
-| 324 | Name it | Shoshone religion | the Sun Dance, the puha of the Great Basin | queued |
+| 324 | Name it | Shoshone religion | the Sun Dance, the puha of the Great Basin | added 24 Dec 2026 |
 | 325 | Name it | Northern Paiute religion and the Ghost Dance | Wovoka, the Round Dance, Wodziwob | queued |
 | 326 | Name it | Washat (the Dreamer religion) | Smohalla, the Plateau Seven Drums | queued |
 | 327 | Name it | Indian Shaker Church | John Slocum, Mary Slocum | queued |

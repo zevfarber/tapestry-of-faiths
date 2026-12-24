@@ -563,7 +563,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 400 | Name it | Tabwa religion | the moon, the ancestor figures | added 24 Dec 2026 |
 | 401 | Name it | Mangbetu religion | Noro, the kingship | added 24 Dec 2026 |
 | 402 | Name it | Bassari religion | the masks, the initiation | added 24 Dec 2026 |
-| 403 | Name it | Kwele religion | the beete rite, the masks | queued |
+| 403 | Name it | Kwele religion | the beete rite, the masks | added 24 Dec 2026 |
 | 404 | Name it | Damara religion | ǂGamab, the ancestors | queued |
 
 ## Round 34 (drafted 24 Dec 2026; open to swaps)

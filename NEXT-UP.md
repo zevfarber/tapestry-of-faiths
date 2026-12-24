@@ -361,7 +361,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 262 | Name it | Asháninka and Matsigenka religion | Pachakamaite, Juan Santos Atahualpa's rising, the Gran Pajonal | added 24 Dec 2026 |
 | 263 | Name it | Huni Kuin and Yawanawa religion | nixi pae, the songs of the vine, kene designs | added 24 Dec 2026 |
 | 264 | Name it | Xavante and Krahô religion | the wai'a rite, the log race, age sets | added 24 Dec 2026 |
-| 265 | Name it | The Kuarup of the Upper Xingu | Mavutsinim, the memorial of the dead, the Villas-Bôas brothers | queued |
+| 265 | Name it | The Kuarup of the Upper Xingu | Mavutsinim, the memorial of the dead, the Villas-Bôas brothers | added 24 Dec 2026 |
 | 266 | Name it | Hallelujah religion of Guiana | Bichiwung, the Makushi, Akawaio and Pemon prophets | queued |
 | 267 | Name it | Gran Chaco religions | Wichí, Qom and Ayoreo, the Qom Pentecostal revival | queued |
 | 268 | Name it | Early Jewish-Christian sects | Ebionites, Nazoraeans, Elchasai | queued |

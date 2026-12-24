@@ -507,7 +507,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
 | G1 | Gods | Egyptian gods | the Ennead, Amun-Ra, Hathor, Thoth, Ptah, Sekhmet, local gods of the nomes | added 24 Dec 2026 |
-| G2 | Gods | Mesopotamian gods | An, Enlil, Enki/Ea, Inanna/Ishtar, Nanna, Utu, Marduk, Ashur, Nabu, Ereshkigal, Nergal | queued |
+| G2 | Gods | Mesopotamian gods | An, Enlil, Enki/Ea, Inanna/Ishtar, Nanna, Utu, Marduk, Ashur, Nabu, Ereshkigal, Nergal | added 24 Dec 2026 |
 | G3 | Gods | Canaanite gods | El, Baal, Asherah, Anat, Astarte, Mot, Yam, Dagan, Resheph, Kothar, Shapash | queued |
 | G3a | Gods | Hittite gods | the Storm-god of Hatti, the Sun-goddess of Arinna, Telipinu, the thousand gods of Hatti | queued |
 | G3b | Gods | Hurrian gods | Teshub, Hebat, Kumarbi, Shaushka, the Kumarbi cycle (what we know of it) | queued |

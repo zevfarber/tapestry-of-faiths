@@ -675,7 +675,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 477 | Name it | Roman polytheism revived | the Religio Romana, the old Roman rites | added 25 Dec 2026 |
 | 478 | Name it | Đạo Mẫu | the Vietnamese Mother Goddesses, the lên đồng rite | added 25 Dec 2026 |
 | 479 | Name it | Akha religion | the Akha way, the village gate | added 25 Dec 2026 |
-| 480 | Name it | Lahu religion | G'ui sha the creator, the prophet movements | queued |
+| 480 | Name it | Lahu religion | G'ui sha the creator, the prophet movements | added 25 Dec 2026 |
 | 481 | Name it | Lisu religion | the spirits, the turn to Christianity | queued |
 | 482 | Name it | Iu Mien (Yao) religion | the Taoist ordinations, the ancestors | queued |
 | 483 | Name it | Bori of the Hausa | the spirit possession cult | queued |

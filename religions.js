@@ -5476,6 +5476,17 @@ window.RELIGIONS=[
   steps:[
    {y:-3500,t:'The forest and savanna of West Africa',a:[[2,9,1100],[-8,10,800]]},
    {y:1600,t:'Carried to the Americas by enslaved Africans (see the named traditions)',a:[]}]},
+ {id:'snf',g:'indigenous',parent:'waf',name:'Senufo religion and the Poro',color:'#86603E',origin:[-5.63,9.46],
+  intro:'The religion of the Senufo of northern Côte d’Ivoire, southern Mali and western Burkina Faso, farmers known for their sculpture. They speak of a distant creator, Kolotyolo, and give great honour to Ancient Mother (Katyeleo), the female power who presides over the village and over the Poro. The Poro is the men’s society: over many years boys and young men pass through its stages in the sacred grove (sinzanga) beside every village, learning its secret language, songs and duties, until they emerge as full adults able to guide the community and bury the dead. Funerals are the Poro’s great public rite, with masked dancers, rhythm pounders and figures carved for the grove. Women have their own society, the Sandogo, whose diviners consult the bush spirits on behalf of families. Poro societies with the same name also exist among the Mende, Kpelle and other peoples further west, with their own forms.',
+  rows:[{w:'Senufo villages',d:'before the 15th century',kind:'conventional',t:'Senufo farmers live in the region before the rise of Kong and other states.'},
+   {w:'Under French rule',d:'1890s – 1960',kind:'documented',t:'Colonial rule, Islam and missions press on the Poro.'},
+   {w:'Collectors and art market',d:'20th century',kind:'documented',t:'Senufo masks and figures become famous in museums abroad.'},
+   {w:'Living Poro',d:'to today',kind:'documented',t:'Initiation and funerals continue in many villages beside Islam and Christianity.'}],
+  steps:[{y:1400,t:'Senufo country',a:[[-5.6,9.8,200]]}],
+  thick:{beings:[['Kolotyolo','The distant creator.'],['Ancient Mother','Katyeleo, guardian of the village and of the Poro.'],['Bush spirits','Consulted by Sandogo diviners.']],
+   practice:[['Poro initiation','Years of stages in the sacred grove.'],['Funerals','Masked dances and the Poro’s burial rites.'],['Sandogo divination','Women diviners of the bush spirits.']],
+   places:[['Korhogo',-5.63,9.46,'Chief town of the Senufo, with sacred groves at the edge of its quarters.'],['Sikasso',-5.67,11.32,'Senufo country in southern Mali.']],
+   texts:[['Poro songs','Oral and secret.']]}},
  {id:'aka',g:'indigenous',parent:'waf',name:'Akan religion',color:'#B8862B',origin:[-1.62,6.69],
   intro:'The religion of the Akan peoples of Ghana and Côte d’Ivoire, among them the Asante, Fante and Bono. Onyame, the supreme God, is honoured above the abosom, the deities who dwell in rivers, lakes and shrines, and Asase Yaa, the Earth. The ancestors are present in the blackened stools of the chiefs, and the Golden Stool holds the soul of the Asante nation.',
   rows:[

@@ -102,19 +102,20 @@ const TYPES=[
  ['Order, chaos and fate',/\border\b|chaos|fate|justice|truth/i]
 ];
 const KMAP={sky:0,storm:1,sun:2,moon:3,earth:4,waters:5,trick:6,dead:7,war:8,heal:9,animals:10,wisdom:11,love:12,home:13,order:14};
-const GODS=window.GODS||[],GB=new Map(GODS.map(g=>[g.id,g])),GR=new Set(GODS.map(g=>g.r));
+const GODS=window.GODS||[],GB=new Map(GODS.map(g=>[g.id,g])),GR=new Set(GODS.filter(g=>!g.p).map(g=>g.r));
 const B=[];for(const r of R){if(GR.has(r.id))continue;for(const b of (r.thick?.beings||[])){const s=b[0]+' '+b[1];B.push({n:b[0],d:b[1],r,top:topOf(r.id),ty:TYPES.filter(([,rx])=>rx.test(s)).map(([k])=>k)})}}
 for(const g of GODS){const r=RB.get(g.r);B.push({n:g.name,d:g.of,r,top:topOf(g.r),ty:[...new Set(g.k.map(k=>TYPES[KMAP[k]]?.[0]).filter(Boolean))],g})}
 const yr=y=>y<0?(-y)+' BCE':y+' CE';
-const PANS=[...new Set(GODS.map(g=>g.r))].map(id=>RB.get(id)).filter(Boolean);
-const st={ty:0,q:'',pan:PANS[0]?.id||null};
+const pk=g=>g.p||g.r,plab=k=>{const g=GODS.find(x=>pk(x)===k);return g.p||RB.get(g.r).name.replace(/ religion$/,'')};
+const PANS=[...new Set(GODS.map(pk))];
+const st={ty:0,q:'',pan:PANS[0]||null};
 function draw(){
   const bar=document.getElementById('bar');
   bar.innerHTML=TYPES.map(([k],i)=>`<button data-i="${i}" class="${st.ty===i?'on':''}">${k}<small>${B.filter(b=>b.ty.includes(k)).length}</small></button>`).join('')+`<button data-i="-1" class="${st.ty===-1?'on':''}">All<small>${B.length}</small></button><input id="q" placeholder="Find a god or tradition" value="${esc(st.q)}">`;
-  document.getElementById('pan').innerHTML='<span class="lab">Pantheons in depth:</span>'+PANS.map(r=>`<button data-p="${r.id}" class="${st.pan===r.id?'on':''}">${esc(r.name.replace(/ religion$/,''))}<small>${GODS.filter(g=>g.r===r.id).length}</small></button>`).join('')+`<button data-p="" class="${!st.pan?'on':''}">Compare all traditions</button>`;
+  document.getElementById('pan').innerHTML='<span class="lab">Pantheons in depth:</span>'+PANS.map(k=>`<button data-p="${k}" class="${st.pan===k?'on':''}">${esc(plab(k))}<small>${GODS.filter(g=>pk(g)===k).length}</small></button>`).join('')+`<button data-p="" class="${!st.pan?'on':''}">Compare all traditions</button>`;
   bar.style.display=st.pan?'none':'flex';
-  if(st.pan){const r=RB.get(st.pan);const L=GODS.filter(g=>g.r===st.pan);
-    document.getElementById('out').innerHTML=`<section class="region"><h2>${esc(r.name)} · ${L.length} gods · click a god to open</h2><div class="grid">${L.map(card).join('')}</div></section>`;return}
+  if(st.pan){const L=GODS.filter(g=>pk(g)===st.pan);
+    document.getElementById('out').innerHTML=`<section class="region"><h2>${esc(plab(st.pan))} gods · ${L.length} gods · click a god to open</h2><div class="grid">${L.map(card).join('')}</div></section>`;return}
   const k=st.ty>=0?TYPES[st.ty][0]:null;
   let L=B.filter(b=>(!k||b.ty.includes(k))&&(!st.q||(b.n+' '+b.r.name).toLowerCase().includes(st.q)));
   const G=new Map();for(const b of L){const t=b.top?.name||b.r.name;if(!G.has(t))G.set(t,[]);G.get(t).push(b)}
@@ -152,7 +153,7 @@ function openGod(id){const g=GB.get(id);if(!g)return;const r=RB.get(g.r);
   ${syn?`<h4>Linked gods</h4><ul class="syn">${syn}</ul>`:''}</div>`;
   ov.classList.add('on');ov.scrollTop=0;history.replaceState(null,'','#'+id);requestAnimationFrame(fixMaps)}
 addEventListener('resize',()=>ov.classList.contains('on')&&fixMaps());
-if(location.hash&&GB.has(location.hash.slice(1))){const g=GB.get(location.hash.slice(1));st.pan=g.r;setTimeout(()=>openGod(g.id),0)}
+if(location.hash&&GB.has(location.hash.slice(1))){const g=GB.get(location.hash.slice(1));st.pan=pk(g);setTimeout(()=>openGod(g.id),0)}
 draw();
 </script>
 </body>

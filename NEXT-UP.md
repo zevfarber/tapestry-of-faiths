@@ -286,7 +286,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 207 | Name it | Rarámuri and Yaqui religion | Onorúame, the Easter ceremonies, the deer dance | added 24 Dec 2026 |
 | 208 | Name it | Scientology | L. Ron Hubbard, Dianetics, the Sea Org, the debates over its status | added 24 Dec 2026 |
 | 209 | Name it | Japanese new religions II | Seichō-no-Ie, Mahikari, Perfect Liberty Kyōdan | added 24 Dec 2026 |
-| 210 | Name it | Brahma Kumaris | Lekhraj Kripalani, Mount Abu, a movement led by women | queued |
+| 210 | Name it | Brahma Kumaris | Lekhraj Kripalani, Mount Abu, a movement led by women | added 24 Dec 2026 |
 | 211 | Name it | Restorationist churches | Churches of Christ, Christadelphians, Alexander Campbell | queued |
 | 212 | Name it | Iberian and Celtiberian religion | Endovelicus, Ataegina, the verraco statues, the Botorrita bronzes | queued |
 

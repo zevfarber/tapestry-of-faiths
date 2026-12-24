@@ -1018,7 +1018,7 @@ window.FIGURES=[
   d:['Began teaching','1805','documented'],
   t:'The Shawnee Prophet, brother of Tecumseh, who after a vision of heaven and hell called for a return to old ways and unity among the nations; his town was destroyed at Tippecanoe in 1811.',
   k:'US records, missionaries and his own later account to George Catlin; his birth year, c. 1775, is approximate.'},
- {id:'smohalla',name:'Smohalla',r:['naa'],h:'hist',kn:'rec',at:[-119.3,46.6],place:'Priest Rapids, Columbia river',y0:1815,y1:1895,
+ {id:'smohalla',name:'Smohalla',r:['naa','wsh'],h:'hist',kn:'rec',at:[-119.3,46.6],place:'Priest Rapids, Columbia river',y0:1815,y1:1895,
   d:['Active','1860s–1890s','documented'],
   t:'Wanapum prophet of the Dreamer religion (Washat), who taught that the earth is the mother and must not be ploughed or cut; his Washat services continue.',
   k:'US Army and ethnographers’ reports; his birth year is approximate.'},

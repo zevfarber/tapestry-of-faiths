@@ -447,7 +447,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 328 | Name it | Tlingit religion | the potlatch, the yéik spirits, the clan crests | added 24 Dec 2026 |
 | 329 | Name it | Erzya and Moksha (Mordvin) religion | Inechkas, the Erzyan Mastor Ozks | added 24 Dec 2026 |
 | 330 | Name it | Ket religion | Es and Khosedam, the Ket shamans | added 24 Dec 2026 |
-| 331 | Name it | Bajau religion | the sea spirits, the mbo' ancestors | queued |
+| 331 | Name it | Bajau religion | the sea spirits, the mbo' ancestors | added 24 Dec 2026 |
 | 332 | Name it | Dani religion | the ancestor spirits, the pig feast, the Baliem valley | queued |
 
 ## Round 28 (drafted 24 Dec 2026; open to swaps)

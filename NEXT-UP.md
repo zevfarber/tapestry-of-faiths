@@ -586,7 +586,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
 | 415 | Name it | Puyuma religion | the shamans, the monkey and great hunting rites | added 24 Dec 2026 |
-| 416 | Name it | Kavalan religion | the women shamans, the kisaiz rite | queued |
+| 416 | Name it | Kavalan religion | the women shamans, the kisaiz rite | added 24 Dec 2026 |
 | 417 | Name it | Manobo religion | Manama, the baylan | queued |
 | 418 | Name it | Kadazan-Dusun religion | Kinoingan, the bobohizan priestesses | queued |
 | 419 | Name it | Sumba Marapu | the ancestors, the Pasola | queued |

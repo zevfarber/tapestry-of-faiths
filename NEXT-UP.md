@@ -487,7 +487,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
-| 357 | Name it | Tiv religion | the akombo forces, tsav | queued |
+| 357 | Name it | Tiv religion | the akombo forces, tsav | added 24 Dec 2026 |
 | 358 | Name it | Bemba religion | Leza, the chisungu initiation, Audrey Richards | queued |
 | 359 | Name it | Lozi religion | Nyambe, the Kuomboka | queued |
 | 360 | Name it | Kuba religion | Woot, the nyim, the royal masks | queued |

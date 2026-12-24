@@ -671,7 +671,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
 | 475 | Name it | Druidry | the modern Druid orders, the solstice gatherings | added 25 Dec 2026 |
-| 476 | Name it | Suomenusko | Finnish native faith revived | queued |
+| 476 | Name it | Suomenusko | Finnish native faith revived | added 25 Dec 2026 |
 | 477 | Name it | Roman polytheism revived | the Religio Romana, the old Roman rites | queued |
 | 478 | Name it | Đạo Mẫu | the Vietnamese Mother Goddesses, the lên đồng rite | queued |
 | 479 | Name it | Akha religion | the Akha way, the village gate | queued |

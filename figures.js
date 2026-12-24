@@ -2426,7 +2426,7 @@ window.FIGURES=[
   d:['Psalter with the list of gods','1551','documented'],
   t:'Reformer and bishop of Turku, the father of written Finnish, whose preface listing the old gods is the first source for Finnic religion. The dates shown are his active years; his birth year is not known.',
   k:'His books and church records.'},
- {id:'lonnrot',name:'Elias Lönnrot',r:['fin'],h:'hist',kn:'rec',at:[31.5,64.9],place:'Kajaani; Viena Karelia',y0:1802,y1:1884,
+ {id:'lonnrot',name:'Elias Lönnrot',r:['fin','suo'],h:'hist',kn:'rec',at:[31.5,64.9],place:'Kajaani; Viena Karelia',y0:1802,y1:1884,
   d:['The Kalevala','1835','documented'],
   t:'Country doctor who travelled Karelia collecting rune songs and wove them into the Kalevala, and later the Kanteletar.',
   k:'His books, field notes and letters.'},

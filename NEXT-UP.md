@@ -682,3 +682,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 484 | Name it | Ekpe society | the leopard society of the Cross River | queued |
 | 485 | Name it | Ijaw religion | the water spirits, Egbesu | queued |
 | 486 | Name it | Mami Wata | the water spirits of West and Central Africa | queued |
+
+## Round 41 (drafted 25 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 487 | Name it | Pomo religion | the Big Head dances, the Bole Maru | queued |
+| 488 | Name it | Ohlone religion | the coastal peoples, the dances and the missions | queued |
+| 489 | Name it | Unangan (Aleut) religion | the sea hunters' spirits, the masks | queued |
+| 490 | Name it | Bribri religion | Sibö the creator, the awá healers | queued |
+| 491 | Name it | Ngäbe religion | the Mama Tata movement | queued |
+| 492 | Name it | Waorani religion | the jaguar shamans, the forest | queued |
+| 493 | Name it | Amazonian Kichwa (Runa) religion | the forest spirits, the yachak | queued |
+| 494 | Name it | Qom (Toba) religion | the Gran Chaco, the Qom churches | queued |
+| 495 | Name it | Yapese religion | stone money, the sacred places | queued |
+| 496 | Name it | Marshallese religion | the navigators, the stick charts | queued |
+| 497 | Name it | Enga religion | the Tee exchange, the ancestors' cults | queued |
+| 498 | Name it | T'boli religion | the dreamweavers, the t'nalak cloth | queued |

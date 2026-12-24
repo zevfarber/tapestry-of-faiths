@@ -314,7 +314,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 227 | Name it | Rwanda and Burundi religion | Imana, kubandwa and Ryangombe, the Nyabingi cult | added 24 Dec 2026 |
 | 228 | Name it | Mossi and Tallensi religion | the Mogho Naaba, earth shrines and earth priests, Meyer Fortes on the ancestors | added 24 Dec 2026 |
 | 229 | Name it | Konso and southern Ethiopian religion | the waga grave statues, the generation system, Dorze and Gamo | added 24 Dec 2026 |
-| 230 | Name it | Illyrian and Pannonian religion | Medaurus, Bindus, the serpent and the rider gods | queued |
+| 230 | Name it | Illyrian and Pannonian religion | Medaurus, Bindus, the serpent and the rider gods | added 24 Dec 2026 |
 | 231 | Name it | Kassite Babylonia | Shuqamuna and Shumaliya, the kudurru boundary stones, Marduk's rise | queued |
 | 232 | Name it | Khlysty and Skoptsy | Russian ecstatic sects, Danila Filippovich, Kondraty Selivanov | queued |
 | 233 | Name it | Jansenism | Port-Royal, Pascal, the convulsionaries of Saint-Médard | queued |

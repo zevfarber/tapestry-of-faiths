@@ -465,3 +465,20 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 342 | Name it | Iban religion | Sengalang Burong, the Gawai festivals | queued |
 | 343 | Name it | Mangyan religion | the ambahan poems, the Hanunó'o script | queued |
 | 344 | Name it | Emberá religion | the jaibaná, the healing figures | queued |
+
+## Round 29 (drafted 24 Dec 2026)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 345 | Name it | Nyau of the Chewa | the Gule Wamkulu masked dancers | queued |
+| 346 | Name it | Kiganda religion (Baganda) | the lubaale, Mukasa, the royal shrines | queued |
+| 347 | Name it | Azande religion | the oracles, witchcraft, Evans-Pritchard | queued |
+| 348 | Name it | Tsimshian religion | the halaayt, Txamsem, William Beynon | queued |
+| 349 | Name it | Nuu-chah-nulth religion | the whalers' rites, the Tlukwana | queued |
+| 350 | Name it | Mende religion | the Sande and Poro societies, the sowei mask | queued |
+| 351 | Name it | Tumbuka religion | the vimbuza healing dance | queued |
+| 352 | Name it | Chokwe religion | the mukanda initiation, Chibinda Ilunga | queued |
+| 353 | Name it | Songhai religion | the holey spirits, the sorko, Jean Rouch | queued |
+| 354 | Name it | Amis religion | the Ilisin harvest festival, the kawas spirits | queued |
+| 355 | Name it | Bunun religion | the pasibutbut song, the hanitu spirits | queued |
+| 356 | Name it | Luo religion | Nyasaye, the jok spirits | queued |

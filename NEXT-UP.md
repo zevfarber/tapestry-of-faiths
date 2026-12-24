@@ -344,7 +344,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 249 | Name it | Pai Mārire and Rātana | Te Ua Haumēne and the niu pole, T. W. Rātana's healing mission | added 24 Dec 2026 |
 | 250 | Name it | Brethren and Irvingites | John Nelson Darby and dispensationalism, Edward Irving and the Catholic Apostolic Church | added 24 Dec 2026 |
 | 251 | Name it | The Salvation Army | William and Catherine Booth, the war against sin, the Army abroad | added 24 Dec 2026 |
-| 252 | Name it | Apache religion | Usen, the Gaan mountain spirits, the Sunrise Dance | queued |
+| 252 | Name it | Apache religion | Usen, the Gaan mountain spirits, the Sunrise Dance | added 24 Dec 2026 |
 | 253 | Name it | The Shawnee prophet | Tenskwatawa, Tecumseh's confederacy, Prophetstown | queued |
 | 254 | Name it | Tukano and Vaupés religion | yajé, the anaconda canoe, Reichel-Dolmatoff | queued |
 | 255 | Name it | Bororo and Kayapó religion | Bororo funerals and the aroe spirits, Lévi-Strauss, Kayapó naming rites | queued |

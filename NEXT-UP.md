@@ -417,3 +417,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 306 | Name it | Ute religion | the Bear Dance, the Sun Dance | queued |
 | 307 | Name it | Choctaw religion | Nanih Waiya, the bone-pickers | queued |
 | 308 | Name it | Osage religion | the Little Old Men, the In-Lon-Schka dances | queued |
+
+## Round 26 (drafted 24 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 309 | Name it | Pawnee religion | Tirawahat, the Morning Star and Evening Star, the sacred bundles | queued |
+| 310 | Name it | Mandan religion | the Okipa ceremony, Lone Man, George Catlin | queued |
+| 311 | Name it | Crow (Apsáalooke) religion | the Tobacco Society, the vision quest | queued |
+| 312 | Name it | Lenape religion | the Big House ceremony, the Delaware Prophet Neolin | queued |
+| 313 | Name it | Comanche religion | puha, Isatai and the 1874 Sun Dance | queued |
+| 314 | Name it | Nivkh religion | the bear festival, the masters of the taiga and sea, Lev Shternberg | queued |
+| 315 | Name it | Nanai religion | the shamans of the Amur, the Sikachi-Alyan petroglyphs | queued |
+| 316 | Name it | Kanak religion | the ancestors and the great houses, Jean-Marie Tjibaou | queued |
+| 317 | Name it | Trobriand religion | the baloma spirits, Tuma, Bronisław Malinowski | queued |
+| 318 | Name it | Asmat religion | the bis poles, the spirit canoes | queued |
+| 319 | Name it | Atayal religion | the Gaga, the rainbow bridge, facial tattoos | queued |
+| 320 | Name it | Wayuu religion | Maleiwa, dreams, the second burial | queued |

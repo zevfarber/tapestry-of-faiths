@@ -662,7 +662,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 469 | Name it | Quimbanda | the exus and pombagiras | added 25 Dec 2026 |
 | 470 | Name it | Batuque of Rio Grande do Sul | the orixás of southern Brazil | added 25 Dec 2026 |
 | 471 | Name it | Tambor de Mina | the voduns of Maranhão | added 25 Dec 2026 |
-| 472 | Name it | Q'eqchi' Maya religion | the Tzuultaq'a mountain lords | queued |
+| 472 | Name it | Q'eqchi' Maya religion | the Tzuultaq'a mountain lords | added 25 Dec 2026 |
 | 473 | Name it | Seri (Comcaac) religion | the spirits of desert and sea | queued |
 | 474 | Name it | Heraka | the Zeliangrong reform, Jadonang and Gaidinliu | queued |
 

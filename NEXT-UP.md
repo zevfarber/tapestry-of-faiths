@@ -580,3 +580,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 412 | Name it | Kunama religion | the ancestors, the rain rites | queued |
 | 413 | Name it | Yombe religion | the nkisi, the phemba figures | queued |
 | 414 | Name it | Toposa religion | Akuj, the age sets | queued |
+
+## Round 35 (drafted 24 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 415 | Name it | Puyuma religion | the shamans, the monkey and great hunting rites | queued |
+| 416 | Name it | Kavalan religion | the women shamans, the kisaiz rite | queued |
+| 417 | Name it | Manobo religion | Manama, the baylan | queued |
+| 418 | Name it | Kadazan-Dusun religion | Kinoingan, the bobohizan priestesses | queued |
+| 419 | Name it | Sumba Marapu | the ancestors, the Pasola | queued |
+| 420 | Name it | Sasak Wetu Telu | Islam and the ancestors | queued |
+| 421 | Name it | Minangkabau adat and Islam | the matrilineal adat, the Padri war | queued |
+| 422 | Name it | Huli religion | the Dindi Gamu rites, the bachelor cult | queued |
+| 423 | Name it | Kwaio religion | the adalo ancestors, the tabu | queued |
+| 424 | Name it | Tikopia religion | the Work of the Gods, Raymond Firth | queued |
+| 425 | Name it | Palauan religion | the chelid gods, Modekngei | queued |
+| 426 | Name it | Kiribati religion | Nareau, the ancestors | queued |

@@ -561,7 +561,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 398 | Name it | Hamar religion | Barjo, the bull-leaping | added 24 Dec 2026 |
 | 399 | Name it | Anuak religion | Jwok, the nobles and headmen | added 24 Dec 2026 |
 | 400 | Name it | Tabwa religion | the moon, the ancestor figures | added 24 Dec 2026 |
-| 401 | Name it | Mangbetu religion | Noro, the kingship | queued |
+| 401 | Name it | Mangbetu religion | Noro, the kingship | added 24 Dec 2026 |
 | 402 | Name it | Bassari religion | the masks, the initiation | queued |
 | 403 | Name it | Kwele religion | the beete rite, the masks | queued |
 | 404 | Name it | Damara religion | ǂGamab, the ancestors | queued |

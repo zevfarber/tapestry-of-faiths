@@ -384,7 +384,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 281 | Name it | Mbuti and BaAka forest religion | the molimo, the forest as parent, Colin Turnbull | added 24 Dec 2026 |
 | 282 | Name it | Hadza religion | the epeme dance, the sun Ishoko | added 24 Dec 2026 |
 | 283 | Name it | Abkhaz religion | the seven shrines, Dydrypsh | added 24 Dec 2026 |
-| 284 | Name it | Chukchi and Koryak religion | the reindeer sacrifice, Kutkh the raven, Waldemar Bogoras | queued |
+| 284 | Name it | Chukchi and Koryak religion | the reindeer sacrifice, Kutkh the raven, Waldemar Bogoras | added 24 Dec 2026 |
 
 ## Round 24 (drafted 24 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |

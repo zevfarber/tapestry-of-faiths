@@ -321,3 +321,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 234 | Name it | New Thought | Phineas Quimby, Unity, Religious Science, Divine Science | queued |
 | 235 | Name it | Japanese new religions III | Agonshū, Happy Science, Shinnyo-en | queued |
 | 236 | Name it | Korean messianic churches | Park Tae-son's Olive Tree movement, Shincheonji, Lee Man-hee | queued |
+
+## Round 20 (drafted 24 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 237 | Name it | Ndembu religion | Victor Turner, the Chihamba and Isoma rituals, the forest of symbols | queued |
+| 238 | Name it | Lugbara religion | Adroa, the ancestor shrines, John Middleton | queued |
+| 239 | Name it | California religions | the Kuksu cult of the Pomo and Patwin, the Chumash sky and rock art, the toloache initiation | queued |
+| 240 | Name it | Amur peoples | Nivkh, Nanai and Udege, the bear festival, Lev Shternberg | queued |
+| 241 | Name it | Lumpa Church and Maji Maji | Alice Lenshina, Kinjikitile and the war of 1905 | queued |
+| 242 | Name it | Mahanubhava and the Varkari road | Chakradhar Swami, the Pandharpur pilgrimage | queued |
+| 243 | Name it | UFO religions | the Aetherius Society, Raëlism, Heaven's Gate | queued |
+| 244 | Name it | Lacandon Maya religion | Hachakyum, the god-pots, pilgrimage to Yaxchilan | queued |
+| 245 | Name it | Guaraní religion | Ñande Ru, the search for the Land without Evil, Curt Nimuendajú | queued |
+| 246 | Name it | Yupik and Aleut religion | masks and the Bladder Festival, the Orthodox missions | queued |
+| 247 | Name it | The Nur movement | Said Nursi's Risale-i Nur, Fethullah Gülen | queued |
+| 248 | Name it | Komi and Permian religion | Stephen of Perm, Yen and Omöl | queued |

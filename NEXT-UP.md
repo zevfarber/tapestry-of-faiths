@@ -389,7 +389,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 ## Round 24 (drafted 24 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
-| 285 | Name it | Georgian highland religion | the Khevsur and Svan shrines, the khati, the khevisberi priests | queued |
+| 285 | Name it | Georgian highland religion | the Khevsur and Svan shrines, the khati, the khevisberi priests | added 24 Dec 2026 |
 | 286 | Name it | Zhuang religion | the Mo scriptures, Buluotuo, the female shamans | queued |
 | 287 | Name it | Venda religion | Lake Fundudzi, the domba python dance, the sacred forests | queued |
 | 288 | Name it | Senufo religion and the Poro | the Poro initiation, the sacred grove, Ancient Mother | queued |

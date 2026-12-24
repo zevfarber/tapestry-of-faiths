@@ -547,7 +547,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 389 | Name it | Tsonga religion | the ancestors, the healers | added 24 Dec 2026 |
 | 390 | Name it | Songye religion | the power figures | added 24 Dec 2026 |
 | 391 | Name it | Hemba religion | the ancestor figures | added 24 Dec 2026 |
-| 392 | Name it | Kanem-Bornu | early Islam in the Sahel, the mai kings | queued |
+| 392 | Name it | Kanem-Bornu | early Islam in the Sahel, the mai kings | added 24 Dec 2026 |
 
 ## Round 33 (drafted 24 Dec 2026; open to swaps)
 

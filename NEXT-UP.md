@@ -509,6 +509,8 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | G1 | Gods | Egyptian gods | the Ennead, Amun-Ra, Hathor, Thoth, Ptah, Sekhmet, local gods of the nomes | queued |
 | G2 | Gods | Mesopotamian gods | An, Enlil, Enki/Ea, Inanna/Ishtar, Nanna, Utu, Marduk, Ashur, Nabu, Ereshkigal, Nergal | queued |
 | G3 | Gods | Canaanite gods | El, Baal, Asherah, Anat, Astarte, Mot, Yam, Dagan, Resheph, Kothar, Shapash | queued |
+| G3a | Gods | Hittite gods | the Storm-god of Hatti, the Sun-goddess of Arinna, Telipinu, the thousand gods of Hatti | queued |
+| G3b | Gods | Hurrian gods | Teshub, Hebat, Kumarbi, Shaushka, the Kumarbi cycle (what we know of it) | queued |
 | G4 | Gods | Norse gods | Odin, Thor, Freyja, Freyr, Frigg, Loki, Tyr, Baldr, Heimdall, Njord, Skadi, Hel | queued |
 | G5 | Gods | Greek gods | the twelve Olympians, Hades, Persephone, Dionysus, Hekate, Asklepios | queued |
 | G6 | Gods | Roman gods | the Capitoline triad, Mars, Janus, Vesta, Quirinus, Ceres, gods from abroad | queued |

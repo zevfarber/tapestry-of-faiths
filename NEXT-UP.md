@@ -305,3 +305,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 222 | Name it | The Golden Dawn and Thelema | the Hermetic Order of the Golden Dawn, Aleister Crowley, the Book of the Law | queued |
 | 223 | Name it | Basque traditional religion | Mari of Anboto, the lamiak, what survives in folklore and what is reconstruction | queued |
 | 224 | Name it | Komo and the Mande power societies | the Komo, Kore and Ntomo societies, the blacksmiths | queued |
+
+## Round 19 (drafted 24 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 225 | Name it | Sotho-Tswana religion | Modimo, the initiation schools, Moshoeshoe and the missionaries | queued |
+| 226 | Name it | Xhosa religion and the cattle-killing | Qamata, Ntsikana's hymn, Nongqawuse's prophecy of 1856 | queued |
+| 227 | Name it | Rwanda and Burundi religion | Imana, kubandwa and Ryangombe, the Nyabingi cult | queued |
+| 228 | Name it | Mossi and Tallensi religion | the Mogho Naaba, earth shrines and earth priests, Meyer Fortes on the ancestors | queued |
+| 229 | Name it | Konso and southern Ethiopian religion | the waga grave statues, the generation system, Dorze and Gamo | queued |
+| 230 | Name it | Illyrian and Pannonian religion | Medaurus, Bindus, the serpent and the rider gods | queued |
+| 231 | Name it | Kassite Babylonia | Shuqamuna and Shumaliya, the kudurru boundary stones, Marduk's rise | queued |
+| 232 | Name it | Khlysty and Skoptsy | Russian ecstatic sects, Danila Filippovich, Kondraty Selivanov | queued |
+| 233 | Name it | Jansenism | Port-Royal, Pascal, the convulsionaries of Saint-Médard | queued |
+| 234 | Name it | New Thought | Phineas Quimby, Unity, Religious Science, Divine Science | queued |
+| 235 | Name it | Japanese new religions III | Agonshū, Happy Science, Shinnyo-en | queued |
+| 236 | Name it | Korean messianic churches | Park Tae-son's Olive Tree movement, Shincheonji, Lee Man-hee | queued |

@@ -529,7 +529,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 376 | Name it | Makonde religion | the mapiko masks | added 24 Dec 2026 |
 | 377 | Name it | Nyakyusa religion | the ancestor rites, Monica Wilson | added 24 Dec 2026 |
 | 378 | Name it | Kissi religion | the pomdo stone figures, the ancestors | added 24 Dec 2026 |
-| 379 | Name it | Ovambo religion | Kalunga, the sacred fire | queued |
+| 379 | Name it | Ovambo religion | Kalunga, the sacred fire | added 24 Dec 2026 |
 | 380 | Name it | Swazi religion | the Incwala, the sacred kingship | queued |
 
 ## Round 32 (drafted 24 Dec 2026; open to swaps)

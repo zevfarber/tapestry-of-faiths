@@ -427,7 +427,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 312 | Name it | Lenape religion | the Big House ceremony, the Delaware Prophet Neolin | added 24 Dec 2026 |
 | 313 | Name it | Comanche religion | puha, Isatai and the 1874 Sun Dance | added 24 Dec 2026 |
 | 314 | Name it | Nivkh religion | the bear festival, the masters of the taiga and sea, Lev Shternberg | added 24 Dec 2026 |
-| 315 | Name it | Nanai religion | the shamans of the Amur, the Sikachi-Alyan petroglyphs | queued |
+| 315 | Name it | Nanai religion | the shamans of the Amur, the Sikachi-Alyan petroglyphs | added 24 Dec 2026 |
 | 316 | Name it | Kanak religion | the ancestors and the great houses, Jean-Marie Tjibaou | queued |
 | 317 | Name it | Trobriand religion | the baloma spirits, Tuma, Bronisław Malinowski | queued |
 | 318 | Name it | Asmat religion | the bis poles, the spirit canoes | queued |

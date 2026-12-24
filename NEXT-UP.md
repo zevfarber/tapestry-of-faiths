@@ -309,7 +309,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 ## Round 19 (drafted 24 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
-| 225 | Name it | Sotho-Tswana religion | Modimo, the initiation schools, Moshoeshoe and the missionaries | queued |
+| 225 | Name it | Sotho-Tswana religion | Modimo, the initiation schools, Moshoeshoe and the missionaries | added 24 Dec 2026 |
 | 226 | Name it | Xhosa religion and the cattle-killing | Qamata, Ntsikana's hymn, Nongqawuse's prophecy of 1856 | queued |
 | 227 | Name it | Rwanda and Burundi religion | Imana, kubandwa and Ryangombe, the Nyabingi cult | queued |
 | 228 | Name it | Mossi and Tallensi religion | the Mogho Naaba, earth shrines and earth priests, Meyer Fortes on the ancestors | queued |

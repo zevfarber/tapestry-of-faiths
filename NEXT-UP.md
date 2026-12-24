@@ -443,7 +443,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 324 | Name it | Shoshone religion | the Sun Dance, the puha of the Great Basin | added 24 Dec 2026 |
 | 325 | Name it | Northern Paiute religion and the Ghost Dance | Wovoka, the Round Dance, Wodziwob | added 24 Dec 2026 |
 | 326 | Name it | Washat (the Dreamer religion) | Smohalla, the Plateau Seven Drums | added 24 Dec 2026 |
-| 327 | Name it | Indian Shaker Church | John Slocum, Mary Slocum | queued |
+| 327 | Name it | Indian Shaker Church | John Slocum, Mary Slocum | added 24 Dec 2026 |
 | 328 | Name it | Tlingit religion | the potlatch, the yéik spirits, the clan crests | queued |
 | 329 | Name it | Erzya and Moksha (Mordvin) religion | Inechkas, the Erzyan Mastor Ozks | queued |
 | 330 | Name it | Ket religion | Es and Khosedam, the Ket shamans | queued |

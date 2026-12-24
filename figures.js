@@ -1302,7 +1302,7 @@ window.FIGURES=[
   d:['Carver and chief','late 19th century','conventional'],
   t:'Haida chief and master carver of argillite, silver and wood whose work shows Raven, the Bear Mother and other beings of Haida story.',
   k:'His works in museums and ethnographers’ notes; his birth year is approximate.'},
- {id:'john_slocum',name:'John Slocum',r:['nwc'],h:'hist',kn:'rec',at:[-123,47.2],place:'Squaxin, Puget Sound',y0:1838,y1:1897,
+ {id:'john_slocum',name:'John Slocum',r:['nwc','ish'],h:'hist',kn:'rec',at:[-123,47.2],place:'Squaxin, Puget Sound',y0:1838,y1:1897,
   d:['Vision','1881–1882','documented'],
   t:'Squaxin man who in 1881 seemed to die and returned with a message from God; healed in a second illness by his wife Mary’s shaking, he founded the Indian Shaker Church.',
   k:'James Mooney’s 1896 report and church tradition; his birth year is approximate.'},

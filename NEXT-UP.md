@@ -347,7 +347,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 252 | Name it | Apache religion | Usen, the Gaan mountain spirits, the Sunrise Dance | added 24 Dec 2026 |
 | 253 | Name it | The Shawnee prophet | Tenskwatawa, Tecumseh's confederacy, Prophetstown | added 24 Dec 2026 |
 | 254 | Name it | Tukano and Vaupés religion | yajé, the anaconda canoe, Reichel-Dolmatoff | added 24 Dec 2026 |
-| 255 | Name it | Bororo and Kayapó religion | Bororo funerals and the aroe spirits, Lévi-Strauss, Kayapó naming rites | queued |
+| 255 | Name it | Bororo and Kayapó religion | Bororo funerals and the aroe spirits, Lévi-Strauss, Kayapó naming rites | added 24 Dec 2026 |
 | 256 | Name it | Guna religion | Paba and Nana, the nele seers, the Muu Igala chant | queued |
 | 257 | Name it | Purépecha religion | Curicaueri and Xaratanga, the Relación de Michoacán | queued |
 | 258 | Name it | Huastec and Totonac religion | El Tajín, the voladores, the Huastec goddess | queued |

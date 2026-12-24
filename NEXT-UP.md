@@ -385,3 +385,19 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 282 | Name it | Hadza religion | the epeme dance, the sun Ishoko | queued |
 | 283 | Name it | Abkhaz religion | the seven shrines, Dydrypsh | queued |
 | 284 | Name it | Chukchi and Koryak religion | the reindeer sacrifice, Kutkh the raven, Waldemar Bogoras | queued |
+
+## Round 24 (drafted 24 Dec 2026; open to swaps)
+| # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
+|---|------|------|-----------------------------------------------------------|--------|
+| 285 | Name it | Georgian highland religion | the Khevsur and Svan shrines, the khati, the khevisberi priests | queued |
+| 286 | Name it | Zhuang religion | the Mo scriptures, Buluotuo, the female shamans | queued |
+| 287 | Name it | Venda religion | Lake Fundudzi, the domba python dance, the sacred forests | queued |
+| 288 | Name it | Senufo religion and the Poro | the Poro initiation, the sacred grove, Ancient Mother | queued |
+| 289 | Name it | Fijian religion | the bete priests, the vu ancestors, Degei the serpent god | queued |
+| 290 | Name it | Tahitian religion | Oro and the Arioi, the marae of Taputapuatea | queued |
+| 291 | Name it | Marquesan religion | the tapu, the tuhuka experts, the stone tiki | queued |
+| 292 | Name it | Chamorro religion | the taotao mo'na, the latte stones, Diego Luis de San Vitores | queued |
+| 293 | Name it | Yolngu religion | the Wawilak Sisters, the Yirrkala bark petitions | queued |
+| 294 | Name it | Tiwi religion | the Pukumani funeral poles, Purukuparli | queued |
+| 295 | Name it | Shabak religion | the Buyruk, the Nineveh Plains | queued |
+| 296 | Name it | Stundists and Russian Baptists | the Stundist awakening, Ivan Prokhanov | queued |

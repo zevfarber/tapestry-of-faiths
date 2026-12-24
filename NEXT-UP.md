@@ -445,7 +445,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 326 | Name it | Washat (the Dreamer religion) | Smohalla, the Plateau Seven Drums | added 24 Dec 2026 |
 | 327 | Name it | Indian Shaker Church | John Slocum, Mary Slocum | added 24 Dec 2026 |
 | 328 | Name it | Tlingit religion | the potlatch, the yéik spirits, the clan crests | added 24 Dec 2026 |
-| 329 | Name it | Erzya and Moksha (Mordvin) religion | Inechkas, the Erzyan Mastor Ozks | queued |
+| 329 | Name it | Erzya and Moksha (Mordvin) religion | Inechkas, the Erzyan Mastor Ozks | added 24 Dec 2026 |
 | 330 | Name it | Ket religion | Es and Khosedam, the Ket shamans | queued |
 | 331 | Name it | Bajau religion | the sea spirits, the mbo' ancestors | queued |
 | 332 | Name it | Dani religion | the ancestor spirits, the pig feast, the Baliem valley | queued |

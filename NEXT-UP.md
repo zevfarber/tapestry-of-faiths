@@ -665,3 +665,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 472 | Name it | Q'eqchi' Maya religion | the Tzuultaq'a mountain lords | queued |
 | 473 | Name it | Seri (Comcaac) religion | the spirits of desert and sea | queued |
 | 474 | Name it | Heraka | the Zeliangrong reform, Jadonang and Gaidinliu | queued |
+
+## Round 40 (drafted 25 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 475 | Name it | Druidry | the modern Druid orders, the solstice gatherings | queued |
+| 476 | Name it | Suomenusko | Finnish native faith revived | queued |
+| 477 | Name it | Roman polytheism revived | the Religio Romana, the old Roman rites | queued |
+| 478 | Name it | Đạo Mẫu | the Vietnamese Mother Goddesses, the lên đồng rite | queued |
+| 479 | Name it | Akha religion | the Akha way, the village gate | queued |
+| 480 | Name it | Lahu religion | G'ui sha the creator, the prophet movements | queued |
+| 481 | Name it | Lisu religion | the spirits, the turn to Christianity | queued |
+| 482 | Name it | Iu Mien (Yao) religion | the Taoist ordinations, the ancestors | queued |
+| 483 | Name it | Bori of the Hausa | the spirit possession cult | queued |
+| 484 | Name it | Ekpe society | the leopard society of the Cross River | queued |
+| 485 | Name it | Ijaw religion | the water spirits, Egbesu | queued |
+| 486 | Name it | Mami Wata | the water spirits of West and Central Africa | queued |

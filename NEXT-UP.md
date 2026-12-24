@@ -531,3 +531,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 378 | Name it | Kissi religion | the pomdo stone figures, the ancestors | queued |
 | 379 | Name it | Ovambo religion | Kalunga, the sacred fire | queued |
 | 380 | Name it | Swazi religion | the Incwala, the sacred kingship | queued |
+
+## Round 32 (drafted 24 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 381 | Name it | Borana religion | Waaqa, the Gada system | queued |
+| 382 | Name it | Sidama religion | Magano, the Fichee new year | queued |
+| 383 | Name it | Gurage religion | Waq, the spirits of the land | queued |
+| 384 | Name it | Turkana religion | Akuj, the diviners | queued |
+| 385 | Name it | Samburu religion | Nkai, the age-set ceremonies | queued |
+| 386 | Name it | Sukuma religion | the ancestors, the dance societies | queued |
+| 387 | Name it | Diola religion | the shrines, Alinsitowé Diatta | queued |
+| 388 | Name it | Temne religion | the chiefship, the Ragbenle society | queued |
+| 389 | Name it | Tsonga religion | the ancestors, the healers | queued |
+| 390 | Name it | Songye religion | the power figures | queued |
+| 391 | Name it | Hemba religion | the ancestor figures | queued |
+| 392 | Name it | Kanem-Bornu | early Islam in the Sahel, the mai kings | queued |

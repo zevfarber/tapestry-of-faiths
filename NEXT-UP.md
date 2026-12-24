@@ -495,7 +495,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 362 | Name it | Paiwan religion | the five-year ceremony, the hundred-pacer snake | added 24 Dec 2026 |
 | 363 | Name it | Tao (Yami) religion | the flying fish rites, the anito | added 24 Dec 2026 |
 | 364 | Name it | Nez Perce religion | the wéyekin guardian spirit, the 1877 war | added 24 Dec 2026 |
-| 365 | Name it | Dene religion | the prophet dances, the drum | queued |
+| 365 | Name it | Dene religion | the prophet dances, the drum | added 24 Dec 2026 |
 | 366 | Name it | Wichita religion | the grass lodge, the Deer Dance | queued |
 | 367 | Name it | Caddo religion | the Turkey Dance, the Ghost Dance | queued |
 | 368 | Name it | Ticuna religion | the pelazón initiation, Yoi and Ipi | queued |

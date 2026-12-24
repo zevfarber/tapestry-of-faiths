@@ -1545,7 +1545,7 @@ window.FIGURES=[
   d:['Science and Health','1875','documented'],
   t:'Founder of Christian Science, who taught healing through understanding that God, divine Mind, is all.',
   k:'Her own writings and church records.'},
- {id:'kardec',name:'Allan Kardec (Hippolyte Rivail)',r:['spi'],h:'hist',kn:'rec',at:[2.35,48.86],place:'Lyon; Paris',y0:1804,y1:1869,
+ {id:'kardec',name:'Allan Kardec (Hippolyte Rivail)',r:['spi','esp'],h:'hist',kn:'rec',at:[2.35,48.86],place:'Lyon; Paris',y0:1804,y1:1869,
   d:['The Spirits’ Book','1857','documented'],
   t:'Teacher and writer of school textbooks who compiled what he took to be the spirits’ teaching into the Spiritist doctrine.',
   k:'His own books and the Revue Spirite.'},

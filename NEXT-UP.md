@@ -424,7 +424,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 309 | Name it | Pawnee religion | Tirawahat, the Morning Star and Evening Star, the sacred bundles | added 24 Dec 2026 |
 | 310 | Name it | Mandan religion | the Okipa ceremony, Lone Man, George Catlin | added 24 Dec 2026 |
 | 311 | Name it | Crow (Apsáalooke) religion | the Tobacco Society, the vision quest | added 24 Dec 2026 |
-| 312 | Name it | Lenape religion | the Big House ceremony, the Delaware Prophet Neolin | queued |
+| 312 | Name it | Lenape religion | the Big House ceremony, the Delaware Prophet Neolin | added 24 Dec 2026 |
 | 313 | Name it | Comanche religion | puha, Isatai and the 1874 Sun Dance | queued |
 | 314 | Name it | Nivkh religion | the bear festival, the masters of the taiga and sea, Lev Shternberg | queued |
 | 315 | Name it | Nanai religion | the shamans of the Amur, the Sikachi-Alyan petroglyphs | queued |

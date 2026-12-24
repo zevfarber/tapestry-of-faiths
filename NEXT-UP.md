@@ -637,7 +637,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
 | 451 | Name it | Winti of Suriname | the Afro-Surinamese gods, the ancestors | added 24 Dec 2026 |
-| 452 | Name it | María Lionza cult | Sorte mountain, the three powers | queued |
+| 452 | Name it | María Lionza cult | Sorte mountain, the three powers | added 24 Dec 2026 |
 | 453 | Name it | Espiritismo of Puerto Rico | Kardec, the mesa blanca | queued |
 | 454 | Name it | Palo Monte | the nganga, the Kongo roots | queued |
 | 455 | Name it | Tzotzil Maya religion | Chamula, the saints and the mountains | queued |

@@ -409,7 +409,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 298 | Name it | Cheyenne and Arapaho religion | the Sacred Arrows, the Sun Dance, Sweet Medicine | added 24 Dec 2026 |
 | 299 | Name it | Blackfoot religion | the medicine bundles, the Sun Dance, Napi | added 24 Dec 2026 |
 | 300 | Name it | Kiowa religion | the Taime, the Kiowa calendars, the Ten Grandmothers | added 24 Dec 2026 |
-| 301 | Name it | Tohono O'odham religion | I'itoi, the saguaro wine feast, Baboquivari | queued |
+| 301 | Name it | Tohono O'odham religion | I'itoi, the saguaro wine feast, Baboquivari | added 24 Dec 2026 |
 | 302 | Name it | World renewal religion of the Yurok, Karuk and Hupa | the White Deerskin and Jump dances | queued |
 | 303 | Name it | Miskito religion | the sukia, the Moravian church | queued |
 | 304 | Name it | Kalinago religion | the boyé, Dominica's Kalinago Territory | queued |

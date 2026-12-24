@@ -544,7 +544,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 386 | Name it | Sukuma religion | the ancestors, the dance societies | added 24 Dec 2026 |
 | 387 | Name it | Diola religion | the shrines, Alinsitowé Diatta | added 24 Dec 2026 |
 | 388 | Name it | Temne religion | the chiefship, the Ragbenle society | added 24 Dec 2026 |
-| 389 | Name it | Tsonga religion | the ancestors, the healers | queued |
+| 389 | Name it | Tsonga religion | the ancestors, the healers | added 24 Dec 2026 |
 | 390 | Name it | Songye religion | the power figures | queued |
 | 391 | Name it | Hemba religion | the ancestor figures | queued |
 | 392 | Name it | Kanem-Bornu | early Islam in the Sahel, the mai kings | queued |

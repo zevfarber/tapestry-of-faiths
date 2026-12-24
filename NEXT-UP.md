@@ -319,7 +319,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 232 | Name it | Khlysty and Skoptsy | Russian ecstatic sects, Danila Filippovich, Kondraty Selivanov | added 24 Dec 2026 |
 | 233 | Name it | Jansenism | Port-Royal, Pascal, the convulsionaries of Saint-Médard | added 24 Dec 2026 |
 | 234 | Name it | New Thought | Phineas Quimby, Unity, Religious Science, Divine Science | added 24 Dec 2026 |
-| 235 | Name it | Japanese new religions III | Agonshū, Happy Science, Shinnyo-en | queued |
+| 235 | Name it | Japanese new religions III | Agonshū, Happy Science, Shinnyo-en | added 24 Dec 2026 |
 | 236 | Name it | Korean messianic churches | Park Tae-son's Olive Tree movement, Shincheonji, Lee Man-hee | queued |
 
 ## Round 20 (drafted 24 Dec 2026; open to swaps)

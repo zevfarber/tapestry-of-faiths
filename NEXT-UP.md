@@ -357,7 +357,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 ## Round 22 (drafted 24 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
-| 261 | Name it | Shuar and Achuar religion | arutam visions, the tsantsa, Philippe Descola | queued |
+| 261 | Name it | Shuar and Achuar religion | arutam visions, the tsantsa, Philippe Descola | added 24 Dec 2026 |
 | 262 | Name it | Asháninka and Matsigenka religion | Pachakamaite, Juan Santos Atahualpa's rising, the Gran Pajonal | queued |
 | 263 | Name it | Huni Kuin and Yawanawa religion | nixi pae, the songs of the vine, kene designs | queued |
 | 264 | Name it | Xavante and Krahô religion | the wai'a rite, the log race, age sets | queued |

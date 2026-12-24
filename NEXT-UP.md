@@ -411,7 +411,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 300 | Name it | Kiowa religion | the Taime, the Kiowa calendars, the Ten Grandmothers | added 24 Dec 2026 |
 | 301 | Name it | Tohono O'odham religion | I'itoi, the saguaro wine feast, Baboquivari | added 24 Dec 2026 |
 | 302 | Name it | World renewal religion of the Yurok, Karuk and Hupa | the White Deerskin and Jump dances | added 24 Dec 2026 |
-| 303 | Name it | Miskito religion | the sukia, the Moravian church | queued |
+| 303 | Name it | Miskito religion | the sukia, the Moravian church | added 24 Dec 2026 |
 | 304 | Name it | Kalinago religion | the boyé, Dominica's Kalinago Territory | queued |
 | 305 | Name it | Innu religion | the shaking tent, Mishtapeu, the caribou | queued |
 | 306 | Name it | Ute religion | the Bear Dance, the Sun Dance | queued |

@@ -602,7 +602,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
-| 427 | Name it | Kejawen | Javanese mysticism, the slametan | queued |
+| 427 | Name it | Kejawen | Javanese mysticism, the slametan | added 24 Dec 2026 |
 | 428 | Name it | Sunda Wiwitan | the Baduy, the pikukuh | queued |
 | 429 | Name it | Tengger religion | Mount Bromo, the Kasada | queued |
 | 430 | Name it | Bugis religion and the bissu | La Galigo, the bissu priests | queued |

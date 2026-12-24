@@ -592,7 +592,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 419 | Name it | Sumba Marapu | the ancestors, the Pasola | added 24 Dec 2026 |
 | 420 | Name it | Sasak Wetu Telu | Islam and the ancestors | added 24 Dec 2026 |
 | 421 | Name it | Minangkabau adat and Islam | the matrilineal adat, the Padri war | added 24 Dec 2026 |
-| 422 | Name it | Huli religion | the Dindi Gamu rites, the bachelor cult | queued |
+| 422 | Name it | Huli religion | the Dindi Gamu rites, the bachelor cult | added 24 Dec 2026 |
 | 423 | Name it | Kwaio religion | the adalo ancestors, the tabu | queued |
 | 424 | Name it | Tikopia religion | the Work of the Gods, Raymond Firth | queued |
 | 425 | Name it | Palauan religion | the chelid gods, Modekngei | queued |

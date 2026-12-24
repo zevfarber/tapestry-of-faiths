@@ -612,7 +612,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 434 | Name it | Mah Meri religion | the moyang ancestors, the masks | added 24 Dec 2026 |
 | 435 | Name it | Kaluli religion | the Gisaro, the spirit world | added 24 Dec 2026 |
 | 436 | Name it | Vanuatu kastom religion | the nimangki grades, the land dive | added 24 Dec 2026 |
-| 437 | Name it | Pohnpeian religion | Nan Madol, the Saudeleur | queued |
+| 437 | Name it | Pohnpeian religion | Nan Madol, the Saudeleur | added 24 Dec 2026 |
 | 438 | Name it | Chuukese religion | the itang, the spirits | queued |
 
 ## Round 37 (drafted 24 Dec 2026; open to swaps)

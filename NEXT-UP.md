@@ -421,7 +421,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 ## Round 26 (drafted 24 Dec 2026; open to swaps)
 | # | Kind | Unit | Planned figures and contents (first pass, open to change) | Status |
 |---|------|------|-----------------------------------------------------------|--------|
-| 309 | Name it | Pawnee religion | Tirawahat, the Morning Star and Evening Star, the sacred bundles | queued |
+| 309 | Name it | Pawnee religion | Tirawahat, the Morning Star and Evening Star, the sacred bundles | added 24 Dec 2026 |
 | 310 | Name it | Mandan religion | the Okipa ceremony, Lone Man, George Catlin | queued |
 | 311 | Name it | Crow (Apsáalooke) religion | the Tobacco Society, the vision quest | queued |
 | 312 | Name it | Lenape religion | the Big House ceremony, the Delaware Prophet Neolin | queued |

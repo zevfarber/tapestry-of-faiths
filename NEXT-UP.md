@@ -557,7 +557,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 394 | Name it | Gusii religion | Engoro, the ancestors | added 24 Dec 2026 |
 | 395 | Name it | Luhya religion | Were, the circumcision rites | added 24 Dec 2026 |
 | 396 | Name it | Iraqw religion | Looaa, the rites of the land | added 24 Dec 2026 |
-| 397 | Name it | Datooga religion | Aseta, the burial mounds | queued |
+| 397 | Name it | Datooga religion | Aseta, the burial mounds | added 24 Dec 2026 |
 | 398 | Name it | Hamar religion | Barjo, the bull-leaping | queued |
 | 399 | Name it | Anuak religion | Jwok, the nobles and headmen | queued |
 | 400 | Name it | Tabwa religion | the moon, the ancestor figures | queued |

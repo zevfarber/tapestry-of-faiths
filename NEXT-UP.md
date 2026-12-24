@@ -460,7 +460,7 @@ Finer periods for each religion; more named traditions (Sámi, Evenki, Ainu, Kon
 | 337 | Name it | Arikara religion | Mother Corn, the medicine lodge | added 24 Dec 2026 |
 | 338 | Name it | Abenaki religion | Gluskabe, the Wabanaki Confederacy | added 24 Dec 2026 |
 | 339 | Name it | Menominee religion | the Dream Dance drum, the Medicine Lodge | added 24 Dec 2026 |
-| 340 | Name it | Ho-Chunk religion | the Medicine Lodge, the Winter Feast, Paul Radin | queued |
+| 340 | Name it | Ho-Chunk religion | the Medicine Lodge, the Winter Feast, Paul Radin | added 24 Dec 2026 |
 | 341 | Name it | Potawatomi religion | the Drum Dance, the Trail of Death | queued |
 | 342 | Name it | Iban religion | Sengalang Burong, the Gawai festivals | queued |
 | 343 | Name it | Mangyan religion | the ambahan poems, the Hanunó'o script | queued |

@@ -749,7 +749,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 531 | Name it | Bijagó religion | the island shrines, the priestesses | added 25 Dec 2026 |
 | 532 | Name it | Lega religion | the Bwami society, the ivory figures | added 25 Dec 2026 |
 | 533 | Name it | Kabye religion | the evala wrestling, the initiations | added 25 Dec 2026 |
-| 534 | Name it | Krobo religion | the dipo rite, the Krobo mountain | queued |
+| 534 | Name it | Krobo religion | the dipo rite, the Krobo mountain | added 25 Dec 2026 |
 
 ## Round 45 (drafted 25 Dec 2026; open to swaps)
 

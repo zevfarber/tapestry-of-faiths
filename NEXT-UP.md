@@ -761,7 +761,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 538 | Name it | Kpelle religion | the Poro and Sande societies of Liberia | added 25 Dec 2026 |
 | 539 | Name it | Nupe religion | the ndako gboya masquerade, Islam and the old cults | added 25 Dec 2026 |
 | 540 | Name it | Pokot religion | Tororot, the sapana rite | added 25 Dec 2026 |
-| 541 | Name it | Meru religion | the Njuri Ncheke council, the Mugwe | queued |
+| 541 | Name it | Meru religion | the Njuri Ncheke council, the Mugwe | added 25 Dec 2026 |
 | 542 | Name it | Kafa religion | the old kingdom of Kaffa, the spirit mediums | queued |
 | 543 | Name it | Karo religion | the Omo river people, the elders | queued |
 | 544 | Name it | Dassanech religion | the Omo delta, the dimi ceremony | queued |

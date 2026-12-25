@@ -774,7 +774,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 |---|---|---|---|---|
 | 547 | Name it | Ulch religion | the lower Amur, the bear festival | added 25 Dec 2026 |
 | 548 | Name it | Itelmen religion | Kamchatka, Kutkh the raven | added 25 Dec 2026 |
-| 549 | Name it | Kota religion | the Nilgiri artisans and musicians, the Kota gods | queued |
+| 549 | Name it | Kota religion | the Nilgiri artisans and musicians, the Kota gods | added 25 Dec 2026 |
 | 550 | Name it | Irula religion | the Nilgiri foothills, the goddess Kanniamma | queued |
 | 551 | Name it | Karbi religion | the Karbi hills of Assam, the Rongker festival | queued |
 | 552 | Name it | Rabha religion | the Assam plains, the Baikho festival | queued |

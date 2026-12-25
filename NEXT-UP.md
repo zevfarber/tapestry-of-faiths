@@ -725,7 +725,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 512 | Name it | Oroqen religion | the Hinggan forests, the shamans | added 25 Dec 2026 |
 | 513 | Name it | Tuvaluan religion | the atoll gods, the Church of Tuvalu | added 25 Dec 2026 |
 | 514 | Name it | Mangaian religion | Rongo's island, the marae | added 25 Dec 2026 |
-| 515 | Name it | Rotuman religion | the sau and the mua, the missions | queued |
+| 515 | Name it | Rotuman religion | the sau and the mua, the missions | added 25 Dec 2026 |
 | 516 | Name it | Futunan religion | the island's gods, Saint Peter Chanel | queued |
 | 517 | Name it | Zoque religion | El Chichón, the Chiapas mountains | queued |
 | 518 | Name it | Ktunaxa religion | the Kootenay country, Qat'muk | queued |

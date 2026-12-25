@@ -757,7 +757,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 |---|---|---|---|---|
 | 535 | Name it | Shor religion | the mountain spirits of Gornaya Shoriya, the shamans | added 25 Dec 2026 |
 | 536 | Name it | Udege religion | the Sikhote-Alin forests, the tiger | added 25 Dec 2026 |
-| 537 | Name it | Konkomba religion | the earth shrines of northern Togo and Ghana | queued |
+| 537 | Name it | Konkomba religion | the earth shrines of northern Togo and Ghana | added 25 Dec 2026 |
 | 538 | Name it | Kpelle religion | the Poro and Sande societies of Liberia | queued |
 | 539 | Name it | Nupe religion | the ndako gboya masquerade, Islam and the old cults | queued |
 | 540 | Name it | Pokot religion | Tororot, the sapana rite | queued |

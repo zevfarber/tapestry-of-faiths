@@ -3754,7 +3754,7 @@ window.FIGURES=[
   d:['Exile on Sakhalin','1889 – 1897','documented'],
   t:'Revolutionary exiled to Sakhalin who became the leading scholar of the Nivkh and later of the religions of Siberia.',
   k:'His books and field notes.'},
- {id:'arsenyev',name:'Vladimir Arsenyev',r:['amr','nna'],h:'hist',kn:'rec',at:[135.07,48.48],place:'St Petersburg; Khabarovsk; Vladivostok',y0:1872,y1:1930,
+ {id:'arsenyev',name:'Vladimir Arsenyev',r:['amr','nna','udg'],h:'hist',kn:'rec',at:[135.07,48.48],place:'St Petersburg; Khabarovsk; Vladivostok',y0:1872,y1:1930,
   d:['Dersu Uzala','1923','documented'],
   t:'Explorer of the Ussuri taiga whose books on his journeys and his Nanai guide described the beliefs of the Amur peoples.',
   k:'His books.'},

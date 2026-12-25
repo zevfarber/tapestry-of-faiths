@@ -679,7 +679,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 481 | Name it | Lisu religion | the spirits, the turn to Christianity | added 25 Dec 2026 |
 | 482 | Name it | Iu Mien (Yao) religion | the Taoist ordinations, the ancestors | added 25 Dec 2026 |
 | 483 | Name it | Bori of the Hausa | the spirit possession cult | added 25 Dec 2026 |
-| 484 | Name it | Ekpe society | the leopard society of the Cross River | queued |
+| 484 | Name it | Ekpe society | the leopard society of the Cross River | added 25 Dec 2026 |
 | 485 | Name it | Ijaw religion | the water spirits, Egbesu | queued |
 | 486 | Name it | Mami Wata | the water spirits of West and Central Africa | queued |
 

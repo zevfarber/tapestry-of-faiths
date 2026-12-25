@@ -733,3 +733,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 520 | Name it | Chaga religion | Ruwa, Kilimanjaro | queued |
 | 521 | Name it | Antandroy religion | the tombs of the south, the zebu | queued |
 | 522 | Name it | Mursi religion | the Omo valley, the komoru priests | queued |
+
+## Round 44 (drafted 25 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 523 | Name it | Badaga religion | Hette the ancestress, the Nilgiri hills | queued |
+| 524 | Name it | Baiga religion | the forest priests, the Mandla hills | queued |
+| 525 | Name it | Soliga religion | the Biligiri hills, Biligiri Rangaswamy | queued |
+| 526 | Name it | Kurumba religion | the healers and sorcerers of the Nilgiris | queued |
+| 527 | Name it | Bonda religion | the Bonda hills, the village shrines | queued |
+| 528 | Name it | Satawalese religion | the navigators, Mau Piailug | queued |
+| 529 | Name it | Dolgan religion | the Taimyr reindeer people, shamans and Orthodoxy | queued |
+| 530 | Name it | Jukun religion | the divine king of Wukari | queued |
+| 531 | Name it | Bijagó religion | the island shrines, the priestesses | queued |
+| 532 | Name it | Lega religion | the Bwami society, the ivory figures | queued |
+| 533 | Name it | Kabye religion | the evala wrestling, the initiations | queued |
+| 534 | Name it | Krobo religion | the dipo rite, the Krobo mountain | queued |

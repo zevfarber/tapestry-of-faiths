@@ -699,3 +699,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 496 | Name it | Marshallese religion | the navigators, the stick charts | queued |
 | 497 | Name it | Enga religion | the Tee exchange, the ancestors' cults | queued |
 | 498 | Name it | T'boli religion | the dreamweavers, the t'nalak cloth | queued |
+
+## Round 42 (drafted 25 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 499 | Name it | Warlpiri religion | the Jukurrpa, the Dreaming tracks and paintings | queued |
+| 500 | Name it | Noongar religion | the Waugal, the south-west of Australia | queued |
+| 501 | Name it | Wiradjuri religion | Baiame, the bora grounds | queued |
+| 502 | Name it | Moriori religion | Nunuku's law of peace, the Chatham Islands | queued |
+| 503 | Name it | Kosraean religion | Sinlaku the goddess, the Lelu ruins | queued |
+| 504 | Name it | Gwich'in religion | the caribou people, the Arctic lands | queued |
+| 505 | Name it | Nuxalk religion | the Kusiut society, the masks | queued |
+| 506 | Name it | Kumeyaay religion | the mourning ceremony, the bird songs | queued |
+| 507 | Name it | Cahuilla religion | the ceremonial house, the desert oases | queued |
+| 508 | Name it | Washo religion | Lake Tahoe, the healers | queued |
+| 509 | Name it | Lenca religion | the guancasco, the compostura | queued |
+| 510 | Name it | Tepehuan religion | the mitote, the Sierra Madre | queued |

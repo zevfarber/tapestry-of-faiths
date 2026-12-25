@@ -709,7 +709,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 501 | Name it | Wiradjuri religion | Baiame, the bora grounds | added 25 Dec 2026 |
 | 502 | Name it | Moriori religion | Nunuku's law of peace, the Chatham Islands | added 25 Dec 2026 |
 | 503 | Name it | Kosraean religion | Sinlaku the goddess, the Lelu ruins | added 25 Dec 2026 |
-| 504 | Name it | Gwich'in religion | the caribou people, the Arctic lands | queued |
+| 504 | Name it | Gwich'in religion | the caribou people, the Arctic lands | added 25 Dec 2026 |
 | 505 | Name it | Nuxalk religion | the Kusiut society, the masks | queued |
 | 506 | Name it | Kumeyaay religion | the mourning ceremony, the bird songs | queued |
 | 507 | Name it | Cahuilla religion | the ceremonial house, the desert oases | queued |

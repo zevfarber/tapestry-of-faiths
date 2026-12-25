@@ -765,7 +765,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 542 | Name it | Kafa religion | the old kingdom of Kaffa, the spirit mediums | added 25 Dec 2026 |
 | 543 | Name it | Karo religion | the Omo river people, the elders | added 25 Dec 2026 |
 | 544 | Name it | Dassanech religion | the Omo delta, the dimi ceremony | added 25 Dec 2026 |
-| 545 | Name it | Sandawe religion | the rock-art country of Kondoa, the healers | queued |
+| 545 | Name it | Sandawe religion | the rock-art country of Kondoa, the healers | added 25 Dec 2026 |
 | 546 | Name it | Gedeo religion | the stelae and sacred forests, the Baalle system | queued |
 
 ## Round 46 (drafted 25 Dec 2026; open to swaps)

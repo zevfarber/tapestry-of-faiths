@@ -790,7 +790,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
 | 559 | Name it | Sherpa religion | Buddhism and the mountain gods of Khumbu | added 25 Dec 2026 |
-| 560 | Name it | Chepang religion | the Mahabharat hills, the shamans | queued |
+| 560 | Name it | Chepang religion | the Mahabharat hills, the shamans | added 25 Dec 2026 |
 | 561 | Name it | Magar religion | the middle hills of Nepal, Buddhism, Hinduism and the shamans | queued |
 | 562 | Name it | Thakali religion | the Thak Khola valley, the clan gods and Buddhism | queued |
 | 563 | Name it | Palaung religion | the tea mountains, Theravada and the spirits | queued |

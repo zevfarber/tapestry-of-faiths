@@ -738,7 +738,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
-| 523 | Name it | Badaga religion | Hette the ancestress, the Nilgiri hills | queued |
+| 523 | Name it | Badaga religion | Hette the ancestress, the Nilgiri hills | added 25 Dec 2026 |
 | 524 | Name it | Baiga religion | the forest priests, the Mandla hills | queued |
 | 525 | Name it | Soliga religion | the Biligiri hills, Biligiri Rangaswamy | queued |
 | 526 | Name it | Kurumba religion | the healers and sorcerers of the Nilgiris | queued |

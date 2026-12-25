@@ -714,7 +714,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 506 | Name it | Kumeyaay religion | the mourning ceremony, the bird songs | added 25 Dec 2026 |
 | 507 | Name it | Cahuilla religion | the ceremonial house, the desert oases | added 25 Dec 2026 |
 | 508 | Name it | Washo religion | Lake Tahoe, the healers | added 25 Dec 2026 |
-| 509 | Name it | Lenca religion | the guancasco, the compostura | queued |
+| 509 | Name it | Lenca religion | the guancasco, the compostura | added 25 Dec 2026 |
 | 510 | Name it | Tepehuan religion | the mitote, the Sierra Madre | queued |
 
 ## Round 43 (drafted 25 Dec 2026; open to swaps)

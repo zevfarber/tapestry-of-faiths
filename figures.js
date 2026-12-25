@@ -3835,7 +3835,7 @@ window.FIGURES=[
   d:['Le Grand Parler','1974','documented'],
   t:'French anthropologist who studied the Guayakí and the Guaraní and wrote on prophets and the refusal of the state.',
   k:'His books.'},
- {id:'veniaminov',name:'Innocent of Alaska (Ioann Veniaminov)',r:['yup','ruo'],h:'hist',kn:'rec',at:[-166.54,53.87],place:'Irkutsk region; Unalaska; Sitka; Moscow',y0:1797,y1:1879,
+ {id:'veniaminov',name:'Innocent of Alaska (Ioann Veniaminov)',r:['yup','ruo','una'],h:'hist',kn:'rec',at:[-166.54,53.87],place:'Irkutsk region; Unalaska; Sitka; Moscow',y0:1797,y1:1879,
   d:['Priest in Unalaska','1824 – 1834','documented'],
   t:'Orthodox missionary who learned Unangan, devised its alphabet, translated scripture and later became Metropolitan of Moscow; he is honoured as a saint.',
   k:'His writings and church records.'},

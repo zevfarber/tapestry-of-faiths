@@ -794,7 +794,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 561 | Name it | Magar religion | the middle hills of Nepal, Buddhism, Hinduism and the shamans | added 25 Dec 2026 |
 | 562 | Name it | Thakali religion | the Thak Khola valley, the clan gods and Buddhism | added 25 Dec 2026 |
 | 563 | Name it | Palaung religion | the tea mountains, Theravada and the spirits | added 25 Dec 2026 |
-| 564 | Name it | Bouyei religion | the Bouyei of Guizhou, the mo ritualists | queued |
+| 564 | Name it | Bouyei religion | the Bouyei of Guizhou, the mo ritualists | added 25 Dec 2026 |
 | 565 | Name it | Subanen religion | the Zamboanga hills, the balian | queued |
 | 566 | Name it | Blaan religion | the hills of southern Mindanao, the god Dwata | queued |
 | 567 | Name it | Tagbanwa religion | Palawan, the rice-wine rites | queued |

@@ -777,7 +777,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 549 | Name it | Kota religion | the Nilgiri artisans and musicians, the Kota gods | added 25 Dec 2026 |
 | 550 | Name it | Irula religion | the Nilgiri foothills, the goddess Kanniamma | added 25 Dec 2026 |
 | 551 | Name it | Karbi religion | the Karbi hills of Assam, the Rongker festival | added 25 Dec 2026 |
-| 552 | Name it | Rabha religion | the Assam plains, the Baikho festival | queued |
+| 552 | Name it | Rabha religion | the Assam plains, the Baikho festival | added 25 Dec 2026 |
 | 553 | Name it | Mishing religion | the Brahmaputra islands, Ali-Ai-Ligang | queued |
 | 554 | Name it | Tripuri religion | the fourteen gods of Tripura, Kharchi Puja | queued |
 | 555 | Name it | Marma religion | Theravada and the spirits in the Chittagong Hills | queued |

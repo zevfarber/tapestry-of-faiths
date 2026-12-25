@@ -750,3 +750,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 532 | Name it | Lega religion | the Bwami society, the ivory figures | queued |
 | 533 | Name it | Kabye religion | the evala wrestling, the initiations | queued |
 | 534 | Name it | Krobo religion | the dipo rite, the Krobo mountain | queued |
+
+## Round 45 (drafted 25 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 535 | Name it | Shor religion | the mountain spirits of Gornaya Shoriya, the shamans | queued |
+| 536 | Name it | Udege religion | the Sikhote-Alin forests, the tiger | queued |
+| 537 | Name it | Konkomba religion | the earth shrines of northern Togo and Ghana | queued |
+| 538 | Name it | Kpelle religion | the Poro and Sande societies of Liberia | queued |
+| 539 | Name it | Nupe religion | the ndako gboya masquerade, Islam and the old cults | queued |
+| 540 | Name it | Pokot religion | Tororot, the sapana rite | queued |
+| 541 | Name it | Meru religion | the Njuri Ncheke council, the Mugwe | queued |
+| 542 | Name it | Kafa religion | the old kingdom of Kaffa, the spirit mediums | queued |
+| 543 | Name it | Karo religion | the Omo river people, the elders | queued |
+| 544 | Name it | Dassanech religion | the Omo delta, the dimi ceremony | queued |
+| 545 | Name it | Sandawe religion | the rock-art country of Kondoa, the healers | queued |
+| 546 | Name it | Gedeo religion | the stelae and sacred forests, the Baalle system | queued |

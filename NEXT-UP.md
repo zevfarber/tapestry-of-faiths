@@ -797,7 +797,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 564 | Name it | Bouyei religion | the Bouyei of Guizhou, the mo ritualists | added 25 Dec 2026 |
 | 565 | Name it | Subanen religion | the Zamboanga hills, the balian | added 25 Dec 2026 |
 | 566 | Name it | Blaan religion | the hills of southern Mindanao, the god Dwata | added 25 Dec 2026 |
-| 567 | Name it | Tagbanwa religion | Palawan, the rice-wine rites | queued |
+| 567 | Name it | Tagbanwa religion | Palawan, the rice-wine rites | added 25 Dec 2026 |
 | 568 | Name it | Korowai religion | the treehouse clans of Papua | queued |
 | 569 | Name it | Tolai religion | the Tubuan and Dukduk of New Britain | queued |
 | 570 | Name it | Baining religion | the fire dances of New Britain | queued |

@@ -697,7 +697,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 494 | Name it | Qom (Toba) religion | the Gran Chaco, the Qom churches | added 25 Dec 2026 |
 | 495 | Name it | Yapese religion | stone money, the sacred places | added 25 Dec 2026 |
 | 496 | Name it | Marshallese religion | the navigators, the stick charts | added 25 Dec 2026 |
-| 497 | Name it | Enga religion | the Tee exchange, the ancestors' cults | queued |
+| 497 | Name it | Enga religion | the Tee exchange, the ancestors' cults | added 25 Dec 2026 |
 | 498 | Name it | T'boli religion | the dreamweavers, the t'nalak cloth | queued |
 
 ## Round 42 (drafted 25 Dec 2026; open to swaps)

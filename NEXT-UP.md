@@ -740,7 +740,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 |---|---|---|---|---|
 | 523 | Name it | Badaga religion | Hette the ancestress, the Nilgiri hills | added 25 Dec 2026 |
 | 524 | Name it | Baiga religion | the forest priests, the Mandla hills | added 25 Dec 2026 |
-| 525 | Name it | Soliga religion | the Biligiri hills, Biligiri Rangaswamy | queued |
+| 525 | Name it | Soliga religion | the Biligiri hills, Biligiri Rangaswamy | added 25 Dec 2026 |
 | 526 | Name it | Kurumba religion | the healers and sorcerers of the Nilgiris | queued |
 | 527 | Name it | Bonda religion | the Bonda hills, the village shrines | queued |
 | 528 | Name it | Satawalese religion | the navigators, Mau Piailug | queued |

@@ -812,7 +812,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 574 | Name it | Murut religion | the hills of north Borneo, the old rites | added 25 Dec 2026 |
 | 575 | Name it | Kalinga religion | the Cordillera, the bodong peace pacts | added 25 Dec 2026 |
 | 576 | Name it | Ibaloi religion | Benguet, the mummies of Kabayan | added 25 Dec 2026 |
-| 577 | Name it | Aeta religion | Mount Pinatubo, the Aeta | queued |
+| 577 | Name it | Aeta religion | Mount Pinatubo, the Aeta | added 26 Dec 2026 |
 | 578 | Name it | Tinguian religion | Abra, the spirit mediums | queued |
 | 579 | Name it | Kamoro religion | the south coast of Papua, the carvers | queued |
 | 580 | Name it | Nauruan religion | Nauru, the old faith and the missions | queued |

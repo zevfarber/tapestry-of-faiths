@@ -694,7 +694,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 491 | Name it | Ngäbe religion | the Mama Tata movement | added 25 Dec 2026 |
 | 492 | Name it | Waorani religion | the jaguar shamans, the forest | added 25 Dec 2026 |
 | 493 | Name it | Amazonian Kichwa (Runa) religion | the forest spirits, the yachak | added 25 Dec 2026 |
-| 494 | Name it | Qom (Toba) religion | the Gran Chaco, the Qom churches | queued |
+| 494 | Name it | Qom (Toba) religion | the Gran Chaco, the Qom churches | added 25 Dec 2026 |
 | 495 | Name it | Yapese religion | stone money, the sacred places | queued |
 | 496 | Name it | Marshallese religion | the navigators, the stick charts | queued |
 | 497 | Name it | Enga religion | the Tee exchange, the ancestors' cults | queued |

@@ -784,3 +784,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 556 | Name it | Dimasa religion | the Dimasa of Assam, the Bushu festival | queued |
 | 557 | Name it | Kalmyk religion | Buddhism on the Volga, the khurul of Elista | queued |
 | 558 | Name it | Monpa religion | Tawang, Buddhism and the older rites | queued |
+
+## Round 47 (drafted 25 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 559 | Name it | Sherpa religion | Buddhism and the mountain gods of Khumbu | queued |
+| 560 | Name it | Chepang religion | the Mahabharat hills, the shamans | queued |
+| 561 | Name it | Magar religion | the middle hills of Nepal, Buddhism, Hinduism and the shamans | queued |
+| 562 | Name it | Thakali religion | the Thak Khola valley, the clan gods and Buddhism | queued |
+| 563 | Name it | Palaung religion | the tea mountains, Theravada and the spirits | queued |
+| 564 | Name it | Bouyei religion | the Bouyei of Guizhou, the mo ritualists | queued |
+| 565 | Name it | Subanen religion | the Zamboanga hills, the balian | queued |
+| 566 | Name it | Blaan religion | the hills of southern Mindanao, the god Dwata | queued |
+| 567 | Name it | Tagbanwa religion | Palawan, the rice-wine rites | queued |
+| 568 | Name it | Korowai religion | the treehouse clans of Papua | queued |
+| 569 | Name it | Tolai religion | the Tubuan and Dukduk of New Britain | queued |
+| 570 | Name it | Baining religion | the fire dances of New Britain | queued |

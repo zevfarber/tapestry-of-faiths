@@ -732,7 +732,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 519 | Name it | Modoc religion | the Lava Beds, the Ghost Dance | added 25 Dec 2026 |
 | 520 | Name it | Chaga religion | Ruwa, Kilimanjaro | added 25 Dec 2026 |
 | 521 | Name it | Antandroy religion | the tombs of the south, the zebu | added 25 Dec 2026 |
-| 522 | Name it | Mursi religion | the Omo valley, the komoru priests | queued |
+| 522 | Name it | Mursi religion | the Omo valley, the komoru priests | added 25 Dec 2026 |
 
 ## Round 44 (drafted 25 Dec 2026; open to swaps)
 

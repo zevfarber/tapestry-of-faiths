@@ -801,3 +801,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 568 | Name it | Korowai religion | the treehouse clans of Papua | queued |
 | 569 | Name it | Tolai religion | the Tubuan and Dukduk of New Britain | queued |
 | 570 | Name it | Baining religion | the fire dances of New Britain | queued |
+
+## Round 48 (drafted 25 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 571 | Name it | Semai religion | the Orang Asli of the Malay hills, thunder and the healers | queued |
+| 572 | Name it | Jakun religion | the southern Orang Asli, the forest spirits | queued |
+| 573 | Name it | Bidayuh religion | the land Dayak of Sarawak, the head house and Gawai | queued |
+| 574 | Name it | Murut religion | the hills of north Borneo, the old rites | queued |
+| 575 | Name it | Kalinga religion | the Cordillera, the bodong peace pacts | queued |
+| 576 | Name it | Ibaloi religion | Benguet, the mummies of Kabayan | queued |
+| 577 | Name it | Aeta religion | Mount Pinatubo, the Aeta | queued |
+| 578 | Name it | Tinguian religion | Abra, the spirit mediums | queued |
+| 579 | Name it | Kamoro religion | the south coast of Papua, the carvers | queued |
+| 580 | Name it | Nauruan religion | Nauru, the old faith and the missions | queued |
+| 581 | Name it | Niuean religion | Niue, the old gods and the missions | queued |
+| 582 | Name it | Tokelauan religion | Tui Tokelau and the churches | queued |

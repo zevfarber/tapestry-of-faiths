@@ -712,7 +712,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 504 | Name it | Gwich'in religion | the caribou people, the Arctic lands | added 25 Dec 2026 |
 | 505 | Name it | Nuxalk religion | the Kusiut society, the masks | added 25 Dec 2026 |
 | 506 | Name it | Kumeyaay religion | the mourning ceremony, the bird songs | added 25 Dec 2026 |
-| 507 | Name it | Cahuilla religion | the ceremonial house, the desert oases | queued |
+| 507 | Name it | Cahuilla religion | the ceremonial house, the desert oases | added 25 Dec 2026 |
 | 508 | Name it | Washo religion | Lake Tahoe, the healers | queued |
 | 509 | Name it | Lenca religion | the guancasco, the compostura | queued |
 | 510 | Name it | Tepehuan religion | the mitote, the Sierra Madre | queued |

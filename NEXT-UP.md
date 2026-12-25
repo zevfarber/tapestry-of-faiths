@@ -681,7 +681,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 483 | Name it | Bori of the Hausa | the spirit possession cult | added 25 Dec 2026 |
 | 484 | Name it | Ekpe society | the leopard society of the Cross River | added 25 Dec 2026 |
 | 485 | Name it | Ijaw religion | the water spirits, Egbesu | added 25 Dec 2026 |
-| 486 | Name it | Mami Wata | the water spirits of West and Central Africa | queued |
+| 486 | Name it | Mami Wata | the water spirits of West and Central Africa | added 25 Dec 2026 |
 
 ## Round 41 (drafted 25 Dec 2026; open to swaps)
 

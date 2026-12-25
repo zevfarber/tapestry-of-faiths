@@ -782,7 +782,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 554 | Name it | Tripuri religion | the fourteen gods of Tripura, Kharchi Puja | added 25 Dec 2026 |
 | 555 | Name it | Marma religion | Theravada and the spirits in the Chittagong Hills | added 25 Dec 2026 |
 | 556 | Name it | Dimasa religion | the Dimasa of Assam, the Bushu festival | added 25 Dec 2026 |
-| 557 | Name it | Kalmyk religion | Buddhism on the Volga, the khurul of Elista | queued |
+| 557 | Name it | Kalmyk religion | Buddhism on the Volga, the khurul of Elista | added 25 Dec 2026 |
 | 558 | Name it | Monpa religion | Tawang, Buddhism and the older rites | queued |
 
 ## Round 47 (drafted 25 Dec 2026; open to swaps)

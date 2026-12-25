@@ -763,7 +763,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 540 | Name it | Pokot religion | Tororot, the sapana rite | added 25 Dec 2026 |
 | 541 | Name it | Meru religion | the Njuri Ncheke council, the Mugwe | added 25 Dec 2026 |
 | 542 | Name it | Kafa religion | the old kingdom of Kaffa, the spirit mediums | added 25 Dec 2026 |
-| 543 | Name it | Karo religion | the Omo river people, the elders | queued |
+| 543 | Name it | Karo religion | the Omo river people, the elders | added 25 Dec 2026 |
 | 544 | Name it | Dassanech religion | the Omo delta, the dimi ceremony | queued |
 | 545 | Name it | Sandawe religion | the rock-art country of Kondoa, the healers | queued |
 | 546 | Name it | Gedeo religion | the stelae and sacred forests, the Baalle system | queued |

@@ -818,3 +818,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 580 | Name it | Nauruan religion | Nauru, the old faith and the missions | queued |
 | 581 | Name it | Niuean religion | Niue, the old gods and the missions | queued |
 | 582 | Name it | Tokelauan religion | Tui Tokelau and the churches | queued |
+
+## Round 49 (drafted 25 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 583 | Name it | Isneg religion | Apayao, the river people of the north Cordillera | queued |
+| 584 | Name it | Bontoc religion | the ato councils and the sacred groves | queued |
+| 585 | Name it | Kankanaey religion | Sagada, the hanging coffins | queued |
+| 586 | Name it | Lun Bawang religion | the Kelabit-Lun Bawang highlands of Borneo | queued |
+| 587 | Name it | Rungus religion | Kudat, the bobolizan priestesses | queued |
+| 588 | Name it | Marind-anim religion | the dema spirits of south New Guinea | queued |
+| 589 | Name it | Biak religion and Koreri | Manseren Manggundi and the Koreri hope | queued |
+| 590 | Name it | Kiwai religion | the Fly River delta, the ancestral heroes | queued |
+| 591 | Name it | Ammatoa Kajang religion | the black-clad people of South Sulawesi | queued |
+| 592 | Name it | Ngaju religion | the Kaharingan of Central Kalimantan, the Tiwah | queued |
+| 593 | Name it | Tobelo religion | Halmahera, the old ways | queued |
+| 594 | Name it | Arapesh religion | the mountains of the Sepik coast, the tambaran | queued |

@@ -806,7 +806,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
-| 571 | Name it | Semai religion | the Orang Asli of the Malay hills, thunder and the healers | queued |
+| 571 | Name it | Semai religion | the Orang Asli of the Malay hills, thunder and the healers | added 25 Dec 2026 |
 | 572 | Name it | Jakun religion | the southern Orang Asli, the forest spirits | queued |
 | 573 | Name it | Bidayuh religion | the land Dayak of Sarawak, the head house and Gawai | queued |
 | 574 | Name it | Murut religion | the hills of north Borneo, the old rites | queued |

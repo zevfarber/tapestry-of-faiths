@@ -716,3 +716,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 508 | Name it | Washo religion | Lake Tahoe, the healers | queued |
 | 509 | Name it | Lenca religion | the guancasco, the compostura | queued |
 | 510 | Name it | Tepehuan religion | the mitote, the Sierra Madre | queued |
+
+## Round 43 (drafted 25 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 511 | Name it | Nganasan religion | the Taimyr shamans, the Clean Tent rite | queued |
+| 512 | Name it | Oroqen religion | the Hinggan forests, the shamans | queued |
+| 513 | Name it | Tuvaluan religion | the atoll gods, the Church of Tuvalu | queued |
+| 514 | Name it | Mangaian religion | Rongo's island, the marae | queued |
+| 515 | Name it | Rotuman religion | the sau and the mua, the missions | queued |
+| 516 | Name it | Futunan religion | the island's gods, Saint Peter Chanel | queued |
+| 517 | Name it | Zoque religion | El Chichón, the Chiapas mountains | queued |
+| 518 | Name it | Ktunaxa religion | the Kootenay country, Qat'muk | queued |
+| 519 | Name it | Modoc religion | the Lava Beds, the Ghost Dance | queued |
+| 520 | Name it | Chaga religion | Ruwa, Kilimanjaro | queued |
+| 521 | Name it | Antandroy religion | the tombs of the south, the zebu | queued |
+| 522 | Name it | Mursi religion | the Omo valley, the komoru priests | queued |

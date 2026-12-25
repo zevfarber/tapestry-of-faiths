@@ -810,7 +810,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 572 | Name it | Jakun religion | the southern Orang Asli, the forest spirits | added 25 Dec 2026 |
 | 573 | Name it | Bidayuh religion | the land Dayak of Sarawak, the head house and Gawai | added 25 Dec 2026 |
 | 574 | Name it | Murut religion | the hills of north Borneo, the old rites | added 25 Dec 2026 |
-| 575 | Name it | Kalinga religion | the Cordillera, the bodong peace pacts | queued |
+| 575 | Name it | Kalinga religion | the Cordillera, the bodong peace pacts | added 25 Dec 2026 |
 | 576 | Name it | Ibaloi religion | Benguet, the mummies of Kabayan | queued |
 | 577 | Name it | Aeta religion | Mount Pinatubo, the Aeta | queued |
 | 578 | Name it | Tinguian religion | Abra, the spirit mediums | queued |

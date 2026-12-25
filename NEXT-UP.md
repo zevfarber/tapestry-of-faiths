@@ -687,7 +687,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
-| 487 | Name it | Pomo religion | the Big Head dances, the Bole Maru | queued |
+| 487 | Name it | Pomo religion | the Big Head dances, the Bole Maru | added 25 Dec 2026 |
 | 488 | Name it | Ohlone religion | the coastal peoples, the dances and the missions | queued |
 | 489 | Name it | Unangan (Aleut) religion | the sea hunters' spirits, the masks | queued |
 | 490 | Name it | Bribri religion | Sibö the creator, the awá healers | queued |

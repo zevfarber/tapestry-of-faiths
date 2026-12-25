@@ -705,7 +705,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
 | 499 | Name it | Warlpiri religion | the Jukurrpa, the Dreaming tracks and paintings | added 25 Dec 2026 |
-| 500 | Name it | Noongar religion | the Waugal, the south-west of Australia | queued |
+| 500 | Name it | Noongar religion | the Waugal, the south-west of Australia | added 25 Dec 2026 |
 | 501 | Name it | Wiradjuri religion | Baiame, the bora grounds | queued |
 | 502 | Name it | Moriori religion | Nunuku's law of peace, the Chatham Islands | queued |
 | 503 | Name it | Kosraean religion | Sinlaku the goddess, the Lelu ruins | queued |

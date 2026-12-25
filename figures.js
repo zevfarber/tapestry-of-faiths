@@ -4291,7 +4291,7 @@ window.FIGURES=[
   d:['The Raven and the First Men','1980','documented'],
   t:'Haida artist, son of a Haida mother, who studied the work of Charles Edenshaw and carved The Raven and the First Men, showing Raven finding the first people in a clamshell.',
   k:'His works and their museums.'},
- {id:'franz_boas',name:'Franz Boas',r:['kwk','nwc','inu'],h:'hist',kn:'rec',at:[-127.42,50.69],place:'Germany; Baffin Island; Fort Rupert; New York',y0:1858,y1:1942,
+ {id:'franz_boas',name:'Franz Boas',r:['kwk','nwc','inu','nux'],h:'hist',kn:'rec',at:[-127.42,50.69],place:'Germany; Baffin Island; Fort Rupert; New York',y0:1858,y1:1942,
   d:['The Kwakiutl secret societies','1897','documented'],
   t:'German-born American anthropologist who worked for decades with George Hunt on the Kwakwaka’wakw and argued against ranking cultures as higher and lower.',
   k:'His own books and papers.'},

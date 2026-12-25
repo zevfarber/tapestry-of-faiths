@@ -721,7 +721,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
-| 511 | Name it | Nganasan religion | the Taimyr shamans, the Clean Tent rite | queued |
+| 511 | Name it | Nganasan religion | the Taimyr shamans, the Clean Tent rite | added 25 Dec 2026 |
 | 512 | Name it | Oroqen religion | the Hinggan forests, the shamans | queued |
 | 513 | Name it | Tuvaluan religion | the atoll gods, the Church of Tuvalu | queued |
 | 514 | Name it | Mangaian religion | Rongo's island, the marae | queued |

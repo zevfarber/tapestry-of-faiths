@@ -729,7 +729,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 516 | Name it | Futunan religion | the island's gods, Saint Peter Chanel | added 25 Dec 2026 |
 | 517 | Name it | Zoque religion | El Chichón, the Chiapas mountains | added 25 Dec 2026 |
 | 518 | Name it | Ktunaxa religion | the Kootenay country, Qat'muk | added 25 Dec 2026 |
-| 519 | Name it | Modoc religion | the Lava Beds, the Ghost Dance | queued |
+| 519 | Name it | Modoc religion | the Lava Beds, the Ghost Dance | added 25 Dec 2026 |
 | 520 | Name it | Chaga religion | Ruwa, Kilimanjaro | queued |
 | 521 | Name it | Antandroy religion | the tombs of the south, the zebu | queued |
 | 522 | Name it | Mursi religion | the Omo valley, the komoru priests | queued |

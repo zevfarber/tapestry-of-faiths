@@ -852,3 +852,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 604 | Name it | Onge religion | Little Andaman, the spirits of the forest and sea | queued |
 | 605 | Name it | Nicobarese religion | the Nicobar Islands, the spirit healers | queued |
 | 606 | Name it | Nuaulu religion | Seram, the old faith of the Moluccas | queued |
+
+## Round 51 (drafted 26 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 607 | Name it | Lamaholot religion | eastern Flores and Solor, Lera Wulan Tana Ekan | queued |
+| 608 | Name it | Manggarai religion | western Flores, the round fields and the drum houses | queued |
+| 609 | Name it | Savunese religion | Jingi Tiu of the island of Savu | queued |
+| 610 | Name it | Alorese religion | Alor, the moko drums and the clan houses | queued |
+| 611 | Name it | Tetum religion | Timor-Leste, the lulik sacred houses | queued |
+| 612 | Name it | Fataluku religion | the far east of Timor, the sacred houses and tara bandu | queued |
+| 613 | Name it | Kei religion | the Kei Islands, Larvul Ngabal law | queued |
+| 614 | Name it | Tanimbar religion | the Tanimbar Islands, the stone boats | queued |
+| 615 | Name it | Wemale religion | Seram, the story of Hainuwele | queued |
+| 616 | Name it | Minahasa religion | north Sulawesi, the walian priests and the waruga tombs | queued |
+| 617 | Name it | Pamona religion | Lake Poso, the old ways of Central Sulawesi | queued |
+| 618 | Name it | Sangirese religion | the Sangihe islands between Sulawesi and Mindanao | queued |

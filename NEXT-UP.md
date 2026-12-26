@@ -891,7 +891,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
-| 631 | Name it | Orokaiva religion | Oro Province of Papua New Guinea, the spirits of the dead and the 1951 eruption | queued |
+| 631 | Name it | Orokaiva religion | Oro Province of Papua New Guinea, the spirits of the dead and the 1951 eruption | added 26 Dec 2026 |
 | 632 | Name it | Gebusi religion | the Strickland plains, spirit séances | queued |
 | 633 | Name it | Maring religion | the Bismarck Range, the kaiko pig festival and the ancestors | queued |
 | 634 | Name it | Umeda religion | the West Sepik border, the ida fertility ritual | queued |

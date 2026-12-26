@@ -858,7 +858,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
 | 607 | Name it | Lamaholot religion | eastern Flores and Solor, Lera Wulan Tana Ekan | added 26 Dec 2026 |
-| 608 | Name it | Manggarai religion | western Flores, the round fields and the drum houses | queued |
+| 608 | Name it | Manggarai religion | western Flores, the round fields and the drum houses | added 26 Dec 2026 |
 | 609 | Name it | Savunese religion | Jingi Tiu of the island of Savu | queued |
 | 610 | Name it | Alorese religion | Alor, the moko drums and the clan houses | queued |
 | 611 | Name it | Tetum religion | Timor-Leste, the lulik sacred houses | queued |

@@ -846,7 +846,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 598 | Name it | Mamasa religion | Aluk Mappurondo of the western Toraja highlands | added 26 Dec 2026 |
 | 599 | Name it | Orang Rimba religion | the forest people of Jambi | added 26 Dec 2026 |
 | 600 | Name it | Talang Mamak religion | the Riau forests, the Langkah Lama | added 26 Dec 2026 |
-| 601 | Name it | Benuaq religion | East Kalimantan, the belian healers | queued |
+| 601 | Name it | Benuaq religion | East Kalimantan, the belian healers | added 26 Dec 2026 |
 | 602 | Name it | Meratus Dayak religion | the Meratus mountains, the balai halls | queued |
 | 603 | Name it | Great Andamanese religion | the Andaman Islands, the old beliefs | queued |
 | 604 | Name it | Onge religion | Little Andaman, the spirits of the forest and sea | queued |

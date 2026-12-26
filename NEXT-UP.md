@@ -834,7 +834,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 591 | Name it | Ammatoa Kajang religion | the black-clad people of South Sulawesi | added 26 Dec 2026 |
 | 592 | Name it | Ngaju religion | the Kaharingan of Central Kalimantan, the Tiwah | added 26 Dec 2026 |
 | 593 | Name it | Tobelo religion | Halmahera, the old ways | added 26 Dec 2026 |
-| 594 | Name it | Arapesh religion | the mountains of the Sepik coast, the tambaran | queued |
+| 594 | Name it | Arapesh religion | the mountains of the Sepik coast, the tambaran | added 26 Dec 2026 |
 
 ## Round 50 (drafted 26 Dec 2026; open to swaps)
 

@@ -863,7 +863,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 610 | Name it | Alorese religion | Alor, the moko drums and the clan houses | added 26 Dec 2026 |
 | 611 | Name it | Tetum religion | Timor-Leste, the lulik sacred houses | added 26 Dec 2026 |
 | 612 | Name it | Fataluku religion | the far east of Timor, the sacred houses and tara bandu | added 26 Dec 2026 |
-| 613 | Name it | Kei religion | the Kei Islands, Larvul Ngabal law | queued |
+| 613 | Name it | Kei religion | the Kei Islands, Larvul Ngabal law | added 26 Dec 2026 |
 | 614 | Name it | Tanimbar religion | the Tanimbar Islands, the stone boats | queued |
 | 615 | Name it | Wemale religion | Seram, the story of Hainuwele | queued |
 | 616 | Name it | Minahasa religion | north Sulawesi, the walian priests and the waruga tombs | queued |

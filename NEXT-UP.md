@@ -902,7 +902,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 639 | Name it | Kewa religion | the Southern Highlands, the ancestors and the cult houses | added 26 Dec 2026 |
 | 640 | Name it | Nasioi religion | Bougainville, the old ways of the Kieta hills | added 26 Dec 2026 |
 | 641 | Name it | Siwai religion | south Bougainville, the feasts of the mumis | added 26 Dec 2026 |
-| 642 | Name it | Wola religion | the Southern Highlands, the spirits and the sacred groves | queued |
+| 642 | Name it | Wola religion | the Southern Highlands, the spirits and the sacred groves | added 26 Dec 2026 |
 
 ## Round 54 (drafted 26 Dec 2026; open to swaps)
 

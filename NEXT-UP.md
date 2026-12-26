@@ -903,3 +903,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 640 | Name it | Nasioi religion | Bougainville, the old ways of the Kieta hills | queued |
 | 641 | Name it | Siwai religion | south Bougainville, the feasts of the mumis | queued |
 | 642 | Name it | Wola religion | the Southern Highlands, the spirits and the sacred groves | queued |
+
+## Round 54 (drafted 26 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 643 | Name it | Malekula religion | Vanuatu, the Small and Big Nambas and the journey of the dead | queued |
+| 644 | Name it | Erromango religion | southern Vanuatu, the old faith and the martyred missionaries | queued |
+| 645 | Name it | Loyalty Islands religion | Lifou, Maré and Ouvéa, the old chiefdoms and spirits | queued |
+| 646 | Name it | Roviana religion | New Georgia in the Solomons, the skull shrines | queued |
+| 647 | Name it | Simbo religion | the western Solomons, the shrines and the sea | queued |
+| 648 | Name it | 'Are'are religion | south Malaita, the ancestors and the panpipes | queued |
+| 649 | Name it | Bellona religion | the Polynesian outlier of Bellona and Rennell, the sky gods and the district gods | queued |
+| 650 | Name it | Anuta religion | the smallest Polynesian island community, aropa and the old gods | queued |
+| 651 | Name it | Ontong Java religion | the atoll of Luangiua, the priests and the ancestors | queued |
+| 652 | Name it | Kapingamarangi religion | the Polynesian atoll of Micronesia, the temple and the priests | queued |
+| 653 | Name it | Mangarevan religion | French Polynesia, Tu and the old temples before the mission | queued |
+| 654 | Name it | Banaban religion | Ocean Island (Banaba), the old ways and the phosphate exile | queued |

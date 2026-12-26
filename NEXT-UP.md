@@ -937,3 +937,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 664 | Name it | Lau Islands religion | eastern Fiji between Fiji and Tonga, Hocart's Lau | queued |
 | 665 | Name it | Ulithi religion | the Caroline atoll, the spirits and the navigators | queued |
 | 666 | Name it | Woleai religion | the central Carolines, the sea spirits and the canoe houses | queued |
+
+## Round 56 (drafted 27 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 667 | Name it | Nukuoro religion | the Polynesian atoll of Pohnpei State, its temple and carved figures | queued |
+| 668 | Name it | Sikaiana religion | the Polynesian outlier atoll east of Malaita | queued |
+| 669 | Name it | Takuu religion | the Polynesian atoll off Bougainville, its spirit mediums and dances | queued |
+| 670 | Name it | Nukumanu religion | the Polynesian atoll north of Ontong Java | queued |
+| 671 | Name it | Nuguria religion | the Polynesian atoll east of New Ireland | queued |
+| 672 | Name it | West Futuna and Aniwa religion | the Polynesian outliers of southern Vanuatu | queued |
+| 673 | Name it | Mele and Emae religion | the Polynesian-speaking communities of central Vanuatu | queued |
+| 674 | Name it | Puluwat religion | the Carolinian island of the master navigators | queued |
+| 675 | Name it | Lamotrek religion | the central Carolines, the canoe houses and the sea | queued |
+| 676 | Name it | Mortlock Islands religion | the atolls south of Chuuk, the spirits and the dance masks | queued |
+| 677 | Name it | Fais religion | the raised island of the western Carolines | queued |
+| 678 | Name it | Sonsorol and Tobi religion | the south-west islands of Palau | queued |

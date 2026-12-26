@@ -893,7 +893,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 |---|---|---|---|---|
 | 631 | Name it | Orokaiva religion | Oro Province of Papua New Guinea, the spirits of the dead and the 1951 eruption | added 26 Dec 2026 |
 | 632 | Name it | Gebusi religion | the Strickland plains, spirit séances | added 26 Dec 2026 |
-| 633 | Name it | Maring religion | the Bismarck Range, the kaiko pig festival and the ancestors | queued |
+| 633 | Name it | Maring religion | the Bismarck Range, the kaiko pig festival and the ancestors | added 26 Dec 2026 |
 | 634 | Name it | Umeda religion | the West Sepik border, the ida fertility ritual | queued |
 | 635 | Name it | Ambrym religion | Vanuatu, the volcano and the graded societies | queued |
 | 636 | Name it | Sentani religion | Lake Sentani in Papua, the chiefs and the bark paintings | queued |

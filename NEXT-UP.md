@@ -878,7 +878,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 620 | Name it | Mambai religion | the mountains of Timor-Leste, the sacred houses of Aileu and Ainaro | added 26 Dec 2026 |
 | 621 | Name it | Bunaq religion | central Timor, a Papuan-speaking people and their sacred houses | added 26 Dec 2026 |
 | 622 | Name it | Bali Aga religion | the old villages of Bali, Tenganan and Trunyan | added 26 Dec 2026 |
-| 623 | Name it | Kerinci religion | the Sumatran highlands, the old heirlooms and spirit dances | queued |
+| 623 | Name it | Kerinci religion | the Sumatran highlands, the old heirlooms and spirit dances | added 26 Dec 2026 |
 | 624 | Name it | Tolaki religion | southeast Sulawesi, the kalo ring and the old rites | queued |
 | 625 | Name it | Huaulu religion | Seram, the taboos of a mountain people | queued |
 | 626 | Name it | Mee religion | the Paniai lakes of West Papua | queued |

@@ -942,7 +942,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
-| 667 | Name it | Nukuoro religion | the Polynesian atoll of Pohnpei State, its temple and carved figures | queued |
+| 667 | Name it | Nukuoro religion | the Polynesian atoll of Pohnpei State, its temple and carved figures | added 27 Dec 2026 |
 | 668 | Name it | Sikaiana religion | the Polynesian outlier atoll east of Malaita | queued |
 | 669 | Name it | Takuu religion | the Polynesian atoll off Bougainville, its spirit mediums and dances | queued |
 | 670 | Name it | Nukumanu religion | the Polynesian atoll north of Ontong Java | queued |

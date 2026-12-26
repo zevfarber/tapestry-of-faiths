@@ -835,3 +835,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 592 | Name it | Ngaju religion | the Kaharingan of Central Kalimantan, the Tiwah | queued |
 | 593 | Name it | Tobelo religion | Halmahera, the old ways | queued |
 | 594 | Name it | Arapesh religion | the mountains of the Sepik coast, the tambaran | queued |
+
+## Round 50 (drafted 26 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 595 | Name it | Kelabit religion | the Bario highlands, the megaliths and the feasts | queued |
+| 596 | Name it | Penan religion | the forest nomads of Borneo, the spirits and the bird omens | queued |
+| 597 | Name it | Melanau religion | the coast of Sarawak, the Kaul festival | queued |
+| 598 | Name it | Mamasa religion | Aluk Mappurondo of the western Toraja highlands | queued |
+| 599 | Name it | Orang Rimba religion | the forest people of Jambi | queued |
+| 600 | Name it | Talang Mamak religion | the Riau forests, the Langkah Lama | queued |
+| 601 | Name it | Benuaq religion | East Kalimantan, the belian healers | queued |
+| 602 | Name it | Meratus Dayak religion | the Meratus mountains, the balai halls | queued |
+| 603 | Name it | Great Andamanese religion | the Andaman Islands, the old beliefs | queued |
+| 604 | Name it | Onge religion | Little Andaman, the spirits of the forest and sea | queued |
+| 605 | Name it | Nicobarese religion | the Nicobar Islands, the spirit healers | queued |
+| 606 | Name it | Nuaulu religion | Seram, the old faith of the Moluccas | queued |

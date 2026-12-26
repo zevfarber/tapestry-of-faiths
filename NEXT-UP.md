@@ -867,7 +867,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 614 | Name it | Tanimbar religion | the Tanimbar Islands, the stone boats | added 26 Dec 2026 |
 | 615 | Name it | Wemale religion | Seram, the story of Hainuwele | added 26 Dec 2026 |
 | 616 | Name it | Minahasa religion | north Sulawesi, the walian priests and the waruga tombs | added 26 Dec 2026 |
-| 617 | Name it | Pamona religion | Lake Poso, the old ways of Central Sulawesi | queued |
+| 617 | Name it | Pamona religion | Lake Poso, the old ways of Central Sulawesi | added 26 Dec 2026 |
 | 618 | Name it | Sangirese religion | the Sangihe islands between Sulawesi and Mindanao | queued |
 
 ## Round 52 (drafted 26 Dec 2026; open to swaps)

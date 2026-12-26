@@ -920,3 +920,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 652 | Name it | Kapingamarangi religion | the Polynesian atoll of Micronesia, the temple and the priests | queued |
 | 653 | Name it | Mangarevan religion | French Polynesia, Tu and the old temples before the mission | queued |
 | 654 | Name it | Banaban religion | Ocean Island (Banaba), the old ways and the phosphate exile | queued |
+
+## Round 55 (drafted 26 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 655 | Name it | Rapa Nui religion | Easter Island, the moai, Makemake and the Birdman of Orongo | queued |
+| 656 | Name it | Rarotongan religion | the Cook Islands, the marae and the gods before the mission | queued |
+| 657 | Name it | Pukapuka religion | the northern Cook Islands atoll, its villages and spirits | queued |
+| 658 | Name it | Manihiki and Rakahanga religion | the twin atolls of the northern Cooks | queued |
+| 659 | Name it | Tongareva (Penrhyn) religion | the northern Cooks, the marae of the lagoon | queued |
+| 660 | Name it | Rurutu religion | the Austral Islands, the god A'a | queued |
+| 661 | Name it | Raivavae religion | the Austral Islands, the great stone tiki and the marae | queued |
+| 662 | Name it | Uvean religion | Wallis Island, the old gods and the kingdom of Uvea | queued |
+| 663 | Name it | Futunan religion | Futuna and Alofi, the two kingdoms and Saint Peter Chanel | queued |
+| 664 | Name it | Lau Islands religion | eastern Fiji between Fiji and Tonga, Hocart's Lau | queued |
+| 665 | Name it | Ulithi religion | the Caroline atoll, the spirits and the navigators | queued |
+| 666 | Name it | Woleai religion | the central Carolines, the sea spirits and the canoe houses | queued |

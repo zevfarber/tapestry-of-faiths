@@ -823,7 +823,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
-| 583 | Name it | Isneg religion | Apayao, the river people of the north Cordillera | queued |
+| 583 | Name it | Isneg religion | Apayao, the river people of the north Cordillera | added 26 Dec 2026 |
 | 584 | Name it | Bontoc religion | the ato councils and the sacred groves | queued |
 | 585 | Name it | Kankanaey religion | Sagada, the hanging coffins | queued |
 | 586 | Name it | Lun Bawang religion | the Kelabit-Lun Bawang highlands of Borneo | queued |

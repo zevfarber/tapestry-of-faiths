@@ -881,7 +881,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 623 | Name it | Kerinci religion | the Sumatran highlands, the old heirlooms and spirit dances | added 26 Dec 2026 |
 | 624 | Name it | Tolaki religion | southeast Sulawesi, the kalo ring and the old rites | added 26 Dec 2026 |
 | 625 | Name it | Huaulu religion | Seram, the taboos of a mountain people | added 26 Dec 2026 |
-| 626 | Name it | Mee religion | the Paniai lakes of West Papua | queued |
+| 626 | Name it | Mee religion | the Paniai lakes of West Papua | added 26 Dec 2026 |
 | 627 | Name it | Telefol religion | the Mountain Ok, Afek and the Telefolip spirit house | queued |
 | 628 | Name it | Melpa religion | the Mount Hagen region, the ancestor spirits and the Female Spirit cult | queued |
 | 629 | Name it | Baruya religion | the Eastern Highlands of Papua New Guinea, the men's initiations | queued |

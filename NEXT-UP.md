@@ -951,7 +951,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 673 | Name it | Mele and Emae religion | the Polynesian-speaking communities of central Vanuatu | added 27 Dec 2026 |
 | 674 | Name it | Puluwat religion | the Carolinian island of the master navigators | added 27 Dec 2026 |
 | 675 | Name it | Lamotrek religion | the central Carolines, the canoe houses and the sea | added 27 Dec 2026 |
-| 676 | Name it | Mortlock Islands religion | the atolls south of Chuuk, the spirits and the dance masks | queued |
+| 676 | Name it | Mortlock Islands religion | the atolls south of Chuuk, the spirits and the dance masks | added 27 Dec 2026 |
 | 677 | Name it | Fais religion | the raised island of the western Carolines | queued |
 | 678 | Name it | Sonsorol and Tobi religion | the south-west islands of Palau | queued |
 

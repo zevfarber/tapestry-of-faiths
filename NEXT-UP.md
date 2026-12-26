@@ -908,7 +908,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
-| 643 | Name it | Malekula religion | Vanuatu, the Small and Big Nambas and the journey of the dead | queued |
+| 643 | Name it | Malekula religion | Vanuatu, the Small and Big Nambas and the journey of the dead | added 26 Dec 2026 |
 | 644 | Name it | Erromango religion | southern Vanuatu, the old faith and the martyred missionaries | queued |
 | 645 | Name it | Loyalty Islands religion | Lifou, Maré and Ouvéa, the old chiefdoms and spirits | queued |
 | 646 | Name it | Roviana religion | New Georgia in the Solomons, the skull shrines | queued |

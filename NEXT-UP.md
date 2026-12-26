@@ -930,7 +930,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 657 | Name it | Pukapuka religion | the northern Cook Islands atoll, its villages and spirits | added 27 Dec 2026 |
 | 658 | Name it | Manihiki and Rakahanga religion | the twin atolls of the northern Cooks | added 27 Dec 2026 |
 | 659 | Name it | Tongareva (Penrhyn) religion | the northern Cooks, the marae of the lagoon | added 27 Dec 2026 |
-| 660 | Name it | Rurutu religion | the Austral Islands, the god A'a | queued |
+| 660 | Name it | Rurutu religion | the Austral Islands, the god A'a | added 27 Dec 2026 |
 | 661 | Name it | Raivavae religion | the Austral Islands, the great stone tiki and the marae | queued |
 | 662 | Name it | Uvean religion | Wallis Island, the old gods and the kingdom of Uvea | queued |
 | 663 | Name it | Futunan religion | Futuna and Alofi, the two kingdoms and Saint Peter Chanel | queued |

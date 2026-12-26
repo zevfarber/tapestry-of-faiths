@@ -830,7 +830,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 587 | Name it | Rungus religion | Kudat, the bobolizan priestesses | added 26 Dec 2026 |
 | 588 | Name it | Marind-anim religion | the dema spirits of south New Guinea | added 26 Dec 2026 |
 | 589 | Name it | Biak religion and Koreri | Manseren Manggundi and the Koreri hope | added 26 Dec 2026 |
-| 590 | Name it | Kiwai religion | the Fly River delta, the ancestral heroes | queued |
+| 590 | Name it | Kiwai religion | the Fly River delta, the ancestral heroes | added 26 Dec 2026 |
 | 591 | Name it | Ammatoa Kajang religion | the black-clad people of South Sulawesi | queued |
 | 592 | Name it | Ngaju religion | the Kaharingan of Central Kalimantan, the Tiwah | queued |
 | 593 | Name it | Tobelo religion | Halmahera, the old ways | queued |

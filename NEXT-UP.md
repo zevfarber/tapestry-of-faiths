@@ -925,7 +925,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
-| 655 | Name it | Rapa Nui religion | Easter Island, the moai, Makemake and the Birdman of Orongo | queued |
+| 655 | Name it | Rapa Nui religion | Easter Island, the moai, Makemake and the Birdman of Orongo | added 27 Dec 2026 |
 | 656 | Name it | Rarotongan religion | the Cook Islands, the marae and the gods before the mission | queued |
 | 657 | Name it | Pukapuka religion | the northern Cook Islands atoll, its villages and spirits | queued |
 | 658 | Name it | Manihiki and Rakahanga religion | the twin atolls of the northern Cooks | queued |

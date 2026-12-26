@@ -815,7 +815,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 577 | Name it | Aeta religion | Mount Pinatubo, the Aeta | added 26 Dec 2026 |
 | 578 | Name it | Tinguian religion | Abra, the spirit mediums | added 26 Dec 2026 |
 | 579 | Name it | Kamoro religion | the south coast of Papua, the carvers | added 26 Dec 2026 |
-| 580 | Name it | Nauruan religion | Nauru, the old faith and the missions | queued |
+| 580 | Name it | Nauruan religion | Nauru, the old faith and the missions | added 26 Dec 2026 |
 | 581 | Name it | Niuean religion | Niue, the old gods and the missions | queued |
 | 582 | Name it | Tokelauan religion | Tui Tokelau and the churches | queued |
 

@@ -935,7 +935,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 662 | Name it | Uvean religion | Wallis Island, the old gods and the kingdom of Uvea | added 27 Dec 2026 |
 | 663 | Name it | Aitutaki religion | the Cook Islands, the marae and the first mission landing (swapped in: Futunan religion is already on the globe) | added 27 Dec 2026 |
 | 664 | Name it | Lau Islands religion | eastern Fiji between Fiji and Tonga, Hocart's Lau | added 27 Dec 2026 |
-| 665 | Name it | Ulithi religion | the Caroline atoll, the spirits and the navigators | queued |
+| 665 | Name it | Ulithi religion | the Caroline atoll, the spirits and the navigators | added 27 Dec 2026 |
 | 666 | Name it | Woleai religion | the central Carolines, the sea spirits and the canoe houses | queued |
 
 ## Round 56 (drafted 27 Dec 2026; open to swaps)

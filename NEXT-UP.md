@@ -886,3 +886,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 628 | Name it | Melpa religion | the Mount Hagen region, the ancestor spirits and the Female Spirit cult | queued |
 | 629 | Name it | Baruya religion | the Eastern Highlands of Papua New Guinea, the men's initiations | queued |
 | 630 | Name it | Dobu religion | the D'Entrecasteaux Islands, the garden magic and the kula | queued |
+
+## Round 53 (drafted 26 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 631 | Name it | Orokaiva religion | Oro Province of Papua New Guinea, the spirits of the dead and the 1951 eruption | queued |
+| 632 | Name it | Gebusi religion | the Strickland plains, spirit séances | queued |
+| 633 | Name it | Maring religion | the Bismarck Range, the kaiko pig festival and the ancestors | queued |
+| 634 | Name it | Umeda religion | the West Sepik border, the ida fertility ritual | queued |
+| 635 | Name it | Ambrym religion | Vanuatu, the volcano and the graded societies | queued |
+| 636 | Name it | Sentani religion | Lake Sentani in Papua, the chiefs and the bark paintings | queued |
+| 637 | Name it | Amungme religion | the sacred mountains of the Papuan highlands | queued |
+| 638 | Name it | Ngalum religion | the Mountain Ok of Papua, the sacred men's houses | queued |
+| 639 | Name it | Kewa religion | the Southern Highlands, the ancestors and the cult houses | queued |
+| 640 | Name it | Nasioi religion | Bougainville, the old ways of the Kieta hills | queued |
+| 641 | Name it | Siwai religion | south Bougainville, the feasts of the mumis | queued |
+| 642 | Name it | Wola religion | the Southern Highlands, the spirits and the sacred groves | queued |

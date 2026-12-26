@@ -914,7 +914,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 646 | Name it | Roviana religion | New Georgia in the Solomons, the skull shrines | added 26 Dec 2026 |
 | 647 | Name it | Simbo religion | the western Solomons, the shrines and the sea | added 26 Dec 2026 |
 | 648 | Name it | 'Are'are religion | south Malaita, the ancestors and the panpipes | added 26 Dec 2026 |
-| 649 | Name it | Bellona religion | the Polynesian outlier of Bellona and Rennell, the sky gods and the district gods | queued |
+| 649 | Name it | Bellona religion | the Polynesian outlier of Bellona and Rennell, the sky gods and the district gods | added 26 Dec 2026 |
 | 650 | Name it | Anuta religion | the smallest Polynesian island community, aropa and the old gods | queued |
 | 651 | Name it | Ontong Java religion | the atoll of Luangiua, the priests and the ancestors | queued |
 | 652 | Name it | Kapingamarangi religion | the Polynesian atoll of Micronesia, the temple and the priests | queued |

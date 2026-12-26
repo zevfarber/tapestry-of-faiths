@@ -954,3 +954,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 676 | Name it | Mortlock Islands religion | the atolls south of Chuuk, the spirits and the dance masks | queued |
 | 677 | Name it | Fais religion | the raised island of the western Carolines | queued |
 | 678 | Name it | Sonsorol and Tobi religion | the south-west islands of Palau | queued |
+
+## Round 57 (drafted 27 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 679 | Name it | Ifaluk religion | the Caroline atoll, the spirits and the ethics of feeling | queued |
+| 680 | Name it | Pingelapese religion | the atoll of Pohnpei State, the chiefs and the old gods | queued |
+| 681 | Name it | Mokilese religion | the atoll of Pohnpei State, the spirits and the mission | queued |
+| 682 | Name it | Enets religion | the Yenisei tundra, the shamans and the spirits of place | queued |
+| 683 | Name it | Tofalar religion | the Eastern Sayan reindeer herders and their shamans | queued |
+| 684 | Name it | Teleut religion | the Turkic people of the Kuznetsk basin, the sky and the shamans | queued |
+| 685 | Name it | Kumandin religion | the northern Altai, the sky god and the spirits of the taiga | queued |
+| 686 | Name it | Chulym religion | the Chulym Turks of the Siberian forest, the spirits and the river | queued |
+| 687 | Name it | Negidal religion | the Amgun river, the master spirits and the bear | queued |
+| 688 | Name it | Veps religion | the old faith of the Veps between the lakes of the Russian north | queued |
+| 689 | Name it | Karelian folk religion | the singers of the runes, the spirits and the sacred groves | queued |
+| 690 | Name it | Seto religion | the Seto of the Estonian–Russian border, Peko and the leelo songs | queued |

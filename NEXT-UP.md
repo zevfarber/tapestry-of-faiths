@@ -919,7 +919,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 651 | Name it | Ontong Java religion | the atoll of Luangiua, the priests and the ancestors | added 26 Dec 2026 |
 | 652 | Name it | Kapingamarangi religion | the Polynesian atoll of Micronesia, the temple and the priests | added 26 Dec 2026 |
 | 653 | Name it | Mangarevan religion | French Polynesia, Tu and the old temples before the mission | added 26 Dec 2026 |
-| 654 | Name it | Banaban religion | Ocean Island (Banaba), the old ways and the phosphate exile | queued |
+| 654 | Name it | Banaban religion | Ocean Island (Banaba), the old ways and the phosphate exile | added 26 Dec 2026 |
 
 ## Round 55 (drafted 26 Dec 2026; open to swaps)
 

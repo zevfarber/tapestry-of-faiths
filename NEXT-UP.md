@@ -884,7 +884,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 626 | Name it | Mee religion | the Paniai lakes of West Papua | added 26 Dec 2026 |
 | 627 | Name it | Telefol religion | the Mountain Ok, Afek and the Telefolip spirit house | added 26 Dec 2026 |
 | 628 | Name it | Melpa religion | the Mount Hagen region, the ancestor spirits and the Female Spirit cult | added 26 Dec 2026 |
-| 629 | Name it | Baruya religion | the Eastern Highlands of Papua New Guinea, the men's initiations | queued |
+| 629 | Name it | Baruya religion | the Eastern Highlands of Papua New Guinea, the men's initiations | added 26 Dec 2026 |
 | 630 | Name it | Dobu religion | the D'Entrecasteaux Islands, the garden magic and the kula | queued |
 
 ## Round 53 (drafted 26 Dec 2026; open to swaps)

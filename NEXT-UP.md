@@ -826,7 +826,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 583 | Name it | Isneg religion | Apayao, the river people of the north Cordillera | added 26 Dec 2026 |
 | 584 | Name it | Bontoc religion | the ato councils and the sacred groves | added 26 Dec 2026 |
 | 585 | Name it | Kankanaey religion | Sagada, the hanging coffins | added 26 Dec 2026 |
-| 586 | Name it | Lun Bawang religion | the Kelabit-Lun Bawang highlands of Borneo | queued |
+| 586 | Name it | Lun Bawang religion | the Kelabit-Lun Bawang highlands of Borneo | added 26 Dec 2026 |
 | 587 | Name it | Rungus religion | Kudat, the bobolizan priestesses | queued |
 | 588 | Name it | Marind-anim religion | the dema spirits of south New Guinea | queued |
 | 589 | Name it | Biak religion and Koreri | Manseren Manggundi and the Koreri hope | queued |

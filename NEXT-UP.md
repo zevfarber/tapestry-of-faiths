@@ -947,7 +947,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 669 | Name it | Takuu religion | the Polynesian atoll off Bougainville, its spirit mediums and dances | added 27 Dec 2026 |
 | 670 | Name it | Nukumanu religion | the Polynesian atoll north of Ontong Java | added 27 Dec 2026 |
 | 671 | Name it | Nuguria religion | the Polynesian atoll east of New Ireland | added 27 Dec 2026 |
-| 672 | Name it | West Futuna and Aniwa religion | the Polynesian outliers of southern Vanuatu | queued |
+| 672 | Name it | West Futuna and Aniwa religion | the Polynesian outliers of southern Vanuatu | added 27 Dec 2026 |
 | 673 | Name it | Mele and Emae religion | the Polynesian-speaking communities of central Vanuatu | queued |
 | 674 | Name it | Puluwat religion | the Carolinian island of the master navigators | queued |
 | 675 | Name it | Lamotrek religion | the central Carolines, the canoe houses and the sea | queued |

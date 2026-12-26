@@ -869,3 +869,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 616 | Name it | Minahasa religion | north Sulawesi, the walian priests and the waruga tombs | queued |
 | 617 | Name it | Pamona religion | Lake Poso, the old ways of Central Sulawesi | queued |
 | 618 | Name it | Sangirese religion | the Sangihe islands between Sulawesi and Mindanao | queued |
+
+## Round 52 (drafted 26 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 619 | Name it | Rotenese religion | the island of Rote, the lontar palm and the ritual chants | queued |
+| 620 | Name it | Mambai religion | the mountains of Timor-Leste, the sacred houses of Aileu and Ainaro | queued |
+| 621 | Name it | Bunaq religion | central Timor, a Papuan-speaking people and their sacred houses | queued |
+| 622 | Name it | Bali Aga religion | the old villages of Bali, Tenganan and Trunyan | queued |
+| 623 | Name it | Kerinci religion | the Sumatran highlands, the old heirlooms and spirit dances | queued |
+| 624 | Name it | Tolaki religion | southeast Sulawesi, the kalo ring and the old rites | queued |
+| 625 | Name it | Huaulu religion | Seram, the taboos of a mountain people | queued |
+| 626 | Name it | Mee religion | the Paniai lakes of West Papua | queued |
+| 627 | Name it | Telefol religion | the Mountain Ok, Afek and the Telefolip spirit house | queued |
+| 628 | Name it | Melpa religion | the Mount Hagen region, the ancestor spirits and the Female Spirit cult | queued |
+| 629 | Name it | Baruya religion | the Eastern Highlands of Papua New Guinea, the men's initiations | queued |
+| 630 | Name it | Dobu religion | the D'Entrecasteaux Islands, the garden magic and the kula | queued |

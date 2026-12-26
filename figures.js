@@ -4122,7 +4122,7 @@ window.FIGURES=[
   d:['Ifugao Law','1919','documented'],
   t:'American teacher turned anthropologist who lived among the Ifugao and wrote on their law, their priests and the hundreds of gods of their prayers.',
   k:'His books.'},
- {id:'jenks',name:'Albert Ernest Jenks',r:['ifg'],h:'hist',kn:'rec',at:[120.97,17.09],place:'Michigan; Bontoc; Minnesota',y0:1869,y1:1953,
+ {id:'jenks',name:'Albert Ernest Jenks',r:['ifg','bnt'],h:'hist',kn:'rec',at:[120.97,17.09],place:'Michigan; Bontoc; Minnesota',y0:1869,y1:1953,
   d:['The Bontoc Igorot','1905','documented'],
   t:'American anthropologist whose study of the Bontoc, written for the colonial government, described their ato, rites and head-taking.',
   k:'His book.'},

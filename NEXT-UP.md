@@ -840,7 +840,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
-| 595 | Name it | Kelabit religion | the Bario highlands, the megaliths and the feasts | queued |
+| 595 | Name it | Kelabit religion | the Bario highlands, the megaliths and the feasts | added 26 Dec 2026 |
 | 596 | Name it | Penan religion | the forest nomads of Borneo, the spirits and the bird omens | queued |
 | 597 | Name it | Melanau religion | the coast of Sarawak, the Kaul festival | queued |
 | 598 | Name it | Mamasa religion | Aluk Mappurondo of the western Toraja highlands | queued |

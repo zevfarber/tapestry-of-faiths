@@ -917,7 +917,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 649 | Name it | Bellona religion | the Polynesian outlier of Bellona and Rennell, the sky gods and the district gods | added 26 Dec 2026 |
 | 650 | Name it | Anuta religion | the smallest Polynesian island community, aropa and the old gods | added 26 Dec 2026 |
 | 651 | Name it | Ontong Java religion | the atoll of Luangiua, the priests and the ancestors | added 26 Dec 2026 |
-| 652 | Name it | Kapingamarangi religion | the Polynesian atoll of Micronesia, the temple and the priests | queued |
+| 652 | Name it | Kapingamarangi religion | the Polynesian atoll of Micronesia, the temple and the priests | added 26 Dec 2026 |
 | 653 | Name it | Mangarevan religion | French Polynesia, Tu and the old temples before the mission | queued |
 | 654 | Name it | Banaban religion | Ocean Island (Banaba), the old ways and the phosphate exile | queued |
 

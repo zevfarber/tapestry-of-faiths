@@ -897,7 +897,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 634 | Name it | Umeda religion | the West Sepik border, the ida fertility ritual | added 26 Dec 2026 |
 | 635 | Name it | Ambrym religion | Vanuatu, the volcano and the graded societies | added 26 Dec 2026 |
 | 636 | Name it | Sentani religion | Lake Sentani in Papua, the chiefs and the bark paintings | added 26 Dec 2026 |
-| 637 | Name it | Amungme religion | the sacred mountains of the Papuan highlands | queued |
+| 637 | Name it | Amungme religion | the sacred mountains of the Papuan highlands | added 26 Dec 2026 |
 | 638 | Name it | Ngalum religion | the Mountain Ok of Papua, the sacred men's houses | queued |
 | 639 | Name it | Kewa religion | the Southern Highlands, the ancestors and the cult houses | queued |
 | 640 | Name it | Nasioi religion | Bougainville, the old ways of the Kieta hills | queued |

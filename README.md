@@ -1,4 +1,6 @@
-# The Tapestry of Faiths — through space and time
+# Prisma of World Religion — through space and time
+
+(Formerly "The Tapestry of Faiths".)
 
 Working prototype for Prisma: a globe and timeline of the world's religions, their figures and their spread, with every date and figure labelled by how sure we are.
 

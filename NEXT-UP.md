@@ -1083,7 +1083,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 765 | Name it | Ayuujk (Mixe) religion | the sacred mountain Zempoaltépetl and the Kong Oy | added 27 Dec 2026 |
 | 766 | Name it | Chatino religion | the springs, the mountains and the Virgin of Juquila | added 27 Dec 2026 |
 | 767 | Name it | Triqui religion | the mountains of Oaxaca, the saints and the dead | added 27 Dec 2026 |
-| 768 | Name it | Chinantec religion | the lords of the hills, the healers and the saints | queued |
+| 768 | Name it | Chinantec religion | the lords of the hills, the healers and the saints | added 27 Dec 2026 |
 | 769 | Name it | Ikoots (Huave) religion | the sea, the lightning and the lagoons of the Isthmus | queued |
 | 770 | Name it | Tzeltal Maya religion | the souls, the healers and the saints of the Chiapas highlands | queued |
 | 771 | Name it | Ch’orti’ Maya religion | the rain ceremonies, the Ch’orti’ calendar and the saints | queued |

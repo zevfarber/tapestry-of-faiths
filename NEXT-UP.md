@@ -969,7 +969,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 686 | Name it | Chulym religion | the Chulym Turks of the Siberian forest, the spirits and the river | added 27 Dec 2026 |
 | 687 | Name it | Negidal religion | the Amgun river, the master spirits and the bear | added 27 Dec 2026 |
 | 688 | Name it | Veps religion | the old faith of the Veps between the lakes of the Russian north | added 27 Dec 2026 |
-| 689 | Name it | Karelian folk religion | the singers of the runes, the spirits and the sacred groves | queued |
+| 689 | Name it | Karelian folk religion | the singers of the runes, the spirits and the sacred groves | added 27 Dec 2026 |
 | 690 | Name it | Seto religion | the Seto of the Estonian–Russian border, Peko and the leelo songs | queued |
 
 ## Round 58 (drafted 27 Dec 2026; open to swaps)

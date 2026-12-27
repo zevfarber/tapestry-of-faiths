@@ -1033,7 +1033,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 730 | Name it | Icelandic folk belief | the hidden people (huldufólk), elf stones and the church year | added 27 Dec 2026 |
 | 731 | Name it | Frisian folk religion | the North Sea coast, the Biikebrennen fires and the old saints | added 27 Dec 2026 |
 | 732 | Name it | Corsican folk religion | the confraternities, the Holy Week processions and the mazzeri | added 27 Dec 2026 |
-| 733 | Name it | Maltese folk religion | the parish festa, the saints and the island's ancient sanctuaries | queued |
+| 733 | Name it | Maltese folk religion | the parish festa, the saints and the island's ancient sanctuaries | added 27 Dec 2026 |
 | 734 | Name it | Cretan folk religion | the mountain chapels, the panigyria and the saints | queued |
 | 735 | Name it | Bosnian folk Islam | the dovište prayer places, Ajvatovica and the shared saints | queued |
 | 736 | Name it | Polish folk religion | Dziady, the wayside shrines and the harvest feasts | queued |

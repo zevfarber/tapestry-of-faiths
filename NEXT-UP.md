@@ -1005,3 +1005,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 712 | Name it | Gagauz folk religion | the Orthodox Turkic Gagauz of Moldova, saints' days and the kurban | queued |
 | 713 | Name it | Dungan (Hui) tradition in Central Asia | the Chinese-speaking Muslims of Kyrgyzstan and Kazakhstan | queued |
 | 714 | Name it | Uyghur shrine (mazar) tradition | the desert shrines of the Tarim basin and their festivals | queued |
+
+## Round 60 (drafted 27 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 715 | Name it | Old Prussian religion | the Baltic Prussians, Romowe and the sacred groves before the Teutonic Order | queued |
+| 716 | Name it | Sorbian folk religion | the Slavs of Lusatia, the Easter riders and the old spring customs | queued |
+| 717 | Name it | Albanian folk religion | the mountain law, the oath, the saints shared by Muslims and Christians | queued |
+| 718 | Name it | Aromanian (Vlach) folk religion | the shepherds of the Pindus, the saints' days and the dead | queued |
+| 719 | Name it | Pomak folk religion | the Slavic-speaking Muslims of the Rhodopes and their shrines | queued |
+| 720 | Name it | Breton folk religion | the pardons, the saints of the wells and the Ankou | queued |
+| 721 | Name it | Irish folk religion | holy wells, pattern days and the good people | queued |
+| 722 | Name it | Scottish Highland folk religion | the Gaelic charms, second sight and the fire festivals | queued |
+| 723 | Name it | Manx folk religion | Manannan, Tynwald and the little people | queued |
+| 724 | Name it | Hutsul folk religion | the Carpathian highlanders, Christmas carols and the mountain spirits | queued |
+| 725 | Name it | Galician folk religion | the Santa Compaña, the holy springs and the pilgrim road | queued |
+| 726 | Name it | Sicilian folk religion | the patron saints' feasts, the dead's gifts and votive offerings | queued |

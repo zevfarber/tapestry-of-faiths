@@ -1061,7 +1061,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
-| 751 | Name it | Santa Muerte devotion | the folk saint of death in Mexico and beyond, her altars and her critics | queued |
+| 751 | Name it | Santa Muerte devotion | the folk saint of death in Mexico and beyond, her altars and her critics | added 27 Dec 2026 |
 | 752 | Name it | Argentine folk saints | Difunta Correa, Gauchito Gil and the roadside shrines | queued |
 | 753 | Name it | Sertão folk Catholicism | Padre Cícero, Juazeiro do Norte and the romarias of north-east Brazil | queued |
 | 754 | Name it | Círio de Nazaré | the great procession of Belém and Amazonian folk Catholicism | queued |

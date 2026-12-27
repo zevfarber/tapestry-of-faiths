@@ -1039,3 +1039,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 736 | Name it | Polish folk religion | Dziady, the wayside shrines and the harvest feasts | queued |
 | 737 | Name it | Romanian folk religion | the Căluș dancers, the strigoi and the cult of the dead | queued |
 | 738 | Name it | Lithuanian folk Catholicism | the cross-crafting, the Hill of Crosses and the wayside saints | queued |
+
+## Round 62 (drafted 27 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 739 | Name it | Gullah Geechee religion | the Sea Islands, the praise houses, seeking and the ring shout | queued |
+| 740 | Name it | Hoodoo (rootwork and conjure) | African American folk practice of roots, charms and the Bible | queued |
+| 741 | Name it | Cajun and Creole folk Catholicism | the traiteurs, the saints and the Louisiana bayous | queued |
+| 742 | Name it | Pennsylvania Dutch powwow (Braucherei) | healing prayers and charms of the German settlers | queued |
+| 743 | Name it | Appalachian folk religion | the mountain churches, foot-washing, serpent handling and the dead | queued |
+| 744 | Name it | Hermanos Penitentes of New Mexico | the moradas, Holy Week and the brotherhood | queued |
+| 745 | Name it | Curanderismo | Mexican American folk healing, the saints and the curanderos | queued |
+| 746 | Name it | Quebec folk Catholicism | the wayside crosses, Saint Anne and the parish feasts | queued |
+| 747 | Name it | Acadian folk religion | the Acadians of the Maritimes, the Assumption and the deportation | queued |
+| 748 | Name it | Newfoundland folk religion | the outports, the mummers and the fairies | queued |
+| 749 | Name it | Saramaka religion | the Maroons of Suriname, the gods, the ancestors and the oracles | queued |
+| 750 | Name it | Raizal religion | the Baptists of San Andrés and Providencia | queued |

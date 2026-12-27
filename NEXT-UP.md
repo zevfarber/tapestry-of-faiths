@@ -1095,7 +1095,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
-| 775 | Name it | Me’phaa (Tlapanec) religion | the mountain of Guerrero, the rain and the bundles of counted sticks | queued |
+| 775 | Name it | Me’phaa (Tlapanec) religion | the mountain of Guerrero, the rain and the bundles of counted sticks | added 27 Dec 2026 |
 | 776 | Name it | Amuzgo religion | the weavers of the Costa Chica, the saints and the hills | queued |
 | 777 | Name it | Mazahua religion | the State of Mexico, the saints and the pilgrimage to Chalma | queued |
 | 778 | Name it | Kickapoo religion | El Nacimiento in Coahuila, the sacred bundles and the clan feasts | queued |

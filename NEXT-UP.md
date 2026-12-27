@@ -988,3 +988,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 700 | Name it | Bashkir folk religion | the Southern Urals, Tengri, the spirits and Islam | queued |
 | 701 | Name it | Karachay-Balkar folk religion | the Elbrus highlands, Teyri and the sacred places | queued |
 | 702 | Name it | Kryashen religion | the Christian Tatars of the Volga, Orthodoxy and the old rites | queued |
+
+## Round 59 (drafted 27 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 703 | Name it | Even religion | the Even (Lamut) reindeer herders of north-east Siberia, the masters of places and the shamans | queued |
+| 704 | Name it | Kazakh folk religion | Tengri, the ancestor spirits, the baqsy healers and the saints' shrines | queued |
+| 705 | Name it | Kyrgyz folk religion | Tengri and Umai, the Manas tradition and the mazar shrines | queued |
+| 706 | Name it | Turkmen folk religion | the holy lineages (ovlat), shrine pilgrimage and older customs | queued |
+| 707 | Name it | Karakalpak folk religion | the Aral delta, saints' shrines and the bakhshy | queued |
+| 708 | Name it | Nogai folk religion | the steppe of the North Caucasus, Islam and the older rites | queued |
+| 709 | Name it | Crimean Tatar folk religion | the saints' tombs (azizler), the Hıdırellez spring feast and Islam | queued |
+| 710 | Name it | Volga Tatar folk religion | the village spirits and festivals of Kazan Tatars beside Islam | queued |
+| 711 | Name it | Dagestani folk religion | the mountain peoples of Dagestan, the ziyarat shrines and older customs | queued |
+| 712 | Name it | Gagauz folk religion | the Orthodox Turkic Gagauz of Moldova, saints' days and the kurban | queued |
+| 713 | Name it | Dungan (Hui) tradition in Central Asia | the Chinese-speaking Muslims of Kyrgyzstan and Kazakhstan | queued |
+| 714 | Name it | Uyghur shrine (mazar) tradition | the desert shrines of the Tarim basin and their festivals | queued |

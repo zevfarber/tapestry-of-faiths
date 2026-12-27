@@ -1021,7 +1021,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 723 | Name it | Manx folk religion | Manannan, Tynwald and the little people | added 27 Dec 2026 |
 | 724 | Name it | Hutsul folk religion | the Carpathian highlanders, Christmas carols and the mountain spirits | added 27 Dec 2026 |
 | 725 | Name it | Galician folk religion | the Santa Compaña, the holy springs and the pilgrim road | added 27 Dec 2026 |
-| 726 | Name it | Sicilian folk religion | the patron saints' feasts, the dead's gifts and votive offerings | queued |
+| 726 | Name it | Sicilian folk religion | the patron saints' feasts, the dead's gifts and votive offerings | added 27 Dec 2026 |
 
 ## Round 61 (drafted 27 Dec 2026; open to swaps)
 

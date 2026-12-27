@@ -980,7 +980,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 692 | Name it | Darkhad shamanism | the Darkhad valley of Mongolia, the black shamans | added 27 Dec 2026 |
 | 693 | Name it | Soyot religion | the reindeer people of Buryatia's Oka valley | added 27 Dec 2026 |
 | 694 | Name it | Siberian Tatar folk religion | the Tobol and Irtysh, Islam and the older spirits | added 27 Dec 2026 |
-| 695 | Name it | Oroch religion | the coast of the Tatar Strait, the master spirits and the bear | queued |
+| 695 | Name it | Oroch religion | the coast of the Tatar Strait, the master spirits and the bear | added 27 Dec 2026 |
 | 696 | Name it | Besermyan religion | the Besermyan of Udmurtia, the old faith and Orthodoxy | queued |
 | 697 | Name it | Livonian folk religion | the last Livonians of the Courland coast, the sea and the old customs | queued |
 | 698 | Name it | Votic and Ingrian folk religion | the Finnic peoples of Ingria, the chapels and the spirits | queued |

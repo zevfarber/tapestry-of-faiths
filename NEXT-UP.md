@@ -1056,3 +1056,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 748 | Name it | Newfoundland folk religion | the outports, the mummers and the fairies | queued |
 | 749 | Name it | Saramaka religion | the Maroons of Suriname, the gods, the ancestors and the oracles | queued |
 | 750 | Name it | Raizal religion | the Baptists of San Andrés and Providencia | queued |
+
+## Round 63 (drafted 27 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 751 | Name it | Santa Muerte devotion | the folk saint of death in Mexico and beyond, her altars and her critics | queued |
+| 752 | Name it | Argentine folk saints | Difunta Correa, Gauchito Gil and the roadside shrines | queued |
+| 753 | Name it | Sertão folk Catholicism | Padre Cícero, Juazeiro do Norte and the romarias of north-east Brazil | queued |
+| 754 | Name it | Círio de Nazaré | the great procession of Belém and Amazonian folk Catholicism | queued |
+| 755 | Name it | Chiloé folk religion | the wooden churches, the fiscales and the island's lore | queued |
+| 756 | Name it | Qoyllur Rit'i | the Andean pilgrimage to the glacier, the dancers and the Lord of the snow star | queued |
+| 757 | Name it | Comfa of Guyana | the spirit work of the nations and the ancestors | queued |
+| 758 | Name it | Otavalo Kichwa religion | the mountains, the springs and Inti Raymi in Ecuador | queued |
+| 759 | Name it | Mbya Guaraní religion | Ñamandu, the beautiful words and the prayer house | queued |
+| 760 | Name it | Diablos Danzantes of Venezuela | the Corpus Christi devil dancers and their brotherhoods | queued |
+| 761 | Name it | Jesús Malverde devotion | the folk saint of Culiacán and his chapel | queued |
+| 762 | Name it | Oruro Carnival devotion | the Virgen del Socavón, the diablada and the miners' Tío | queued |

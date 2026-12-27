@@ -1068,7 +1068,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 755 | Name it | Chiloé folk religion | the wooden churches, the fiscales and the island's lore | added 27 Dec 2026 |
 | 756 | Name it | Qoyllur Rit'i | the Andean pilgrimage to the glacier, the dancers and the Lord of the snow star | added 27 Dec 2026 |
 | 757 | Name it | Comfa of Guyana | the spirit work of the nations and the ancestors | added 27 Dec 2026 |
-| 758 | Name it | Otavalo Kichwa religion | the mountains, the springs and Inti Raymi in Ecuador | queued |
+| 758 | Name it | Otavalo Kichwa religion | the mountains, the springs and Inti Raymi in Ecuador | added 27 Dec 2026 |
 | 759 | Name it | Mbya Guaraní religion | Ñamandu, the beautiful words and the prayer house | queued |
 | 760 | Name it | Diablos Danzantes of Venezuela | the Corpus Christi devil dancers and their brotherhoods | queued |
 | 761 | Name it | Jesús Malverde devotion | the folk saint of Culiacán and his chapel | queued |

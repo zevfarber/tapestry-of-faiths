@@ -971,3 +971,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 688 | Name it | Veps religion | the old faith of the Veps between the lakes of the Russian north | queued |
 | 689 | Name it | Karelian folk religion | the singers of the runes, the spirits and the sacred groves | queued |
 | 690 | Name it | Seto religion | the Seto of the Estonian–Russian border, Peko and the leelo songs | queued |
+
+## Round 58 (drafted 27 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 691 | Name it | Dukha religion | the reindeer herders of northern Mongolia's taiga and their shamans | queued |
+| 692 | Name it | Darkhad shamanism | the Darkhad valley of Mongolia, the black shamans | queued |
+| 693 | Name it | Soyot religion | the reindeer people of Buryatia's Oka valley | queued |
+| 694 | Name it | Siberian Tatar folk religion | the Tobol and Irtysh, Islam and the older spirits | queued |
+| 695 | Name it | Oroch religion | the coast of the Tatar Strait, the master spirits and the bear | queued |
+| 696 | Name it | Besermyan religion | the Besermyan of Udmurtia, the old faith and Orthodoxy | queued |
+| 697 | Name it | Livonian folk religion | the last Livonians of the Courland coast, the sea and the old customs | queued |
+| 698 | Name it | Votic and Ingrian folk religion | the Finnic peoples of Ingria, the chapels and the spirits | queued |
+| 699 | Name it | Vainakh religion | the old faith of the Chechens and Ingush, the tower shrines and the gods | queued |
+| 700 | Name it | Bashkir folk religion | the Southern Urals, Tengri, the spirits and Islam | queued |
+| 701 | Name it | Karachay-Balkar folk religion | the Elbrus highlands, Teyri and the sacred places | queued |
+| 702 | Name it | Kryashen religion | the Christian Tatars of the Volga, Orthodoxy and the old rites | queued |

@@ -1019,7 +1019,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 721 | Name it | Irish folk religion | holy wells, pattern days and the good people | added 27 Dec 2026 |
 | 722 | Name it | Scottish Highland folk religion | the Gaelic charms, second sight and the fire festivals | added 27 Dec 2026 |
 | 723 | Name it | Manx folk religion | Manannan, Tynwald and the little people | added 27 Dec 2026 |
-| 724 | Name it | Hutsul folk religion | the Carpathian highlanders, Christmas carols and the mountain spirits | queued |
+| 724 | Name it | Hutsul folk religion | the Carpathian highlanders, Christmas carols and the mountain spirits | added 27 Dec 2026 |
 | 725 | Name it | Galician folk religion | the Santa Compaña, the holy springs and the pilgrim road | queued |
 | 726 | Name it | Sicilian folk religion | the patron saints' feasts, the dead's gifts and votive offerings | queued |
 

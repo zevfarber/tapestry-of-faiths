@@ -995,7 +995,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 |---|---|---|---|---|
 | 703 | Name it | Even religion | the Even (Lamut) reindeer herders of north-east Siberia, the masters of places and the shamans | added 27 Dec 2026 |
 | 704 | Name it | Kazakh folk religion | Tengri, the ancestor spirits, the baqsy healers and the saints' shrines | added 27 Dec 2026 |
-| 705 | Name it | Kyrgyz folk religion | Tengri and Umai, the Manas tradition and the mazar shrines | queued |
+| 705 | Name it | Kyrgyz folk religion | Tengri and Umai, the Manas tradition and the mazar shrines | added 27 Dec 2026 |
 | 706 | Name it | Turkmen folk religion | the holy lineages (ovlat), shrine pilgrimage and older customs | queued |
 | 707 | Name it | Karakalpak folk religion | the Aral delta, saints' shrines and the bakhshy | queued |
 | 708 | Name it | Nogai folk religion | the steppe of the North Caucasus, Islam and the older rites | queued |

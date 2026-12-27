@@ -961,7 +961,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 |---|---|---|---|---|
 | 679 | Name it | Ifaluk religion | the Caroline atoll, the spirits and the ethics of feeling | added 27 Dec 2026 |
 | 680 | Name it | Pingelapese religion | the atoll of Pohnpei State, the chiefs and the old gods | added 27 Dec 2026 |
-| 681 | Name it | Mokilese religion | the atoll of Pohnpei State, the spirits and the mission | queued |
+| 681 | Name it | Mokilese religion | the atoll of Pohnpei State, the spirits and the mission | added 27 Dec 2026 |
 | 682 | Name it | Enets religion | the Yenisei tundra, the shamans and the spirits of place | queued |
 | 683 | Name it | Tofalar religion | the Eastern Sayan reindeer herders and their shamans | queued |
 | 684 | Name it | Teleut religion | the Turkic people of the Kuznetsk basin, the sky and the shamans | queued |

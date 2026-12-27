@@ -964,7 +964,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 681 | Name it | Mokilese religion | the atoll of Pohnpei State, the spirits and the mission | added 27 Dec 2026 |
 | 682 | Name it | Enets religion | the Yenisei tundra, the shamans and the spirits of place | added 27 Dec 2026 |
 | 683 | Name it | Tofalar religion | the Eastern Sayan reindeer herders and their shamans | added 27 Dec 2026 |
-| 684 | Name it | Teleut religion | the Turkic people of the Kuznetsk basin, the sky and the shamans | queued |
+| 684 | Name it | Teleut religion | the Turkic people of the Kuznetsk basin, the sky and the shamans | added 27 Dec 2026 |
 | 685 | Name it | Kumandin religion | the northern Altai, the sky god and the spirits of the taiga | queued |
 | 686 | Name it | Chulym religion | the Chulym Turks of the Siberian forest, the spirits and the river | queued |
 | 687 | Name it | Negidal religion | the Amgun river, the master spirits and the bear | queued |

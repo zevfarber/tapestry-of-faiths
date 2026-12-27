@@ -983,7 +983,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 695 | Name it | Oroch religion | the coast of the Tatar Strait, the master spirits and the bear | added 27 Dec 2026 |
 | 696 | Name it | Besermyan religion | the Besermyan of Udmurtia, the old faith and Orthodoxy | added 27 Dec 2026 |
 | 697 | Name it | Livonian folk religion | the last Livonians of the Courland coast, the sea and the old customs | added 27 Dec 2026 |
-| 698 | Name it | Votic and Ingrian folk religion | the Finnic peoples of Ingria, the chapels and the spirits | queued |
+| 698 | Name it | Votic and Ingrian folk religion | the Finnic peoples of Ingria, the chapels and the spirits | added 27 Dec 2026 |
 | 699 | Name it | Vainakh religion | the old faith of the Chechens and Ingush, the tower shrines and the gods | queued |
 | 700 | Name it | Bashkir folk religion | the Southern Urals, Tengri, the spirits and Islam | queued |
 | 701 | Name it | Karachay-Balkar folk religion | the Elbrus highlands, Teyri and the sacred places | queued |

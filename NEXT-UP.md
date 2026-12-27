@@ -1073,3 +1073,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 760 | Name it | Diablos Danzantes of Venezuela | the Corpus Christi devil dancers and their brotherhoods | queued |
 | 761 | Name it | Jesús Malverde devotion | the folk saint of Culiacán and his chapel | queued |
 | 762 | Name it | Oruro Carnival devotion | the Virgen del Socavón, the diablada and the miners' Tío | queued |
+
+## Round 64 (drafted 27 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 763 | Name it | Náayeri (Cora) religion | the Holy Week of the Sierra del Nayar and the mitote | queued |
+| 764 | Name it | Yoreme (Mayo) religion | the pascola and deer dancers and the fiestas of Sonora and Sinaloa | queued |
+| 765 | Name it | Ayuujk (Mixe) religion | the sacred mountain Zempoaltépetl and the Kong Oy | queued |
+| 766 | Name it | Chatino religion | the springs, the mountains and the Virgin of Juquila | queued |
+| 767 | Name it | Triqui religion | the mountains of Oaxaca, the saints and the dead | queued |
+| 768 | Name it | Chinantec religion | the lords of the hills, the healers and the saints | queued |
+| 769 | Name it | Ikoots (Huave) religion | the sea, the lightning and the lagoons of the Isthmus | queued |
+| 770 | Name it | Tzeltal Maya religion | the souls, the healers and the saints of the Chiapas highlands | queued |
+| 771 | Name it | Ch’orti’ Maya religion | the rain ceremonies, the Ch’orti’ calendar and the saints | queued |
+| 772 | Name it | Mayangna religion | the rivers, the spirits and the Moravian church of the Bosawás | queued |
+| 773 | Name it | Tolupan religion | the forest people of Honduras, their gods and their survival | queued |
+| 774 | Name it | Nahua religion of the Huasteca | the paper figures, the seeds and the mountain pilgrimages | queued |

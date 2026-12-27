@@ -998,7 +998,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 705 | Name it | Kyrgyz folk religion | Tengri and Umai, the Manas tradition and the mazar shrines | added 27 Dec 2026 |
 | 706 | Name it | Turkmen folk religion | the holy lineages (ovlat), shrine pilgrimage and older customs | added 27 Dec 2026 |
 | 707 | Name it | Karakalpak folk religion | the Aral delta, saints' shrines and the bakhshy | added 27 Dec 2026 |
-| 708 | Name it | Nogai folk religion | the steppe of the North Caucasus, Islam and the older rites | queued |
+| 708 | Name it | Nogai folk religion | the steppe of the North Caucasus, Islam and the older rites | added 27 Dec 2026 |
 | 709 | Name it | Crimean Tatar folk religion | the saints' tombs (azizler), the Hıdırellez spring feast and Islam | queued |
 | 710 | Name it | Volga Tatar folk religion | the village spirits and festivals of Kazan Tatars beside Islam | queued |
 | 711 | Name it | Dagestani folk religion | the mountain peoples of Dagestan, the ziyarat shrines and older customs | queued |

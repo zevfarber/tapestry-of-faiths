@@ -1014,7 +1014,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 716 | Name it | Sorbian folk religion | the Slavs of Lusatia, the Easter riders and the old spring customs | added 27 Dec 2026 |
 | 717 | Name it | Albanian folk religion | the mountain law, the oath, the saints shared by Muslims and Christians | added 27 Dec 2026 |
 | 718 | Name it | Aromanian (Vlach) folk religion | the shepherds of the Pindus, the saints' days and the dead | added 27 Dec 2026 |
-| 719 | Name it | Pomak folk religion | the Slavic-speaking Muslims of the Rhodopes and their shrines | queued |
+| 719 | Name it | Pomak folk religion | the Slavic-speaking Muslims of the Rhodopes and their shrines | added 27 Dec 2026 |
 | 720 | Name it | Breton folk religion | the pardons, the saints of the wells and the Ankou | queued |
 | 721 | Name it | Irish folk religion | holy wells, pattern days and the good people | queued |
 | 722 | Name it | Scottish Highland folk religion | the Gaelic charms, second sight and the fire festivals | queued |

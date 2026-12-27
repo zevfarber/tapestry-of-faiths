@@ -976,7 +976,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
-| 691 | Name it | Dukha religion | the reindeer herders of northern Mongolia's taiga and their shamans | queued |
+| 691 | Name it | Dukha religion | the reindeer herders of northern Mongolia's taiga and their shamans | added 27 Dec 2026 |
 | 692 | Name it | Darkhad shamanism | the Darkhad valley of Mongolia, the black shamans | queued |
 | 693 | Name it | Soyot religion | the reindeer people of Buryatia's Oka valley | queued |
 | 694 | Name it | Siberian Tatar folk religion | the Tobol and Irtysh, Islam and the older spirits | queued |

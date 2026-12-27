@@ -266,7 +266,7 @@ body.myth #year{font-style:italic;color:var(--gold-2)}
   <div class="tools">
     <button type="button" class="peek" id="peek" hidden></button>
     <div class="zoom"><button type="button" id="spinb" class="on" aria-label="Stop spinning" title="Stop spinning">⟳</button><button type="button" id="zin" aria-label="Zoom in" title="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out" title="Zoom out">−</button></div>
-    <button type="button" class="tbtn" id="scr" aria-pressed="false" title="Show names in each tradition’s own script">Own script</button>
+    <button type="button" class="tbtn" id="scr" aria-pressed="false" title="Show each tradition’s own name, in its own language and script, with its emblem where it has one">Original names</button>
     <button type="button" id="mythbtn" aria-pressed="false">Mythic time</button>
   </div>
 </div>
@@ -472,7 +472,8 @@ function labels(M){
   const placed=[];let h='';const fs=Math.max(13,Math.min(17,W*.0135));
   if(st.myth)L.length=0;
   const seen=new Set();
-  for(const f of visFigs()){
+  /* people stay off the globe (they have their own page); only mythic time places figures */
+  for(const f of (st.myth?visFigs():[])){
     const p=project(f.at[0],f.at[1],M);if(p.z<.15)continue;
     const w=f.name.length*7+22;let y=p.y,tries=0;
     while(tries<4&&placed.some(q=>Math.abs(q.x-(p.x+w/2))<(q.w+w)/2&&Math.abs(q.y-y)<17)){y+=17;tries++}
@@ -637,8 +638,7 @@ function legend(){
    <p class="as">${act.length} religions on the globe${livingFigs.length?`, ${livingFigs.length} figure${livingFigs.length>1?'s':''} of this time`:''}. Pick one to open it.</p></div>
    ${REGS.filter(g=>by[g]).map(g=>`<div class="grp"><div class="ag">${g}</div><ul>${by[g].map(r=>item(r)+kids(r)).join('')}</ul></div>`).join('')}
    <div class="grp"><div class="ag">Figures of this time</div>
-   ${livingFigs.length?`<ul>${livingFigs.map(f=>`<li><button type="button" data-f="${f.id}" aria-pressed="${st.fig===f.id}"><i class="mk m-${f.h}" style="--c:${rel(f.r[0])?.color||'#555'}"></i>${esc(f.name)}</button></li>`).join('')}</ul>`:`<p class="as">None on the globe yet for these years.</p>`}
-   <button type="button" class="tog" id="figtog" aria-pressed="${st.figs}">${st.figs?'Hide':'Show'} figures on the globe</button></div>`;
+   ${livingFigs.length?`<ul>${livingFigs.map(f=>`<li><button type="button" data-f="${f.id}" aria-pressed="${st.fig===f.id}"><i class="mk m-${f.h}" style="--c:${rel(f.r[0])?.color||'#555'}"></i>${esc(f.name)}</button></li>`).join('')}</ul>`:`<p class="as">None on the globe yet for these years.</p>`}</div>`;
   eras();
 }
 $('anch').addEventListener('click',e=>{if(e.target.closest('#figtog')){st.figs=!st.figs;lastAnch='';return legend()}

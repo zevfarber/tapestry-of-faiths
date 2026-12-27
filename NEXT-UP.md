@@ -1079,7 +1079,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
 | 763 | Name it | Náayeri (Cora) religion | the Holy Week of the Sierra del Nayar and the mitote | added 27 Dec 2026 |
-| 764 | Name it | Yoreme (Mayo) religion | the pascola and deer dancers and the fiestas of Sonora and Sinaloa | queued |
+| 764 | Name it | Yoreme (Mayo) religion | the pascola and deer dancers and the fiestas of Sonora and Sinaloa | added 27 Dec 2026 |
 | 765 | Name it | Ayuujk (Mixe) religion | the sacred mountain Zempoaltépetl and the Kong Oy | queued |
 | 766 | Name it | Chatino religion | the springs, the mountains and the Virgin of Juquila | queued |
 | 767 | Name it | Triqui religion | the mountains of Oaxaca, the saints and the dead | queued |

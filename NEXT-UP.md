@@ -1022,3 +1022,20 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 724 | Name it | Hutsul folk religion | the Carpathian highlanders, Christmas carols and the mountain spirits | queued |
 | 725 | Name it | Galician folk religion | the Santa Compaña, the holy springs and the pilgrim road | queued |
 | 726 | Name it | Sicilian folk religion | the patron saints' feasts, the dead's gifts and votive offerings | queued |
+
+## Round 61 (drafted 27 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 727 | Name it | Welsh folk religion | holy wells, the Plygain carols and the Tylwyth Teg | queued |
+| 728 | Name it | Cornish folk religion | the saints of Cornwall, holy wells and the old feasts | queued |
+| 729 | Name it | Faroese folk religion | the island church, the chain dance ballads and the hidden folk | queued |
+| 730 | Name it | Icelandic folk belief | the hidden people (huldufólk), elf stones and the church year | queued |
+| 731 | Name it | Frisian folk religion | the North Sea coast, the Biikebrennen fires and the old saints | queued |
+| 732 | Name it | Corsican folk religion | the confraternities, the Holy Week processions and the mazzeri | queued |
+| 733 | Name it | Maltese folk religion | the parish festa, the saints and the island's ancient sanctuaries | queued |
+| 734 | Name it | Cretan folk religion | the mountain chapels, the panigyria and the saints | queued |
+| 735 | Name it | Bosnian folk Islam | the dovište prayer places, Ajvatovica and the shared saints | queued |
+| 736 | Name it | Polish folk religion | Dziady, the wayside shrines and the harvest feasts | queued |
+| 737 | Name it | Romanian folk religion | the Căluș dancers, the strigoi and the cult of the dead | queued |
+| 738 | Name it | Lithuanian folk Catholicism | the cross-crafting, the Hill of Crosses and the wayside saints | queued |

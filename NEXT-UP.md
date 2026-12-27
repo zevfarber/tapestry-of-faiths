@@ -1066,7 +1066,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 753 | Name it | Sertão folk Catholicism | Padre Cícero, Juazeiro do Norte and the romarias of north-east Brazil | added 27 Dec 2026 |
 | 754 | Name it | Círio de Nazaré | the great procession of Belém and Amazonian folk Catholicism | added 27 Dec 2026 |
 | 755 | Name it | Chiloé folk religion | the wooden churches, the fiscales and the island's lore | added 27 Dec 2026 |
-| 756 | Name it | Qoyllur Rit'i | the Andean pilgrimage to the glacier, the dancers and the Lord of the snow star | queued |
+| 756 | Name it | Qoyllur Rit'i | the Andean pilgrimage to the glacier, the dancers and the Lord of the snow star | added 27 Dec 2026 |
 | 757 | Name it | Comfa of Guyana | the spirit work of the nations and the ancestors | queued |
 | 758 | Name it | Otavalo Kichwa religion | the mountains, the springs and Inti Raymi in Ecuador | queued |
 | 759 | Name it | Mbya Guaraní religion | Ñamandu, the beautiful words and the prayer house | queued |

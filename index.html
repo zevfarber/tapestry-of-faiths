@@ -26,20 +26,21 @@ button{font:inherit;color:inherit}
 
 /* top nav, shared with People and Gods */
 .top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px clamp(14px,3vw,32px);background:rgba(12,13,16,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.brand{font-family:var(--serif);font-size:19px;color:var(--white);text-decoration:none;white-space:nowrap}
-.brand span{color:var(--gold-2);font-style:italic;font-weight:300}
+.brand{font-family:var(--serif);font-size:clamp(18px,1.7vw,23px);color:var(--white);text-decoration:none;white-space:nowrap;letter-spacing:-.005em}
+.brand span{color:var(--gold-2);font-style:italic;font-weight:300;margin-left:6px}
 .pages{display:flex;gap:6px;font-family:var(--sans);font-size:14px}
 .pages a{color:var(--white-2);text-decoration:none;padding:8px 14px;border:1px solid var(--line);border-radius:999px;min-height:20px}
 .pages a:hover{border-color:var(--gold)}
 .pages a[aria-current=page]{background:var(--gold);color:#1a1408;border-color:var(--gold)}
 /* first screen: title, globe, and the time bar under it */
-.hero{height:calc(100svh - 58px - var(--tb,92px));min-height:460px;display:flex;flex-direction:column;align-items:center;padding:clamp(14px,3vh,34px) clamp(12px,3vw,32px) 6px}
-.hero header{text-align:center;max-width:760px}
-.hero h1{font-size:clamp(30px,4.2vw,54px);letter-spacing:-.015em}
-.hero h1 em{display:block;font-style:italic;font-weight:300;color:var(--gold-2);font-size:.52em;margin-top:6px;letter-spacing:0}
-.lede{font-size:clamp(15px,1.4vw,18px);color:var(--white-3);margin-top:10px}
-.stagewrap{flex:1;width:100%;min-height:0;margin-top:8px;container-type:size;display:flex;justify-content:center;align-items:center}
-.stage{position:relative;aspect-ratio:1/1;width:min(100cqw,100cqh,900px);margin-inline:auto;background:radial-gradient(circle at 50% 50%,rgba(201,162,92,.16),transparent 62%);touch-action:none;cursor:grab;user-select:none}
+.hero{height:calc(100svh - 58px - var(--tb,92px));min-height:420px;display:flex;flex-direction:column;align-items:center;padding:clamp(6px,1.5vh,16px) 8px;position:relative;overflow:hidden;
+  background:radial-gradient(circle at 50% 50%,rgba(201,162,92,.13),rgba(201,162,92,.04) 38%,transparent 62%),
+  radial-gradient(1px 1px at 23px 41px,rgba(243,239,231,.55),transparent 2px),radial-gradient(1px 1px at 131px 97px,rgba(243,239,231,.35),transparent 2px),
+  radial-gradient(1.5px 1.5px at 77px 163px,rgba(226,192,120,.45),transparent 2px),radial-gradient(1px 1px at 181px 13px,rgba(243,239,231,.3),transparent 2px),
+  radial-gradient(1px 1px at 211px 189px,rgba(243,239,231,.4),transparent 2px);
+  background-size:100% 100%,230px 230px,230px 230px,230px 230px,230px 230px,230px 230px}
+.stagewrap{flex:1;width:100%;min-height:0;container-type:size;display:flex;justify-content:center;align-items:center}
+.stage{position:relative;aspect-ratio:1/1;width:min(100cqw,100cqh,1100px);margin-inline:auto;background:radial-gradient(circle at 50% 50%,rgba(201,162,92,.16),transparent 62%);touch-action:none;cursor:grab;user-select:none}
 .stage.drag{cursor:grabbing}
 canvas#globe{position:absolute;inset:0;width:100%;height:100%;display:block}
 #labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
@@ -50,16 +51,12 @@ canvas#globe{position:absolute;inset:0;width:100%;height:100%;display:block}
 .org::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1.5px solid #2a2114;animation:pulse 2.4s ease-out infinite}
 @keyframes pulse{0%{opacity:.9;transform:scale(.4)}100%{opacity:0;transform:scale(1.6)}}
 #loading{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--sans);font-size:14px;color:var(--white-3)}
-.zoom{position:absolute;right:6px;bottom:6px;display:flex;flex-direction:column;gap:6px}
-.zoom button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(20,22,27,.8);font-size:22px;line-height:1;cursor:pointer}
+.zoom{display:flex;gap:6px}
+.zoom button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:rgba(20,22,27,.8);font-size:22px;line-height:1;cursor:pointer}
 .zoom button:hover{border-color:var(--gold)}
 #spinb{font-size:22px;opacity:.6}#spinb.on{color:var(--gold);border-color:var(--gold);opacity:1}
-.scr{position:absolute;right:6px;top:6px;display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:rgba(20,22,27,.8)}
-.scr button{all:unset;cursor:pointer;font-family:var(--sans);font-size:13px;font-weight:600;color:var(--white-3);padding:10px 13px}
-.scr button[aria-pressed=true]{background:var(--black-3);color:var(--gold-2)}
-.scr button:focus-visible{outline:2px solid var(--gold-2)}
-.peek{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);max-width:70%;display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid var(--gold);background:rgba(12,13,16,.88);color:var(--white);font-family:var(--sans);font-size:14px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.peek i{width:11px;height:11px;border-radius:50%;flex:none}
+.peek{max-width:16em;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;border:1px solid var(--gold);background:rgba(12,13,16,.88);color:var(--white);font-family:var(--sans);font-size:14px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.peek i{width:11px;height:11px;border-radius:50%;flex:none}.peek span{overflow:hidden;text-overflow:ellipsis}
 .peek[hidden]{display:none}
 .nat{font-size:1.05em}
 .natline{font-size:clamp(24px,2.4vw,32px);line-height:1.25;color:var(--plate-ink-2)}
@@ -189,9 +186,12 @@ body.myth #slider{opacity:.35}
 #solo i{width:11px;height:11px;border-radius:50%}
 #solo[aria-pressed=true]{border-color:var(--gold-2);color:var(--white);background:var(--black-3)}
 #solo[hidden]{display:none}
-.cap{position:absolute;left:4%;top:3%;max-width:62%;padding:10px 14px;background:rgba(12,13,16,.78);border-left:3px solid var(--gold);font-family:var(--serif);font-size:clamp(15px,1.4vw,18px);line-height:1.3;color:var(--white);pointer-events:none;opacity:0;transition:opacity .5s}
-.cap b{display:block;font-family:var(--sans);font-size:12.5px;font-weight:600;color:var(--gold-2);margin-bottom:3px}
-.cap.on{opacity:1}
+.yt{display:flex;flex-direction:column;min-width:0}
+.cap{font-family:var(--sans);font-size:12.5px;line-height:1.3;color:var(--white-3);max-width:22em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cap b{font-weight:600;color:var(--gold-2);margin-right:6px}
+.tools{display:flex;align-items:center;gap:8px;justify-content:flex-end}
+.tbtn{min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--white-3);font-family:var(--sans);font-size:13.5px;font-weight:600;cursor:pointer}
+.tbtn[aria-pressed=true]{border-color:var(--gold-2);color:var(--gold-2);background:var(--black-3)}
 .watch{all:unset;cursor:pointer;align-self:flex-start;font-family:var(--sans);font-size:14px;font-weight:600;color:#F3EFE7;background:#8A6B2F;border-radius:999px;padding:9px 16px;display:inline-flex;align-items:center;gap:8px}
 .watch:hover{background:#6E5524}.watch:focus-visible{outline:2px solid #A3772B;outline-offset:2px}
 body.myth #year{font-style:italic;color:var(--gold-2)}
@@ -206,40 +206,39 @@ body.myth #year{font-style:italic;color:var(--gold-2)}
 .pane .ctl{justify-content:center}
 .pane #solo{align-self:center}
 .swipe{text-align:center;font-family:var(--sans);font-size:12.5px;color:var(--white-3);padding-bottom:12px}
+@media(max-width:1180px) and (min-width:701px){
+  .time{grid-template-columns:auto minmax(0,1fr)}
+  .tools{grid-column:1/-1;grid-row:2;justify-content:center}
+}
 @media(max-width:700px){
-  .brand span{display:none}
-  .pages a{padding:8px 11px}
-  .time{grid-template-columns:auto auto;padding-top:6px}
-  .time .ctl{justify-self:end}
-  .time .track{grid-column:1/-1;grid-row:2}
+  .top{padding:8px 10px}.brand{font-size:15px}.brand span{display:none}
+  .pages{gap:4px;font-size:13px}.pages a{padding:7px 9px}
+  .time{grid-template-columns:1fr;padding-top:6px;gap:2px}
+  .time .yr{grid-row:1}.time .track{grid-row:3}
+  .tools{grid-row:2;justify-content:flex-start;flex-wrap:wrap;gap:6px}
+  .zoom button{width:36px;height:36px}
+  .tbtn{min-height:36px;padding:4px 10px;font-size:12.5px}
+  .peek{order:9;max-width:100%}
   #play{width:40px;height:40px}
   #mythbtn{padding:6px 10px;font-size:12.5px;min-height:36px}
   .ticks span:nth-child(even){display:none}
-  .lede{display:none}
 }
 @media(prefers-reduced-motion:reduce){.org::after{animation:none}}
 </style>
 </head>
 <body>
 <nav class="top" aria-label="Pages">
-  <a class="brand" href="index.html">Prisma <span>of World Religion</span></a>
+  <a class="brand" href="index.html">Prisma of World Religion <span>through space and time</span></a>
   <div class="pages"><a href="index.html" aria-current="page">Globe</a><a href="people.html">People</a><a href="gods.html">Gods</a></div>
 </nav>
 
 <section class="hero">
-  <header>
-    <h1>Prisma of World Religion <em>through space and time</em></h1>
-    <p class="lede">Every people has had a religion. Watch them begin, spread and change.</p>
-  </header>
+  <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Prisma of World Religion, through space and time</h1>
   <div class="stagewrap">
   <div class="stage" id="stage">
     <canvas id="globe" aria-label="Globe showing where religions were practised in the chosen year"></canvas>
     <div id="labels"></div>
     <div id="loading">Loading the map…</div>
-    <div class="cap" id="cap" aria-live="polite"></div>
-    <div class="scr" id="scr" role="group" aria-label="Names on the globe"><button type="button" data-n="0" aria-pressed="true">English</button><button type="button" data-n="1" aria-pressed="false">Own script</button></div>
-    <div class="zoom"><button type="button" id="spinb" class="on" aria-label="Stop spinning" title="Stop spinning">⟳</button><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button></div>
-    <button type="button" class="peek" id="peek" hidden></button>
   </div>
   </div>
 </section>
@@ -258,13 +257,18 @@ body.myth #year{font-style:italic;color:var(--gold-2)}
 <div class="time" id="timebar">
   <div class="yr">
     <button type="button" id="play" aria-label="Play"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path id="playicon" d="M5 3l10 6-10 6z" fill="currentColor"/></svg></button>
-    <div id="year" aria-live="off">500 BCE</div>
+    <div class="yt"><div id="year" aria-live="off">500 BCE</div><div class="cap" id="cap" aria-live="polite"></div></div>
   </div>
   <div class="track">
     <input type="range" id="slider" min="-3500" max="2025" step="5" value="-500" aria-label="Year">
     <div class="ticks" id="ticks"></div>
   </div>
-  <div class="ctl"><button type="button" id="mythbtn" aria-pressed="false">Mythic time</button></div>
+  <div class="tools">
+    <button type="button" class="peek" id="peek" hidden></button>
+    <div class="zoom"><button type="button" id="spinb" class="on" aria-label="Stop spinning" title="Stop spinning">⟳</button><button type="button" id="zin" aria-label="Zoom in" title="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out" title="Zoom out">−</button></div>
+    <button type="button" class="tbtn" id="scr" aria-pressed="false" title="Show names in each tradition’s own script">Own script</button>
+    <button type="button" id="mythbtn" aria-pressed="false">Mythic time</button>
+  </div>
 </div>
 
 <script src="natives.js"></script>
@@ -439,7 +443,7 @@ function unproject(x,y,M){
 }
 function render(){
   if(!ready)return;
-  RAD=Math.min(W,H)*.46*st.zoom;
+  RAD=Math.min(W,H)*.485*st.zoom;
   const M=mat();
   gl.viewport(0,0,cv.width,cv.height);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
   gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,tE);
@@ -742,10 +746,10 @@ PN.addEventListener('scroll',()=>tabOn(Math.round(PN.scrollLeft/Math.max(1,PN.cl
 /* a small pill on the globe points to the open card */
 function peek(){const b=$('peek'),f=F.find(x=>x.id===st.fig),r=rel(st.sel);const it=f||r;
   if(!it){b.hidden=true;return}
-  b.hidden=false;b.innerHTML=`<i style="background:${(f?rel(f.r[0]):r)?.color||'#999'}"></i>${esc(f?f.name:nm(r))} · read more ↓`}
+  b.hidden=false;b.innerHTML=`<i style="background:${(f?rel(f.r[0]):r)?.color||'#999'}"></i><span>${esc(f?f.name:nm(r))}</span> ↓`}
 $('peek').onclick=()=>{showPane(0,false);$('more').scrollIntoView({behavior:reduce?'auto':'smooth'})};
 /* English or own-script names */
-$('scr').addEventListener('click',e=>{const b=e.target.closest('[data-n]');if(!b)return;st.nat=b.dataset.n==='1';for(const x of $('scr').children)x.setAttribute('aria-pressed',x===b);lastAnch='';legend();peek()});
+$('scr').addEventListener('click',()=>{st.nat=!st.nat;$('scr').setAttribute('aria-pressed',st.nat);lastAnch='';legend();peek()});
 /* keep the first screen sized to the time bar under it */
 new ResizeObserver(()=>document.documentElement.style.setProperty('--tb',$('timebar').offsetHeight+'px')).observe($('timebar'));
 

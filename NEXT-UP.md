@@ -1045,7 +1045,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
 | 739 | Name it | Gullah Geechee religion | the Sea Islands, the praise houses, seeking and the ring shout | added 27 Dec 2026 |
-| 740 | Name it | Hoodoo (rootwork and conjure) | African American folk practice of roots, charms and the Bible | queued |
+| 740 | Name it | Hoodoo (rootwork and conjure) | African American folk practice of roots, charms and the Bible | added 27 Dec 2026 |
 | 741 | Name it | Cajun and Creole folk Catholicism | the traiteurs, the saints and the Louisiana bayous | queued |
 | 742 | Name it | Pennsylvania Dutch powwow (Braucherei) | healing prayers and charms of the German settlers | queued |
 | 743 | Name it | Appalachian folk religion | the mountain churches, foot-washing, serpent handling and the dead | queued |

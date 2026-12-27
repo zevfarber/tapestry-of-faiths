@@ -1052,7 +1052,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 744 | Name it | Hermanos Penitentes of New Mexico | the moradas, Holy Week and the brotherhood | added 27 Dec 2026 |
 | 745 | Name it | Curanderismo | Mexican American folk healing, the saints and the curanderos | added 27 Dec 2026 |
 | 746 | Name it | Quebec folk Catholicism | the wayside crosses, Saint Anne and the parish feasts | added 27 Dec 2026 |
-| 747 | Name it | Acadian folk religion | the Acadians of the Maritimes, the Assumption and the deportation | queued |
+| 747 | Name it | Acadian folk religion | the Acadians of the Maritimes, the Assumption and the deportation | added 27 Dec 2026 |
 | 748 | Name it | Newfoundland folk religion | the outports, the mummers and the fairies | queued |
 | 749 | Name it | Saramaka religion | the Maroons of Suriname, the gods, the ancestors and the oracles | queued |
 | 750 | Name it | Raizal religion | the Baptists of San Andrés and Providencia | queued |

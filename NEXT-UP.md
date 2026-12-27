@@ -1072,7 +1072,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 759 | Name it | La Tirana festival | the Virgen del Carmen of the Atacama and the religious dance societies (swapped in: the Mbyá are already on the globe) | added 27 Dec 2026 |
 | 760 | Name it | Diablos Danzantes of Venezuela | the Corpus Christi devil dancers and their brotherhoods | added 27 Dec 2026 |
 | 761 | Name it | Jesús Malverde devotion | the folk saint of Culiacán and his chapel | added 27 Dec 2026 |
-| 762 | Name it | Oruro Carnival devotion | the Virgen del Socavón, the diablada and the miners' Tío | queued |
+| 762 | Name it | Oruro Carnival devotion | the Virgen del Socavón, the diablada and the miners' Tío | added 27 Dec 2026 |
 
 ## Round 64 (drafted 27 Dec 2026; open to swaps)
 

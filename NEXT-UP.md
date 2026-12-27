@@ -966,7 +966,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 683 | Name it | Tofalar religion | the Eastern Sayan reindeer herders and their shamans | added 27 Dec 2026 |
 | 684 | Name it | Teleut religion | the Turkic people of the Kuznetsk basin, the sky and the shamans | added 27 Dec 2026 |
 | 685 | Name it | Kumandin religion | the northern Altai, the sky god and the spirits of the taiga | added 27 Dec 2026 |
-| 686 | Name it | Chulym religion | the Chulym Turks of the Siberian forest, the spirits and the river | queued |
+| 686 | Name it | Chulym religion | the Chulym Turks of the Siberian forest, the spirits and the river | added 27 Dec 2026 |
 | 687 | Name it | Negidal religion | the Amgun river, the master spirits and the bear | queued |
 | 688 | Name it | Veps religion | the old faith of the Veps between the lakes of the Russian north | queued |
 | 689 | Name it | Karelian folk religion | the singers of the runes, the spirits and the sacred groves | queued |

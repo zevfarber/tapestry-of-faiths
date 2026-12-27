@@ -986,7 +986,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 698 | Name it | Votic and Ingrian folk religion | the Finnic peoples of Ingria, the chapels and the spirits | added 27 Dec 2026 |
 | 699 | Name it | Vainakh religion | the old faith of the Chechens and Ingush, the tower shrines and the gods | added 27 Dec 2026 |
 | 700 | Name it | Bashkir folk religion | the Southern Urals, Tengri, the spirits and Islam | added 27 Dec 2026 |
-| 701 | Name it | Karachay-Balkar folk religion | the Elbrus highlands, Teyri and the sacred places | queued |
+| 701 | Name it | Karachay-Balkar folk religion | the Elbrus highlands, Teyri and the sacred places | added 27 Dec 2026 |
 | 702 | Name it | Kryashen religion | the Christian Tatars of the Volga, Orthodoxy and the old rites | queued |
 
 ## Round 59 (drafted 27 Dec 2026; open to swaps)

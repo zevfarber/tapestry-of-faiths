@@ -1038,7 +1038,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 735 | Name it | Bosnian folk Islam | the dovište prayer places, Ajvatovica and the shared saints | added 27 Dec 2026 |
 | 736 | Name it | Polish folk religion | Dziady, the wayside shrines and the harvest feasts | added 27 Dec 2026 |
 | 737 | Name it | Romanian folk religion | the Căluș dancers, the strigoi and the cult of the dead | added 27 Dec 2026 |
-| 738 | Name it | Lithuanian folk Catholicism | the cross-crafting, the Hill of Crosses and the wayside saints | queued |
+| 738 | Name it | Lithuanian folk Catholicism | the cross-crafting, the Hill of Crosses and the wayside saints | added 27 Dec 2026 |
 
 ## Round 62 (drafted 27 Dec 2026; open to swaps)
 

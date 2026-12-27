@@ -1010,7 +1010,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
-| 715 | Name it | Old Prussian religion | the Baltic Prussians, Romowe and the sacred groves before the Teutonic Order | queued |
+| 715 | Name it | Old Prussian religion | the Baltic Prussians, Romowe and the sacred groves before the Teutonic Order | added 27 Dec 2026 |
 | 716 | Name it | Sorbian folk religion | the Slavs of Lusatia, the Easter riders and the old spring customs | queued |
 | 717 | Name it | Albanian folk religion | the mountain law, the oath, the saints shared by Muslims and Christians | queued |
 | 718 | Name it | Aromanian (Vlach) folk religion | the shepherds of the Pindus, the saints' days and the dead | queued |

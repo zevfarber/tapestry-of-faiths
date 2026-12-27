@@ -1054,7 +1054,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 746 | Name it | Quebec folk Catholicism | the wayside crosses, Saint Anne and the parish feasts | added 27 Dec 2026 |
 | 747 | Name it | Acadian folk religion | the Acadians of the Maritimes, the Assumption and the deportation | added 27 Dec 2026 |
 | 748 | Name it | Newfoundland folk religion | the outports, the mummers and the fairies | added 27 Dec 2026 |
-| 749 | Name it | Saramaka religion | the Maroons of Suriname, the gods, the ancestors and the oracles | queued |
+| 749 | Name it | Saramaka religion | the Maroons of Suriname, the gods, the ancestors and the oracles | added 27 Dec 2026 |
 | 750 | Name it | Raizal religion | the Baptists of San Andrés and Providencia | queued |
 
 ## Round 63 (drafted 27 Dec 2026; open to swaps)

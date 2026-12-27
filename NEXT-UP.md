@@ -1086,7 +1086,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 768 | Name it | Chinantec religion | the lords of the hills, the healers and the saints | added 27 Dec 2026 |
 | 769 | Name it | Ikoots (Huave) religion | the sea, the lightning and the lagoons of the Isthmus | added 27 Dec 2026 |
 | 770 | Name it | Tzeltal Maya religion | the souls, the healers and the saints of the Chiapas highlands | added 27 Dec 2026 |
-| 771 | Name it | Ch’orti’ Maya religion | the rain ceremonies, the Ch’orti’ calendar and the saints | queued |
+| 771 | Name it | Ch’orti’ Maya religion | the rain ceremonies, the Ch’orti’ calendar and the saints | added 27 Dec 2026 |
 | 772 | Name it | Mayangna religion | the rivers, the spirits and the Moravian church of the Bosawás | queued |
 | 773 | Name it | Tolupan religion | the forest people of Honduras, their gods and their survival | queued |
 | 774 | Name it | Nahua religion of the Huasteca | the paper figures, the seeds and the mountain pilgrimages | queued |

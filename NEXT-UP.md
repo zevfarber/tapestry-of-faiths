@@ -1004,7 +1004,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 711 | Name it | Dagestani folk religion | the mountain peoples of Dagestan, the ziyarat shrines and older customs | added 27 Dec 2026 |
 | 712 | Name it | Gagauz folk religion | the Orthodox Turkic Gagauz of Moldova, saints' days and the kurban | added 27 Dec 2026 |
 | 713 | Name it | Dungan (Hui) tradition in Central Asia | the Chinese-speaking Muslims of Kyrgyzstan and Kazakhstan | added 27 Dec 2026 |
-| 714 | Name it | Uyghur shrine (mazar) tradition | the desert shrines of the Tarim basin and their festivals | queued |
+| 714 | Name it | Uyghur shrine (mazar) tradition | the desert shrines of the Tarim basin and their festivals | added 27 Dec 2026 |
 
 ## Round 60 (drafted 27 Dec 2026; open to swaps)
 

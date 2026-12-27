@@ -1013,7 +1013,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 715 | Name it | Old Prussian religion | the Baltic Prussians, Romowe and the sacred groves before the Teutonic Order | added 27 Dec 2026 |
 | 716 | Name it | Sorbian folk religion | the Slavs of Lusatia, the Easter riders and the old spring customs | added 27 Dec 2026 |
 | 717 | Name it | Albanian folk religion | the mountain law, the oath, the saints shared by Muslims and Christians | added 27 Dec 2026 |
-| 718 | Name it | Aromanian (Vlach) folk religion | the shepherds of the Pindus, the saints' days and the dead | queued |
+| 718 | Name it | Aromanian (Vlach) folk religion | the shepherds of the Pindus, the saints' days and the dead | added 27 Dec 2026 |
 | 719 | Name it | Pomak folk religion | the Slavic-speaking Muslims of the Rhodopes and their shrines | queued |
 | 720 | Name it | Breton folk religion | the pardons, the saints of the wells and the Ankou | queued |
 | 721 | Name it | Irish folk religion | holy wells, pattern days and the good people | queued |

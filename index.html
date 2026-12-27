@@ -7,7 +7,7 @@
 <title>Prisma of World Religion</title>
 <meta name="claude:search" content="Prisma of World Religion, through space and time: a working prototype of a religion atlas: a spinning globe drawn like an antique map plate, with a time slider from 3500 BCE to today. About forty religions and traditions, from world religions to ancient and indigenous ones, appear as hand-coloured washes that spread across the world over time, with religious figures placed where and when they lived, and a mythic-time view for figures of sacred story, and each religion's start date is labelled as documented, conventional or theoretical. Similar to a historical atlas or a time-lapse map of world religions.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&family=Archivo:wght@400;500;600&family=Noto+Serif+Hebrew&family=Noto+Naskh+Arabic&family=Noto+Serif+Devanagari&family=Noto+Sans+Gurmukhi&family=Noto+Serif+Tibetan&family=Noto+Serif+Ethiopic&family=Noto+Serif+Sinhala&family=Noto+Serif+Armenian&family=Noto+Serif+SC&family=Noto+Serif+JP&family=Noto+Serif+KR&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&family=Archivo:wght@400;500;600&family=Noto+Serif+Hebrew&family=Noto+Naskh+Arabic&family=Noto+Serif+Devanagari&family=Noto+Sans+Gurmukhi&family=Noto+Serif+Tibetan&family=Noto+Serif+Ethiopic&family=Noto+Serif+Sinhala&family=Noto+Serif+Armenian&family=Noto+Serif+SC&family=Noto+Serif+JP&family=Noto+Serif+KR&family=Noto+Sans+Egyptian+Hieroglyphs&family=Noto+Sans+Cuneiform&family=Noto+Sans+Phoenician&family=Noto+Sans+Old+Turkic&family=Noto+Sans+Tifinagh&family=Noto+Sans+Myanmar&family=Noto+Serif+Thai&display=swap">
 <style>
 :root{
   color-scheme:dark;
@@ -47,6 +47,7 @@ canvas#globe{position:absolute;inset:0;width:100%;height:100%;display:block}
 .lbl{position:absolute;transform:translate(-50%,-50%);font-family:var(--serif);font-style:italic;font-size:clamp(13px,1.35vw,17px);font-weight:500;color:#2a2114;white-space:nowrap;text-shadow:0 0 3px #f3ead6,0 0 6px #f3ead6,0 0 10px #f3ead6;transition:opacity .25s}
 .lbl.sel{font-weight:700;font-size:clamp(15px,1.6vw,20px)}
 .lbl.dim{opacity:.45}
+.lbl.nv{transition:opacity .5s}#labels.fade .lbl.nv{opacity:0!important}
 .org{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;border:1.5px solid #2a2114;background:#f3ead6}
 .org::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1.5px solid #2a2114;animation:pulse 2.4s ease-out infinite}
 @keyframes pulse{0%{opacity:.9;transform:scale(.4)}100%{opacity:0;transform:scale(1.6)}}
@@ -266,7 +267,7 @@ body.myth #year{font-style:italic;color:var(--gold-2)}
   <div class="tools">
     <button type="button" class="peek" id="peek" hidden></button>
     <div class="zoom"><button type="button" id="spinb" class="on" aria-label="Stop spinning" title="Stop spinning">⟳</button><button type="button" id="zin" aria-label="Zoom in" title="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out" title="Zoom out">−</button></div>
-    <button type="button" class="tbtn" id="scr" aria-pressed="false" title="Show each tradition’s own name, in its own language and script, with its emblem where it has one">Original names</button>
+    <button type="button" class="tbtn" id="scr" aria-pressed="true" title="Names alternate between English and each tradition’s own name, script, term or emblem. Press to keep English only.">Original names</button>
     <button type="button" id="mythbtn" aria-pressed="false">Mythic time</button>
   </div>
 </div>
@@ -294,7 +295,7 @@ const nm=r=>{const n=st.nat&&NAT[r.id];return n?((n[0]?n[0]+(n[1]?' ':''):'')+(n
 
 /* ---------------- state ---------------- */
 const $=i=>document.getElementById(i);
-const st={nat:false,year:-500,sel:null,fig:null,myth:false,figs:true,lon:60,lat:22,zoom:1,spin:true,solo:false,spd:60};
+const st={nat:false,alt:true,year:-500,sel:null,fig:null,myth:false,figs:true,lon:60,lat:22,zoom:1,spin:true,solo:false,spd:60};
 const prev=window.claude?.hot?.data; if(prev&&typeof prev.year==='number'){st.year=prev.year;st.sel=prev.sel??null;st.fig=prev.fig??null;st.myth=!!prev.myth}
 window.claude?.hot?.snapshot?.(()=>({year:st.year,sel:st.sel,fig:st.fig,myth:st.myth}));
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -490,7 +491,7 @@ function labels(M){
     if(p.x-w/2<2||p.x+w/2>W-2||p.y<fs||p.y>H-fs)continue;
     if(placed.some(q=>Math.abs(q.x-p.x)<(q.w+w)/2&&Math.abs(q.y-p.y)<hh))continue;
     placed.push({x:p.x,y:p.y,w});
-    const cls=st.sel===r.id?'lbl sel':st.sel?'lbl dim':'lbl';
+    const cls=(st.sel===r.id?'lbl sel':st.sel?'lbl dim':'lbl')+(NAT[r.id]?' nv':'');
     h+=`<span class="${cls}" style="left:${p.x.toFixed(1)}px;top:${p.y.toFixed(1)}px;opacity:${Math.min(1,(p.z-.3)*5)}">${esc(lab)}</span>`;
   }
   const r=R.find(x=>x.id===st.sel);
@@ -631,7 +632,7 @@ function legend(){
   const key=st.year+'|'+act.map(r=>r.id).join()+'|'+fs.map(f=>f.id).join()+'|'+st.sel+st.fig+st.figs;
   if(key===lastAnch)return;lastAnch=key;
   const by={};for(const r of act){if(r.parent&&act.some(x=>x.id===r.parent))continue;(by[region(r)]??=[]).push(r)}
-  const item=(r,kid)=>`<li${kid?` class="kid${kid>1?' kid2':''}"`:''}><button type="button" data-id="${r.id}" aria-pressed="${st.sel===r.id}"><i style="background:${r.color}"></i>${esc(nm(r))}</button></li>`;
+  const item=(r,kid)=>`<li${kid?` class="kid${kid>1?' kid2':''}"`:''}><button type="button" data-id="${r.id}" aria-pressed="${st.sel===r.id}"><i style="background:${r.color}"></i>${esc(r.name)}${NAT[r.id]&&NAT[r.id][1]?` <small lang="und">${esc(NAT[r.id][1])}</small>`:''}</button></li>`;
   const kids=(r,d=1)=>act.filter(x=>x.parent===r.id).map(x=>item(x,d)+kids(x,d+1)).join('');
   const livingFigs=F.filter(f=>!f.myth&&st.year>=f.y0-25&&st.year<=f.y1+25);
   $('anch').innerHTML=`<div><h3>The world in ${fmt(st.year)}</h3>
@@ -746,10 +747,12 @@ PN.addEventListener('scroll',()=>tabOn(Math.round(PN.scrollLeft/Math.max(1,PN.cl
 /* a small pill on the globe points to the open card */
 function peek(){const b=$('peek'),f=F.find(x=>x.id===st.fig),r=rel(st.sel);const it=f||r;
   if(!it){b.hidden=true;return}
-  b.hidden=false;b.innerHTML=`<i style="background:${(f?rel(f.r[0]):r)?.color||'#999'}"></i><span>${esc(f?f.name:nm(r))}</span> ↓`}
+  b.hidden=false;b.innerHTML=`<i style="background:${(f?rel(f.r[0]):r)?.color||'#999'}"></i><span>${esc(f?f.name:r.name)}</span> ↓`}
 $('peek').onclick=()=>{showPane(0,false);$('more').scrollIntoView({behavior:reduce?'auto':'smooth'})};
 /* English or own-script names */
-$('scr').addEventListener('click',()=>{st.nat=!st.nat;$('scr').setAttribute('aria-pressed',st.nat);lastAnch='';legend();peek()});
+/* names on the globe alternate on their own between English and each tradition's own name, term, script or emblem */
+$('scr').addEventListener('click',()=>{st.alt=!st.alt;$('scr').setAttribute('aria-pressed',st.alt);if(!st.alt){st.nat=false;LB.classList.remove('fade')}});
+setInterval(()=>{if(!st.alt||document.hidden)return;LB.classList.add('fade');setTimeout(()=>{st.nat=!st.nat;LB.classList.remove('fade')},reduce?0:500)},reduce?8000:4500);
 /* keep the first screen sized to the time bar under it */
 new ResizeObserver(()=>document.documentElement.style.setProperty('--tb',$('timebar').offsetHeight+'px')).observe($('timebar'));
 

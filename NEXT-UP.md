@@ -1030,7 +1030,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 727 | Name it | Welsh folk religion | holy wells, the Plygain carols and the Tylwyth Teg | added 27 Dec 2026 |
 | 728 | Name it | Cornish folk religion | the saints of Cornwall, holy wells and the old feasts | added 27 Dec 2026 |
 | 729 | Name it | Faroese folk religion | the island church, the chain dance ballads and the hidden folk | added 27 Dec 2026 |
-| 730 | Name it | Icelandic folk belief | the hidden people (huldufólk), elf stones and the church year | queued |
+| 730 | Name it | Icelandic folk belief | the hidden people (huldufólk), elf stones and the church year | added 27 Dec 2026 |
 | 731 | Name it | Frisian folk religion | the North Sea coast, the Biikebrennen fires and the old saints | queued |
 | 732 | Name it | Corsican folk religion | the confraternities, the Holy Week processions and the mazzeri | queued |
 | 733 | Name it | Maltese folk religion | the parish festa, the saints and the island's ancient sanctuaries | queued |

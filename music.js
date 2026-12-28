@@ -2,7 +2,7 @@
    It builds with the timeline: a quiet drone in 3500 BCE, then bass, a moving arpeggio, drums and a high
    melody join as the years approach today. Written for this site; free to use with it. */
 window.PrismaMusic=(()=>{
-  let ctx=null,master,verb,dry,pad=null,timer=null,next=0,step=0,inten=0,target=0,on=false;
+  let ctx=null,master,verb,dry,pad=null,timer=null,next=0,step=0,inten=0,target=0,on=false,fall=false;
   const BPM=72,STEP=60/BPM/2; // eighth notes
   // D minor, heroic loop: Dm  Bb  F  C  (two bars each)
   const CH=[[50,57,62,65,69],[46,53,58,62,65],[53,60,65,69,72],[48,55,60,64,67]];
@@ -53,7 +53,11 @@ window.PrismaMusic=(()=>{
     start(){if(!ctx)init();ctx.resume();on=true;next=ctx.currentTime+.1;master.gain.cancelScheduledValues(ctx.currentTime);master.gain.setTargetAtTime(1.9,ctx.currentTime,1.2);
       if(!timer)timer=setInterval(schedule,60)},
     stop(){if(!ctx)return;on=false;master.gain.setTargetAtTime(0,ctx.currentTime,.6);setTimeout(()=>{if(!on){clearInterval(timer);timer=null;ctx.suspend()}},2500)},
-    setIntensity(x){target=Math.max(0,Math.min(1,x))},
+    setIntensity(x){x=Math.max(0,Math.min(1,x));
+      // a big drop (the timeline looping back to the start): fade out, fall back to the soft opening, fade in again
+      if(ctx&&on&&inten-x>.3&&!fall){fall=true;const t=ctx.currentTime;master.gain.cancelScheduledValues(t);master.gain.setTargetAtTime(0,t,.5);
+        setTimeout(()=>{inten=x;target=x;fall=false;if(on){const u=ctx.currentTime;master.gain.cancelScheduledValues(u);master.gain.setTargetAtTime(1.9,u,1.5)}},1800)}
+      target=x},
     get on(){return on}
   };
 })();

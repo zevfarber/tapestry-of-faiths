@@ -230,6 +230,7 @@ body.myth #year{font-style:italic;color:var(--gold-2)}
 @media(prefers-reduced-motion:reduce){.org::after,#spinb{animation:none}}
 @media(max-width:560px){.brand i,.brand span{display:none}.brand img{height:24px;width:24px}}
 .brand{display:inline-flex;align-items:center;gap:10px}.brand img{display:block;height:30px;width:30px}.brand b,.brand i{font-weight:inherit;font-style:normal}.brand span{margin-left:0}
+#snd svg{vertical-align:-2px;margin-right:3px}
 </style>
 </head>
 <body>
@@ -272,7 +273,7 @@ body.myth #year{font-style:italic;color:var(--gold-2)}
   <div class="tools">
     <button type="button" class="peek" id="peek" hidden></button>
     <div class="zoom"><button type="button" id="spinb" class="on" aria-label="Stop spinning" title="Stop spinning"><span aria-hidden="true">⟳</span> <b>Spinning</b></button><button type="button" id="zin" aria-label="Zoom in" title="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out" title="Zoom out">−</button></div>
-    <button type="button" class="tbtn" id="snd" aria-pressed="false" title="Play the score, which builds as the years advance">♪ Sound</button>
+    <button type="button" class="tbtn" id="snd" aria-pressed="false" title="Play the score, which builds as the years advance">Sound</button>
     <button type="button" class="tbtn" id="scr" aria-pressed="true" title="Names alternate between English and each tradition’s own name, script, term or emblem. Press to keep English only.">Original names</button>
     <button type="button" id="mythbtn" aria-pressed="false">Mythic time</button>
   </div>
@@ -763,7 +764,11 @@ $('peek').onclick=()=>{showPane(0,false);$('more').scrollIntoView({behavior:redu
 $('scr').addEventListener('click',()=>{st.alt=!st.alt;$('scr').setAttribute('aria-pressed',st.alt);if(!st.alt){st.nat=false;LB.classList.remove('fade')}});
 setInterval(()=>{if(!st.alt||document.hidden)return;LB.classList.add('fade');setTimeout(()=>{st.nat=!st.nat;LB.classList.remove('fade')},reduce?0:500)},reduce?8000:4500);
 /* the score: off until the visitor turns it on (browsers block sound that starts by itself) */
-$('snd').addEventListener('click',()=>{const M=window.PrismaMusic;if(!M)return;if(M.on){M.stop()}else{M.setIntensity((st.year+3500)/5525);M.start()}$('snd').setAttribute('aria-pressed',M.on)});
+/* sound as on prisma.guide: the page moves on its own, the sound starts muted, and the speaker button turns it on */
+const SND_ON='<svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89 1.2 5 4.03 5 7.71s-2.11 6.51-5 7.710v2.06c4.01-1.24 7-5.05 7-9.77s-2.99-8.52-7-9.77zM3 10v4h4l5 5V5L7 10H3z"/></svg> Sound on',SND_OFF='<svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M16.5 12c0-1.770-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zM19 12c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3 3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.8L19.73 21 21 19.73 4.27 3zM12 4 9.91 6.09 12 8.18V4z"/></svg> Sound';
+function sndUI(){const on=!!(window.PrismaMusic&&PrismaMusic.on);$('snd').setAttribute('aria-pressed',on);$('snd').setAttribute('aria-label',on?'Mute music':'Unmute music');$('snd').innerHTML=on?SND_ON:SND_OFF}
+sndUI();
+$('snd').addEventListener('click',()=>{const M=window.PrismaMusic;if(!M)return;if(M.on){M.stop()}else{M.setIntensity(st.myth?.3:(st.year+3500)/5525);M.start()}sndUI()});
 /* keep the first screen sized to the time bar under it */
 new ResizeObserver(()=>document.documentElement.style.setProperty('--tb',$('timebar').offsetHeight+'px')).observe($('timebar'));
 

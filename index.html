@@ -228,12 +228,13 @@ body.myth #year{font-style:italic;color:var(--gold-2)}
   .ticks span:nth-child(even){display:none}
 }
 @media(prefers-reduced-motion:reduce){.org::after,#spinb{animation:none}}
+@media(max-width:480px){.brand{font-size:0!important}.brand::before{content:"Prisma";font-size:16px}}
 </style>
 </head>
 <body>
 <nav class="top" aria-label="Pages">
   <a class="brand" href="index.html">Prisma of World Religion <span>through space and time</span></a>
-  <div class="pages"><a href="index.html" aria-current="page">Globe</a><a href="people.html">People</a><a href="gods.html">Gods</a></div>
+  <div class="pages"><a href="index.html" aria-current="page">Globe</a><a href="timeline.html">Timeline</a><a href="people.html">People</a><a href="gods.html">Gods</a></div>
 </nav>
 
 <section class="hero">
@@ -785,7 +786,10 @@ $('mythbtn').onclick=()=>setMyth(!st.myth);
 setYear(st.year);legend();card();
 if(st.sel)select(st.sel);if(st.fig)selectFig(st.fig);else if(st.myth)setMyth(true);
 /* moving through time is the default: the years run and loop until the visitor picks a period, a year or a figure */
-if(!(prev&&typeof prev.year==='number')&&!st.sel&&!st.fig&&!st.myth){setYear(-3500);playEnd=2025;start();autoLoop=true}
+/* a link such as index.html#jud (from the Timeline page) opens that tradition, frozen at a year when it is on the globe */
+const hashR=rel(decodeURIComponent(location.hash.slice(1)));
+if(hashR){const ys=hashR.steps.map(x=>x.y).sort((a,b)=>a-b);setYear(Math.round(Math.min(2020,ys[ys.length-1]+50)/5)*5);select(hashR.id)}
+else if(!(prev&&typeof prev.year==='number')&&!st.sel&&!st.fig&&!st.myth){setYear(-3500);playEnd=2025;start();autoLoop=true}
 load().catch(e=>{$('loading').textContent='The map could not load.';console.error(e)});
 requestAnimationFrame(frame);
 }

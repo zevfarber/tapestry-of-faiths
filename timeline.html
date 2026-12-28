@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Prisma of World Religion: traditions through time</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&family=Archivo:wght@400;500;600&display=swap">
+<style>
+:root{
+  --black:#0C0D10;--black-2:#14161B;--black-3:#1C1F26;--line:#2A2E37;
+  --white:#F3EFE7;--white-2:#C9C4BA;--white-3:#8E8A81;
+  --gold:#C9A25C;--gold-2:#E2C078;
+  --plate:#EFE6D2;--plate-ink:#2E2516;--plate-ink-2:#4C3F28;--plate-ink-3:#7A6643;--plate-line:#BFAE8A;
+  --serif:"Newsreader",Georgia,serif;--text:"Source Serif 4",Georgia,serif;--sans:"Archivo",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--black);color:var(--white);font:16px/1.5 var(--text);-webkit-font-smoothing:antialiased}
+/* top nav, shared with People and Gods */
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px clamp(14px,3vw,32px);background:rgba(12,13,16,.86);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.brand{font-family:var(--serif);font-size:clamp(18px,1.7vw,23px);color:var(--white);text-decoration:none;white-space:nowrap;letter-spacing:-.005em}
+.brand span{color:var(--gold-2);font-style:italic;font-weight:300;margin-left:6px}
+.pages{display:flex;gap:6px;font-family:var(--sans);font-size:14px}
+.pages a{color:var(--white-2);text-decoration:none;padding:8px 14px;border:1px solid var(--line);border-radius:999px;min-height:20px}
+.pages a:hover{border-color:var(--gold)}
+.pages a[aria-current=page]{background:var(--gold);color:#1a1408;border-color:var(--gold)}
+
+header{padding:22px clamp(14px,3vw,36px) 6px}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(28px,3.2vw,42px);margin:0;letter-spacing:-.015em}
+h1 em{font-style:italic;font-weight:300;color:var(--gold-2)}
+.lede{font-size:15px;color:var(--white-3);margin:6px 0 0;max-width:70ch}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:10px clamp(14px,3vw,36px) 14px;font-family:var(--sans);font-size:13px;color:var(--white-3)}
+.bar button{all:unset;cursor:pointer;padding:7px 12px;border:1px solid var(--line);border-radius:999px;color:var(--white-2)}
+.bar button[aria-pressed=true]{border-color:var(--gold);color:var(--gold-2)}
+.bar input{background:var(--black-2);border:1px solid var(--line);color:var(--white);padding:7px 12px;border-radius:999px;font:inherit;width:200px}
+main{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:20px;padding:0 clamp(14px,3vw,36px) 36px}
+.plate{background:var(--plate);color:var(--plate-ink);border:1px solid #3a3326;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+#tl{position:relative}
+.ax{position:sticky;top:58px;z-index:5;height:28px;background:var(--plate);border-bottom:1px solid var(--plate-line)}
+.ax span{position:absolute;top:7px;transform:translateX(-50%);font-family:var(--sans);font-size:11.5px;color:var(--plate-ink-3);white-space:nowrap}
+.reg{font-family:var(--sans);font-size:12px;font-weight:600;color:#8A6B2F;letter-spacing:.03em;padding:14px 14px 4px;border-top:1px solid var(--plate-line)}
+.row{position:relative;height:26px;cursor:pointer}
+.row:hover{background:#F6EEDC}
+.row.kid{height:21px}
+.row .b{position:absolute;top:18px;height:6px;border-radius:3px;opacity:.9}
+.row.kid .b{top:15px;height:4px;opacity:.75}
+.row .n{position:absolute;top:0;font-family:var(--serif);font-size:14px;color:var(--plate-ink);white-space:nowrap;pointer-events:none}
+.row.kid .n{font-size:12.5px;top:0;color:var(--plate-ink-2)}
+.row .more{font-family:var(--sans);font-size:11px;color:#8A6B2F;margin-left:6px}
+.row.on{background:#E6D8B8}
+.grid{position:absolute;top:0;bottom:0;width:1px;background:var(--plate-line);opacity:.5;pointer-events:none}
+.now{position:absolute;top:0;bottom:0;width:2px;background:#A3772B;opacity:.6;pointer-events:none}
+aside{padding:20px 22px;align-self:start;position:sticky;top:76px;max-height:calc(100vh - 96px);overflow:auto}
+aside h2{font-family:var(--serif);font-weight:500;font-size:28px;margin:0 0 6px;line-height:1.1}
+aside .k{font-family:var(--sans);font-size:12.5px;color:var(--plate-ink-3)}
+aside p{font-size:15px;margin:10px 0;color:var(--plate-ink-2)}
+aside .d{font-family:var(--sans);font-size:13px;border-top:1px solid var(--plate-line);padding:8px 0}
+aside .d b{display:block;color:var(--plate-ink)}
+aside a{color:#8A6B2F;font-family:var(--sans);font-weight:600;font-size:14px}
+@media(max-width:900px){main{grid-template-columns:1fr}aside{position:static;max-height:none}}
+@media(max-width:700px){.top{padding:8px 10px}.brand{font-size:15px}.brand span{display:none}.pages{gap:4px;font-size:13px}.pages a{padding:7px 9px}}
+@media(max-width:480px){.brand{font-size:0!important}.brand::before{content:"Prisma";font-size:16px}}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Pages">
+  <a class="brand" href="index.html">Prisma of World Religion <span>through space and time</span></a>
+  <div class="pages"><a href="index.html">Globe</a><a href="timeline.html" aria-current="page">Timeline</a><a href="people.html">People</a><a href="gods.html">Gods</a></div>
+</nav>
+<header>
+  <h1>Traditions <em>through time</em></h1>
+  <p class="lede">Every tradition on the globe, side by side in time. Each bar runs from the first spread step we have to the present or to its end. Click a row to open it and see its named traditions.</p>
+</header>
+<div class="bar" id="bar" role="group" aria-label="Period">
+  <button type="button" data-r="-3500,2025" aria-pressed="true">All time</button>
+  <button type="button" data-r="-3500,1">3500 BCE – 1 CE</button>
+  <button type="button" data-r="-800,800">800 BCE – 800 CE</button>
+  <button type="button" data-r="500,1600">500 – 1600</button>
+  <button type="button" data-r="1500,2025">1500 – today</button>
+  <input type="search" id="q" placeholder="Find a tradition" aria-label="Find a tradition">
+</div>
+<main>
+  <div class="plate" id="tl"></div>
+  <aside class="plate" id="card" aria-live="polite"><h2>Side by side</h2><p>Each row is a tradition, grouped by the region where it began. Bars are coloured as on the globe. A bar's start is our first dated step for that tradition, not always a known founding: open it to see how its start is dated.</p></aside>
+</main>
+<script src="religions.js"></script>
+<script>
+{
+const R=window.RELIGIONS,G=window.GROUPS;const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=y=>y<0?`${-y} BCE`:y===0?'1 CE':`${y}`;
+const KIND={documented:'Documented',conventional:'Conventional',theoretical:'Theoretical',unknown:'Unknown'};
+function span(r){let a=1e9,b=-1e9;for(const s of r.steps)for(const x of s.a){a=Math.min(a,s.y);b=Math.max(b,x[3]??2025)}return[a,b]}
+function region(r){if(r.reg)return r.reg;const [lo,la]=r.origin;
+  if(lo<-30&&lo>-140)return'The Americas';
+  if(lo<=-140||lo>=150||(lo>=110&&la<-10)||(lo>=92&&la<20))return'Southeast Asia and the Pacific';
+  if((la>=34&&lo<26)||(la>=42&&lo<45))return'Europe';
+  if(la>=55||(lo>=66&&lo<92&&la>=37))return'Central and North Asia';
+  if(lo>=92)return'East Asia';
+  if(lo>=62&&la<37)return'South Asia';
+  if(la<30&&lo<52&&!(lo>34&&la>12))return'Africa';
+  return'Middle East';}
+const REGS=['Middle East','Africa','Europe','South Asia','East Asia','Central and North Asia','Southeast Asia and the Pacific','The Americas'];
+const SP=new Map(R.map(r=>[r.id,span(r)]));
+const kids=id=>R.filter(x=>x.parent===id).sort((a,b)=>SP.get(a.id)[0]-SP.get(b.id)[0]);
+let y0=-3500,y1=2025,open=new Set(),sel=null,q='';
+function draw(){
+  const W=$('tl').clientWidth,L=10,Rr=10,X=y=>L+(Math.max(y0,Math.min(y1,y))-y0)/(y1-y0)*(W-L-Rr);
+  const per=(y1-y0)/Math.max(2,Math.floor(W/80));const step=[50,100,200,250,500,1000].find(v=>v>=per)||1000;let ax='',grid='';
+  for(let y=Math.ceil(y0/step)*step;y<=y1;y+=step){ax+=`<span style="left:${X(y)}px">${fmt(y)}</span>`;grid+=`<div class="grid" style="left:${X(y)}px"></div>`}
+  const vis=r=>{const [a,b]=SP.get(r.id);return b>=y0&&a<=y1&&a<1e9};
+  const match=r=>!q||r.name.toLowerCase().includes(q)||kids(r.id).some(match);
+  const row=(r,d)=>{const [a,b]=SP.get(r.id);const k=kids(r.id).filter(vis);const x=X(a),w=Math.max(3,X(b)-x);
+    let h=`<div class="row${d?' kid':''}${sel===r.id?' on':''}" data-id="${r.id}" title="${esc(r.name)}: ${fmt(a)} – ${b>=2025?'today':fmt(b)}"><div class="b" style="left:${x}px;width:${w}px;background:${r.color}"></div><span class="n" style="left:${Math.max(2,Math.min(x,W-240))}px">${esc(r.name)}${k.length?`<span class="more">${open.has(r.id)?'▾':'▸'} ${k.length}</span>`:''}</span></div>`;
+    if(open.has(r.id)||(q&&k.some(match)))for(const c of k)if(match(c))h+=row(c,d+1);return h};
+  const tops=R.filter(r=>(!r.parent||!R.some(x=>x.id===r.parent))&&vis(r)&&match(r));
+  let h=`<div class="ax">${ax}</div><div style="position:relative">${grid}`;
+  for(const g of REGS){const rs=tops.filter(r=>region(r)===g).sort((a,b)=>SP.get(a.id)[0]-SP.get(b.id)[0]);if(!rs.length)continue;
+    h+=`<div class="reg">${g}</div>`+rs.map(r=>row(r,0)).join('')}
+  $('tl').innerHTML=h+'</div>';
+}
+function card(id){const r=R.find(x=>x.id===id);if(!r)return;const [a,b]=SP.get(id);const p=r.parent&&R.find(x=>x.id===r.parent);
+  $('card').innerHTML=`<div class="k">${esc((G.find(x=>x[0]===r.g)||[,''])[1])}${p?` · part of ${esc(p.name)}`:''}</div><h2>${esc(r.name)}</h2>
+  <div class="k">On the globe ${fmt(a)} – ${b>=2025?'today':fmt(b)}</div><p>${esc(r.intro)}</p>
+  ${r.rows.map(x=>`<div class="d"><b>${esc(x.w)}: ${esc(x.d)}</b>${KIND[x.kind]||''} · ${esc(x.t)}</div>`).join('')}
+  <p><a href="index.html#${r.id}">Open on the globe →</a></p>`}
+$('tl').addEventListener('click',e=>{const r=e.target.closest('[data-id]');if(!r)return;const id=r.dataset.id;
+  if(kids(id).length){open.has(id)?open.delete(id):open.add(id)}sel=id;card(id);draw()});
+$('bar').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(!b)return;[y0,y1]=b.dataset.r.split(',').map(Number);for(const x of $('bar').querySelectorAll('[data-r]'))x.setAttribute('aria-pressed',x===b);draw()});
+$('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();draw()});
+new ResizeObserver(draw).observe($('tl'));draw();
+}
+</script>
+</body>
+</html>

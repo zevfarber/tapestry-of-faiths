@@ -272,12 +272,14 @@ body.myth #year{font-style:italic;color:var(--gold-2)}
   <div class="tools">
     <button type="button" class="peek" id="peek" hidden></button>
     <div class="zoom"><button type="button" id="spinb" class="on" aria-label="Stop spinning" title="Stop spinning"><span aria-hidden="true">⟳</span> <b>Spinning</b></button><button type="button" id="zin" aria-label="Zoom in" title="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out" title="Zoom out">−</button></div>
+    <button type="button" class="tbtn" id="snd" aria-pressed="false" title="Play the score, which builds as the years advance">♪ Sound</button>
     <button type="button" class="tbtn" id="scr" aria-pressed="true" title="Names alternate between English and each tradition’s own name, script, term or emblem. Press to keep English only.">Original names</button>
     <button type="button" id="mythbtn" aria-pressed="false">Mythic time</button>
   </div>
 </div>
 
 <script src="natives.js"></script>
+<script src="music.js"></script>
 <script src="religions.js"></script>
 <script src="figures.js"></script>
 <script src="eras.js"></script>
@@ -760,6 +762,8 @@ $('peek').onclick=()=>{showPane(0,false);$('more').scrollIntoView({behavior:redu
 /* names on the globe alternate on their own between English and each tradition's own name, term, script or emblem */
 $('scr').addEventListener('click',()=>{st.alt=!st.alt;$('scr').setAttribute('aria-pressed',st.alt);if(!st.alt){st.nat=false;LB.classList.remove('fade')}});
 setInterval(()=>{if(!st.alt||document.hidden)return;LB.classList.add('fade');setTimeout(()=>{st.nat=!st.nat;LB.classList.remove('fade')},reduce?0:500)},reduce?8000:4500);
+/* the score: off until the visitor turns it on (browsers block sound that starts by itself) */
+$('snd').addEventListener('click',()=>{const M=window.PrismaMusic;if(!M)return;if(M.on){M.stop()}else{M.setIntensity((st.year+3500)/5525);M.start()}$('snd').setAttribute('aria-pressed',M.on)});
 /* keep the first screen sized to the time bar under it */
 new ResizeObserver(()=>document.documentElement.style.setProperty('--tb',$('timebar').offsetHeight+'px')).observe($('timebar'));
 
@@ -770,6 +774,7 @@ function frame(t){
   /* one full turn per playthrough of 3500 BCE to today, so the globe comes back to where it began as the years end */
   else if(!drag&&st.spin){st.lon+=Math.min(100,t-(frame.lt||t))/1000*360*(playing?st.spd:60)/5525}
   frame.lt=t;
+  if(window.PrismaMusic&&PrismaMusic.on)PrismaMusic.setIntensity(st.myth?.3:(st.year+3500)/5525);
   if(spinShown!==st.spin)spinUI();
   render();requestAnimationFrame(frame);
 }

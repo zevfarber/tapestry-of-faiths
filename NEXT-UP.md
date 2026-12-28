@@ -1100,7 +1100,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 777 | Name it | Mazahua religion | the State of Mexico, the saints and the pilgrimage to Chalma | added 27 Dec 2026 |
 | 778 | Name it | Kickapoo religion | El Nacimiento in Coahuila, the sacred bundles and the clan feasts | added 28 Dec 2026 |
 | 779 | Name it | Kumiai religion | the Yuman peoples of Baja California, the songs and the mourning ceremonies | added 28 Dec 2026 |
-| 780 | Name it | Guarijío religion | the tuburada dance and the Sierra Madre of Sonora and Chihuahua | queued |
+| 780 | Name it | Guarijío religion | the tuburada dance and the Sierra Madre of Sonora and Chihuahua | added 28 Dec 2026 |
 | 781 | Name it | O’odham Pima Bajo religion | the Lower Pima of the Sierra Madre, the saints and the yúmari | queued |
 | 782 | Name it | Kaqchikel Maya religion | the daykeepers, Iximché and the highland towns of Guatemala | queued |
 | 783 | Name it | Ixil Maya religion | the Ixil triangle, the calendar priests and memory after the war | queued |

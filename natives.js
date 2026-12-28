@@ -144,5 +144,6 @@ window.NATIVE={
  pro:['','sola scriptura','“by scripture alone”, the Reformation watchword'],
  cat:['','Ecclesia Catholica','the Catholic Church, in Latin'],
  mnd:['','الصابئة المندائيون','the Mandaean Sabians, in Arabic'],
- kck:['','Kiikaapoa','the people’s own name']
+ kck:['','Kiikaapoa','the people’s own name'],
+ grj:['','Warihó · Makurawe','their own names, in Chihuahua and Sonora']
 };

@@ -58,6 +58,14 @@ aside p{font-size:15px;margin:10px 0;color:var(--plate-ink-2)}
 aside .d{font-family:var(--sans);font-size:13px;border-top:1px solid var(--plate-line);padding:8px 0}
 aside .d b{display:block;color:var(--plate-ink)}
 aside a{color:#8A6B2F;font-family:var(--sans);font-weight:600;font-size:14px}
+.big .row{height:50px}
+.big .row .b{top:26px;height:16px;border-radius:4px;opacity:.95}
+.big .row .n{top:4px;font-family:var(--sans);font-size:15px;font-weight:600;color:var(--plate-ink)}
+.big .row .more{display:none}
+.big .reg{display:none}
+.yl{position:absolute;top:0;bottom:0;width:2px;background:#2E2516;z-index:3;pointer-events:none;transition:left .1s linear}
+.yb{font-family:var(--serif);font-size:clamp(26px,3vw,38px);font-weight:500;color:var(--gold-2);margin-left:8px;line-height:1}
+.yb:empty{display:none}
 @media(max-width:900px){main{grid-template-columns:1fr}aside{position:static;max-height:none}}
 @media(max-width:700px){.top{padding:8px 10px}.brand{font-size:15px}.brand span{display:none}.pages{gap:4px;font-size:13px}.pages a{padding:7px 9px}}
 @media(max-width:560px){.brand em{display:none}.brand img{height:24px;width:auto}}
@@ -71,8 +79,13 @@ aside a{color:#8A6B2F;font-family:var(--sans);font-weight:600;font-size:14px}
 </nav>
 <header>
   <h1>Traditions <em>through time</em></h1>
-  <p class="lede">Every tradition on the globe, side by side in time. Each bar runs from the first spread step we have to the present or to its end. Click a row to open it and see its named traditions.</p>
+  <p class="lede">The great traditions side by side in time. Press play to sweep through the centuries, or click a bar to read about it. A bar that fades in has roots older than any firm date.</p>
 </header>
+<div class="bar" id="mode" role="group" aria-label="Which traditions">
+  <button type="button" data-m="main" aria-pressed="true">Main traditions</button>
+  <button type="button" data-m="all" aria-pressed="false">All 1,000+</button>
+  <button type="button" id="tplay" aria-pressed="false">▶ Play through time</button>
+</div>
 <div class="bar" id="bar" role="group" aria-label="Period">
   <button type="button" data-r="-3500,2025" aria-pressed="true">All time</button>
   <button type="button" data-r="-3500,1">3500 BCE – 1 CE</button>
@@ -83,7 +96,7 @@ aside a{color:#8A6B2F;font-family:var(--sans);font-weight:600;font-size:14px}
 </div>
 <main>
   <div class="plate" id="tl"></div>
-  <aside class="plate" id="card" aria-live="polite"><h2>Side by side</h2><p>Each row is a tradition, grouped by the region where it began. Bars are coloured as on the globe. A bar's start is our first dated step for that tradition, not always a known founding: open it to see how its start is dated.</p></aside>
+  <aside class="plate" id="card" aria-live="polite"><h2>Side by side</h2><p>Each row is a tradition, in order of its first dated step. Bars are coloured as on the globe. A start is not always a known founding: click a bar to see how it is dated. <em>All 1,000+</em> shows every tradition, grouped by region.</p></aside>
 </main>
 <script src="religions.js"></script>
 <script>
@@ -105,7 +118,8 @@ function region(r){if(r.reg)return r.reg;const [lo,la]=r.origin;
 const REGS=['Middle East','Africa','Europe','South Asia','East Asia','Central and North Asia','Southeast Asia and the Pacific','The Americas'];
 const SP=new Map(R.map(r=>[r.id,span(r)]));
 const kids=id=>R.filter(x=>x.parent===id).sort((a,b)=>SP.get(a.id)[0]-SP.get(b.id)[0]);
-let y0=-3500,y1=2025,open=new Set(),sel=null,q='';
+let y0=-3500,y1=2025,open=new Set(),sel=null,q='',mode='main',yNow=null;
+const MAIN=['egy','mes','ind','can','gre','rom','cel','ger','zor','jud','hin','jai','bud','con','dao','shi','chf','chr','man','isl','sik','bah','mso','and','waf','aus'];
 function draw(){
   const W=$('tl').clientWidth,L=10,Rr=10,X=y=>L+(Math.max(y0,Math.min(y1,y))-y0)/(y1-y0)*(W-L-Rr);
   const per=(y1-y0)/Math.max(2,Math.floor(W/80));const step=[50,100,200,250,500,1000].find(v=>v>=per)||1000;let ax='',grid='';
@@ -115,8 +129,19 @@ function draw(){
   const row=(r,d)=>{const [a,b]=SP.get(r.id);const k=kids(r.id).filter(vis);const x=X(a),w=Math.max(3,X(b)-x);
     let h=`<div class="row${d?' kid':''}${sel===r.id?' on':''}" data-id="${r.id}" title="${esc(r.name)}: ${fmt(a)} – ${b>=2025?'today':fmt(b)}"><div class="b" style="left:${x}px;width:${w}px;background:${r.color}"></div><span class="n" style="left:${Math.max(2,Math.min(x,W-240))}px">${esc(r.name)}${k.length?`<span class="more">${open.has(r.id)?'▾':'▸'} ${k.length}</span>`:''}</span></div>`;
     if(open.has(r.id)||(q&&k.some(match)))for(const c of k)if(match(c))h+=row(c,d+1);return h};
+  $('tl').classList.toggle('big',mode==='main');
+  const yl=yNow==null?'':`<div class="yl" style="left:${X(yNow)}px"></div>`;
+  if(mode==='main'&&!q){
+    const rs=MAIN.map(id=>R.find(r=>r.id===id)).filter(r=>r&&vis(r)).sort((a,b)=>SP.get(a.id)[0]-SP.get(b.id)[0]);
+    let h=`<div class="ax">${ax}</div><div style="position:relative;padding:6px 0">${grid}${yl}`;
+    for(const r of rs){const [a,b]=SP.get(r.id);const x=X(a),w=Math.max(3,X(b)-x);const live=yNow==null||(yNow>=a&&yNow<=b);
+      /* when the first step is the slider's floor (3500 BCE), the roots are older than any firm date: fade the bar in up to the next step */
+      const ys=r.steps.map(s=>s.y).sort((p,q)=>p-q);const fade=ys[0]<=-3500&&ys.length>1?Math.min(1,(X(ys[1])-x)/w):0;
+      const bg=fade>0?`linear-gradient(90deg,${r.color}22,${r.color} ${(fade*100).toFixed(0)}%,${r.color})`:r.color;
+      h+=`<div class="row${sel===r.id?' on':''}" data-id="${r.id}" title="${esc(r.name)}: ${fade>0?'roots older than '+fmt(ys[1]):fmt(a)} – ${b>=2025?'today':fmt(b)}" style="opacity:${live?1:.35}"><div class="b" style="left:${x}px;width:${w}px;background:${bg}"></div><span class="n" style="left:${Math.max(4,Math.min(x+(fade>0?X(ys[1])-x:0),W-r.name.length*8.4-8))}px">${esc(r.name)}</span></div>`}
+    $('tl').innerHTML=h+'</div>';return}
   const tops=R.filter(r=>(!r.parent||!R.some(x=>x.id===r.parent))&&vis(r)&&match(r));
-  let h=`<div class="ax">${ax}</div><div style="position:relative">${grid}`;
+  let h=`<div class="ax">${ax}</div><div style="position:relative">${grid}${yl}`;
   for(const g of REGS){const rs=tops.filter(r=>region(r)===g).sort((a,b)=>SP.get(a.id)[0]-SP.get(b.id)[0]);if(!rs.length)continue;
     h+=`<div class="reg">${g}</div>`+rs.map(r=>row(r,0)).join('')}
   $('tl').innerHTML=h+'</div>';
@@ -129,6 +154,12 @@ function card(id){const r=R.find(x=>x.id===id);if(!r)return;const [a,b]=SP.get(i
 $('tl').addEventListener('click',e=>{const r=e.target.closest('[data-id]');if(!r)return;const id=r.dataset.id;
   if(kids(id).length){open.has(id)?open.delete(id):open.add(id)}sel=id;card(id);draw()});
 $('bar').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(!b)return;[y0,y1]=b.dataset.r.split(',').map(Number);for(const x of $('bar').querySelectorAll('[data-r]'))x.setAttribute('aria-pressed',x===b);draw()});
+$('mode').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;mode=b.dataset.m;for(const x of $('mode').querySelectorAll('[data-m]'))x.setAttribute('aria-pressed',x===b);draw()});
+/* play: a year line sweeps across; traditions not yet begun or already ended fade */
+let raf=null,last=0;const yb=document.createElement('div');yb.className='yb';$('mode').appendChild(yb);
+function tick(t){const dt=Math.min(100,t-(last||t));last=t;yNow+=dt*(y1-y0)/40000;if(yNow>=y1){yNow=y1;stopPlay();}yb.textContent=fmt(Math.round(yNow/5)*5).replace(/^(\d+)$/,'$1 CE');draw();if(raf)raf=requestAnimationFrame(tick)}
+function stopPlay(){cancelAnimationFrame(raf);raf=null;$('tplay').setAttribute('aria-pressed','false');$('tplay').textContent='▶ Play through time'}
+$('tplay').addEventListener('click',()=>{if(raf){stopPlay();return}if(yNow==null||yNow>=y1)yNow=y0;last=0;$('tplay').setAttribute('aria-pressed','true');$('tplay').textContent='❚❚ Pause';raf=requestAnimationFrame(tick)});
 $('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();draw()});
 new ResizeObserver(draw).observe($('tl'));draw();
 }

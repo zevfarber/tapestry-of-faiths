@@ -228,12 +228,13 @@ body.myth #year{font-style:italic;color:var(--gold-2)}
   .ticks span:nth-child(even){display:none}
 }
 @media(prefers-reduced-motion:reduce){.org::after,#spinb{animation:none}}
-@media(max-width:480px){.brand{font-size:0!important}.brand::before{content:"Prisma";font-size:16px}}
+@media(max-width:560px){.brand em{display:none}.brand img{height:24px;width:auto}}
+.brand{display:inline-flex;align-items:center;gap:10px}.brand img{display:block;height:30px;width:auto}.brand em{font-style:normal}
 </style>
 </head>
 <body>
 <nav class="top" aria-label="Pages">
-  <a class="brand" href="index.html">Prisma of World Religion <span>through space and time</span></a>
+  <a class="brand" href="index.html"><img src="prisma-logo.png" alt="Prisma" width="122" height="30"><em>of World Religion</em><span>through space and time</span></a>
   <div class="pages"><a href="index.html" aria-current="page">Globe</a><a href="timeline.html">Timeline</a><a href="people.html">People</a><a href="gods.html">Gods</a></div>
 </nav>
 

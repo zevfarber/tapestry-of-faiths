@@ -143,5 +143,6 @@ window.NATIVE={
  ras:['','Jah','the Rastafari name of God'],
  pro:['','sola scriptura','“by scripture alone”, the Reformation watchword'],
  cat:['','Ecclesia Catholica','the Catholic Church, in Latin'],
- mnd:['','الصابئة المندائيون','the Mandaean Sabians, in Arabic']
+ mnd:['','الصابئة المندائيون','the Mandaean Sabians, in Arabic'],
+ kck:['','Kiikaapoa','the people’s own name']
 };

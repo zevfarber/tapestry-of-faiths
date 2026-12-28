@@ -44,7 +44,7 @@ button{font:inherit;color:inherit}
 .stage.drag{cursor:grabbing}
 canvas#globe{position:absolute;inset:0;width:100%;height:100%;display:block}
 #labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
-.lbl{position:absolute;transform:translate(-50%,-50%);font-family:var(--serif);font-style:italic;font-size:clamp(13px,1.35vw,17px);font-weight:500;color:#2a2114;white-space:nowrap;text-shadow:0 0 3px #f3ead6,0 0 6px #f3ead6,0 0 10px #f3ead6;transition:opacity .25s}
+.lbl{position:absolute;transform:translate(-50%,-50%);will-change:opacity;font-family:var(--serif);font-style:italic;font-size:clamp(13px,1.35vw,17px);font-weight:500;color:#2a2114;white-space:nowrap;text-shadow:0 0 3px #f3ead6,0 0 6px #f3ead6,0 0 10px #f3ead6}
 .lbl.sel{font-weight:700;font-size:clamp(15px,1.6vw,20px)}
 .lbl.dim{opacity:.45}
 .lbl.nv{transition:opacity .5s}#labels.fade .lbl.nv{opacity:0!important}
@@ -465,7 +465,7 @@ function render(){
 }
 
 /* labels: one per active religion, at the weighted centre of its areas */
-const LB=$('labels'),LR=document.createElement('div'),LF=document.createElement('div'),FE=new Map();LB.append(LR,LF);
+const LB=$('labels'),LR=document.createElement('div'),LF=document.createElement('div'),LO=document.createElement('div'),FE=new Map(),LE={m:new Map(),t:0};LB.append(LR,LO,LF);
 function labels(M){
   const L=[];
   for(const r of R){
@@ -494,17 +494,26 @@ function labels(M){
     el.style.left=p.x.toFixed(1)+'px';el.style.top=y.toFixed(1)+'px';el.style.opacity=Math.min(1,(p.z-.15)*5);
   }
   for(const [id,el] of FE)if(!seen.has(id)){el.remove();FE.delete(id)}
+  /* names fade in and out (Guy, 28 Dec) instead of popping: each keeps its own element and eases its opacity */
+  const now=performance.now(),dt=Math.min(100,now-(LE.t||now));LE.t=now;const on=new Set();
   for(const {r,p} of L){
     const lab=nm(r),w=lab.length*fs*(/[\u3000-\uffff]/.test(lab)?.95:.46)+8,hh=fs*1.3;
     if(p.x-w/2<2||p.x+w/2>W-2||p.y<fs||p.y>H-fs)continue;
     if(placed.some(q=>Math.abs(q.x-p.x)<(q.w+w)/2&&Math.abs(q.y-p.y)<hh))continue;
-    placed.push({x:p.x,y:p.y,w});
-    const cls=(st.sel===r.id?'lbl sel':st.sel?'lbl dim':'lbl')+(NAT[r.id]?' nv':'');
-    h+=`<span class="${cls}" style="left:${p.x.toFixed(1)}px;top:${p.y.toFixed(1)}px;opacity:${Math.min(1,(p.z-.3)*5)}">${esc(lab)}</span>`;
+    placed.push({x:p.x,y:p.y,w});on.add(r.id);
+    let e=LE.m.get(r.id);if(!e){e={el:document.createElement('span'),a:0,lab:''};LE.m.set(r.id,e);LR.appendChild(e.el)}
+    const cls=(st.sel===r.id?'lbl sel':st.sel?'lbl dim':'lbl')+(NAT[r.id]?' nv':'');if(e.el.className!==cls)e.el.className=cls;
+    if(e.lab!==lab){e.lab=lab;e.el.textContent=lab}
+    e.el.style.left=p.x.toFixed(1)+'px';e.el.style.top=p.y.toFixed(1)+'px';e.z=Math.min(1,(p.z-.3)*5);
+  }
+  for(const [id,e] of LE.m){
+    e.a=on.has(id)?Math.min(1,e.a+dt/350):e.a-dt/350;
+    if(e.a<=0){e.el.remove();LE.m.delete(id);continue}
+    const o=(e.a*e.a*(3-2*e.a)*(e.z??1)*(e.el.classList.contains('dim')?.45:1)).toFixed(3);if(e.el.style.opacity!==o)e.el.style.opacity=o;
   }
   const r=R.find(x=>x.id===st.sel);
   if(r){const p=project(r.origin[0],r.origin[1],M);if(p.z>.1)h+=`<span class="org" style="left:${p.x}px;top:${p.y}px" title="Where it began"></span>`}
-  LR.innerHTML=h;
+  if(LO.innerHTML!==h)LO.innerHTML=h;
 }
 
 /* ---------------- interaction ---------------- */

@@ -760,7 +760,9 @@ new ResizeObserver(()=>document.documentElement.style.setProperty('--tb',$('time
 function frame(t){
   if(playing){const dt=Math.min(100,t-lastT);lastT=t;playY+=dt*st.spd/1000;let y=playY;if(y>=playEnd){if(autoLoop){y=-3500;playY=-3500}else{y=playEnd;stop()}}setYear(y)}
   if(anim)anim(t);
-  else if(!drag&&st.spin){st.lon+=.035}
+  /* one full turn per playthrough of 3500 BCE to today, so the globe comes back to where it began as the years end */
+  else if(!drag&&st.spin){st.lon+=Math.min(100,t-(frame.lt||t))/1000*360*(playing?st.spd:60)/5525}
+  frame.lt=t;
   if(spinShown!==st.spin)spinUI();
   render();requestAnimationFrame(frame);
 }

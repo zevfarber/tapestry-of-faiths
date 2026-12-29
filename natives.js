@@ -146,5 +146,6 @@ window.NATIVE={
  mnd:['','الصابئة المندائيون','the Mandaean Sabians, in Arabic'],
  kck:['','Kiikaapoa','the people’s own name'],
  grj:['','Warihó · Makurawe','their own names, in Chihuahua and Sonora'],
- pmb:['','O’ob','the people’s own name']
+ pmb:['','O’ob','the people’s own name'],
+ kqc:['','Kaqchikel · Cholq’ij','their own name, and the 260-day calendar']
 };

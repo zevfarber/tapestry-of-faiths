@@ -2468,6 +2468,1689 @@ window.LORE={
   ],
   "mimg": []
  },
+ "anat": {
+  "temples": [
+   {
+    "n": "Ugarit",
+    "w": "Late Bronze Age, to about 1200 BCE",
+    "t": "One of the chief goddesses of the city, with regular offerings of rams and bulls. No temple there has been shown to be hers.",
+    "k": "documented",
+    "s": [
+     "Anat (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Anat"
+    ]
+   },
+   {
+    "n": "Tanis, Egypt",
+    "w": "from the 13th century BCE",
+    "t": "Ramesses II set up statues of himself beside her, and she later had a temple here.",
+    "k": "documented",
+    "s": [
+     [
+      "Cornelius, Anat (Iconography of Deities and Demons, University of Zurich)",
+      "https://www.religionswissenschaft.uzh.ch/idd/prepublications/e_idd_anat.pdf"
+     ],
+     [
+      "Anat (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Anat"
+     ]
+    ]
+   },
+   {
+    "n": "Beth Shean",
+    "w": "about 1200 to 1000 BCE",
+    "t": "An inscribed stone shows an Egyptian official in prayer before her.",
+    "k": "documented",
+    "s": [
+     "Cornelius, Anat (Iconography of Deities and Demons, University of Zurich)",
+     "https://www.religionswissenschaft.uzh.ch/idd/prepublications/e_idd_anat.pdf"
+    ]
+   },
+   {
+    "n": "Hanat on the Euphrates",
+    "w": "second and first millennium BCE",
+    "t": "A town that carried her name, with a temple of hers.",
+    "k": "documented",
+    "s": [
+     "Anat (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Anat"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Egypt took her in as a warrior who protects the king. In her images there she wears a tall feathered crown and holds an axe or a spear and shield.",
+    "k": "documented",
+    "s": [
+     [
+      "Cornelius, Anat (Iconography of Deities and Demons, University of Zurich)",
+      "https://www.religionswissenschaft.uzh.ch/idd/prepublications/e_idd_anat.pdf"
+     ],
+     [
+      "Anat (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Anat"
+     ]
+    ]
+   },
+   {
+    "t": "On Cyprus she was matched with the Greek Athena.",
+    "k": "documented",
+    "s": [
+     "Anat (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Anat"
+    ]
+   },
+   {
+    "t": "In the 5th century BCE, her name still appears in the papyri of the Jewish soldiers at Elephantine in Egypt. What that says about their worship is debated.",
+    "k": "theoretical",
+    "s": [
+     "Anat (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Anat"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Anat and Death",
+    "t": "When Mot has killed Baal, Anat searches for her brother, buries him with the help of the sun goddess, then seizes Mot, destroys him and scatters what is left.",
+    "told": "The Baal Cycle, Ugarit, 14th to 13th century BCE",
+    "k": "documented",
+    "s": [
+     [
+      "Baal Cycle (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Baal_Cycle"
+     ],
+     [
+      "Spar, The Gods and Goddesses of Canaan (Metropolitan Museum)",
+      "https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan"
+     ]
+    ]
+   },
+   {
+    "n": "The bow of Aqhat",
+    "t": "A young man, Aqhat, owns a bow made by the craftsman god. Anat wants it, he refuses her, and she has him killed. The bow is broken.",
+    "told": "The Epic of Aqhat, Ugarit",
+    "k": "documented",
+    "s": [
+     "Anat (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Anat"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/anat-1.jpg",
+    "cap": "Anat seated beside Ramesses II. Granite, from Tanis",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Anat_and_Ramesses_II.JPG",
+    "by": "A. Parrot, Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/anat-2.jpg",
+    "cap": "Two tablets of the Baal Cycle, on Baal and Death. Louvre",
+    "date": "14th to 13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Tablet_Baal_death_Louvre_AO16641-AO16642.jpg",
+    "by": "Rama, Wikimedia Commons",
+    "lic": "CC BY-SA 2.0 fr",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en"
+   }
+  ]
+ },
+ "astarte": {
+  "temples": [
+   {
+    "n": "Sidon",
+    "w": "from the 6th century BCE",
+    "t": "King Eshmunazar and his mother say that they built her a house by the sea. She also shared the great sanctuary of Eshmun outside the city, where her empty stone throne stands between sphinxes.",
+    "k": "documented",
+    "s": [
+     [
+      "Sarcophagus inscription of King Eshmunazar, translation (Center for Online Judaic Studies)",
+      "https://cojs.org/sarcophagus_of_king_eshmunazar-_5th_century_bce/"
+     ],
+     [
+      "Astarte (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Astarte"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/astarte-4.jpg",
+      "cap": "The empty throne of Astarte in the sanctuary of Eshmun, Sidon",
+      "date": "Hellenistic",
+      "page": "https://commons.wikimedia.org/wiki/File:Throne_of_Ashtart.jpg",
+      "by": "Eli+, Wikimedia Commons",
+      "lic": "Public domain"
+     }
+    ]
+   },
+   {
+    "n": "Tyre",
+    "w": "10th century BCE",
+    "t": "King Hiram I is said to have built temples to her and to Melqart.",
+    "k": "conventional",
+    "s": [
+     "Astarte (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Astarte"
+    ]
+   },
+   {
+    "n": "Kition, Cyprus",
+    "w": "from the 9th century BCE",
+    "t": "A Phoenician sanctuary of hers has been dug up here. An inscription lists payments to its builders, priests, bakers, barbers and scribes.",
+    "k": "documented",
+    "s": [
+     [
+      "Kition (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Kition"
+     ],
+     [
+      "Kition Tariffs (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Kition_Tariffs"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/astarte-5.jpg",
+      "cap": "Foundations of the great temple at Kition",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fer_Tempel_Kition.JPG",
+      "by": "Hermann Junghans, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0 de",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+     },
+     {
+      "src": "gods-img/astarte-6.jpg",
+      "cap": "The accounts of the temple of Astarte at Kition, written on both sides of a tablet",
+      "date": "5th or 4th century BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Corpus_Inscriptionum_Semiticarum_CIS_I_86_(from_Cyprus).png",
+      "by": "Corpus Inscriptionum Semiticarum, Wikimedia Commons",
+      "lic": "Public domain"
+     }
+    ]
+   },
+   {
+    "n": "Afqa, Lebanon",
+    "w": "to the 4th century CE",
+    "t": "A famous temple at the spring of the Adonis river. The emperor Constantine had it pulled down.",
+    "k": "documented",
+    "s": [
+     "Astarte (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Astarte"
+    ],
+    "img": [
+     {
+      "src": "gods-img/astarte-7.jpg",
+      "cap": "The ruins of the temple at Afqa, below the cave where the river comes out",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Afqa_Remains_of_Temple_and_Cave.jpg",
+      "by": "Seoras2005, Wikimedia Commons",
+      "lic": "CC BY 3.0",
+      "lu": "https://creativecommons.org/licenses/by/3.0"
+     }
+    ]
+   },
+   {
+    "n": "Memphis, Egypt",
+    "w": "",
+    "t": "Her temple here belonged to the precinct of Ptah.",
+    "k": "documented",
+    "s": [
+     "Astarte (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Astarte"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Her empty throne, set between sphinxes, could stand for the goddess herself.",
+    "k": "conventional",
+    "s": [
+     [
+      "Astarte (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Astarte"
+     ],
+     [
+      "Bustan esh-Sheikh, the temple of Eshmun (Livius)",
+      "https://livius.org/articles/place/sidon/bustan-esh-sheikh"
+     ]
+    ]
+   },
+   {
+    "t": "The Bible says that Solomon brought her worship to Jerusalem. How much history lies behind this is debated.",
+    "k": "theoretical",
+    "s": [
+     "Astarte (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Astarte"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Astarte and the Sea",
+    "t": "The Sea covers the land and demands tribute from the gods of Egypt. Astarte weeps when she is chosen to carry it, and then she goes. In the end it is Seth who has to face him. The end of the story is lost.",
+    "told": "The Astarte Papyrus, Egypt, reign of Amenhotep II, about 1425 BCE",
+    "k": "documented",
+    "s": [
+     [
+      "Yam (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Yam_(god)"
+     ],
+     [
+      "Astarte (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Astarte"
+     ]
+    ]
+   },
+   {
+    "n": "The huntress",
+    "t": "She goes out to hunt and shares the game with the gods, the moon among them.",
+    "told": "A tablet from Ugarit",
+    "k": "documented",
+    "s": [
+     "Yarikh (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Yarikh"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/astarte-1.jpg",
+    "cap": "Astarte on horseback, on a stone from Deir el-Medina in Egypt",
+    "date": "New Kingdom",
+    "page": "https://commons.wikimedia.org/wiki/File:Stele_with_astarte.jpg",
+    "by": "SonOfRa, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/astarte-2.jpg",
+    "cap": "Astarte in bronze, with a Phoenician inscription on the footstool. Seville",
+    "date": "8th to 7th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Astarte_-_7th_cent_AD_-_Museo_Arqueol%C3%B3gico_de_Sevilla-2.jpg",
+    "by": "Ismoon, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/astarte-3.jpg",
+    "cap": "A woman at a window, an ivory often linked with Astarte. Louvre",
+    "date": "",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Ivory_plaque-AO_11459-IMG_0706-white.jpg",
+    "by": "Rama, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0 fr",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/astarte-8.jpg",
+    "cap": "A stone throne of Astarte with a Phoenician inscription. Louvre",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Throne_of_Astare-AO_4565-IMG_7808-white.jpg",
+    "by": "Rama, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0 fr",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en"
+   }
+  ],
+  "mimg": []
+ },
+ "mot": {
+  "temples": [
+   {
+    "n": "No temple known",
+    "w": "",
+    "t": "No temple or regular offering to Death is known from Ugarit.",
+    "k": "conventional",
+    "s": [
+     "Mot (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Mot_(god)"
+    ]
+   }
+  ],
+  "worship": [],
+  "myths": [
+   {
+    "n": "Baal in the throat of Death",
+    "t": "Mot sends word that he will swallow Baal. Baal goes down to him, the rain stops, and the land dries out. Anat destroys Mot, and Baal lives again.",
+    "told": "The Baal Cycle, Ugarit, 14th to 13th century BCE",
+    "k": "documented",
+    "s": [
+     [
+      "Baal Cycle (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Baal_Cycle"
+     ],
+     [
+      "Spar, The Gods and Goddesses of Canaan (Metropolitan Museum)",
+      "https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan"
+     ],
+     [
+      "Mot (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Mot_(god)"
+     ]
+    ]
+   },
+   {
+    "n": "The last fight",
+    "t": "After seven years Mot comes back and the two fight like equals. The sun goddess warns him that El is now on Baal’s side, and Death gives way.",
+    "told": "The Baal Cycle, last tablet",
+    "k": "documented",
+    "s": [
+     [
+      "Baal Cycle (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Baal_Cycle"
+     ],
+     [
+      "Mot (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Mot_(god)"
+     ]
+    ]
+   },
+   {
+    "n": "Death in Phoenicia",
+    "t": "A Greek account of Phoenician beliefs also makes Mot a son of El, and sets him beside the Greek gods Thanatos and Pluto.",
+    "told": "Philo of Byblos, kept in the work of Eusebius",
+    "k": "documented",
+    "s": [
+     "Mot (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Mot_(god)"
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/mot-1.jpg",
+    "cap": "Two tablets of the Baal Cycle, on Baal and Death. Louvre",
+    "date": "14th to 13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Tablet_Baal_death_Louvre_AO16641-AO16642.jpg",
+    "by": "Rama, Wikimedia Commons",
+    "lic": "CC BY-SA 2.0 fr",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en"
+   }
+  ]
+ },
+ "yam": {
+  "temples": [
+   {
+    "n": "Ugarit",
+    "w": "14th to 13th century BCE",
+    "t": "No temple of his is known, but he was given a ram like the other gods, and people had names such as “servant of Yam”.",
+    "k": "documented",
+    "s": [
+     [
+      "Yam (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Yam_(god)"
+     ],
+     [
+      "Yamm (World History Encyclopedia)",
+      "https://www.worldhistory.org/Yamm/"
+     ]
+    ]
+   },
+   {
+    "n": "Emar, on the Euphrates",
+    "w": "Late Bronze Age",
+    "t": "The sea received offerings here in the great zukru festival, held every seven years.",
+    "k": "documented",
+    "s": [
+     "Yam (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Yam_(god)"
+    ]
+   }
+  ],
+  "worship": [],
+  "myths": [
+   {
+    "n": "The fight with Baal",
+    "t": "El favours Yam, and his messengers demand that Baal be handed over. The craftsman god makes two weapons and gives each its name. The first strikes Yam’s shoulders, the second his head, and Baal is king.",
+    "told": "The Baal Cycle, tablets 1 and 2",
+    "k": "documented",
+    "s": [
+     [
+      "Baal Cycle (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Baal_Cycle"
+     ],
+     [
+      "Yamm (World History Encyclopedia)",
+      "https://www.worldhistory.org/Yamm/"
+     ]
+    ]
+   },
+   {
+    "n": "The Sea in the Bible",
+    "t": "“It was you who destroyed Yamm with your might.” In the Psalms it is the God of Israel who defeats the sea.",
+    "told": "Psalm 74:13",
+    "k": "documented",
+    "s": [
+     "Yam (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Yam_(god)"
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/yam-1.jpg",
+    "cap": "A tablet of the Baal Cycle from Ugarit. Louvre",
+    "date": "14th to 13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Baal_epic_AO16640_img_0169.jpg",
+    "by": "Rama, Wikimedia Commons",
+    "lic": "CC BY-SA 2.0 fr",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en"
+   }
+  ]
+ },
+ "dagan": {
+  "temples": [
+   {
+    "n": "Terqa",
+    "w": "18th century BCE",
+    "t": "King Shamshi-Adad I built his temple here, and called it the house of the offerings for the dead.",
+    "k": "documented",
+    "s": [
+     "Dagan (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/listofdeities/dagan/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/dagan-1.jpg",
+      "cap": "Terqa today, on the Euphrates",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Terqa_-_Ashara_-_Syrie.jpg",
+      "by": "Mission franco-syrienne de tell Masaîkh., Wikimedia Commons",
+      "lic": "CC BY-SA 3.0 fr",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en"
+     }
+    ]
+   },
+   {
+    "n": "Tuttul",
+    "w": "third and second millennium BCE",
+    "t": "One of his oldest centres. The Code of Hammurabi names him as protector of its people.",
+    "k": "documented",
+    "s": [
+     [
+      "Dagan (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+      "https://oracc.museum.upenn.edu/amgg/listofdeities/dagan/"
+     ],
+     [
+      "Otto, Dagan (Iconography of Deities and Demons)",
+      "https://www.vorderas-archaeologie.uni-muenchen.de/personen/professoren/otto/publikationen/ii-35_e_idd_dagan.pdf"
+     ]
+    ]
+   },
+   {
+    "n": "Mari",
+    "w": "late third millennium BCE",
+    "t": "A temple here is usually given to him, though some now give it to another god.",
+    "k": "theoretical",
+    "s": [
+     [
+      "Dagan (Encyclopedia of Religion)",
+      "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/dagan"
+     ],
+     [
+      "Dagan (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+      "https://oracc.museum.upenn.edu/amgg/listofdeities/dagan/"
+     ]
+    ]
+   },
+   {
+    "n": "Emar",
+    "w": "Late Bronze Age",
+    "t": "His temple was the heart of the town’s religious life.",
+    "k": "documented",
+    "s": [
+     "Dagan (Encyclopedia of Religion)",
+     "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/dagan"
+    ]
+   },
+   {
+    "n": "The temple at Ugarit",
+    "w": "",
+    "t": "Long called the temple of Dagan, because two stones with his name were found by it. Many now think that it belonged to El.",
+    "k": "theoretical",
+    "s": [
+     "Dagan (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/listofdeities/dagan/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/dagan-2.jpg",
+      "cap": "A stone from Ugarit that records an offering to Dagan. Louvre",
+      "date": "13th century BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Stele_dedicace_Dagan_Ras_Shamra_AO19931.jpg",
+      "by": "Zunkir, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     },
+     {
+      "src": "gods-img/dagan-3.jpg",
+      "cap": "The remains of the temple at Ugarit once called Dagan’s",
+      "date": "second millennium BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Ugarit_Dagan_aka_Dagon_temple_3971.jpg",
+      "by": "Dosseman, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   },
+   {
+    "n": "Ashdod and Gaza",
+    "w": "",
+    "t": "The Bible tells of temples of Dagon here, among the Philistines. No other source has confirmed them.",
+    "k": "theoretical",
+    "s": [
+     [
+      "Dagan (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+      "https://oracc.museum.upenn.edu/amgg/listofdeities/dagan/"
+     ],
+     [
+      "Dagan (Encyclopedia of Religion)",
+      "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/dagan"
+     ]
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At Emar his statue went out in procession in the great zukru festival, and in another rite was welcomed back into the city.",
+    "k": "documented",
+    "s": [
+     [
+      "Dagan (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+      "https://oracc.museum.upenn.edu/amgg/listofdeities/dagan/"
+     ],
+     [
+      "Dagon (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Dagon"
+     ]
+    ]
+   },
+   {
+    "t": "Kings of Mari held their power as his gift, and one called himself the governor of Dagan. Messages from him in dreams and visions were reported to the king.",
+    "k": "conventional",
+    "s": [
+     [
+      "Dagan (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+      "https://oracc.museum.upenn.edu/amgg/listofdeities/dagan/"
+     ],
+     [
+      "Dagan (Encyclopedia of Religion)",
+      "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/dagan"
+     ]
+    ]
+   },
+   {
+    "t": "He received offerings for the dead.",
+    "k": "documented",
+    "s": [
+     "Dagan (Encyclopedia of Religion)",
+     "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/dagan"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The father behind the storm god",
+    "t": "No story about him survives. At Ugarit he appears only in a title of Baal, “the son of Dagan”.",
+    "told": "Ugaritic poems, 14th to 13th century BCE",
+    "k": "documented",
+    "s": [
+     "Dagan (Encyclopedia of Religion)",
+     "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/dagan"
+    ]
+   },
+   {
+    "n": "Dagon and the Ark",
+    "t": "The Philistines bring the Ark of Israel into his temple at Ashdod. In the morning his statue lies on its face before it.",
+    "told": "1 Samuel 5",
+    "k": "documented",
+    "s": [
+     "Dagan (Encyclopedia of Religion)",
+     "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/dagan"
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [],
+  "mimg": []
+ },
+ "resheph": {
+  "temples": [
+   {
+    "n": "Ebla",
+    "w": "about 2450 to 2200 BCE",
+    "t": "One of the main gods of the city. A city gate carried his name, and the royal family made him offerings.",
+    "k": "documented",
+    "s": [
+     "Resheph (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Resheph"
+    ],
+    "img": [
+     {
+      "src": "gods-img/resheph-3.jpg",
+      "cap": "Ebla, the city that named a gate after him",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Ebla_-_DecArch_-_2-126.jpg",
+      "by": "Marina Milella, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   },
+   {
+    "n": "Ugarit",
+    "w": "14th to 13th century BCE",
+    "t": "Among the most popular gods in the rituals and in people’s names.",
+    "k": "documented",
+    "s": [
+     "Resheph (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Resheph"
+    ]
+   },
+   {
+    "n": "Idalion and Kition, Cyprus",
+    "w": "to the 4th century BCE",
+    "t": "Phoenicians on the island honoured him, and inscriptions in two languages match him with Apollo.",
+    "k": "documented",
+    "s": [
+     [
+      "Resheph (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Resheph"
+     ],
+     [
+      "Lipiński, Reshef (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/reshef"
+     ]
+    ]
+   },
+   {
+    "n": "Memphis, Egypt",
+    "w": "New Kingdom",
+    "t": "He was honoured here too, though it is not clear whether he had a temple of his own.",
+    "k": "theoretical",
+    "s": [
+     "Resheph (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Resheph"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Pharaoh Amenhotep II took him up as a protector in war. In the workers’ village at Deir el-Medina, people set up small stones to him at home and asked for his help.",
+    "k": "documented",
+    "s": [
+     [
+      "Resheph (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Resheph"
+     ],
+     [
+      "Lipiński, Reshef (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/reshef"
+     ]
+    ]
+   },
+   {
+    "t": "He was feared for the plague that he sent, often as arrows, and asked for protection from it.",
+    "k": "conventional",
+    "s": [
+     [
+      "Lipiński, Reshef (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/reshef"
+     ],
+     [
+      "Resheph (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Resheph"
+     ]
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The taker of a wife",
+    "t": "No myth of his own survives. In the story of King Kirta, he carries off one of the king’s wives in death.",
+    "told": "The Epic of Kirta, Ugarit",
+    "k": "documented",
+    "s": [
+     [
+      "Resheph (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Resheph"
+     ],
+     [
+      "Lipiński, Reshef (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/reshef"
+     ]
+    ]
+   },
+   {
+    "n": "In the train of God",
+    "t": "In the Bible his name becomes a word for flame and plague. In one poem, plague and Resheph walk before and behind the God of Israel.",
+    "told": "Habakkuk 3:5; how far a god is still meant is debated",
+    "k": "theoretical",
+    "s": [
+     "Resheph (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Resheph"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/resheph-1.jpg",
+    "cap": "Resheph with his arm raised, a limestone statue from Egypt",
+    "date": "about 1200 to 664 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/553738",
+    "by": "Metropolitan Museum of Art, 89.2.215",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/resheph-2.jpg",
+    "cap": "Resheph, on the right, with the goddess Qadesh and Min. Turin",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Stela_dedicated_by_Ramose_to_the_goddess_Qadesh,_shown_between_Min_and_Reshep,_limestone_-_Museo_Egizio,_Turin_C_1601_p01_(cropped).jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "kothar": {
+  "temples": [
+   {
+    "n": "No temple known",
+    "w": "",
+    "t": "The poems of Ugarit place his homes far away, in Memphis in Egypt and in Caphtor, usually taken as Crete.",
+    "k": "documented",
+    "s": [
+     "Kothar-wa-Khasis (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Kothar-wa-Khasis"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At Ugarit he was given a cow in one ritual, and rams in another. Fifteen people are known whose names call on him.",
+    "k": "documented",
+    "s": [
+     "Kothar-wa-Khasis (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Kothar-wa-Khasis"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The weapons of Baal",
+    "t": "He makes the two weapons with which Baal defeats the Sea, and speaks a spell over each.",
+    "told": "The Baal Cycle, tablet 2",
+    "k": "documented",
+    "s": [
+     [
+      "Baal Cycle (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Baal_Cycle"
+     ],
+     [
+      "Yamm (World History Encyclopedia)",
+      "https://www.worldhistory.org/Yamm/"
+     ]
+    ]
+   },
+   {
+    "n": "The window in the palace",
+    "t": "He builds a house for Baal and says it should have a window. Baal refuses, then thinks again, and through that opening he sends his thunder.",
+    "told": "The Baal Cycle, tablet 4",
+    "k": "documented",
+    "s": [
+     [
+      "Kothar-wa-Khasis (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Kothar-wa-Khasis"
+     ],
+     [
+      "Spar, The Gods and Goddesses of Canaan (Metropolitan Museum)",
+      "https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan"
+     ]
+    ]
+   },
+   {
+    "n": "The bow",
+    "t": "He makes the bow that comes to the young Aqhat and leads to his death.",
+    "told": "The Epic of Aqhat, Ugarit",
+    "k": "documented",
+    "s": [
+     "Kothar-wa-Khasis (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Kothar-wa-Khasis"
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/kothar-1.jpg",
+    "cap": "A tablet of the Baal Cycle from Ugarit. Louvre",
+    "date": "14th to 13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Baal_epic_AO16640_img_0169.jpg",
+    "by": "Rama, Wikimedia Commons",
+    "lic": "CC BY-SA 2.0 fr",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en"
+   }
+  ]
+ },
+ "shapash": {
+  "temples": [
+   {
+    "n": "No temple known",
+    "w": "",
+    "t": "None has been found, but the lists of offerings put her among the main gods of Ugarit.",
+    "k": "documented",
+    "s": [
+     "Shapshu (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Shapshu"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "She was given offerings when a new king took the throne of Ugarit and the dead kings were called on.",
+    "k": "documented",
+    "s": [
+     "Shapshu (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Shapshu"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The sun and the dead",
+    "t": "She helps Anat lift and bury the body of Baal, and later warns Mot to give up the fight. The poem ends with a hymn to her.",
+    "told": "The Baal Cycle, last tablet",
+    "k": "documented",
+    "s": [
+     [
+      "Shapshu (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Shapshu"
+     ],
+     [
+      "Baal Cycle (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Baal_Cycle"
+     ]
+    ]
+   },
+   {
+    "n": "The mare and the snakebite",
+    "t": "A mare calls to her mother, the Sun, for a cure against snakebite. Shapash asks one god after another, until Horon gathers plants and takes the poison away.",
+    "told": "A spell from Ugarit",
+    "k": "documented",
+    "s": [
+     "Shapshu (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Shapshu"
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/shapash-1.jpg",
+    "cap": "Two tablets of the Baal Cycle. Shapash speaks to Death near the end. Louvre",
+    "date": "14th to 13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Tablet_Baal_death_Louvre_AO16641-AO16642.jpg",
+    "by": "Rama, Wikimedia Commons",
+    "lic": "CC BY-SA 2.0 fr",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en"
+   }
+  ]
+ },
+ "yarikh": {
+  "temples": [
+   {
+    "n": "Larugadu, near Ebla",
+    "w": "third and second millennium BCE",
+    "t": "Probably his chief centre. No temple of his at Ugarit is known.",
+    "k": "conventional",
+    "s": [
+     "Yarikh (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Yarikh"
+    ]
+   },
+   {
+    "n": "Jericho",
+    "w": "",
+    "t": "The name of the town is usually taken to come from his.",
+    "k": "conventional",
+    "s": [
+     "Yarikh (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Yarikh"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At the full moon, two bulls were offered to him at Ugarit.",
+    "k": "documented",
+    "s": [
+     "Yarikh (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Yarikh"
+    ]
+   },
+   {
+    "t": "Moon crescents on seals of the Ammonites, east of the Jordan, show that he was honoured there in the 7th century BCE.",
+    "k": "conventional",
+    "s": [
+     "Yarikh (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Yarikh"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The marriage of the moon",
+    "t": "Yarikh wants to marry Nikkal. He offers silver, gold and lapis lazuli, and wins her. The poem may have been taken from the Hurrians.",
+    "told": "A poem from Ugarit, 14th to 13th century BCE",
+    "k": "documented",
+    "s": [
+     [
+      "Nikkal (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Nikkal"
+     ],
+     [
+      "Yarikh (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Yarikh"
+     ]
+    ]
+   },
+   {
+    "n": "Under the table",
+    "t": "At El’s feast the moon crawls beneath the tables like a dog, and Astarte and Anat give him meat.",
+    "told": "A tablet from Ugarit, with a cure for drinking too much at the end",
+    "k": "documented",
+    "s": [
+     "Yarikh (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Yarikh"
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [],
+  "mimg": []
+ },
+ "melqart": {
+  "temples": [
+   {
+    "n": "Tyre",
+    "w": "from the 10th century BCE or earlier",
+    "t": "The great temple of the city. Herodotus saw two pillars there, one of gold and one of emerald. The priests told him that it was as old as Tyre.",
+    "k": "documented",
+    "s": [
+     [
+      "Herodotus 2.44 on the temple at Tyre (Livius)",
+      "https://www.livius.org/sources/content/herodotus/herodotus-on-the-temple-of-melqart/"
+     ],
+     [
+      "Melqart (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Melqart"
+     ]
+    ]
+   },
+   {
+    "n": "Gades (Cádiz), Spain",
+    "w": "from about the 8th century BCE",
+    "t": "A flame burned always on the altar, and there was no statue of the god. Hannibal came here to make his vows before he marched on Italy.",
+    "k": "documented",
+    "s": [
+     [
+      "Temple of Hercules Gaditanus (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Temple_of_Hercules_Gaditanus"
+     ],
+     [
+      "Melqart (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Melqart"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/melqart-5.jpg",
+      "cap": "Hercules in bronze, from the temple near Cádiz",
+      "date": "Roman period",
+      "page": "https://commons.wikimedia.org/wiki/File:Museo_de_C%C3%A1diz_(36137142923).jpg",
+      "by": "VIATOR IMPERI from HISPANIA, Wikimedia Commons",
+      "lic": "CC BY-SA 2.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+     }
+    ]
+   },
+   {
+    "n": "Kition, Cyprus",
+    "w": "from the 9th century BCE",
+    "t": "A sanctuary by the harbour.",
+    "k": "documented",
+    "s": [
+     "Kition (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Kition"
+    ],
+    "img": [
+     {
+      "src": "gods-img/melqart-6.jpg",
+      "cap": "Statues lying as they were found in the sanctuary at Kition, some of them Heracles-Melqart",
+      "date": "about 480 to 450 BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Kition._The_cult_room._Statues_in_situ.tif",
+      "by": "John Lindros, Wikimedia Commons",
+      "lic": "Public domain"
+     }
+    ]
+   },
+   {
+    "n": "Carthage",
+    "w": "",
+    "t": "The daughter city had its own temple to him.",
+    "k": "documented",
+    "s": [
+     "Punic religion (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Punic_religion"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Each year Tyre kept his awakening, when the god who had died was brought back. At Carthage a priest had the title “awakener of the god”.",
+    "k": "conventional",
+    "s": [
+     [
+      "Melqart (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Melqart"
+     ],
+     [
+      "Punic religion (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Punic_religion"
+     ]
+    ]
+   },
+   {
+    "t": "Carthage sent a tenth of its public income to his temple in Tyre every year.",
+    "k": "documented",
+    "s": [
+     "Melqart (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Melqart"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The quail",
+    "t": "Heracles, son of Zeus, whom the Tyrians honour, is killed by Typhon in Libya. His friend Iolaus holds a quail to his nose, and he comes back to life.",
+    "told": "Eudoxus of Cnidus, 4th century BCE, a Greek telling",
+    "k": "documented",
+    "s": [
+     "Melqart (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Melqart"
+    ]
+   },
+   {
+    "n": "The purple dye",
+    "t": "His dog bites a sea snail and its mouth turns purple. So he finds the dye that made Tyre rich.",
+    "told": "A late Greek story",
+    "k": "documented",
+    "s": [
+     "Melqart (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Melqart"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/melqart-1.jpg",
+    "cap": "Melqart with an axe, on a stone set up by King Bir-Hadad near Aleppo",
+    "date": "9th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Melqart_or_Bir_Hadad_stele.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/melqart-2.jpg",
+    "cap": "A god on a lion, on a stone from Amrit, called Melqart by the exhibition",
+    "date": "",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Stela_with_Melqart_on_his_lion.JPG",
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/melqart-3.jpg",
+    "cap": "Melqart in the lion skin of Heracles. Copenhagen",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Melqart_god_of_the_Phoenician_city_of_Tyre.jpg",
+    "by": "Akrasia25, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/melqart-4.jpg",
+    "cap": "Heracles in his lion skin, from Cyprus, where he and Melqart were often one",
+    "date": "about 530 to 520 BCE",
+    "k": "theoretical",
+    "page": "https://www.metmuseum.org/art/collection/search/242008",
+    "by": "Metropolitan Museum of Art, 74.51.2455",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "eshmun": {
+  "temples": [
+   {
+    "n": "Bustan esh-Sheikh, near Sidon",
+    "w": "from about 600 BCE to Roman times",
+    "t": "A sanctuary in terraces by a river. King Eshmunazar and his mother say in his inscription that they built the god a house here.",
+    "k": "documented",
+    "s": [
+     [
+      "Bustan esh-Sheikh, the temple of Eshmun (Livius)",
+      "https://livius.org/articles/place/sidon/bustan-esh-sheikh"
+     ],
+     [
+      "Sarcophagus inscription of King Eshmunazar, translation (Center for Online Judaic Studies)",
+      "https://cojs.org/sarcophagus_of_king_eshmunazar-_5th_century_bce/"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/eshmun-1.jpg",
+      "cap": "The terrace of the temple of Eshmun near Sidon",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Echnoum_Libanon_026.jpg",
+      "by": "Odilia, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+     },
+     {
+      "src": "gods-img/eshmun-2.jpg",
+      "cap": "The coffin of King Eshmunazar, whose inscription tells of the temples he built. Louvre",
+      "date": "5th century BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Eshmunazar_II_sarcophagus_(cleaned_up).jpg",
+      "by": "Onceinawhile, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   },
+   {
+    "n": "Carthage",
+    "w": "to 146 BCE",
+    "t": "A famous temple on the Byrsa hill. It burned at the end of the last war with Rome.",
+    "k": "documented",
+    "s": [
+     "Bonnet, Eshmun (Encyclopedia of Religion)",
+     "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/eshmun"
+    ]
+   },
+   {
+    "n": "Beirut",
+    "w": "",
+    "t": "He was honoured here into the Roman period.",
+    "k": "documented",
+    "s": [
+     [
+      "Bonnet, Eshmun (Encyclopedia of Religion)",
+      "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/eshmun"
+     ],
+     [
+      "Eshmun (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Eshmun"
+     ]
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Families left marble statues of small children to thank him, or to place the child in his care.",
+    "k": "documented",
+    "s": [
+     [
+      "Bustan esh-Sheikh, the temple of Eshmun (Livius)",
+      "https://livius.org/articles/place/sidon/bustan-esh-sheikh"
+     ],
+     [
+      "Eshmun (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Eshmun"
+     ]
+    ]
+   },
+   {
+    "t": "Greeks and Romans knew him as Asclepius. A snake around a staff was his sign.",
+    "k": "documented",
+    "s": [
+     [
+      "Eshmun (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Eshmun"
+     ],
+     [
+      "Bonnet, Eshmun (Encyclopedia of Religion)",
+      "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/eshmun"
+     ]
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The hunter who became a god",
+    "t": "Eshmun is a young hunter from Beirut. The goddess Astronoe, perhaps Astarte, will not leave him alone, and he wounds himself and dies. She warms him back to life and makes him a god.",
+    "told": "Damascius, about 500 CE, a late Greek telling",
+    "k": "documented",
+    "s": [
+     "Eshmun (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Eshmun"
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [
+   {
+    "src": "gods-img/eshmun-3.jpg",
+    "cap": "A child in marble, given to Eshmun by a king of Sidon. Beirut",
+    "date": "about 400 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Votive_statue_from_eshmun.jpg",
+    "by": "Eli+, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "mimg": []
+ },
+ "baal_hammon": {
+  "temples": [
+   {
+    "n": "The tophet, Carthage",
+    "w": "8th to 2nd century BCE",
+    "t": "An open sacred ground with thousands of stones that carry vows to him and Tanit. Below them lie urns with the ashes of small children and animals.",
+    "k": "documented",
+    "s": [
+     [
+      "Carthage tophet (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Carthage_tophet"
+     ],
+     [
+      "Punic religion (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Punic_religion"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/baal_hammon-3.jpg",
+      "cap": "Stones in the tophet of Carthage",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:St%C3%A8les_tophet_Carthage.jpg",
+      "by": "Pradigue, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   },
+   {
+    "n": "Jebel Boukornine",
+    "w": "",
+    "t": "An open sanctuary on the mountain with two peaks across the bay from Carthage. As Saturn he was honoured here in Roman times.",
+    "k": "conventional",
+    "s": [
+     "Baal Hammon (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Baal_Hammon"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "A vow at the tophet names Tanit and Baal Hammon and then the giver, who makes a wish or gives thanks for one granted.",
+    "k": "conventional",
+    "s": [
+     "Carthage tophet (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Carthage_tophet"
+    ]
+   },
+   {
+    "t": "Whether children were killed as offerings is debated. Greek and Roman writers said so, and some scholars read the vows that way. Others hold that these were children who had died young, given to the gods in burial.",
+    "k": "theoretical",
+    "s": [
+     [
+      "Schwartz and others, Carthaginian infant sacrifice (Antiquity, 2017)",
+      "https://www.cambridge.org/core/product/5006E240CB75A1E324B3230F6DA17389/core-reader"
+     ],
+     [
+      "Carthage tophet (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Carthage_tophet"
+     ]
+    ]
+   },
+   {
+    "t": "In Roman Africa he became Saturn, and his temples numbered well over a hundred.",
+    "k": "documented",
+    "s": [
+     "Baal Hammon (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Baal_Hammon"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "No story survives",
+    "t": "No Carthaginian myths have come down to us. Greeks called him Cronus, and Romans Saturn.",
+    "told": "Inscriptions, and Greek and Roman writers",
+    "k": "conventional",
+    "s": [
+     "Baal Hammon (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Baal_Hammon"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/baal_hammon-1.jpg",
+    "cap": "Baal Hammon on a throne between sphinxes. Terracotta, from Thinissut in Tunisia",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Terracotta_statue_of_Baal-Hammon_on_a_throne_AvL.JPG",
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/baal_hammon-2.jpg",
+    "cap": "Baal Hammon with a crown of feathers, an incense burner",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Incense_burner_depicting_Baal-Hammon_AvL.JPG",
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/baal_hammon-4.jpg",
+    "cap": "A stone with a scene of worship, dedicated to Baal Hammon. From Lilybaeum in Sicily",
+    "date": "3rd century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Carthago_exhibition_-_Stela_with_Cultic_Scene_%26_Votive_Inscription_(49340901392).jpg",
+    "by": "Jamie Heath, Wikimedia Commons",
+    "lic": "CC BY-SA 2.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+   }
+  ],
+  "mimg": []
+ },
+ "tanit": {
+  "temples": [
+   {
+    "n": "The tophet, Carthage",
+    "w": "8th to 2nd century BCE",
+    "t": "From the 5th century BCE her name comes first in the vows, before Baal Hammon.",
+    "k": "documented",
+    "s": [
+     [
+      "Punic religion (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Punic_religion"
+     ],
+     [
+      "Tanit (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Tanit"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/tanit-4.jpg",
+      "cap": "The vault in the tophet of Carthage, with its stones",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Tunisise_Carthage_Tophet_Salambo_02.JPG",
+      "by": "GIRAUD Patrick, Wikimedia Commons",
+      "lic": "CC BY-SA 2.5",
+      "lu": "https://creativecommons.org/licenses/by-sa/2.5"
+     }
+    ]
+   },
+   {
+    "n": "Sarepta, Lebanon",
+    "w": "8th century BCE",
+    "t": "A small shrine with an inscription to Tanit-Astarte. It shows that her name was known in Phoenicia.",
+    "k": "documented",
+    "s": [
+     [
+      "Sarepta (University of Pennsylvania)",
+      "https://aamw.sas.upenn.edu/node/4086"
+     ],
+     [
+      "Tanit (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Tanit"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/tanit-5.jpg",
+      "cap": "The inscription from Sarepta that names Tanit",
+      "date": "about 8th to 7th century BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Sarepta_Tanit_Inscription.png",
+      "by": "Wikimedia Commons",
+      "lic": "Public domain"
+     }
+    ]
+   },
+   {
+    "n": "The temple of Caelestis, Carthage",
+    "w": "Roman period",
+    "t": "Under her Roman name, Caelestis, she had one of the greatest temples in the city, and pilgrims came from all over North Africa and Spain.",
+    "k": "documented",
+    "s": [
+     "Tanit (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Tanit"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Her title was “Face of Baal”. She may have carried prayers to him.",
+    "k": "conventional",
+    "s": [
+     "Punic religion (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Punic_religion"
+    ]
+   },
+   {
+    "t": "Her sign, a triangle with a bar and a circle, stands on hundreds of stones. What it first showed is debated.",
+    "k": "theoretical",
+    "s": [
+     "Tanit (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Tanit"
+    ]
+   },
+   {
+    "t": "Whether children were offered to her is debated in the same way as for Baal Hammon.",
+    "k": "theoretical",
+    "s": [
+     [
+      "Schwartz and others, Carthaginian infant sacrifice (Antiquity, 2017)",
+      "https://www.cambridge.org/core/product/5006E240CB75A1E324B3230F6DA17389/core-reader"
+     ],
+     [
+      "Carthage tophet (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Carthage_tophet"
+     ]
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "No story survives",
+    "t": "She is known from vows and pictures, and no Carthaginian myth about her has been found.",
+    "told": "Inscriptions from the 5th century BCE on",
+    "k": "conventional",
+    "s": [
+     "Tanit (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Tanit"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/tanit-1.jpg",
+    "cap": "The sign of Tanit with raised hands, on a stone from Carthage",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Diosa_tanit_cartago.jpg",
+    "by": "Juanan~commonswiki assumed (based on copyright claims)., Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/tanit-2.jpg",
+    "cap": "A lion-headed goddess from Tunisia, taken as Tanit",
+    "date": "Roman period",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Bardo_National_Museum_tanit.jpg",
+    "by": "Sarah Murray, Wikimedia Commons",
+    "lic": "CC BY-SA 2.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   {
+    "src": "gods-img/tanit-3.jpg",
+    "cap": "A goddess from Ibiza, usually called Tanit",
+    "date": "",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Representaci%C3%B3_guarnida_de_la_deessa_T%C3%A0nit.JPG",
+    "by": "Anonymous, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/tanit-6.jpg",
+    "cap": "A stone from the tophet with a palm tree and the sign of Tanit. Lyon",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Stele_with_palm_and_Tanit_sign-MBA_Lyon_1969-86-IMG_0548.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 2.0 fr",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en"
+   },
+   {
+    "src": "gods-img/tanit-7.jpg",
+    "cap": "A stone cut in the shape of her sign. Bardo Museum, Tunis",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:St%C3%A8le_signe_tanit.jpg",
+    "by": "Pascal Radigue, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "mimg": []
+ },
+ "baalat": {
+  "temples": [
+   {
+    "n": "Her temple at Byblos",
+    "w": "from about 2800 BCE to Roman times",
+    "t": "The largest sanctuary in the city. It was dug up in the 1920s, and many Egyptian vessels were found in it, some with the names of kings.",
+    "k": "conventional",
+    "s": [
+     [
+      "Temple of Baalat Gebal (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Temple_of_Baalat_Gebal"
+     ],
+     [
+      "Baalat Gebal (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Baalat_Gebal"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/baalat-2.jpg",
+      "cap": "The remains of her temple at Byblos",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Baalat_Gebal_Byblos.jpg",
+      "by": "O.Mustafin, Wikimedia Commons",
+      "lic": "Public domain"
+     },
+     {
+      "src": "gods-img/baalat-3.jpg",
+      "cap": "Byblos and its ruins by the sea",
+      "date": "about 1950",
+      "page": "https://commons.wikimedia.org/wiki/File:Uitzicht_op_Byblos_met_op_de_voorgrond_ru%C3%AFnes,_op_de_achtergrond_de_Middellandse,_Bestanddeelnr_255-6370.jpg",
+      "by": "William of the Poll (Willem van de Poll), Wikimedia Commons",
+      "lic": "CC0",
+      "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Egyptians saw in her their own Hathor, whom they called Lady of Byblos.",
+    "k": "documented",
+    "s": [
+     "Baalat Gebal (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Baalat_Gebal"
+    ]
+   },
+   {
+    "t": "King Yehawmilk says that she made him king. He gives her an altar of bronze and work in gold, builds her a porch with columns, and asks for a long life.",
+    "k": "documented",
+    "s": [
+     "Yehawmilk Stele (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Yehawmilk_Stele"
+    ]
+   },
+   {
+    "t": "In later times she was matched with Isis.",
+    "k": "documented",
+    "s": [
+     "Baalat Gebal (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Baalat_Gebal"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Isis at Byblos",
+    "t": "No myth in her own name survives. Plutarch tells that Isis came to Byblos to find the body of Osiris, and the story may carry a memory of the Lady of the city.",
+    "told": "Plutarch, early 2nd century CE; the link with Baalat is an inference",
+    "k": "theoretical",
+    "s": [
+     [
+      "Baalat Gebal (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Baalat_Gebal"
+     ],
+     [
+      "Plutarch, Isis and Osiris, translation (University of Chicago)",
+      "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/a.html"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/baalat-1.jpg",
+    "cap": "The stone of King Yehawmilk. At the top he stands before the Lady of Byblos. Louvre",
+    "date": "about 450 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Stele_Yehawmilk_AO_22368.jpg",
+    "by": "Zunkir, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/baalat-4.jpg",
+    "cap": "Small bronze figures covered in gold leaf, given as offerings at Byblos. Beirut",
+    "date": "19th to 18th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Phoenician_statuettes.jpg",
+    "by": "NMB, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   }
+  ],
+  "mimg": []
+ },
  "atum": {
   "temples": [
    {

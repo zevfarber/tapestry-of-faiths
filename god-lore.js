@@ -10770,5 +10770,2010 @@ window.LORE={
    }
   ],
   "mimg": []
+ },
+ "odin": {
+  "temples": [
+   {
+    "n": "Uppsala, in Sweden",
+    "w": "described about 1075",
+    "t": "Adam of Bremen writes of a temple with three statues, and Odin’s was armed for war. Adam had not been there himself. No remains have been agreed to be this temple.",
+    "k": "documented",
+    "s": [
+     "Adam of Bremen, chapters 26 and 27 (Canadian Mysteries)",
+     "https://canadianmysteries.ca/sites/vinland/vikinglife/religion/4117en.html"
+    ],
+    "img": [
+     {
+      "src": "gods-img/odin-7.jpg",
+      "cap": "The royal mounds at Old Uppsala",
+      "page": "https://commons.wikimedia.org/wiki/File:Royal_Mounds_of_Gamla_Uppsala_(by_Pudelek).JPG",
+      "by": "Pudelek, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     },
+     {
+      "src": "gods-img/odin-8.jpg",
+      "cap": "The temple of Uppsala as Olaus Magnus imagined it",
+      "date": "1555",
+      "page": "https://commons.wikimedia.org/wiki/File:Olaus_Magnus_-_On_the_Glorious_Temple_Devoted_to_the_Nordic_Gods.jpg",
+      "by": "Olaus Magnus, Wikimedia Commons",
+      "lic": "Public domain"
+     }
+    ]
+   },
+   {
+    "n": "Lejre, in Denmark",
+    "w": "to about 1000 CE",
+    "t": "Bishop Thietmar of Merseburg writes that people met here every nine years and offered humans, horses, dogs and birds to the gods. He does not name Odin. How far to trust him is debated.",
+    "k": "theoretical",
+    "s": [
+     "Human sacrifices? (National Museum of Denmark)",
+     "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/human-sacrifices/"
+    ]
+   },
+   {
+    "n": "Places with his name",
+    "w": "",
+    "t": "Odense in Denmark carries his name, and so do several places in Sweden. In central Sweden and Norway his name is less common than those of Thor and Ull.",
+    "k": "documented",
+    "s": [
+     [
+      "Odin, Tor and the other Norse gods (National Museum of Denmark)",
+      "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-late-iron-age/iron-age-gods/odin-tor-and-the-other-norse-gods/"
+     ],
+     [
+      "Nyman, Sacral place-names in Norway and Sweden (2022, in Swedish)",
+      "https://publicera.kb.se/nob/article/download/23173/18907/50560"
+     ]
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "In war the people of Uppsala sacrificed to Odin.",
+    "k": "documented",
+    "s": [
+     "Adam of Bremen, chapters 26 and 27 (Canadian Mysteries)",
+     "https://canadianmysteries.ca/sites/vinland/vikinglife/religion/4117en.html"
+    ]
+   },
+   {
+    "t": "At the feasts in Trondheim the first cup was drunk to Odin, for victory and for the power of the king.",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Heimskringla",
+     "https://www.gutenberg.org/ebooks/598"
+    ]
+   },
+   {
+    "t": "A gold disc from Vindelev in Denmark, from the early 400s, reads “He is Odin’s man”. It is the oldest known writing of his name.",
+    "k": "documented",
+    "s": [
+     "The oldest Odin inscription (National Museum of Denmark, 2023)",
+     "https://via.ritzau.dk/pressemeddelelse/13672923/the-oldest-odin-inscription-in-the-world-found-in-the-vindelev-gold?publisherId=13560791"
+    ]
+   },
+   {
+    "t": "Tacitus says that the Germans honoured “Mercury” most of all, and gave him human victims on certain days. This is usually taken to be Odin.",
+    "k": "conventional",
+    "s": [
+     "Tacitus, Germania",
+     "https://www.gutenberg.org/ebooks/7524"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The eye in the well",
+    "t": "Odin comes to Mimir’s well and asks for a drink of its wisdom. He must leave one of his eyes there as a pledge.",
+    "told": "Snorri’s Prose Edda, about 1220",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "n": "Nine nights on the tree",
+    "t": "He hangs on the windy tree for nine nights, wounded with a spear, “offered to Odin, myself to myself”. He looks down and takes up the runes.",
+    "told": "Hávamál, in the Poetic Edda",
+    "k": "documented",
+    "s": [
+     "The Poetic Edda, translated by H. A. Bellows",
+     "https://www.gutenberg.org/ebooks/73533"
+    ]
+   },
+   {
+    "n": "The mead of poetry",
+    "t": "The giant Suttung keeps the mead that makes people poets, and his daughter Gunnlod guards it. Odin wins it for the gods.",
+    "told": "Snorri’s Prose Edda, in the part on the language of poetry",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/odin-1.jpg",
+    "cap": "A gold disc from Funen: a great head over a horse, with a bird. Usually read as Odin or a king in his likeness",
+    "date": "5th century CE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Bracteate_from_Funen,_Denmark_(DR_BR42).jpg",
+    "by": "Bloodofox, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/odin-2.jpg",
+    "cap": "A rider with a spear and two birds, on a helmet from Vendel in Sweden",
+    "date": "about the 7th century CE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Del_av_hj%C3%A4lm_vendel_vendeltid_m%C3%B6jligen_oden.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/odin-3.jpg",
+    "cap": "An eight-legged horse with its rider, on a picture stone from Tjängvide. Perhaps Odin on Sleipnir",
+    "date": "8th to 11th century CE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Tj%C3%A4ngvide_bildsten_-_Historiska_museet_-_108203_HST_-_14081_(cropped).jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC BY 4.0",
+    "lu": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "src": "gods-img/odin-4.jpg",
+    "cap": "A silver figure on a throne with two birds, from Lejre. The clothes look like a woman’s, so some see a goddess",
+    "date": "about 900 to 1000 CE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Odin_fra_Lejre_(8423840948).jpg",
+    "by": "Nationalmuseet - The National Museum of Denmark from Denmark, Wikimedia Commons",
+    "lic": "CC BY-SA 2.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   {
+    "src": "gods-img/odin-5.jpg",
+    "cap": "A man with a bird on his shoulder and his foot in the mouth of a wolf, on the Ledberg stone. Perhaps Odin’s death",
+    "date": "11th century CE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Ledbergsstenen_2.jpg",
+    "by": "Håkan Svensson (Xauxa), Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "lu": "https://creativecommons.org/licenses/by/2.5"
+   },
+   {
+    "src": "gods-img/odin-6.jpg",
+    "cap": "Odin as a wanderer, by Georg von Rosen",
+    "date": "1886",
+    "page": "https://commons.wikimedia.org/wiki/File:Georg_von_Rosen_-_Oden_som_vandringsman,_1886_(Odin,_the_Wanderer).jpg",
+    "by": "Georg von Rosen, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/odin-9.jpg",
+    "cap": "A small figure lies on an altar under a great bird, and a man hangs from a tree. Stora Hammars, Gotland. Perhaps an offering to Odin",
+    "date": "Viking Age",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Sacrificial_scene_on_Hammars_(II).png",
+    "by": "Sacrificial_scene_on_Hammars_(I).JPG: Berig derivative work: The Man i, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/odin-10.jpg",
+    "cap": "Odin with his ravens, from an Icelandic manuscript",
+    "date": "18th century",
+    "page": "https://commons.wikimedia.org/wiki/File:Odin_hrafnar.jpg",
+    "by": "user:Ranveig, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "thor": {
+  "temples": [
+   {
+    "n": "Uppsala, in Sweden",
+    "w": "described about 1075",
+    "t": "Thor sat in the middle, as the mightiest of the three gods. Adam compares him to Jupiter.",
+    "k": "documented",
+    "s": [
+     "Adam of Bremen, chapters 26 and 27 (Canadian Mysteries)",
+     "https://canadianmysteries.ca/sites/vinland/vikinglife/religion/4117en.html"
+    ],
+    "img": [
+     {
+      "src": "gods-img/thor-4.jpg",
+      "cap": "The church at Old Uppsala, near the place where the temple is thought to have stood",
+      "page": "https://commons.wikimedia.org/wiki/File:Gamla_uppsala_kyrka.jpg",
+      "by": "Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+     }
+    ]
+   },
+   {
+    "n": "Hofstadir, in western Iceland",
+    "w": "late 9th century CE",
+    "t": "The saga tells how Thorolf took down his temple of Thor in Norway and threw its high-seat posts into the sea. Where they came ashore he built a new temple. The saga was written much later.",
+    "k": "conventional",
+    "s": [
+     "Eyrbyggja saga (Icelandic Saga Database)",
+     "https://sagadb.org/eyrbyggja_saga.en"
+    ]
+   },
+   {
+    "n": "Mære, in Norway",
+    "w": "to about 1022 CE",
+    "t": "A chief place of worship for all of Trøndelag. Small gold plates with figures were found in the remains of older buildings under the church. The gods of the place are not named there.",
+    "k": "conventional",
+    "s": [
+     "Mære kirke (Store norske leksikon)",
+     "https://snl.no/M%C3%A6re_kirke"
+    ],
+    "img": [
+     {
+      "src": "gods-img/thor-5.jpg",
+      "cap": "The church at Mære, built over the older buildings",
+      "date": "12th century",
+      "page": "https://commons.wikimedia.org/wiki/File:M%C3%A6re_kirke.jpg",
+      "by": "Wikimedia Commons",
+      "lic": "CC BY-SA 2.5",
+      "lu": "https://creativecommons.org/licenses/by-sa/2.5"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "In times of plague and hunger the people of Uppsala sacrificed to Thor.",
+    "k": "documented",
+    "s": [
+     "Adam of Bremen, chapters 26 and 27 (Canadian Mysteries)",
+     "https://canadianmysteries.ca/sites/vinland/vikinglife/religion/4117en.html"
+    ]
+   },
+   {
+    "t": "People wore small hammers on a chain. About a thousand have been found.",
+    "k": "documented",
+    "s": [
+     "Thor (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Thor"
+    ]
+   },
+   {
+    "t": "The sign of his hammer was made over the cup before drinking.",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Heimskringla",
+     "https://www.gutenberg.org/ebooks/598"
+    ]
+   },
+   {
+    "t": "The temple in the saga had a ring on its altar for swearing oaths, and a bowl for the blood of the animals. The blood was sprinkled with a rod.",
+    "k": "conventional",
+    "s": [
+     "Eyrbyggja saga (Icelandic Saga Database)",
+     "https://sagadb.org/eyrbyggja_saga.en"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Fishing for the serpent",
+    "t": "Thor rows out with the giant Hymir and baits his hook with the head of an ox. The serpent that lies around the world takes it.",
+    "told": "Snorri’s Prose Edda, about 1220",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "n": "Thor as the bride",
+    "t": "The giant Thrym steals the hammer and wants Freyja for it. Thor goes in her place, dressed as the bride.",
+    "told": "Thrymskvida, in the Poetic Edda",
+    "k": "documented",
+    "s": [
+     "The Poetic Edda, translated by H. A. Bellows",
+     "https://www.gutenberg.org/ebooks/73533"
+    ]
+   },
+   {
+    "n": "The short handle",
+    "t": "Loki has bet his head that the dwarfs cannot make fine enough treasures. While they forge the hammer, a fly stings the dwarf at the bellows. The handle comes out a little short, but the gods judge the hammer the best of all the treasures.",
+    "told": "Snorri’s Prose Edda, in the part on the language of poetry",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/thor-1.jpg",
+    "cap": "A seated figure holding a hammer, or his own beard. From Eyrarland, Iceland",
+    "date": "about 1000 CE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Reykjavik_-_Thor-Figur_1.jpg",
+    "by": "Wolfgang Sauber, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/thor-2.jpg",
+    "cap": "Thor enthroned between two other gods, by Olaus Magnus",
+    "date": "1555",
+    "page": "https://commons.wikimedia.org/wiki/File:Olaus_Magnus_-_On_the_three_Main_Gods_of_the_Geats.jpg",
+    "by": "Olaus Magnus, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/thor-3.jpg",
+    "cap": "Thor’s Fight with the Giants, by Mårten Eskil Winge",
+    "date": "1872",
+    "page": "https://commons.wikimedia.org/wiki/File:M%C3%A5rten_Eskil_Winge_-_Tor%27s_Fight_with_the_Giants_-_Google_Art_Project.jpg",
+    "by": "Mårten Eskil Winge, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/thor-6.jpg",
+    "cap": "A silver hammer from Skåne, Sweden",
+    "date": "Viking Age",
+    "page": "https://commons.wikimedia.org/wiki/File:Claes_Kurck_Sk%C3%A5ne_hammer_-_HST_DIG55488_original_(cropped).jpg",
+    "by": "Ola Myrin, Statens historiska museum/SHM, Wikimedia Commons",
+    "lic": "CC BY 4.0",
+    "lu": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "src": "gods-img/thor-7.jpg",
+    "cap": "A small hammer of amber",
+    "date": "Viking Age",
+    "page": "https://commons.wikimedia.org/wiki/File:Torshammare_av_b%C3%A4rnsten.jpg",
+    "by": "Historiska museet, Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "lu": "https://creativecommons.org/licenses/by/2.5"
+   },
+   {
+    "src": "gods-img/thor-8.jpg",
+    "cap": "A copper plate from Kvinneby, Öland, with runes that ask Thor for protection",
+    "date": "11th century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Kvinneby_amulet_A_-_HST_DIG55036_original.jpg",
+    "by": "Ola Myrin, Statens historiska museum, Wikimedia Commons",
+    "lic": "CC BY 4.0",
+    "lu": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/thor-9.jpg",
+    "cap": "Thor fishing for the serpent, on the stone at Altuna, Sweden. His foot has gone through the boat",
+    "date": "11th century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:U1161_Altunastenen_Tors_fiskaf%C3%A4nge_2.jpg",
+    "by": "Gunnar Creutz, Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   },
+   {
+    "src": "gods-img/thor-10.jpg",
+    "cap": "A fishing scene on a stone at Gosforth, England, drawn in the 19th century",
+    "date": "10th century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Gosforth_fishing.jpg",
+    "by": "The original artist who made the Gosforth Cross is unknown. Reproducti, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "frigg": {
+  "temples": [
+   {
+    "n": "No temple known",
+    "w": "",
+    "t": "No temple of hers is known from the sources read here. Some place names in Norway and Sweden have been read as hers, which is debated.",
+    "k": "theoretical",
+    "s": [
+     [
+      "Nyman, Sacral place-names in Norway and Sweden (2022, in Swedish)",
+      "https://publicera.kb.se/nob/article/download/23173/18907/50560"
+     ],
+     [
+      "Frigg (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Frigg"
+     ]
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "A healing charm written down in Merseburg in the 10th century names her as Frija. She sings over a horse’s hurt foot, together with Wodan.",
+    "k": "documented",
+    "s": [
+     [
+      "The Merseburg Incantations, translated by D. L. Ashliman",
+      "https://sites.pitt.edu/~dash/merseburg.html"
+     ],
+     [
+      "Frigg (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Frigg"
+     ]
+    ]
+   },
+   {
+    "t": "Friday is named after her. It took the place of the Roman day of Venus.",
+    "k": "conventional",
+    "s": [
+     [
+      "Frigg (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Frigg"
+     ],
+     [
+      "Odin, Tor and the other Norse gods (National Museum of Denmark)",
+      "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-late-iron-age/iron-age-gods/odin-tor-and-the-other-norse-gods/"
+     ]
+    ]
+   },
+   {
+    "t": "The Langobards told that their first mothers prayed to her for victory.",
+    "k": "documented",
+    "s": [
+     "Paul the Deacon, History of the Langobards, book 1",
+     "https://elfinspell.com/MedievalMatter/PaultheDeacon-PaulusDiaconus/HistoryOfTheLangobards/PaulTheDeacon-Book1.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The oath of all things",
+    "t": "Baldr dreams of danger. Frigg asks fire, water, iron, stones, animals and sicknesses to swear not to harm him. She leaves out the mistletoe, because it seems too young.",
+    "told": "Snorri’s Prose Edda, about 1220",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "n": "The long-beards",
+    "t": "Wotan has promised victory to those he sees first at sunrise. Frea tells the women of the Winnili to tie their hair like beards and stand where he will look. He asks who these long-beards are, and she says he must now give them the victory.",
+    "told": "Paul the Deacon, 8th century",
+    "k": "documented",
+    "s": [
+     "Paul the Deacon, History of the Langobards, book 1",
+     "https://elfinspell.com/MedievalMatter/PaultheDeacon-PaulusDiaconus/HistoryOfTheLangobards/PaulTheDeacon-Book1.html"
+    ]
+   },
+   {
+    "n": "She knows but does not tell",
+    "t": "Frigg knows the fate of everyone, but she does not speak of it.",
+    "told": "Snorri’s Prose Edda, about 1220, and Lokasenna, in the Poetic Edda",
+    "k": "documented",
+    "s": [
+     [
+      "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+      "https://www.gutenberg.org/ebooks/18947"
+     ],
+     [
+      "The Poetic Edda, translated by H. A. Bellows",
+      "https://www.gutenberg.org/ebooks/73533"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/frigg-1.jpg",
+    "cap": "Frigg and her servant Fulla, by Ludwig Pietsch",
+    "date": "19th century",
+    "page": "https://commons.wikimedia.org/wiki/File:Frigg_and_Fulla_1874.jpg",
+    "by": "Ludwig Pietsch (1824-1911), Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/frigg-2.jpg",
+    "cap": "The Merseburg charms, where she is named Frija",
+    "date": "10th century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Merseburger_Zauberspr%C3%BCche.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/frigg-3.jpg",
+    "cap": "Frigg with the dead Baldr, by Lorenz Frølich",
+    "date": "1895",
+    "page": "https://commons.wikimedia.org/wiki/File:Baldr%27s_Death_by_Fr%C3%B8lich.jpg",
+    "by": "Lorenz Frølich, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "freyja": {
+  "temples": [
+   {
+    "n": "Places with her name",
+    "w": "",
+    "t": "Many names in Norway and Sweden have been read as “Freyja’s temple” or “Freyja’s grove”. Some scholars doubt nearly all of them.",
+    "k": "theoretical",
+    "s": [
+     [
+      "Freyja (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Freyja"
+     ],
+     [
+      "Nyman, Sacral place-names in Norway and Sweden (2022, in Swedish)",
+      "https://publicera.kb.se/nob/article/download/23173/18907/50560"
+     ]
+    ]
+   },
+   {
+    "n": "Lade, in Norway",
+    "w": "10th century CE",
+    "t": "In this translation of the saga, the cup at the feasts of Lade is drunk to Njord and Freyja for peace and a good season. Others read Freyr here.",
+    "k": "theoretical",
+    "s": [
+     [
+      "Snorri Sturluson, Heimskringla",
+      "https://www.gutenberg.org/ebooks/598"
+     ],
+     [
+      "Njörðr (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Nj%C3%B6r%C3%B0r"
+     ]
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Snorri says it is good to call on her in matters of love.",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "t": "In a saga, a grieving woman says she will eat no supper until she eats with Freyja. She means that she wants to die.",
+    "k": "documented",
+    "s": [
+     "Egils saga (Icelandic Saga Database)",
+     "https://sagadb.org/egils_saga.en"
+    ]
+   },
+   {
+    "t": "The carved wagon in the Oseberg ship grave has cats on it. It may have carried an image of the goddess, or belonged to a woman who served her.",
+    "k": "theoretical",
+    "s": [
+     "Human sacrifices? (National Museum of Denmark)",
+     "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/human-sacrifices/"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Tears of gold",
+    "t": "Her husband Od goes far away. She weeps red gold, and travels among many peoples looking for him.",
+    "told": "Snorri’s Prose Edda, about 1220",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "n": "Half of the slain",
+    "t": "When she rides to battle, half of the dead are hers and the other half are Odin’s.",
+    "told": "Snorri’s Prose Edda, about 1220",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "n": "The necklace bursts",
+    "t": "Asked to marry the giant Thrym, she snorts with anger. The hall shakes and her great necklace breaks.",
+    "told": "Thrymskvida, in the Poetic Edda",
+    "k": "documented",
+    "s": [
+     "The Poetic Edda, translated by H. A. Bellows",
+     "https://www.gutenberg.org/ebooks/73533"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/freyja-1.jpg",
+    "cap": "A silver pendant from Aska, Sweden: a woman with a great necklace. Thought to be Freyja",
+    "date": "Viking Age",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Pendant_(6880384805).jpg",
+    "by": "The Swedish History Museum, Stockholm from Sweden, Wikimedia Commons",
+    "lic": "CC BY 2.0",
+    "lu": "https://creativecommons.org/licenses/by/2.0"
+   },
+   {
+    "src": "gods-img/freyja-2.jpg",
+    "cap": "Freyja and the necklace, by James Doyle Penrose",
+    "date": "1890",
+    "page": "https://commons.wikimedia.org/wiki/File:Freyja_and_the_Necklace_by_James_Doyle_Penrose,_1890.jpg",
+    "by": "James Doyle Penrose (1862-1932), Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/freyja-3.jpg",
+    "cap": "Freyja, by John Bauer",
+    "date": "1905",
+    "page": "https://commons.wikimedia.org/wiki/File:John_Bauer-Freja.jpg",
+    "by": "John Bauer, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/freyja-4.jpg",
+    "cap": "The carved wagon from the Oseberg ship grave, Norway",
+    "date": "before 834 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Fra_Osebergfunnet_-_no-nb_digifoto_20150217_00188_NB_MIT_FNR_16730.jpg",
+    "by": "Jac Brun, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/freyja-5.jpg",
+    "cap": "Things from the grave of a seeress on Öland, with an iron staff",
+    "date": "Viking Age",
+    "page": "https://commons.wikimedia.org/wiki/File:Finds_from_a_priestess%27_grave.jpg",
+    "by": "Berig, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "mimg": []
+ },
+ "freyr": {
+  "temples": [
+   {
+    "n": "Uppsala, in Sweden",
+    "w": "described about 1075",
+    "t": "His statue stood beside those of Thor and Odin, and showed him with a great phallus.",
+    "k": "documented",
+    "s": [
+     "Adam of Bremen, chapters 26 and 27 (Canadian Mysteries)",
+     "https://canadianmysteries.ca/sites/vinland/vikinglife/religion/4117en.html"
+    ],
+    "img": [
+     {
+      "src": "gods-img/freyr-3.jpg",
+      "cap": "Inside the church at Old Uppsala",
+      "page": "https://commons.wikimedia.org/wiki/File:Gamla_Uppsala_kyrka-Nave.jpg",
+      "by": "Håkan Svensson Xauxa, Wikimedia Commons",
+      "lic": "CC BY 3.0",
+      "lu": "https://creativecommons.org/licenses/by/3.0"
+     }
+    ]
+   },
+   {
+    "n": "Frösön, “Freyr’s island”, in Sweden",
+    "w": "10th century CE",
+    "t": "Under the altar of the church lay the stump of a birch and a great many animal bones, many from bears. It was probably a holy tree.",
+    "k": "conventional",
+    "s": [
+     "Sundqvist, The Temple, the Tree, and the Well (Harvard CHS)",
+     "https://www-current.chs.harvard.edu/chapter/olof-sundqvist-the-temple-the-tree-and-the-well-a-topos-or-cosmic-symbolism-at-cultic-sites-in-pre-christian-northern-europe"
+    ]
+   },
+   {
+    "n": "Adalbol, in Iceland",
+    "w": "10th century CE",
+    "t": "The saga says that Hrafnkel built a great temple here and loved Freyr above all gods.",
+    "k": "conventional",
+    "s": [
+     "Hrafnkels saga (Icelandic Saga Database)",
+     "https://sagadb.org/hrafnkels_saga_freysgoda.en"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At weddings the people of Uppsala sacrificed to him.",
+    "k": "documented",
+    "s": [
+     "Adam of Bremen, chapters 26 and 27 (Canadian Mysteries)",
+     "https://canadianmysteries.ca/sites/vinland/vikinglife/religion/4117en.html"
+    ]
+   },
+   {
+    "t": "It was good to call on him for harvests and peace.",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "t": "Hrafnkel gave him half of everything he had, and half of his best horse. He swore to kill anyone who rode it.",
+    "k": "conventional",
+    "s": [
+     "Hrafnkels saga (Icelandic Saga Database)",
+     "https://sagadb.org/hrafnkels_saga_freysgoda.en"
+    ]
+   },
+   {
+    "t": "Saxo Grammaticus writes that a yearly sacrifice of dark victims to him was called Frøblod.",
+    "k": "documented",
+    "s": [
+     "Saxo Grammaticus, The Danish History",
+     "https://www.gutenberg.org/ebooks/1150"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Freyr and Gerd",
+    "t": "He sits in Odin’s high seat and sees the giant’s daughter Gerd, whose arms light up the sea and sky. He gives his sword to his servant, who rides to win her for him.",
+    "told": "Snorri’s Prose Edda, about 1220, and Skírnismál in the Poetic Edda",
+    "k": "documented",
+    "s": [
+     [
+      "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+      "https://www.gutenberg.org/ebooks/18947"
+     ],
+     [
+      "The Poetic Edda, translated by H. A. Bellows",
+      "https://www.gutenberg.org/ebooks/73533"
+     ]
+    ]
+   },
+   {
+    "n": "Without his sword",
+    "t": "At the end of the world he must fight without it.",
+    "told": "Snorri’s Prose Edda, about 1220",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "n": "The ship and the boar",
+    "t": "The dwarfs make him a ship that folds up like a cloth, and a boar with golden bristles that shine in the dark.",
+    "told": "Snorri’s Prose Edda, in the part on the language of poetry",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/freyr-1.jpg",
+    "cap": "A small bronze figure from Rällinge, Sweden. Usually taken to be Freyr",
+    "date": "about 1000 CE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Frejstatyett_fr%C3%A5n_R%C3%A4llinge_SHM_14232-1.jpg",
+    "by": "Gabriel Hildebrand, Statens historiska museum., Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "lu": "https://creativecommons.org/licenses/by/2.5"
+   },
+   {
+    "src": "gods-img/freyr-2.jpg",
+    "cap": "The same figure from behind",
+    "date": "about 1000 CE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Frejstatyett_fr%C3%A5n_R%C3%A4llinge_SHM_14232-2.jpg",
+    "by": "Gabriel Hildebrand, Statens historiska museum., Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "lu": "https://creativecommons.org/licenses/by/2.5"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/freyr-4.jpg",
+    "cap": "A man and a woman embracing, on a small gold plate. Some see Freyr and Gerd",
+    "date": "about the 7th century CE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Guldgubbe.jpg",
+    "by": "The historical Museum (Historiska museet), Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "lu": "https://creativecommons.org/licenses/by/2.5"
+   }
+  ]
+ },
+ "njord": {
+  "temples": [
+   {
+    "n": "The holy grove of Nerthus",
+    "w": "1st century CE",
+    "t": "Tacitus tells of a grove on an island in the ocean, with the wagon of a goddess, Nerthus. Her name is the same as Njord’s. How the two belong together is not known.",
+    "k": "theoretical",
+    "s": [
+     [
+      "Tacitus, Germania",
+      "https://www.gutenberg.org/ebooks/7524"
+     ],
+     [
+      "Nyman, Sacral place-names in Norway and Sweden (2022, in Swedish)",
+      "https://publicera.kb.se/nob/article/download/23173/18907/50560"
+     ]
+    ]
+   },
+   {
+    "n": "Places with his name",
+    "w": "",
+    "t": "Several place names in Sweden and Norway hold his name, some of them with a word for a holy place. Some may belong to a goddess of the same name.",
+    "k": "conventional",
+    "s": [
+     [
+      "Njörðr (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Nj%C3%B6r%C3%B0r"
+     ],
+     [
+      "Nyman, Sacral place-names in Norway and Sweden (2022, in Swedish)",
+      "https://publicera.kb.se/nob/article/download/23173/18907/50560"
+     ]
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Seafarers and fishermen called on him.",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "t": "At the feasts in Trondheim a cup was drunk to him for peace and a good season.",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Heimskringla",
+     "https://www.gutenberg.org/ebooks/598"
+    ]
+   },
+   {
+    "t": "A priest led the wagon of Nerthus among the peoples, drawn by cows. No one went to war while she was there. Afterwards she was washed in a lake, and the slaves who washed her were drowned in it.",
+    "k": "documented",
+    "s": [
+     "Tacitus, Germania",
+     "https://www.gutenberg.org/ebooks/7524"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The mountains and the sea",
+    "t": "Njord and Skadi try to share their homes. He cannot bear the howling of the wolves, and she cannot sleep for the cry of the gulls. They part.",
+    "told": "Snorri’s Prose Edda, about 1220",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "n": "The hostage",
+    "t": "After the war between the two families of gods, the Vanir send him to live with the Æsir as a pledge of peace.",
+    "told": "Snorri’s Prose Edda, about 1220",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/njord-1.jpg",
+    "cap": "Njord in an Icelandic manuscript",
+    "date": "17th century",
+    "page": "https://commons.wikimedia.org/wiki/File:AM_738_4to,_36r,_BW_Nj%C3%B6r%C3%B0r.jpeg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/njord-2.jpg",
+    "cap": "A wagon left as an offering in the bog at Dejbjerg, Denmark. It is often compared with the wagon of Nerthus",
+    "date": "Iron Age",
+    "page": "https://commons.wikimedia.org/wiki/File:Dejbjergvognen_DO-621_original.jpg",
+    "by": "Lennart Larsen, Nationalmuseet, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/njord-3.jpg",
+    "cap": "Skadi longs for the mountains, by W. G. Collingwood",
+    "date": "1908",
+    "page": "https://commons.wikimedia.org/wiki/File:Skadi%27s_longing_for_the_Mountains.jpg",
+    "by": "W.G. Collingwood (1854 - 1932), Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "loki": {
+  "temples": [
+   {
+    "n": "No temple known",
+    "w": "",
+    "t": "Nothing shows that he was worshipped. He is known from stories.",
+    "k": "conventional",
+    "s": [
+     "Loki (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Loki"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "No prayer or offering to Loki is known from any source.",
+    "k": "conventional",
+    "s": [
+     "Loki (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Loki"
+    ]
+   },
+   {
+    "t": "A stone from Snaptun held the bellows of a smith’s fire. The face on it has lips with marks of stitches, so it is taken to be Loki.",
+    "k": "conventional",
+    "s": [
+     "Gestsson, The Snaptun stone (Kuml, 1961)",
+     "https://tidsskrift.dk/kuml/article/view/103347"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The mother of Sleipnir",
+    "t": "A giant is building a wall for the gods, with the help of his horse. Loki turns himself into a mare and draws the horse away. Later he gives birth to the eight-legged Sleipnir.",
+    "told": "Snorri’s Prose Edda, about 1220",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "n": "The sewn lips",
+    "t": "Loki bets his head against the dwarfs and loses. He says they may have the head but not the neck. So they sew his lips together.",
+    "told": "Snorri’s Prose Edda, in the part on the language of poetry",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "n": "The binding",
+    "t": "After Baldr’s death he hides as a salmon, and Thor catches him by the tail. The gods bind him under a snake that drips venom. His wife Sigyn holds a bowl over his face.",
+    "told": "Snorri’s Prose Edda, about 1220",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/loki-1.jpg",
+    "cap": "A face with marks across the lips, on the smith’s stone from Snaptun, Denmark",
+    "date": "about 1000 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Lokistone.jpg",
+    "by": "Bloodofox, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/loki-2.jpg",
+    "cap": "Loki with a net, from an Icelandic manuscript",
+    "date": "18th century",
+    "page": "https://commons.wikimedia.org/wiki/File:Processed_SAM_loki.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/loki-3.jpg",
+    "cap": "A bound figure with horns on a stone at Kirkby Stephen, England. Perhaps Loki, perhaps the devil",
+    "date": "10th century CE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Kirkby_Stephen_Stone_by_Petersen.jpg",
+    "by": "Engraving by Julius Magnus Petersen (4 Sep 1827–1 Feb 1917)., Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/loki-4.jpg",
+    "cap": "A woman holds a bowl over a bound man, on the cross at Gosforth, England. Usually read as Sigyn and Loki",
+    "date": "10th century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Gosforth_Cross_Loki_and_Sigyn.jpg",
+    "by": "The original artist who made the Gosforth Cross is unknown. Reproducti, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/loki-5.jpg",
+    "cap": "Loki and Sigyn, by Mårten Eskil Winge",
+    "date": "1890",
+    "page": "https://commons.wikimedia.org/wiki/File:Loki,_by_M%C3%A5rten_Eskil_Winge_1890.jpg",
+    "by": "Mårten Eskil Winge, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "tyr": {
+  "temples": [
+   {
+    "n": "Tissø, “Tyr’s lake”, in Denmark",
+    "w": "Iron Age and Viking Age",
+    "t": "Weapons and jewellery were put into the lake as gifts to the gods. Close to a great hall stood a small fenced building that was probably used for worship.",
+    "k": "conventional",
+    "s": [
+     [
+      "Sacrifices to the Norse god Tyr? (National Museum of Denmark)",
+      "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-magnate-dynasty-at-tissoe/sacrifices-to-the-norse-god-tyr/"
+     ],
+     [
+      "The Viking blót sacrifices (National Museum of Denmark)",
+      "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-viking-blot-sacrifices"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/tyr-3.jpg",
+      "cap": "Weapons and tools found at Tissø",
+      "date": "Iron Age or Viking Age",
+      "page": "https://commons.wikimedia.org/wiki/File:Tiss%C3%B8fynd_3.JPG",
+      "by": "Västgöten, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   },
+   {
+    "n": "Housesteads, on Hadrian’s Wall in Britain",
+    "w": "3rd century CE",
+    "t": "Germanic soldiers set up pillars here to “Mars Thincsus” and two goddesses, for a small shrine. This Mars is often taken to be Tyr.",
+    "k": "theoretical",
+    "s": [
+     [
+      "RIB 1593 (Roman Inscriptions of Britain)",
+      "https://romaninscriptionsofbritain.org/inscriptions/1593"
+     ],
+     [
+      "Týr (Wikipedia)",
+      "https://en.wikipedia.org/wiki/T%C3%BDr"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/tyr-4.jpg",
+      "cap": "Housesteads Roman fort from the air",
+      "page": "https://commons.wikimedia.org/wiki/File:Housesteads_Roman_Fort_aerial.jpg",
+      "by": "Lieven Smits, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     },
+     {
+      "src": "gods-img/tyr-5.jpg",
+      "cap": "The pillar to Mars Thincsus",
+      "date": "3rd century CE",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_Thingsus,_Beda_and_Fimmilena_altar,_Housesteads.jpg",
+      "by": "Artist unknown., Wikimedia Commons",
+      "lic": "Public domain"
+     }
+    ]
+   },
+   {
+    "n": "Places with his name",
+    "w": "",
+    "t": "Several places in Denmark carry his name, such as Tislund, “Tyr’s grove”, and Tyrseng in Jutland. Tysnes in Norway is thought to be another.",
+    "k": "documented",
+    "s": [
+     [
+      "The Viking blót sacrifices (National Museum of Denmark)",
+      "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-viking-blot-sacrifices"
+     ],
+     [
+      "Týr (Wikipedia)",
+      "https://en.wikipedia.org/wiki/T%C3%BDr"
+     ]
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Warriors called on him, because he gives victory in war.",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "t": "Weapons were given to the lake that has his name.",
+    "k": "conventional",
+    "s": [
+     "The Viking blót sacrifices (National Museum of Denmark)",
+     "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-viking-blot-sacrifices"
+    ]
+   },
+   {
+    "t": "Tuesday is named after him.",
+    "k": "documented",
+    "s": [
+     "The old religion (National Museum of Denmark)",
+     "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-old-religion"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The hand in the wolf’s mouth",
+    "t": "The wolf Fenrir will let himself be tied only if one of the gods puts a hand in his mouth. Tyr does it. When the wolf finds that he cannot get free, he bites the hand off.",
+    "told": "Snorri’s Prose Edda, about 1220",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "n": "The kettle of Hymir",
+    "t": "The gods need a huge kettle to brew ale. Tyr knows that the giant Hymir has one, and goes with Thor to get it. Here Hymir is his father.",
+    "told": "Hymiskvida, in the Poetic Edda",
+    "k": "documented",
+    "s": [
+     "The Poetic Edda, translated by H. A. Bellows",
+     "https://www.gutenberg.org/ebooks/73533"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/tyr-1.jpg",
+    "cap": "A figure whose hand is bitten by an animal, on a gold disc from Trollhättan, Sweden",
+    "date": "5th to 6th century CE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Trollh%C3%A4ttanbrakteaten_obverse.jpg",
+    "by": "Statens historiska museum, Wikimedia Commons",
+    "lic": "CC BY 4.0",
+    "lu": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "src": "gods-img/tyr-2.jpg",
+    "cap": "Tyr in an Icelandic manuscript",
+    "date": "17th to 18th century",
+    "page": "https://commons.wikimedia.org/wiki/File:IB_299_4to_Tyr.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/tyr-6.jpg",
+    "cap": "The wolf bites off Tyr’s hand, from an Icelandic manuscript",
+    "date": "18th century",
+    "page": "https://commons.wikimedia.org/wiki/File:S%C3%81M_66,_78v,_Fenrir_and_T%C3%BDr.jpg",
+    "by": "Jakob Sigurðsson[2], Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "baldr": {
+  "temples": [
+   {
+    "n": "Places with his name",
+    "w": "",
+    "t": "A few names, such as Balsnes in Norway, are thought to hold his name. No temple is known.",
+    "k": "conventional",
+    "s": [
+     "Nyman, Sacral place-names in Norway and Sweden (2022, in Swedish)",
+     "https://publicera.kb.se/nob/article/download/23173/18907/50560"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "The charm from Merseburg tells how the gods healed the foot of “Balder’s foal”. It may mean this god, or it may only mean “lord”.",
+    "k": "theoretical",
+    "s": [
+     [
+      "The Merseburg Incantations, translated by D. L. Ashliman",
+      "https://sites.pitt.edu/~dash/merseburg.html"
+     ],
+     [
+      "Baldr (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Baldr"
+     ]
+    ]
+   },
+   {
+    "t": "Gold discs from Bornholm and Zealand, worn as jewellery, seem to show him struck by the mistletoe.",
+    "k": "conventional",
+    "s": [
+     "Odin, Tor and the other Norse gods (National Museum of Denmark)",
+     "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-late-iron-age/iron-age-gods/odin-tor-and-the-other-norse-gods/"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The death of Baldr",
+    "t": "Nothing can hurt him, so the gods throw things at him in play. Loki puts the mistletoe in the hand of the blind Hod and guides his aim. Baldr falls dead.",
+    "told": "Snorri’s Prose Edda, about 1220",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "n": "Weep him out of Hel",
+    "t": "Hel will let him go if all things weep for him. All do, except one giantess in a cave. It was thought that she was Loki.",
+    "told": "Snorri’s Prose Edda, about 1220",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "n": "Another Baldr",
+    "t": "In Saxo’s Danish story he is a fighter who loves the same woman as Hother. Hother stabs him, and he dies three days later.",
+    "told": "Saxo Grammaticus, about 1200",
+    "k": "documented",
+    "s": [
+     "Saxo Grammaticus, The Danish History",
+     "https://www.gutenberg.org/ebooks/1150"
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [
+   {
+    "src": "gods-img/baldr-2.jpg",
+    "cap": "The page of the Merseburg charms in its book",
+    "date": "10th century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Merseburger_Zauberspr%C3%BCche_-_Handschrift.jpg",
+    "by": "Unknown scribe, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/baldr-1.jpg",
+    "cap": "Blind Hod shoots Baldr, from an Icelandic manuscript",
+    "date": "18th century",
+    "page": "https://commons.wikimedia.org/wiki/File:S%C3%81M_66,_75v,_death_of_Baldr.jpg",
+    "by": "Jakob Sigurðsson[2], Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "heimdall": {
+  "temples": [
+   {
+    "n": "No temple known",
+    "w": "",
+    "t": "No temple of his is known from the sources read here. In the stories he lives at Himinbjorg, near the rainbow bridge.",
+    "k": "conventional",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "A lead spindle weight from Saltfleetby in England has runes that seem to ask Odin, Heimdall and a third figure for help. The reading is not certain.",
+    "k": "theoretical",
+    "s": [
+     "Heimdall (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Heimdall"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The horn",
+    "t": "He guards the bridge of the gods and needs less sleep than a bird. At the end of the world he stands up and blows his horn.",
+    "told": "Snorri’s Prose Edda, about 1220",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "n": "The fight for the necklace",
+    "t": "An old poem hints that he and Loki fought for Freyja’s necklace in the shape of seals. The poem is not whole.",
+    "told": "Húsdrápa, 10th century, and Snorri",
+    "k": "conventional",
+    "s": [
+     [
+      "Heimdall (Store norske leksikon)",
+      "https://snl.no/Heimdall"
+     ],
+     [
+      "Heimdall (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Heimdall"
+     ]
+    ]
+   },
+   {
+    "n": "Ríg",
+    "t": "A god named Ríg visits three homes, and from him come the slave, the farmer and the noble. The opening of the poem says he is Heimdall. The translator doubts it.",
+    "told": "Rígsthula, in the Poetic Edda",
+    "k": "conventional",
+    "s": [
+     "The Poetic Edda, translated by H. A. Bellows",
+     "https://www.gutenberg.org/ebooks/73533"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/heimdall-1.jpg",
+    "cap": "A man with a horn before two monsters, on the cross at Gosforth, England",
+    "date": "10th century CE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Gosforth_Cross_monsters.jpg",
+    "by": "The original artist who made the Gosforth Cross is unknown. Reproducti, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/heimdall-2.jpg",
+    "cap": "The cross at Gosforth",
+    "date": "10th century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Gosforth_cross_from_the_NW.jpg",
+    "by": "Dougsim, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/heimdall-3.jpg",
+    "cap": "The spindle weight from Saltfleetby, England",
+    "date": "10th to 12th century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Saltfleetby_spindle_whorl.jpg",
+    "by": "Portable Antiquities Scheme from London, England, Wikimedia Commons",
+    "lic": "CC BY 2.0",
+    "lu": "https://creativecommons.org/licenses/by/2.0"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/heimdall-4.jpg",
+    "cap": "Ríg as a guest in the first home, by W. G. Collingwood",
+    "date": "1908",
+    "page": "https://commons.wikimedia.org/wiki/File:Rig_in_Great-grandfather%27s_Cottage.jpg",
+    "by": "W.G. Collingwood (1854 - 1932), Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "skadi": {
+  "temples": [
+   {
+    "n": "Places that may have her name",
+    "w": "",
+    "t": "Names such as Skedevi, in central Sweden and around the Oslo fjord, may mean “Skadi’s holy place”. Other explanations are just as possible.",
+    "k": "theoretical",
+    "s": [
+     "Vermeyden and Quak, Skadi (Van Ægir tot Ymir, in Dutch)",
+     "https://dbnl.org/tekst/verm064vana01_01/verm064vana01_01_0060.php"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "In a poem she speaks of her own holy places. This may be a memory of real worship.",
+    "k": "theoretical",
+    "s": [
+     [
+      "Vermeyden and Quak, Skadi (Van Ægir tot Ymir, in Dutch)",
+      "https://dbnl.org/tekst/verm064vana01_01/verm064vana01_01_0060.php"
+     ],
+     [
+      "The Poetic Edda, translated by H. A. Bellows",
+      "https://www.gutenberg.org/ebooks/73533"
+     ]
+    ]
+   },
+   {
+    "t": "Poets of the 9th and 10th centuries call her the goddess on skis.",
+    "k": "documented",
+    "s": [
+     "Vermeyden and Quak, Skadi (Van Ægir tot Ymir, in Dutch)",
+     "https://dbnl.org/tekst/verm064vana01_01/verm064vana01_01_0060.php"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Choosing by the feet",
+    "t": "The gods have killed her father, and she comes to Asgard armed. They offer her a husband, but she may see only the feet. She picks the most beautiful, hoping for Baldr, and gets Njord.",
+    "told": "Snorri’s Prose Edda, in the part on the language of poetry",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "n": "The laugh",
+    "t": "She also wants the gods to make her laugh, which she thinks they cannot do. Loki ties himself to a goat, and she laughs.",
+    "told": "Snorri’s Prose Edda, in the part on the language of poetry",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "n": "The snake",
+    "t": "When Loki is bound, it is Skadi who hangs the snake above his face.",
+    "told": "Snorri’s Prose Edda, about 1220",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/skadi-1.jpg",
+    "cap": "Skadi hunting in the mountains",
+    "date": "about 1900",
+    "page": "https://commons.wikimedia.org/wiki/File:Skadi_Hunting_in_the_Mountains_by_H._L._M.jpg",
+    "by": "Signed \"H. L. M.\", Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "hel": {
+  "temples": [
+   {
+    "n": "No temple known",
+    "w": "",
+    "t": "No worship of Hel is known from the sources read here. Her name is also the name of the land of the dead.",
+    "k": "conventional",
+    "s": [
+     "Hel (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Hel_(mythological_being)"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Old poets say of a dead king that he has gone to her.",
+    "k": "documented",
+    "s": [
+     "Hel (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Hel_(mythological_being)"
+    ]
+   },
+   {
+    "t": "Some think the word first meant only the grave, and that the woman came later.",
+    "k": "theoretical",
+    "s": [
+     "Hel (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Hel_(mythological_being)"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "She receives the dead",
+    "t": "Odin sends her to the cold land below, and gives her those who die of sickness or old age. Her table is named Famine and her knife Starvation.",
+    "told": "Snorri’s Prose Edda, about 1220",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "n": "The ride for Baldr",
+    "t": "Hermod rides nine nights on Odin’s horse to ask for Baldr. Hel answers that he may go home if all things weep for him.",
+    "told": "Snorri’s Prose Edda, about 1220",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/hel-1.jpg",
+    "cap": "Hel, by Johannes Gehrts",
+    "date": "1889",
+    "page": "https://commons.wikimedia.org/wiki/File:Hel_(1889)_by_Johannes_Gehrts.jpg",
+    "by": "Johannes Gehrts, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/hel-2.jpg",
+    "cap": "Hermod rides to Baldr in Hel, from an Icelandic manuscript",
+    "date": "18th century",
+    "page": "https://commons.wikimedia.org/wiki/File:Treated_NKS_hermodr.jpg",
+    "by": "Ólafur Brynjúlfsson[2], Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/hel-3.jpg",
+    "cap": "Hermod before Hel, by John Charles Dollman",
+    "date": "1909",
+    "page": "https://commons.wikimedia.org/wiki/File:Hermod_before_Hela.jpg",
+    "by": "John Charles Dollman, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "idun": {
+  "temples": [
+   {
+    "n": "No temple known",
+    "w": "",
+    "t": "No temple or place of worship is known for her.",
+    "k": "conventional",
+    "s": [
+     "Iðunn (Wikipedia)",
+     "https://en.wikipedia.org/wiki/I%C3%B0unn"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "No worship of Idun is recorded. Buckets of apples lay in the Oseberg ship grave, and some see a link between apples and the dead or the gods.",
+    "k": "theoretical",
+    "s": [
+     "Iðunn (Wikipedia)",
+     "https://en.wikipedia.org/wiki/I%C3%B0unn"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The gods grow old",
+    "t": "Loki lures her into a wood, and the giant Thjazi flies off with her in the shape of an eagle. Without her apples the gods turn grey. Loki brings her back in the shape of a nut, held in his claws.",
+    "told": "Snorri’s Prose Edda, in the part on the language of poetry, and the poem Haustlöng",
+    "k": "documented",
+    "s": [
+     [
+      "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+      "https://www.gutenberg.org/ebooks/18947"
+     ],
+     [
+      "Iðunn (Wikipedia)",
+      "https://en.wikipedia.org/wiki/I%C3%B0unn"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/idun-1.jpg",
+    "cap": "Idun, by H. W. Bissen",
+    "date": "1858",
+    "page": "https://commons.wikimedia.org/wiki/File:Ydun_(1858)_by_H._W._Bissen_-_angle.jpg",
+    "by": "Herman Wilhelm Bissen (1786-1840), Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/idun-2.jpg",
+    "cap": "Idun and Bragi, by Nils Blommér",
+    "date": "1846",
+    "page": "https://commons.wikimedia.org/wiki/File:Idunn_and_Bragi_by_Blommer.jpg",
+    "by": "Nils Blommér, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/idun-3.jpg",
+    "cap": "Loki and Idun, by John Bauer",
+    "date": "1911",
+    "page": "https://commons.wikimedia.org/wiki/File:Loki_and_Idun_-_John_Bauer.jpg",
+    "by": "John Bauer, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "sif": {
+  "temples": [
+   {
+    "n": "No temple known",
+    "w": "",
+    "t": "No temple or place of worship is known for her.",
+    "k": "conventional",
+    "s": [
+     "Sif (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Sif"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Nothing about her worship has come down to us. Some have called her a goddess of the fields, because of her golden hair. Others reject this.",
+    "k": "theoretical",
+    "s": [
+     "Sif (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Sif"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The golden hair",
+    "t": "Loki cuts off all her hair. Thor would have broken every bone in him, but he promises to bring her hair of gold from the dwarfs. It grows like real hair.",
+    "told": "Snorri’s Prose Edda, in the part on the language of poetry",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "n": "The cup for Loki",
+    "t": "At the feast of Ægir she pours mead for Loki and asks him to leave her out of his insults. He does not.",
+    "told": "Lokasenna, in the Poetic Edda",
+    "k": "documented",
+    "s": [
+     "The Poetic Edda, translated by H. A. Bellows",
+     "https://www.gutenberg.org/ebooks/73533"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/sif-1.jpg",
+    "cap": "Sif, by John Charles Dollman",
+    "date": "1909",
+    "page": "https://commons.wikimedia.org/wiki/File:Sif_by_Dollman.jpg",
+    "by": "John Charles Dollman, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/sif-2.jpg",
+    "cap": "Loki comes to cut off Sif’s hair, by A. Chase",
+    "date": "about 1900",
+    "page": "https://commons.wikimedia.org/wiki/File:Loki_and_Sif_by_A_Chase.jpg",
+    "by": "Credited to A. Chase (title page), Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "ullr": {
+  "temples": [
+   {
+    "n": "Lilla Ullevi, north of Stockholm",
+    "w": "about 6th to 8th century CE",
+    "t": "The name means “the little holy place of Ull”. Archaeologists found a stone platform, groups of posts and 65 iron rings here.",
+    "k": "documented",
+    "s": [
+     "Hållans Stenholm, Lilla Ullevi, a cult site (in Swedish)",
+     "https://www.kulturarvstockholm.se/wp-content/uploads/2018/10/makt-kult-plats2.pdf"
+    ]
+   },
+   {
+    "n": "Places with his name",
+    "w": "",
+    "t": "He has many in central Sweden and southern Norway, such as Ullevål and Ullensaker. He was probably an old and important god.",
+    "k": "conventional",
+    "s": [
+     [
+      "Ull (Store norske leksikon)",
+      "https://snl.no/Ull"
+     ],
+     [
+      "Nyman, Sacral place-names in Norway and Sweden (2022, in Swedish)",
+      "https://publicera.kb.se/nob/article/download/23173/18907/50560"
+     ]
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "The iron rings at Lilla Ullevi lay mostly around the stone platform. They seem to have been part of the rites.",
+    "k": "conventional",
+    "s": [
+     "Hållans Stenholm, Lilla Ullevi, a cult site (in Swedish)",
+     "https://www.kulturarvstockholm.se/wp-content/uploads/2018/10/makt-kult-plats2.pdf"
+    ]
+   },
+   {
+    "t": "People called on him in single combat.",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "t": "An old poem speaks of an oath sworn on the ring of Ull.",
+    "k": "documented",
+    "s": [
+     "Ullr (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Ullr"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Few stories",
+    "t": "No long story of Ull has come down to us. He is the son of Sif, a fine archer, and so fast on skis that no one can match him. He lives in Ydalir, the valley of yews.",
+    "told": "Snorri’s Prose Edda, about 1220, and Grímnismál in the Poetic Edda",
+    "k": "documented",
+    "s": [
+     [
+      "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+      "https://www.gutenberg.org/ebooks/18947"
+     ],
+     [
+      "The Poetic Edda, translated by H. A. Bellows",
+      "https://www.gutenberg.org/ebooks/73533"
+     ]
+    ]
+   },
+   {
+    "n": "In Odin’s place",
+    "t": "Saxo tells of Ollerus, whom the gods made ruler for ten years while Odin was in exile. He is probably Ull. He crossed the sea on a bone marked with spells.",
+    "told": "Saxo Grammaticus, about 1200",
+    "k": "conventional",
+    "s": [
+     "Saxo Grammaticus, The Danish History",
+     "https://www.gutenberg.org/ebooks/1150"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/ullr-1.jpg",
+    "cap": "Ull in an Icelandic manuscript",
+    "date": "18th century",
+    "page": "https://commons.wikimedia.org/wiki/File:Manuscript_Ullr.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/ullr-2.jpg",
+    "cap": "The metal end of a scabbard from Thorsberg, with runes. Some read his name in them",
+    "date": "about 200 CE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Thorsberg_Ortband.png",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/ullr-3.jpg",
+    "cap": "Holler crosses the sea on a bone, by Olaus Magnus",
+    "date": "1555",
+    "page": "https://commons.wikimedia.org/wiki/File:Olaus_Magnus_-_On_Invocators_of_the_Sea.jpg",
+    "by": "Olaus Magnus, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "aegir": {
+  "temples": [
+   {
+    "n": "The island of Læsø, in Denmark",
+    "w": "",
+    "t": "Its old name, Hlésey, means “the island of Hlér”, which is another name of Ægir. No temple is known.",
+    "k": "conventional",
+    "s": [
+     [
+      "The Poetic Edda, translated by H. A. Bellows",
+      "https://www.gutenberg.org/ebooks/73533"
+     ],
+     [
+      "Ægir (Wikipedia)",
+      "https://en.wikipedia.org/wiki/%C3%86gir"
+     ]
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "People thought it a good sign when drowned men came to their own funeral feast, because it showed that Rán had received them well.",
+    "k": "documented",
+    "s": [
+     "Eyrbyggja saga (Icelandic Saga Database)",
+     "https://sagadb.org/eyrbyggja_saga.en"
+    ]
+   },
+   {
+    "t": "No offering to Ægir is known from the sources read here.",
+    "k": "conventional",
+    "s": [
+     "Ægir (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%C3%86gir"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The feast of Ægir",
+    "t": "He gives a feast for the gods. Bright gold lights the hall like fire, and the ale serves itself.",
+    "told": "Snorri’s Prose Edda, in the part on the language of poetry, and Lokasenna, in the Poetic Edda",
+    "k": "documented",
+    "s": [
+     [
+      "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+      "https://www.gutenberg.org/ebooks/18947"
+     ],
+     [
+      "The Poetic Edda, translated by H. A. Bellows",
+      "https://www.gutenberg.org/ebooks/73533"
+     ]
+    ]
+   },
+   {
+    "n": "The net of Rán",
+    "t": "Rán has a net, and with it she catches all who are lost at sea.",
+    "told": "Snorri’s Prose Edda, in the part on the language of poetry",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/aegir-1.jpg",
+    "cap": "Ægir on the fountain by J. P. Molin in Stockholm",
+    "date": "19th century",
+    "page": "https://commons.wikimedia.org/wiki/File:Molin5.jpg",
+    "by": "Hedning, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/aegir-2.jpg",
+    "cap": "Rán pulls men into the sea, by Johannes Gehrts",
+    "date": "1901",
+    "page": "https://commons.wikimedia.org/wiki/File:Ran_by_Johannes_Gehrts.jpg",
+    "by": "Johannes Gehrts, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/aegir-3.jpg",
+    "cap": "Ægir’s daughters, by Nils Blommér",
+    "date": "19th century",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Water-Sprite_and_%C3%84gir%27s_Daughters_(Nils_Blomm%C3%A9r)_-_Nationalmuseum_-_18200.tif",
+    "by": "Nils Blommér, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "norns": {
+  "temples": [
+   {
+    "n": "The well of Urd",
+    "w": "",
+    "t": "In the stories they live in a hall by this well, under the great ash Yggdrasil. No temple of theirs is known.",
+    "k": "conventional",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "In the stave church of Borgund a man carved in runes that the norns had done him both good and evil. By then Norway was Christian.",
+    "k": "documented",
+    "s": [
+     "Norns (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Norns"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "They set the laws",
+    "t": "Three wise women come from the hall under the tree. They cut marks in wood and choose the lives of all who are born.",
+    "told": "Voluspá, in the Poetic Edda",
+    "k": "documented",
+    "s": [
+     "The Poetic Edda, translated by H. A. Bellows",
+     "https://www.gutenberg.org/ebooks/73533"
+    ]
+   },
+   {
+    "n": "Care for the tree",
+    "t": "Every day they take water and white clay from the well and pour it over the tree, so that its branches do not rot.",
+    "told": "Snorri’s Prose Edda, about 1220",
+    "k": "documented",
+    "s": [
+     "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+     "https://www.gutenberg.org/ebooks/18947"
+    ]
+   },
+   {
+    "n": "Good norns and evil norns",
+    "t": "Norns come to every child at birth. A good life comes from good norns, and a hard one from evil norns.",
+    "told": "Snorri’s Prose Edda, about 1220",
+    "k": "documented",
+    "s": [
+     [
+      "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+      "https://www.gutenberg.org/ebooks/18947"
+     ],
+     [
+      "Norner (Store norske leksikon)",
+      "https://snl.no/norner"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/norns-1.jpg",
+    "cap": "The norns, by Johan Ludwig Lund",
+    "date": "1844",
+    "page": "https://commons.wikimedia.org/wiki/File:Nornir_by_Lund.jpg",
+    "by": "Johan Ludwig Lund, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/norns-2.jpg",
+    "cap": "The three norns by the well",
+    "date": "19th century",
+    "page": "https://en.wikipedia.org/wiki/File:Nornorna_vid_Urdarbrunnen.jpg",
+    "by": "L. B. Hansen (1856–1933) made the xylograph as described above. But de, Wikimedia Commons",
+    "lic": "PD"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/norns-3.jpg",
+    "cap": "The tree Yggdrasil, from an Icelandic manuscript",
+    "date": "17th century",
+    "page": "https://commons.wikimedia.org/wiki/File:AM_738_4to_Yggdrasill.png",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
  }
 };

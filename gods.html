@@ -133,7 +133,7 @@ for(const g of GODS){const r=RB.get(g.r);B.push({n:g.name,d:g.of,r,top:topOf(g.r
 const yr=y=>y<0?(-y)+' BCE':y+' CE';
 const LORE=window.LORE||{};
 const KD={documented:'documented',conventional:'usual view',theoretical:'debated or theoretical'};
-const srcH=s=>s?`<span class="src">Source: <a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></span>`:'';
+const srcH=s=>{if(!s)return'';const l=Array.isArray(s[0])?s:[s];return `<span class="src">Source${l.length>1?'s':''}: ${l.map(x=>`<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join('; ')}</span>`};
 const pics=L=>(L||[]).length?`<div class="pics">${L.map(i=>`<figure><a href="${esc(i.page)}" target="_blank" rel="noopener"><img src="${esc(i.src)}" alt="${esc(i.cap)}" loading="lazy"></a><figcaption>${i.date?`<span class="dt">${esc(i.date[0].toUpperCase()+i.date.slice(1))}.</span> `:''}${esc(i.cap)}${i.k?'<span class="kd">identification debated</span>':''}<span class="cr">${esc(i.by)}, ${i.lu?`<a href="${esc(i.lu)}" target="_blank" rel="noopener">${esc(i.lic)}</a>`:esc(i.lic)}</span></figcaption></figure>`).join('')}</div>`:'';
 const pk=g=>g.p||g.r,plab=k=>{const g=GODS.find(x=>pk(x)===k);return g.p||RB.get(g.r).name.replace(/ religion$/,'')};
 const PANS=[...new Set(GODS.map(pk))];

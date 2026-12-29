@@ -2467,5 +2467,2292 @@ window.LORE={
    }
   ],
   "mimg": []
+ },
+ "atum": {
+  "temples": [
+   {
+    "n": "Heliopolis (Iunu)",
+    "w": "Old Kingdom onward",
+    "t": "He was honoured here with Ra in one form, Ra-Atum, at the great centre of the sun.",
+    "k": "documented",
+    "s": [
+     "Deities and their places of worship (UCL Digital Egypt)",
+     "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesplaces.html"
+    ]
+   },
+   {
+    "n": "Per-Atum (Pithom), eastern Delta",
+    "w": "",
+    "t": "“The House of Atum”. The name belonged first to Tell el-Retaba and later to Tell el-Maskhuta.",
+    "k": "documented",
+    "s": [
+     "Deities and their places of worship (UCL Digital Egypt)",
+     "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesplaces.html"
+    ]
+   }
+  ],
+  "worship": [],
+  "myths": [
+   {
+    "n": "The first to arise",
+    "t": "Alone in the beginning, Atum rises on the benben stone at Heliopolis. He spits out Shu and Tefnut, and puts his arms around them so that his life force is in them.",
+    "told": "Pyramid Texts, spell 600, about 2300 BCE",
+    "k": "documented",
+    "s": [
+     "Pyramid Text 600, translated by Leonard Lesko (Omnika)",
+     "https://omnika.org/texts/325"
+    ]
+   },
+   {
+    "n": "The complete one",
+    "t": "His name comes from a word for “complete”. All that was to exist was held within him before creation unfolded.",
+    "told": "Egyptian creation texts",
+    "k": "conventional",
+    "s": [
+     "Creation in Egyptian belief (UCL Digital Egypt)",
+     "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/atum-1.jpg",
+    "cap": "Atum with Queen Hatshepsut, a fragment of relief",
+    "date": "about 1473 to 1458 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/547685",
+    "by": "Metropolitan Museum of Art, 36.3.271",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/atum-2.jpg",
+    "cap": "Atum in the double crown among the gods of Heliopolis. Facsimile of the Great Harris Papyrus",
+    "date": "original about 1150 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Facs%C3%ADmilPapiroHarrisAt%C3%B3n_(46149983612).jpg",
+    "by": "rowanwindwhistler, Wikimedia Commons",
+    "lic": "CC BY-SA 2.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   {
+    "src": "gods-img/atum-3.jpg",
+    "cap": "Atum as a cobra with a human head, on a box for an animal mummy",
+    "date": "664 to 30 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/570728",
+    "by": "Metropolitan Museum of Art, 04.2.519",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "shu": {
+  "temples": [
+   {
+    "n": "Leontopolis, in the Delta",
+    "w": "",
+    "t": "Shu and Tefnut were honoured here together as a pair of lions.",
+    "k": "documented",
+    "s": [
+     "Tefnut (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Tefnut"
+    ]
+   },
+   {
+    "n": "Tjebennetjer (Samanud), in the Delta",
+    "w": "",
+    "t": "Here he was joined with the god Onuris as Inheret-Shu.",
+    "k": "documented",
+    "s": [
+     "Deities and their places of worship (UCL Digital Egypt)",
+     "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesplaces.html"
+    ]
+   }
+  ],
+  "worship": [],
+  "myths": [
+   {
+    "n": "Lifting the sky",
+    "t": "Shu, the air, stands between his children, the earth Geb and the sky Nut, and holds her up. The space he makes is the world of the living.",
+    "told": "Creation texts, coffins and funerary papyri",
+    "k": "documented",
+    "s": [
+     "Creation in Egyptian belief (UCL Digital Egypt)",
+     "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html"
+    ]
+   },
+   {
+    "n": "Life itself",
+    "t": "The Coffin Texts call Shu “Life” and his sister Tefnut “Maat”, right order.",
+    "told": "Coffin Texts, Middle Kingdom",
+    "k": "documented",
+    "s": [
+     "Creation in Egyptian belief (UCL Digital Egypt)",
+     "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/shu-1.jpg",
+    "cap": "Shu holds up the headrest of Tutankhamun, like the sky. Cairo",
+    "date": "about 1325 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Tutankhamun_headrest.jpg",
+    "by": "Jon Bodsworth, Wikimedia Commons",
+    "lic": "Copyrighted free use"
+   },
+   {
+    "src": "gods-img/shu-2.jpg",
+    "cap": "Shu with raised arms, an amulet",
+    "date": "664 to 332 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/545347",
+    "by": "Metropolitan Museum of Art, 04.2.372",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/shu-3.jpg",
+    "cap": "Shu holds up Nut, the sky, above Geb, the earth. The Greenfield Papyrus, British Museum",
+    "date": "about 950 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Geb,_Nut,_Shu.jpg",
+    "by": "Photographed by the British Museum; original artist unknown, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "tefnut": {
+  "temples": [
+   {
+    "n": "Heliopolis",
+    "w": "",
+    "t": "Her main centre, as one of the Nine Gods of the city. She had a sanctuary there called the Lower Menset.",
+    "k": "documented",
+    "s": [
+     "Tefnut (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Tefnut"
+    ]
+   },
+   {
+    "n": "Leontopolis, in the Delta",
+    "w": "",
+    "t": "Honoured with her brother Shu as a pair of lions.",
+    "k": "documented",
+    "s": [
+     "Tefnut (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Tefnut"
+    ]
+   }
+  ],
+  "worship": [],
+  "myths": [
+   {
+    "n": "The first pair",
+    "t": "Atum brings forth Shu and Tefnut, brother and sister, and from them come the earth and the sky.",
+    "told": "Pyramid Texts, spell 600, about 2300 BCE",
+    "k": "documented",
+    "s": [
+     [
+      "Pyramid Text 600, translated by Leonard Lesko (Omnika)",
+      "https://omnika.org/texts/325"
+     ],
+     [
+      "Creation in Egyptian belief (UCL Digital Egypt)",
+      "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html"
+     ]
+    ]
+   },
+   {
+    "n": "The lioness in Nubia",
+    "t": "In anger she leaves for Nubia as a lioness, and Thoth persuades her to come home. The same story is told of Hathor.",
+    "told": "Known mostly from late temples and texts",
+    "k": "documented",
+    "s": [
+     [
+      "Tefnut (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Tefnut"
+     ],
+     [
+      "Richter, The Theology of Hathor of Dendera (UC Berkeley, 2012)",
+      "https://escholarship.org/content/qt8np4d4hf/qt8np4d4hf.pdf"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/tefnut-1.jpg",
+    "cap": "Tefnut with a lioness head, among the gods at the judgement. Papyrus of Ani, British Museum",
+    "date": "about 1250 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:BD_Weighing_of_the_Heart_-_Tefnut.jpg",
+    "by": "BD_Weighing_of_the_Heart.jpg: Photographed by the British Museum; orig, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "geb": {
+  "temples": [
+   {
+    "n": "No temple of his own",
+    "w": "",
+    "t": "No temple built for Geb alone is known. The oldest known relief of him comes from Heliopolis, from the time of King Djoser, about 2650 BCE.",
+    "k": "documented",
+    "s": [
+     "Geb (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Geb"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At Tebtunis in the Faiyum, in Greek and Roman times, he was honoured alongside Sobek, and Greeks called him Cronus.",
+    "k": "documented",
+    "s": [
+     "Geb (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Geb"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Parted from the sky",
+    "t": "Geb, the earth, and Nut, the sky, lie together until their father Shu separates them.",
+    "told": "Creation texts; often drawn on funerary papyri",
+    "k": "documented",
+    "s": [
+     "Creation in Egyptian belief (UCL Digital Egypt)",
+     "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html"
+    ]
+   },
+   {
+    "n": "The throne of Geb",
+    "t": "Geb rules on earth, and his throne passes to his son Osiris and then to Horus. He sits as a judge among the gods.",
+    "told": "The Book of the Heavenly Cow and other texts",
+    "k": "documented",
+    "s": [
+     "Geb (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Geb"
+    ]
+   },
+   {
+    "n": "Geb against his father",
+    "t": "In one account Geb rebels against Shu and takes his place.",
+    "told": "A shrine inscription of the Late Period, now in Ismailia",
+    "k": "documented",
+    "s": [
+     "Creation in Egyptian belief (UCL Digital Egypt)",
+     "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/geb-1.jpg",
+    "cap": "Geb lies on the ground below Nut and Shu. The Greenfield Papyrus, British Museum",
+    "date": "about 950 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Geb,_Nut,_Shu.jpg",
+    "by": "Photographed by the British Museum; original artist unknown, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "nut": {
+  "temples": [
+   {
+    "n": "No temple of her own",
+    "w": "",
+    "t": "No temple built for Nut alone is known. She stretches across the ceilings of royal tombs and of temples such as Dendera, and inside the lids of coffins.",
+    "k": "documented",
+    "s": [
+     "Nut (EBSCO Research Starters)",
+     "https://www.ebsco.com/research-starters/religion-and-philosophy/nut-deity"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "The dead were laid under her image. The coffin was like her womb, and she took them in as her children.",
+    "k": "conventional",
+    "s": [
+     "Nut (EBSCO Research Starters)",
+     "https://www.ebsco.com/research-starters/religion-and-philosophy/nut-deity"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The sun reborn",
+    "t": "Each evening Nut swallows the sun, and each morning she gives birth to it. The stars pass through her in the same way.",
+    "told": "Ceilings of New Kingdom royal tombs",
+    "k": "documented",
+    "s": [
+     "Nut (EBSCO Research Starters)",
+     "https://www.ebsco.com/research-starters/religion-and-philosophy/nut-deity"
+    ]
+   },
+   {
+    "n": "The five extra days",
+    "t": "Forbidden to give birth on any day of the year, Nut is helped by Thoth. He wins light from the moon in a game and makes five new days, on which her children are born.",
+    "told": "Told by Plutarch, early 2nd century CE; the five days themselves are much older",
+    "k": "documented",
+    "s": [
+     [
+      "Plutarch, Isis and Osiris, translation (University of Chicago)",
+      "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/a.html"
+     ],
+     [
+      "Nut (EBSCO Research Starters)",
+      "https://www.ebsco.com/research-starters/religion-and-philosophy/nut-deity"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/nut-1.jpg",
+    "cap": "Nut on the ceiling of the tomb of Ramesses VI",
+    "date": "about 1140 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Goddess_Nut_2.JPG",
+    "by": "Hans Bernhard (Schnobby), Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/nut-2.jpg",
+    "cap": "A winged goddess, probably Nut, from a chest ornament",
+    "date": "about 1300 to 1200 BCE",
+    "k": "theoretical",
+    "page": "https://www.metmuseum.org/art/collection/search/549265",
+    "by": "Metropolitan Museum of Art, 1974.192",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/nut-3.jpg",
+    "cap": "A vessel for offerings made for a man named Penmin, with Nut as a tree goddess",
+    "date": "332 to 30 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/545871",
+    "by": "Metropolitan Museum of Art, 65.116",
+    "lic": "CC0"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/nut-4.jpg",
+    "cap": "Nut arched over the earth, held up by Shu. The Greenfield Papyrus, British Museum",
+    "date": "about 950 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Geb,_Nut,_Shu.jpg",
+    "by": "Photographed by the British Museum; original artist unknown, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "seth": {
+  "temples": [
+   {
+    "n": "Nubt (Ombos), near Naqada",
+    "w": "from before 3000 BCE",
+    "t": "His old home in the south. He was called “the one of Nubt”.",
+    "k": "documented",
+    "s": [
+     [
+      "Seth, a dynamic and enigmatic god (Discentes, University of Pennsylvania)",
+      "https://web.sas.upenn.edu/discentes/2023/04/23/seth-a-dynamic-and-enigmatic-god"
+     ],
+     [
+      "Deities and their places of worship (UCL Digital Egypt)",
+      "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesplaces.html"
+     ]
+    ]
+   },
+   {
+    "n": "Avaris, in the Delta",
+    "w": "17th to 13th century BCE",
+    "t": "The Hyksos kings took him as their lord and linked him with Baal. Ramesses II later set up a stela marking 400 years of his worship there.",
+    "k": "documented",
+    "s": [
+     [
+      "Seth, a dynamic and enigmatic god (Discentes, University of Pennsylvania)",
+      "https://web.sas.upenn.edu/discentes/2023/04/23/seth-a-dynamic-and-enigmatic-god"
+     ],
+     [
+      "Set (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Set_(deity)"
+     ]
+    ]
+   },
+   {
+    "n": "The Dakhla oasis",
+    "w": "",
+    "t": "In the oases his worship lasted long after he was shunned in the Nile valley.",
+    "k": "documented",
+    "s": [
+     "Set (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Set_(deity)"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Kings bore his name: Peribsen in the Second Dynasty, and later Seti and Setnakht. On a statue of Ramesses III he and Horus crown the king together.",
+    "k": "documented",
+    "s": [
+     "Seth, a dynamic and enigmatic god (Discentes, University of Pennsylvania)",
+     "https://web.sas.upenn.edu/discentes/2023/04/23/seth-a-dynamic-and-enigmatic-god"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The murder of Osiris",
+    "t": "Seth kills his brother Osiris and takes the throne, until Horus defeats him.",
+    "told": "Alluded to in the Pyramid Texts; told at length by Plutarch",
+    "k": "documented",
+    "s": [
+     [
+      "Creation in Egyptian belief (UCL Digital Egypt)",
+      "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html"
+     ],
+     [
+      "Plutarch, Isis and Osiris, translation (University of Chicago)",
+      "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/a.html"
+     ]
+    ]
+   },
+   {
+    "n": "The lord of the desert",
+    "t": "He and Horus contend for the kingship. In some versions the land is divided, and Seth receives the deserts.",
+    "told": "Papyrus Chester Beatty I and other texts",
+    "k": "documented",
+    "s": [
+     "Creation in Egyptian belief (UCL Digital Egypt)",
+     "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html"
+    ]
+   },
+   {
+    "n": "Defender of the sun",
+    "t": "He stands at the prow of Ra’s boat and fights the serpent Apophis.",
+    "told": "Funerary papyri and other texts",
+    "k": "documented",
+    "s": [
+     "Seth, a dynamic and enigmatic god (Discentes, University of Pennsylvania)",
+     "https://web.sas.upenn.edu/discentes/2023/04/23/seth-a-dynamic-and-enigmatic-god"
+    ]
+   },
+   {
+    "n": "From god to enemy",
+    "t": "After about 1100 BCE his worship faded, and by the 26th Dynasty he was seen as the enemy of the gods. Statues of him were destroyed or recut as other gods.",
+    "told": "Changed and broken monuments",
+    "k": "documented",
+    "s": [
+     "Seth, a dynamic and enigmatic god (Discentes, University of Pennsylvania)",
+     "https://web.sas.upenn.edu/discentes/2023/04/23/seth-a-dynamic-and-enigmatic-god"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/seth-1.jpg",
+    "cap": "Horus and Seth crown Ramesses III. Cairo",
+    "date": "early 12th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Horus_and_Seth_crowning_Ramesses_III.JPG",
+    "by": "A. Parrot, Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   },
+   {
+    "src": "gods-img/seth-2.jpg",
+    "cap": "Seth and Nephthys side by side. Louvre",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Nephthis_and_Seth-E_3374-IMG_8007-gradient.jpg",
+    "by": "Rama, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0 fr",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en"
+   },
+   {
+    "src": "gods-img/seth-3.jpg",
+    "cap": "A winged, falcon-headed Seth kills the serpent, from the temple at Hibis. Painted copy",
+    "date": "original 521 to 486 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/557847",
+    "by": "Metropolitan Museum of Art, 48.105.5",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/seth-4.jpg",
+    "cap": "Drawing of a relief of Seth; the god’s figure was later hacked out",
+    "date": "relief about 1075 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Relief_Herihor_Seth_obliterated.jpg",
+    "by": "Karl Richard Lepsius (1810-84), Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/seth-5.jpg",
+    "cap": "Seth at the prow of the sun boat spears Apophis. Funerary papyrus, Cairo",
+    "date": "about 1000 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Set_speared_Apep.jpg",
+    "by": "An unknown workman, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "nephthys": {
+  "temples": [
+   {
+    "n": "Hut-Sekhem (Diospolis Parva)",
+    "w": "",
+    "t": "Her main place of worship.",
+    "k": "documented",
+    "s": [
+     "Nephthys (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Nephthys"
+    ]
+   },
+   {
+    "n": "Sepermeru",
+    "w": "13th century BCE",
+    "t": "A “House of Nephthys” of Ramesses II, with its own land and staff, inside the precinct of Seth.",
+    "k": "documented",
+    "s": [
+     "Nephthys (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Nephthys"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Two women took the parts of Isis and Nephthys in the temple of Osiris. They sat at the doorway with jars of water and offering cakes, and called the god home.",
+    "k": "documented",
+    "s": [
+     "The Lamentations of Isis and Nephthys, translation (Attalus)",
+     "https://www.attalus.org/egypt/lamentations.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Mourner and guardian",
+    "t": "With Isis she mourns Osiris, and she promises to protect his body for ever. The two sisters are often shown as kites, one at each end of the bier.",
+    "told": "The Lamentations of Isis and Nephthys, papyrus of the Ptolemaic period; the mourning sisters are far older",
+    "k": "documented",
+    "s": [
+     "The Lamentations of Isis and Nephthys, translation (Attalus)",
+     "https://www.attalus.org/egypt/lamentations.html"
+    ]
+   },
+   {
+    "n": "Born on the extra days",
+    "t": "She is born with Osiris, Isis and Seth on the five days added to the year.",
+    "told": "Egyptian calendars, and Plutarch",
+    "k": "documented",
+    "s": [
+     [
+      "Creation in Egyptian belief (UCL Digital Egypt)",
+      "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html"
+     ],
+     [
+      "Plutarch, Isis and Osiris, translation (University of Chicago)",
+      "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/a.html"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/nephthys-1.jpg",
+    "cap": "Nephthys mourning, painted wood",
+    "date": "332 to 30 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/551501",
+    "by": "Metropolitan Museum of Art, 12.182.23a",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/nephthys-2.jpg",
+    "cap": "Nephthys with the sign of her name on her head. Louvre",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Nephthys_N4051_mp3h8832.jpg",
+    "by": "Rama, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0 fr",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/nephthys-3.jpg",
+    "cap": "Isis and Nephthys as kites at the bier. Tomb of Sennedjem, Deir el-Medina",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Isis_and_Nepthys_as_kites_by_the_bier.jpg",
+    "by": "Painter of fresco anonymous; photographer unknown, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "mut": {
+  "temples": [
+   {
+    "n": "The precinct of Mut, Karnak",
+    "w": "18th Dynasty to Roman period",
+    "t": "Her temple stands south of Amun’s. A sacred lake, the isheru, curves around three sides of it. King Taharqa made large changes in the 7th century BCE.",
+    "k": "documented",
+    "s": [
+     "Precinct of Mut (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Precinct_of_Mut"
+    ],
+    "img": [
+     {
+      "src": "gods-img/mut-4.jpg",
+      "cap": "Statues of Sekhmet that once stood in the precinct of Mut",
+      "date": "about 1386 to 1347 BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Karnak_Sachmet_02.JPG",
+      "by": "Olaf Tausch, Wikimedia Commons",
+      "lic": "CC BY 3.0",
+      "lu": "https://creativecommons.org/licenses/by/3.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Amenhotep III had hundreds of statues of the lioness Sekhmet made, and many stood in her precinct. The two goddesses grew closer over time.",
+    "k": "documented",
+    "s": [
+     "Statue of the Goddess Sakhmet (Metropolitan Museum)",
+     "https://www.metmuseum.org/art/collection/search/544484"
+    ]
+   },
+   {
+    "t": "One building in the precinct became a birth house, where the birth of her son Khonsu was celebrated.",
+    "k": "documented",
+    "s": [
+     "Precinct of Mut (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Precinct_of_Mut"
+    ]
+   }
+  ],
+  "myths": [],
+  "img": [
+   {
+    "src": "gods-img/mut-1.jpg",
+    "cap": "Mut in the double crown, bronze",
+    "date": "about 1080 to 664 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/550784",
+    "by": "Metropolitan Museum of Art, 56.137",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/mut-2.jpg",
+    "cap": "Mut nurses King Seti I. His temple at Abydos",
+    "date": "about 1290 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Mut_nursing_Seti_I.jpg",
+    "by": "A. Parrot, Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   },
+   {
+    "src": "gods-img/mut-3.jpg",
+    "cap": "Head of a goddess, probably Mut, made for a sacred boat",
+    "date": "about 721 to 664 BCE",
+    "k": "theoretical",
+    "page": "https://www.metmuseum.org/art/collection/search/587591",
+    "by": "Metropolitan Museum of Art, 2008.353",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "khonsu": {
+  "temples": [
+   {
+    "n": "The temple of Khonsu, Karnak",
+    "w": "begun by Ramesses III, about 1184 to 1153 BCE",
+    "t": "Built for the son of Amun and Mut, with rooms for the god’s statue and his boat-shrine. Taharqa added a porch of columns in the 7th century BCE.",
+    "k": "documented",
+    "s": [
+     "Khonsu Temple (Digital Karnak, UC Santa Cruz)",
+     "https://digitalkarnak.ucsc.edu/khonsu-temple"
+    ],
+    "img": [
+     {
+      "src": "gods-img/khonsu-3.jpg",
+      "cap": "Khonsu with a falcon’s head, on the wall of his temple at Karnak",
+      "date": "20th Dynasty",
+      "page": "https://commons.wikimedia.org/wiki/File:KhonsuTemple-Karnak-Khonsu-3.jpg",
+      "by": "Asavaa, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   }
+  ],
+  "worship": [],
+  "myths": [
+   {
+    "n": "The princess of Bakhtan",
+    "t": "A foreign princess falls ill, and Ramesses II sends a statue of Khonsu to heal her. Her father keeps the statue until he dreams that the god flies home to Egypt as a golden falcon, and he sends it back.",
+    "told": "The Bentresh stela, Louvre. Set in the 13th century BCE but written much later, between about 525 and 300 BCE",
+    "k": "documented",
+    "s": [
+     "Bentresh stela (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Bentresh_stela"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/khonsu-1.jpg",
+    "cap": "Khonsu with the moon on his head, gold",
+    "date": "about 1300 to 1080 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/545874",
+    "by": "Metropolitan Museum of Art, 65.194.1",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/khonsu-2.jpg",
+    "cap": "Khonsu wrapped like a mummy, with the sidelock of a child",
+    "date": "664 to 30 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/570650",
+    "by": "Metropolitan Museum of Art, 89.2.525",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "ptah": {
+  "temples": [
+   {
+    "n": "The House of Ptah, Memphis",
+    "w": "",
+    "t": "Hut-ka-Ptah, one of the great temples of Egypt, now mostly lost.",
+    "k": "documented",
+    "s": [
+     [
+      "Deities and their places of worship (UCL Digital Egypt)",
+      "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesplaces.html"
+     ],
+     [
+      "Ptah (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Ptah"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/ptah-4.jpg",
+      "cap": "How the west front of the temple of Ptah may have looked",
+      "date": "a modern reconstruction",
+      "page": "https://commons.wikimedia.org/wiki/File:Memphis-temple-Ptah.jpg",
+      "by": "Franck Monnier (Bakha), Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Large ears were carved on the walls around his sanctuary at Memphis, for Ptah was the god who hears prayers.",
+    "k": "documented",
+    "s": [
+     "Ptah (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Ptah"
+    ]
+   },
+   {
+    "t": "The Apis bull lived at Memphis as his living form. When it died it was buried in the Serapeum at Saqqara.",
+    "k": "documented",
+    "s": [
+     "Ptah (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Ptah"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Creation by heart and tongue",
+    "t": "Ptah thinks the world in his heart and speaks it with his tongue. Every word of the god comes about through what the heart devised and the tongue commanded.",
+    "told": "The Shabaka Stone, about 710 BCE; the text itself is probably older, perhaps New Kingdom",
+    "k": "documented",
+    "s": [
+     "The Shabaka Stone, translation (Attalus)",
+     "https://www.attalus.org/egypt/shabaka_stone.html"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/ptah-1.jpg",
+    "cap": "Ptah, granodiorite. Museo Egizio, Turin",
+    "date": "about 1386 to 1347 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_the_god_Ptah,_granodiorite_-_Museo_Egizio_Turin_C_86_p02.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   },
+   {
+    "src": "gods-img/ptah-2.jpg",
+    "cap": "Ptah with his staff, bronze",
+    "date": "664 to 30 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/546239",
+    "by": "Metropolitan Museum of Art, 44.4.32",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/ptah-3.jpg",
+    "cap": "Ramesses II between Ptah and Sekhmet. Cairo",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Ramesses-Ptah-Sekhmet.jpg",
+    "by": "Egyptian_Museum_-_Statue_in_front_of_trio_of_figures.JPG: Daniel Mayer, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/ptah-5.jpg",
+    "cap": "The Shabaka Stone, later reused as a millstone. British Museum",
+    "date": "about 710 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Shabaka_Stone_at_the_British_Museum.jpg",
+    "by": "Sanjay ach, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ]
+ },
+ "sekhmet": {
+  "temples": [
+   {
+    "n": "Memphis",
+    "w": "",
+    "t": "Honoured here beside Ptah.",
+    "k": "documented",
+    "s": [
+     "Deities and their places of worship (UCL Digital Egypt)",
+     "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesplaces.html"
+    ]
+   },
+   {
+    "n": "Kom el-Hettan and Karnak, Thebes",
+    "w": "about 1386 to 1347 BCE",
+    "t": "Amenhotep III had some 600 statues of her made, perhaps once 730: one seated and one standing for each day of the year. Most stood in his own temple and in the precinct of Mut.",
+    "k": "conventional",
+    "s": [
+     "Statue of the Goddess Sakhmet (Metropolitan Museum)",
+     "https://www.metmuseum.org/art/collection/search/544484"
+    ],
+    "img": [
+     {
+      "src": "gods-img/sekhmet-4.jpg",
+      "cap": "Sekhmet statues at Karnak",
+      "date": "about 1386 to 1347 BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Karnak_Sachmet_02.JPG",
+      "by": "Olaf Tausch, Wikimedia Commons",
+      "lic": "CC BY 3.0",
+      "lu": "https://creativecommons.org/licenses/by/3.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "The statues have been called a “litany in stone”. They calmed the goddess and asked her to keep sickness and harm from the king all year.",
+    "k": "conventional",
+    "s": [
+     "Statue of the Goddess Sakhmet (Metropolitan Museum)",
+     "https://www.metmuseum.org/art/collection/search/544484"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The destruction of mankind",
+    "t": "Ra sends his daughter against rebellious people. As Hathor she kills them, and in her fury she becomes Sekhmet. Red beer, taken for blood, calms her.",
+    "told": "The Book of the Heavenly Cow, about 1325 BCE",
+    "k": "documented",
+    "s": [
+     [
+      "Guilhou, Myth of the Heavenly Cow (UCLA Encyclopedia of Egyptology)",
+      "https://escholarship.org/content/qt2vh551hn/qt2vh551hn.pdf"
+     ],
+     [
+      "Creation in Egyptian belief (UCL Digital Egypt)",
+      "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/sekhmet-1.jpg",
+    "cap": "Sekhmet enthroned, one of the statues of Amenhotep III. Louvre",
+    "date": "about 1386 to 1347 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:0_Sekhmet-A_3_-_Louvre_(1)-gradient.jpg",
+    "by": "Jean-Pol GRANDMONT, Wikimedia Commons",
+    "lic": "CC BY 4.0",
+    "lu": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "src": "gods-img/sekhmet-2.jpg",
+    "cap": "Sekhmet, blue faience",
+    "date": "664 to 525 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/550996",
+    "by": "Metropolitan Museum of Art, 89.2.357",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/sekhmet-3.jpg",
+    "cap": "Ptah, Ramesses II and Sekhmet. Cairo",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Ramesses-Ptah-Sekhmet.jpg",
+    "by": "Egyptian_Museum_-_Statue_in_front_of_trio_of_figures.JPG: Daniel Mayer, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "thoth": {
+  "temples": [
+   {
+    "n": "Khemenu (Hermopolis)",
+    "w": "",
+    "t": "His great city in Middle Egypt. Another Hermopolis stood in the Delta.",
+    "k": "documented",
+    "s": [
+     [
+      "Stadler, Thoth (UCLA Encyclopedia of Egyptology)",
+      "https://escholarship.org/content/qt2xj8c3qg/qt2xj8c3qg.pdf"
+     ],
+     [
+      "Deities and their places of worship (UCL Digital Egypt)",
+      "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesplaces.html"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/thoth-4.jpg",
+      "cap": "Obelisk that Nectanebo II set up for Thoth. British Museum",
+      "date": "about 350 BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:The_black_siltstone_obelisk_of_Pharaoh_Nectanebo_II,_c.350_BCE._From_Cairo,_Egypt._British_Museum.jpg",
+      "by": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   },
+   {
+    "n": "Tuna el-Gebel",
+    "w": "",
+    "t": "The desert cemetery of Hermopolis, where his baboons were buried.",
+    "k": "documented",
+    "s": [
+     "Stadler, Thoth (UCLA Encyclopedia of Egyptology)",
+     "https://escholarship.org/content/qt2xj8c3qg/qt2xj8c3qg.pdf"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "The ibis and the baboon were his animals. He was shown as an ibis, as a man with an ibis head, or as a squatting baboon.",
+    "k": "documented",
+    "s": [
+     "Stadler, Thoth (UCLA Encyclopedia of Egyptology)",
+     "https://escholarship.org/content/qt2xj8c3qg/qt2xj8c3qg.pdf"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The judge between Horus and Seth",
+    "t": "He is scribe and judge in the long dispute over the throne of Osiris.",
+    "told": "Pyramid Texts onward",
+    "k": "documented",
+    "s": [
+     "Stadler, Thoth (UCLA Encyclopedia of Egyptology)",
+     "https://escholarship.org/content/qt2xj8c3qg/qt2xj8c3qg.pdf"
+    ]
+   },
+   {
+    "n": "Bringing back the sun’s daughter",
+    "t": "When the daughter of Ra leaves Egypt in anger, Thoth goes to fetch her home.",
+    "told": "The Myth of the Sun’s Eye, best known from Roman-period papyri",
+    "k": "documented",
+    "s": [
+     "Stadler, Thoth (UCLA Encyclopedia of Egyptology)",
+     "https://escholarship.org/content/qt2xj8c3qg/qt2xj8c3qg.pdf"
+    ]
+   },
+   {
+    "n": "The healer of the eye",
+    "t": "He restores the eye of Horus that Seth injured.",
+    "told": "Religious texts of many periods",
+    "k": "documented",
+    "s": [
+     "Wedjat eye amulet (Metropolitan Museum)",
+     "https://www.metmuseum.org/art/collection/search/550997"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/thoth-1.jpg",
+    "cap": "Thoth with an ibis head",
+    "date": "332 to 30 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/544092",
+    "by": "Metropolitan Museum of Art, 26.7.860",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/thoth-2.jpg",
+    "cap": "Thoth as a baboon with the moon on his head. Louvre",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Thoth_as_baboo_E17496.jpg",
+    "by": "Rama, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0 fr",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en"
+   },
+   {
+    "src": "gods-img/thoth-3.jpg",
+    "cap": "Thoth holds the sign of life to Seti I. His temple at Abydos",
+    "date": "about 1290 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Abydos_Tempelrelief_Sethos_I._19.JPG",
+    "by": "Olaf Tausch, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "anubis": {
+  "temples": [
+   {
+    "n": "The dog catacombs, Saqqara",
+    "w": "Late Period to Roman times",
+    "t": "Underground galleries held up to eight million animals, nearly all of them dogs and other canines. The number is an estimate.",
+    "k": "documented",
+    "s": [
+     "The Catacombs of Anubis (Cardiff University)",
+     "https://cardiff.ac.uk/research/explore/find-a-project/view/1145229-the-catacombs-of-anubis"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Pilgrims bought small bronzes and animal mummies and gave them to the god, to carry their prayers to him.",
+    "k": "conventional",
+    "s": [
+     "The Catacombs of Anubis (Cardiff University)",
+     "https://cardiff.ac.uk/research/explore/find-a-project/view/1145229-the-catacombs-of-anubis"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Guardian of the scales",
+    "t": "Anubis leads the dead to judgement and steadies the scale on which the heart is weighed against Maat.",
+    "told": "Book of the Dead, spell 125, New Kingdom onward",
+    "k": "documented",
+    "s": [
+     "Funerary papyrus of Tiye (Metropolitan Museum)",
+     "https://www.metmuseum.org/art/collection/search/551142"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/anubis-1.jpg",
+    "cap": "Anubis on his shrine, from the tomb of Tutankhamun. Cairo",
+    "date": "about 1325 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Tutankhamun_jackal.jpg",
+    "by": "Jon Bodsworth, Wikimedia Commons",
+    "lic": "Copyrighted free use"
+   },
+   {
+    "src": "gods-img/anubis-2.jpg",
+    "cap": "Anubis striding, bronze",
+    "date": "664 to 30 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/570223",
+    "by": "Metropolitan Museum of Art, 04.2.427",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/anubis-3.jpg",
+    "cap": "Anubis in Roman dress, from Anzio. Vatican",
+    "date": "1st to 2nd century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Anubis,_Anzio,_Villa_Pamphili,_1st-2nd_century_AD,_Pario_marble_-_Museo_Gregoriano_Egizio_-_Vatican_Museums_-_DSC00818.jpg",
+    "by": "Daderot, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/anubis-4.jpg",
+    "cap": "The Opening of the Mouth: Anubis, or a priest in his mask, holds the mummy of Hunefer. British Museum",
+    "date": "about 1275 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Opening_of_the_mouth_ceremony.jpg",
+    "by": "Hunefer, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/anubis-5.jpg",
+    "cap": "Anubis tends the mummy. Tomb of Sennedjem, Deir el-Medina",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Anubis_attending_the_mummy_of_Sennedjem.jpg",
+    "by": "self, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/anubis-6.jpg",
+    "cap": "Anubis leads Hunefer to the scales and steadies them. British Museum",
+    "date": "about 1275 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:El_pesado_del_coraz%C3%B3n_en_el_Papiro_de_Hunefer.jpg",
+    "by": "Hunefer, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "maat": {
+  "temples": [],
+  "worship": [
+   {
+    "t": "The king was shown holding out a small figure of Maat to the gods, a sign that he kept the world in right order. The scene is common on New Kingdom temple walls.",
+    "k": "documented",
+    "s": [
+     "Teeter, The Presentation of Maat (University of Chicago)",
+     "https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/saoc57.pdf"
+    ]
+   },
+   {
+    "t": "In the daily rite at Karnak the priest offered Amun a figure of Maat.",
+    "k": "documented",
+    "s": [
+     "Daily offering ritual (UCL Digital Egypt)",
+     "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/dailycult.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The measure of the heart",
+    "t": "In the hall of judgement the heart of the dead is weighed against Maat.",
+    "told": "Book of the Dead, spell 125, New Kingdom onward",
+    "k": "documented",
+    "s": [
+     "Funerary papyrus of Tiye (Metropolitan Museum)",
+     "https://www.metmuseum.org/art/collection/search/551142"
+    ]
+   },
+   {
+    "n": "The daughter of the creator",
+    "t": "One text makes Maat the same as Tefnut, the first daughter of Atum, so that right order is as old as the world.",
+    "told": "Coffin Texts, Middle Kingdom",
+    "k": "documented",
+    "s": [
+     "Creation in Egyptian belief (UCL Digital Egypt)",
+     "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiescreation.html"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/maat-1.jpg",
+    "cap": "A goddess, perhaps Maat",
+    "date": "664 to 30 BCE",
+    "k": "theoretical",
+    "page": "https://www.metmuseum.org/art/collection/search/551773",
+    "by": "Metropolitan Museum of Art, 29.6.2",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/maat-2.jpg",
+    "cap": "Maat, seated and wrapped",
+    "date": "about 1080 to 332 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/545360",
+    "by": "Metropolitan Museum of Art, 10.130.1302",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/maat-3.jpg",
+    "cap": "The heart of Hunefer is weighed against the feather of Maat. British Museum",
+    "date": "about 1275 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:El_pesado_del_coraz%C3%B3n_en_el_Papiro_de_Hunefer.jpg",
+    "by": "Hunefer, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "bastet": {
+  "temples": [
+   {
+    "n": "Per-Bastet (Bubastis), in the Delta",
+    "w": "from the 3rd millennium BCE",
+    "t": "The city grew around her temple. Ramesses II enlarged it, and it was a royal city from about 945 to 715 BCE. Herodotus says canals ran around the temple.",
+    "k": "documented",
+    "s": [
+     "Bubastis (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Bubastis"
+    ],
+    "img": [
+     {
+      "src": "gods-img/bastet-3.jpg",
+      "cap": "The ruins of Bubastis",
+      "date": "modern photograph",
+      "page": "https://commons.wikimedia.org/wiki/File:Bubastis_011.JPG",
+      "by": "Einsamer Schütze, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Herodotus tells of boats full of men and women sailing to her festival with rattles, flutes and song. More wine was drunk there, he says, than in all the rest of the year. His figure of 700,000 visitors is his own report.",
+    "k": "documented",
+    "s": [
+     "Herodotus 2.60, translation (Lexundria)",
+     "https://lexundria.com/hdt/2.60/mcly"
+    ]
+   },
+   {
+    "t": "Great numbers of cats were mummified and buried at Bubastis.",
+    "k": "documented",
+    "s": [
+     "Bubastis (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Bubastis"
+    ]
+   }
+  ],
+  "myths": [],
+  "img": [
+   {
+    "src": "gods-img/bastet-1.jpg",
+    "cap": "Bastet with a cat’s head",
+    "date": "664 to 30 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/551774",
+    "by": "Metropolitan Museum of Art, 34.6.1",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/bastet-2.jpg",
+    "cap": "Bastet with a sistrum",
+    "date": "664 to 30 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/545970",
+    "by": "Metropolitan Museum of Art, 45.4.5",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "neith": {
+  "temples": [
+   {
+    "n": "Sais, in the Delta",
+    "w": "from the 3rd millennium BCE",
+    "t": "Her sanctuary was already important in the Old Kingdom. The kings of the 26th Dynasty were buried within it. Little can be seen today.",
+    "k": "documented",
+    "s": [
+     [
+      "Sais (Livius)",
+      "https://livius.org/articles/place/sais"
+     ],
+     [
+      "Sais (Durham University)",
+      "https://sais.webspace.durham.ac.uk/intro/"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/neith-3.jpg",
+      "cap": "The ruins of Sais as Champollion drew them",
+      "date": "1828",
+      "page": "https://commons.wikimedia.org/wiki/File:Jean-Francois_Champollion_-_Plan_Des_Ruines_De_Sais.cropped.png",
+      "by": "Jean-François Champollion (1790–1832), Wikimedia Commons",
+      "lic": "Public domain"
+     }
+    ]
+   },
+   {
+    "n": "Esna",
+    "w": "Ptolemaic and Roman periods",
+    "t": "Honoured here beside Khnum.",
+    "k": "documented",
+    "s": [
+     "Deities and their places of worship (UCL Digital Egypt)",
+     "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesplaces.html"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Herodotus describes the Feast of Lamps. On one night people burned lamps in the open air around their houses, at Sais and all over Egypt.",
+    "k": "documented",
+    "s": [
+     "Sais (Livius)",
+     "https://livius.org/articles/place/sais"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The creator",
+    "t": "In some accounts Neith is there at the beginning and brings forth the sun god herself.",
+    "told": "Late texts, such as those of Esna",
+    "k": "documented",
+    "s": [
+     "Neith (World History Encyclopedia)",
+     "https://www.worldhistory.org/Neith/"
+    ]
+   },
+   {
+    "n": "The letter to the gods",
+    "t": "Asked to judge between Horus and Seth, she answers that Horus should have his father’s throne and that Seth should be given Anat and Astarte.",
+    "told": "Papyrus Chester Beatty I, about 1147 BCE",
+    "k": "documented",
+    "s": [
+     "Neith (World History Encyclopedia)",
+     "https://www.worldhistory.org/Neith/"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/neith-1.jpg",
+    "cap": "Neith in the red crown, bronze",
+    "date": "Late Period",
+    "page": "https://commons.wikimedia.org/wiki/File:Bronze_statuette_of_Neith._She_wears_the_Red_Crown_of_Lower_Egypt._The_hieroglyphic_inscriptions,_partially_erased,_mention_the_name_of_Padihor._From_Egypt._Late_Period._The_British_Museum,_London.jpg",
+    "by": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/neith-2.jpg",
+    "cap": "Neith on a broad collar, a temple ornament",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Aegis_of_Neith-H1550-IMG_0172.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 2.0 fr",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "sobek": {
+  "temples": [
+   {
+    "n": "Kom Ombo",
+    "w": "Ptolemaic and Roman periods",
+    "t": "A double temple, one half for Sobek and the other for Horus the Elder.",
+    "k": "documented",
+    "s": [
+     [
+      "Kom Ombo (University of Memphis)",
+      "https://www.memphis.edu/egypt/resources/colortour/komombo.php"
+     ],
+     [
+      "Sobek (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Sobek"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/sobek-4.jpg",
+      "cap": "The double temple at Kom Ombo",
+      "date": "Ptolemaic and Roman",
+      "page": "https://commons.wikimedia.org/wiki/File:Kom_Ombo.JPG",
+      "by": "Rémih, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+     }
+    ]
+   },
+   {
+    "n": "Shedet (Crocodilopolis), Faiyum",
+    "w": "",
+    "t": "The chief city of a whole region devoted to him.",
+    "k": "documented",
+    "s": [
+     [
+      "Sobek (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Sobek"
+     ],
+     [
+      "Deities and their places of worship (UCL Digital Egypt)",
+      "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesplaces.html"
+     ]
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Live crocodiles were kept as living forms of the god. After death they were mummified, and mummies and eggs were also given to him.",
+    "k": "documented",
+    "s": [
+     "Sobek (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Sobek"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Rising from the lake",
+    "t": "As Sobek-Ra he rises from the first waters in the lake of the Faiyum.",
+    "told": "The Book of the Faiyum, Greek and Roman periods",
+    "k": "documented",
+    "s": [
+     "Sobek (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Sobek"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/sobek-1.jpg",
+    "cap": "Sobek, from the pyramid temple of Amenemhat III. Ashmolean Museum",
+    "date": "about 1850 to 1800 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Sobek_Ashmolean.jpg",
+    "by": "BVBurton, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/sobek-2.jpg",
+    "cap": "Sobek with King Amenhotep III. Luxor Museum",
+    "date": "about 1370 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Luxor_Museum_Statuen_Sobek_Amenophis_III._02.jpg",
+    "by": "Olaf Tausch, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "gods-img/sobek-3.jpg",
+    "cap": "Sobek, a sketch on a flake of limestone",
+    "date": "about 1300 to 1080 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/561595",
+    "by": "Metropolitan Museum of Art, 29.2.23",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/sobek-5.jpg",
+    "cap": "Crocodile mummies. Crocodile Museum, Kom Ombo",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Crocodile_Museum_0288_b1.jpg",
+    "by": "JMCC1, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "mimg": []
+ },
+ "khnum": {
+  "temples": [
+   {
+    "n": "Elephantine, Aswan",
+    "w": "from the Middle Kingdom or before",
+    "t": "His oldest known home, at the southern edge of Egypt, shared with the goddesses Satis and Anuket.",
+    "k": "documented",
+    "s": [
+     [
+      "Khnum (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Khnum"
+     ],
+     [
+      "Deities and their places of worship (UCL Digital Egypt)",
+      "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesplaces.html"
+     ]
+    ]
+   },
+   {
+    "n": "Esna",
+    "w": "Ptolemaic and Roman periods",
+    "t": "The columned hall still stands, and its walls and columns are covered with hymns to him.",
+    "k": "documented",
+    "s": [
+     [
+      "Khnum (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Khnum"
+     ],
+     [
+      "Esna temple texts, column 18, translation",
+      "https://bookdown.org/shemanefer/Esna3/column-18-385-398.html"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/khnum-2.jpg",
+      "cap": "The hall of the temple at Esna",
+      "date": "Roman period",
+      "page": "https://commons.wikimedia.org/wiki/File:27267-_Esna,_Temple_of_Khnum.jpg",
+      "by": "Panegyrics of Granovetter, Wikimedia Commons",
+      "lic": "CC BY-SA 2.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At Esna the potter’s wheel was offered to him, “its lord”. The Installation of the Potter’s Wheel ended in a feast on the first day of the month Paremhat.",
+    "k": "documented",
+    "s": [
+     [
+      "Esna temple texts, column 18, translation",
+      "https://bookdown.org/shemanefer/Esna3/column-18-385-398.html"
+     ],
+     [
+      "Khnum (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Khnum"
+     ]
+    ]
+   },
+   {
+    "t": "Sacred rams were mummified at Elephantine, given gilded headgear and laid in stone coffins.",
+    "k": "documented",
+    "s": [
+     "Khnum (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Khnum"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The potter",
+    "t": "Khnum shapes every child on his potter’s wheel.",
+    "told": "Hymns at Esna, Roman period; the idea is older",
+    "k": "documented",
+    "s": [
+     "Esna temple texts, column 18, translation",
+     "https://bookdown.org/shemanefer/Esna3/column-18-385-398.html"
+    ]
+   },
+   {
+    "n": "The seven years of hunger",
+    "t": "The Nile has failed for seven years. Khnum appears to King Djoser in a dream and promises the flood, and the king gives land and offerings to his temple.",
+    "told": "The Famine Stela on Sehel island. Set in Djoser’s reign but written in the Ptolemaic period",
+    "k": "documented",
+    "s": [
+     "The Famine Stela, translation (Attalus)",
+     "https://www.attalus.org/egypt/famine_stele.html"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/khnum-1.jpg",
+    "cap": "Khnum with a ram’s head, an amulet",
+    "date": "332 to 30 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/551325",
+    "by": "Metropolitan Museum of Art, 26.7.884",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/khnum-3.jpg",
+    "cap": "Khnum at the potter’s wheel. Dendera",
+    "date": "Roman period",
+    "page": "https://commons.wikimedia.org/wiki/File:26949-_Khnum_makes_man_on_the_potters_wheel.jpg",
+    "by": "Panegyrics of Granovetter, Wikimedia Commons",
+    "lic": "CC BY-SA 2.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   {
+    "src": "gods-img/khnum-4.jpg",
+    "cap": "The Famine Stela, cut in the rock of Sehel island",
+    "date": "Ptolemaic",
+    "page": "https://commons.wikimedia.org/wiki/File:Sehel-steleFamine.jpg",
+    "by": "Morburre, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ]
+ },
+ "hapi": {
+  "temples": [
+   {
+    "n": "Gebel el-Silsila",
+    "w": "13th to 12th century BCE",
+    "t": "Seti I, Ramesses II, Merenptah and Ramesses III had stelae carved in the rock beside the river, asking Hapy for a good flood.",
+    "k": "documented",
+    "s": [
+     "The Nile Stelae (Egyptian Ministry of Antiquities)",
+     "https://egymonuments.gov.eg/en/monuments/nile-stelae"
+    ],
+    "img": [
+     {
+      "src": "gods-img/hapi-3.jpg",
+      "cap": "Shrines cut in the rock at Gebel el-Silsila",
+      "date": "New Kingdom",
+      "page": "https://commons.wikimedia.org/wiki/File:Rio_nilo-aswan-2007_(2).JPG",
+      "by": "Alberto-g-rovi, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   },
+   {
+    "n": "Elephantine, Aswan",
+    "w": "",
+    "t": "His worship was centred here. Priests held rites for a steady flood and watched the height of the river on an official gauge.",
+    "k": "documented",
+    "s": [
+     "Hapi (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Hapi_(Nile_god)"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "A hymn to the flood was copied again and again by pupils. It survives on four papyri and some twenty flakes of stone and writing boards from the time of the Ramesses kings.",
+    "k": "documented",
+    "s": [
+     "Hymn to the Nile flood, sources (UCL Digital Egypt)",
+     "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/floodsources.html"
+    ]
+   }
+  ],
+  "myths": [],
+  "img": [
+   {
+    "src": "gods-img/hapi-1.jpg",
+    "cap": "The Nile god Hapy, granite, from the Faiyum. Berlin",
+    "date": "about 1800 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Upper_part_of_a_statue_of_the_Nile_God_Hapi,_granite._From_Faiyum,_Egypt,_12th_Dynasty,_c._1800_BCE._Neues_Museum.jpg",
+    "by": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/hapi-2.jpg",
+    "cap": "Hapy on a slab from Koptos. Petrie Museum",
+    "date": "12th Dynasty",
+    "page": "https://commons.wikimedia.org/wiki/File:Limestone_slab_showing_the_Nile_flood_god_Hapy._12th_Dynasty._From_the_foundations_of_the_temple_of_Thutmose_III,_Koptos,_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology,_London.jpg",
+    "by": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "min": {
+  "temples": [
+   {
+    "n": "Gebtu (Koptos)",
+    "w": "from about 3300 BCE",
+    "t": "Huge stone figures of a god, found here by Flinders Petrie, are among the oldest large statues in Egypt. They are usually taken as Min.",
+    "k": "conventional",
+    "s": [
+     "Min (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Min_(god)"
+    ]
+   },
+   {
+    "n": "Akhmim",
+    "w": "",
+    "t": "His other great city.",
+    "k": "documented",
+    "s": [
+     "Deities and their places of worship (UCL Digital Egypt)",
+     "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/deitiesplaces.html"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At his harvest festival his image was carried out to the fields. The feast is shown and listed at the temple of Ramesses III at Medinet Habu.",
+    "k": "documented",
+    "s": [
+     "Min (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Min_(god)"
+    ]
+   },
+   {
+    "t": "Lettuce, thought to give strength in love, was offered to him.",
+    "k": "documented",
+    "s": [
+     "Min (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Min_(god)"
+    ]
+   }
+  ],
+  "myths": [],
+  "img": [
+   {
+    "src": "gods-img/min-1.jpg",
+    "cap": "One of the great figures from Koptos, with a drawing of how it may have looked. Ashmolean Museum",
+    "date": "about 3300 BCE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:God_Min,_Temple_of_Koptos,_circa_3300_BCE_(reconstruction_drawing_and_existing_pieces_I,_II_and_III).png",
+    "by": "Head and torso: Akhenatenator Legs: A. Parrot Drawing: पाटलिपुत्र, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/min-2.jpg",
+    "cap": "Min, silver",
+    "date": "about 1850 to 1775 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/555801",
+    "by": "Metropolitan Museum of Art, 04.18.15",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/min-3.jpg",
+    "cap": "Min on a relief of King Intef from Koptos. Ashmolean Museum",
+    "date": "about 1630 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:God_Min,_circa_1630_BCE._Min_Temple_of_Koptos._King_Intef_V,_17th_dynasty._Ashmolean_Museum.jpg",
+    "by": "ALFGRN, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/min-4.jpg",
+    "cap": "Min with raised arm and tall plumes",
+    "date": "664 to 30 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/564545",
+    "by": "Metropolitan Museum of Art, 10.130.2441",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "montu": {
+  "temples": [
+   {
+    "n": "Medamud, near Thebes",
+    "w": "Old Kingdom to Roman period",
+    "t": "Rebuilt by kings of the 12th Dynasty, by Thutmose III and by the Ptolemies. Several tall columns still stand.",
+    "k": "documented",
+    "s": [
+     "Temple of Montu, Medamud (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Temple_of_Montu_(Medamud)"
+    ],
+    "img": [
+     {
+      "src": "gods-img/montu-4.jpg",
+      "cap": "The columns of Medamud",
+      "date": "Ptolemaic and Roman",
+      "page": "https://commons.wikimedia.org/wiki/File:Medmoud_vue_g%C3%A9n%C3%A9rale.JPG",
+      "by": "Neithsabes assumed (based on copyright claims)., Wikimedia Commons",
+      "lic": "Public domain"
+     }
+    ]
+   },
+   {
+    "n": "Iuny (Armant)",
+    "w": "New Kingdom to Roman period",
+    "t": "His stone temple, with a birth house of Cleopatra VII.",
+    "k": "documented",
+    "s": [
+     "Armant, the sacred bull catacombs (Egypt Exploration Society)",
+     "https://ees.ac.uk/resource/armant--the-sacred-bull-catacombs.html"
+    ],
+    "img": [
+     {
+      "src": "gods-img/montu-5.jpg",
+      "cap": "The temple at Armant as David Roberts drew it. Most of it has since been lost",
+      "date": "1848",
+      "page": "https://commons.wikimedia.org/wiki/File:Ruins_of_Erment,_ancient_Hermontis,_Egypt._Coloured_lithogra_Wellcome_V0049357.jpg",
+      "by": "Wikimedia Commons",
+      "lic": "CC BY 4.0",
+      "lu": "https://creativecommons.org/licenses/by/4.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "The Buchis bull was honoured as his living form. For more than six hundred years these bulls were buried in their own catacombs at Armant.",
+    "k": "documented",
+    "s": [
+     [
+      "Armant, the sacred bull catacombs (Egypt Exploration Society)",
+      "https://ees.ac.uk/resource/armant--the-sacred-bull-catacombs.html"
+     ],
+     [
+      "Temple of Montu, Medamud (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Temple_of_Montu_(Medamud)"
+     ]
+    ]
+   }
+  ],
+  "myths": [],
+  "img": [
+   {
+    "src": "gods-img/montu-1.jpg",
+    "cap": "Montu on a wall at Medamud",
+    "date": "17th Dynasty",
+    "page": "https://commons.wikimedia.org/wiki/File:Menthu_in_Medamud.jpg",
+    "by": "Sobekemsaf&amp;Montou.jpg: Neithsabes derivative work: JMCC1, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/montu-2.jpg",
+    "cap": "Montu, falcon-headed. Louvre",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Montu-AF_588-IMG_7976-gradient.jpg",
+    "by": "Rama, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0 fr",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en"
+   },
+   {
+    "src": "gods-img/montu-3.jpg",
+    "cap": "Montu with two heads",
+    "date": "664 to 30 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/570250",
+    "by": "Metropolitan Museum of Art, 10.130.1294",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "wadjet": {
+  "temples": [
+   {
+    "n": "Per-Wadjet (Buto), in the Delta",
+    "w": "from before 3000 BCE",
+    "t": "The city of the cobra goddess Wadjet, known for an oracle.",
+    "k": "documented",
+    "s": [
+     "Wadjet (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Wadjet"
+    ]
+   },
+   {
+    "n": "Nekheb (Elkab), Upper Egypt",
+    "w": "desert temple about 1400 to 1350 BCE",
+    "t": "The city of the vulture goddess Nekhbet. A small temple for her and Hathor stands in the desert valley, finished by Amenhotep III.",
+    "k": "documented",
+    "s": [
+     "The Temple of Nekhbet-Hathor at Elkab (Ancient Egypt Magazine)",
+     "https://the-past.com/?p=42595"
+    ],
+    "img": [
+     {
+      "src": "gods-img/wadjet-4.jpg",
+      "cap": "Inside the desert temple of Nekhbet at Elkab",
+      "date": "about 1400 to 1350 BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Interior_view_of_the_Nekhbet_Temple_in_El-Kab.jpg",
+      "by": "Debborah Donnelly or https://www.debborahdonnelly.ca/, Wikimedia Commons",
+      "lic": "CC BY 2.0",
+      "lu": "https://creativecommons.org/licenses/by/2.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Every king had a “Two Ladies” name, which placed him under both goddesses. They are drawn as cobra and vulture, each on a basket.",
+    "k": "documented",
+    "s": [
+     "Relief with Wadjet and Nekhbet (Metropolitan Museum)",
+     "https://www.metmuseum.org/art/collection/search/545195"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Nurse of Horus",
+    "t": "In the marshes of the Delta, Wadjet helps Isis hide and nurse the infant Horus.",
+    "told": "Egyptian religious texts",
+    "k": "documented",
+    "s": [
+     "Wadjet (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Wadjet"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/wadjet-1.jpg",
+    "cap": "The Two Ladies: cobra and vulture on their baskets",
+    "date": "400 to 30 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/545195",
+    "by": "Metropolitan Museum of Art, 11.155.12",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/wadjet-2.jpg",
+    "cap": "Wadjet with a lioness head, given by a man named Akanosh",
+    "date": "about 1080 to 664 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/550782",
+    "by": "Metropolitan Museum of Art, 35.9.2",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/wadjet-3.jpg",
+    "cap": "Nekhbet as a vulture, from the temple of Hatshepsut. Painted copy",
+    "date": "original about 1473 to 1458 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/544559",
+    "by": "Metropolitan Museum of Art, 30.4.138",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "bes": {
+  "temples": [],
+  "worship": [
+   {
+    "t": "He was honoured at home. His image was painted on house walls at Deir el-Medina and Amarna, and shaped into pots, figurines and jewellery.",
+    "k": "documented",
+    "s": [
+     "Stevens, Domestic Religious Practices (UCLA Encyclopedia of Egyptology)",
+     "https://journalpub.escholarship.org/nelc_uee/article/3980/galley/2556/download"
+    ]
+   },
+   {
+    "t": "Ivory clappers and a wand carved with his kind of figure were found at the town of Lahun. They are linked with the protection of birth.",
+    "k": "conventional",
+    "s": [
+     "Stevens, Domestic Religious Practices (UCLA Encyclopedia of Egyptology)",
+     "https://journalpub.escholarship.org/nelc_uee/article/3980/galley/2556/download"
+    ]
+   }
+  ],
+  "myths": [],
+  "img": [
+   {
+    "src": "gods-img/bes-1.jpg",
+    "cap": "Bes, blue faience amulet",
+    "date": "about 1386 to 1347 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/551397",
+    "by": "Metropolitan Museum of Art, 11.215.170",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/bes-2.jpg",
+    "cap": "Bes with Beset beside him. Louvre",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Bes_and_Beset-E_11138-IMG_8039-gradient.jpg",
+    "by": "Rama, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0 fr",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en"
+   },
+   {
+    "src": "gods-img/bes-3.jpg",
+    "cap": "Bes at Dendera",
+    "date": "Roman period",
+    "page": "https://commons.wikimedia.org/wiki/File:Dendera_Bes_01.JPG",
+    "by": "Olaf Tausch, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "gods-img/bes-4.jpg",
+    "cap": "Bes from the temple of Isis at Pompeii. Naples",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Fresco_from_the_Temple_of_Isis_in_Pompeii_depicting_the_Egyptian_god_Bes,_protector_of_women_and_children,_North_wall_of_Sacrarium,_Naples_National_Archaeological_Museum_(14399374958).jpg",
+    "by": "Carole Raddato from FRANKFURT, Germany, Wikimedia Commons",
+    "lic": "CC BY-SA 2.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "taweret": {
+  "temples": [],
+  "worship": [
+   {
+    "t": "Like Bes, she was honoured at home. She appears on house altars and wall paintings, and as figurines and amulets.",
+    "k": "documented",
+    "s": [
+     "Stevens, Domestic Religious Practices (UCLA Encyclopedia of Egyptology)",
+     "https://journalpub.escholarship.org/nelc_uee/article/3980/galley/2556/download"
+    ]
+   }
+  ],
+  "myths": [],
+  "img": [
+   {
+    "src": "gods-img/taweret-1.jpg",
+    "cap": "Taweret, an ivory amulet",
+    "date": "about 2110 to 2030 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/545853",
+    "by": "Metropolitan Museum of Art, 65.46.2",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/taweret-2.jpg",
+    "cap": "Taweret in the shape of a hippopotamus. Louvre",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Taweret-AF_2346-IMG_8029-gradient.jpg",
+    "by": "Rama, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0 fr",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en"
+   },
+   {
+    "src": "gods-img/taweret-3.jpg",
+    "cap": "Taweret, red jasper",
+    "date": "664 to 332 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/546151",
+    "by": "Metropolitan Museum of Art, 41.160.138",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/taweret-4.jpg",
+    "cap": "Two people before Taweret, part of a stela given to her. Florence",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Stele_Taweret_Florence.JPG",
+    "by": "Khruner, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/taweret-5.jpg",
+    "cap": "A wand cut from hippopotamus tusk, with protecting gods. Walters Art Museum",
+    "date": "Middle Kingdom",
+    "page": "https://commons.wikimedia.org/wiki/File:Egyptian_-_Magic_Wand_Depicting_a_Procession_of_Deities_-_Walters_71510.jpg",
+    "by": "Anonymous (Egypt), Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "mimg": []
+ },
+ "aten": {
+  "temples": [
+   {
+    "n": "The Great Temple of the Aten, Akhetaten (Amarna)",
+    "w": "about 1346 to 1330 BCE",
+    "t": "Open to the sky, with no roof and no statue. Hundreds of offering tables stood in rows under the sun. After Akhenaten’s reign the stone was carried away, and only the ground plan is left.",
+    "k": "documented",
+    "s": [
+     [
+      "Great Temple of the Aten (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Great_Temple_of_the_Aten"
+     ],
+     [
+      "The Great Aten Temple (Amarna Project)",
+      "https://www.amarnaproject.com/our-work/excavation-and-survey/great-aten-temple-background/"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/aten-3.jpg",
+      "cap": "The Aten temple as drawn in the tomb of Meryre at Amarna",
+      "date": "about 1340 BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Aten_temple,_Meryre%27s_tomb.jpg",
+      "by": "Wikimedia Commons",
+      "lic": "Public domain"
+     },
+     {
+      "src": "gods-img/aten-4.jpg",
+      "cap": "The Small Temple of the Aten at Amarna, with one column put up again",
+      "date": "modern photograph",
+      "page": "https://commons.wikimedia.org/wiki/File:Small_aten_temple.jpg",
+      "by": "en:User:Markh, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Hymns were sung to the sun at set times of the day and year, often on open platforms. The king alone was said to know the god, and he stood between the Aten and the people.",
+    "k": "documented",
+    "s": [
+     "Belief at Amarna (UCL Digital Egypt)",
+     "https://www.ucl.ac.uk/museums-static/digitalegypt/amarna/belief.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The Great Hymn",
+    "t": "There are no stories of the Aten. A hymn praises the one god whose light wakes the earth each morning, and names Akhenaten as the son who knows him.",
+    "told": "Carved in the tomb of Ay at Amarna, about 1340 BCE",
+    "k": "documented",
+    "s": [
+     "Belief at Amarna (UCL Digital Egypt)",
+     "https://www.ucl.ac.uk/museums-static/digitalegypt/amarna/belief.html"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/aten-1.jpg",
+    "cap": "Akhenaten, Nefertiti and three daughters under the rays of the Aten. Berlin",
+    "date": "about 1345 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Akhenaten,_Nefertiri_and_three_daughers_beneath_the_Aten_-_Neues_Museum_-_Berlin_-_Germany_2017_(cropped).jpg",
+    "by": "José Luiz, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/aten-2.jpg",
+    "cap": "Akhenaten and his family make offerings to the Aten. Cairo",
+    "date": "about 1345 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:La_salle_dAkhenaton_(1356-1340_av_J.C.)_(Mus%C3%A9e_du_Caire)_(2076972086).jpg",
+    "by": "Jean-Pierre Dalbéra from Paris, France, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "mimg": []
+ },
+ "apophis": {
+  "temples": [],
+  "worship": [
+   {
+    "t": "He was not worshipped but fought. Each day at Karnak a wax figure of him, with his name in green ink, was spat on, trampled and burned, to help the sun on its way.",
+    "k": "documented",
+    "s": [
+     "Rites against Apep, Papyrus Bremner-Rhind, translation (Attalus)",
+     "https://www.attalus.org/egypt/apep.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The serpent in the night",
+    "t": "Every night Apophis swallows the water beneath Ra’s boat to strand it. Gods bind him and cut him, and the sun rises.",
+    "told": "The Amduat, in royal tombs from about 1500 BCE",
+    "k": "documented",
+    "s": [
+     "The seventh hour of the Amduat, papyrus (Royal Collection Trust)",
+     "https://www.rct.uk/collection/1145260/section-of-the-papyrus-belonging-to-nesmin-with-the-seventh-hour-of-the-amduat"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/apophis-1.jpg",
+    "cap": "Apophis before a god. Tomb of Ramesses I",
+    "date": "about 1290 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Apep_1.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/apophis-2.jpg",
+    "cap": "Seth spears Apophis from the prow of the sun boat. Funerary papyrus, Cairo",
+    "date": "about 1000 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Set_speared_Apep.jpg",
+    "by": "An unknown workman, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "serapis": {
+  "temples": [
+   {
+    "n": "The Serapeum of Alexandria",
+    "w": "3rd century BCE to 391 CE",
+    "t": "Built by Ptolemy III, as gold foundation plaques show. It burned in 181 CE, was rebuilt by the Romans, and was torn down in 391.",
+    "k": "documented",
+    "s": [
+     "The Serapeum of Alexandria (Encyclopaedia Romana, University of Chicago)",
+     "https://penelope.uchicago.edu/~grout/encyclopaedia_Romana/greece/paganism/daughter.html"
+    ],
+    "img": [
+     {
+      "src": "gods-img/serapis-4.jpg",
+      "cap": "The ruins of the Serapeum of Alexandria",
+      "date": "modern photograph",
+      "page": "https://commons.wikimedia.org/wiki/File:Alexandria_-_Pompey%27s_Pillar_-_view_of_ruins.JPG",
+      "by": "Daniel Mayer, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   },
+   {
+    "n": "The Serapeum of Memphis (Saqqara)",
+    "w": "",
+    "t": "The burial place of the Apis bulls, where Osiris-Apis was honoured. Serapis grew out of his worship.",
+    "k": "conventional",
+    "s": [
+     "Serapis (World History Encyclopedia)",
+     "https://worldhistory.org/Serapis/"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Under the Ptolemies he was given a human form, bearded like Zeus, with a grain measure on his head. Priests made offerings to his statue for the worshippers. He was loved abroad, and his worship reached Rome.",
+    "k": "documented",
+    "s": [
+     "Serapis (World History Encyclopedia)",
+     "https://worldhistory.org/Serapis/"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The dream of Ptolemy",
+    "t": "A great statue appears to King Ptolemy in a dream and asks to be brought to Alexandria from Sinope. When it comes, it is recognised as Serapis.",
+    "told": "Plutarch, early 2nd century CE; whether it happened so is disputed",
+    "k": "theoretical",
+    "s": [
+     [
+      "Serapis (World History Encyclopedia)",
+      "https://worldhistory.org/Serapis/"
+     ],
+     [
+      "Plutarch, Isis and Osiris, translation (University of Chicago)",
+      "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/a.html"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/serapis-1.jpg",
+    "cap": "Serapis with the grain measure on his head. Vatican",
+    "date": "Roman, after a Greek original",
+    "page": "https://commons.wikimedia.org/wiki/File:Serapis_Pio-Clementino_Inv689_n2.jpg",
+    "by": "Copy of Bryaxis, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/serapis-2.jpg",
+    "cap": "Serapis painted on a wooden panel. Getty Museum",
+    "date": "about 100 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Triptych_Panel_with_Painted_Image_of_Serapis_-_Google_Art_Project.jpg",
+    "by": "Unknown – artist, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/serapis-3.jpg",
+    "cap": "A gold ring with the bust of Serapis",
+    "date": "100 BCE to 100 CE",
+    "page": "https://www.metmuseum.org/art/collection/search/546013",
+    "by": "Metropolitan Museum of Art, 49.159.1",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
  }
 };

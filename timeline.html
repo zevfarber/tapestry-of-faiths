@@ -136,12 +136,12 @@ svg.cx{position:absolute;left:0;top:0;pointer-events:none;overflow:visible}
 <div class="lg" id="lg2" style="padding:0 clamp(14px,3vw,36px) 8px;color:var(--white-3)"></div>
 <main>
   <div class="plate" id="tl"></div>
-  <aside class="plate" id="card" aria-live="polite"><h2>Families of traditions</h2><p>Each family shows how traditions are related. A line drops from the older tradition where the newer one begins; click a bar to see what kind of link it is (grew out of, part of, drew on, arose in the world of, shared roots with) and how firm it is. How a bar starts tells you how firm its start date is: a sharp edge is documented, a soft edge is the date scholars usually give, and a long fade means the roots are older than any firm date. Click any bar to read about it.</p><p><em>All 1,000+</em> shows every tradition, grouped by region.</p></aside>
+  <aside class="plate" id="card" aria-live="polite"><h2>Families of traditions</h2><p>Each family shows how traditions are related. A line drops from the older tradition where the newer one begins; the line shows the kind of link: a straight continuation, a tradition that grew out of another as something new, a branch, or one that drew on another. Click a bar for the details and how firm the link is. How a bar starts tells you how firm its start date is: a sharp edge is documented, a soft edge is the date scholars usually give, and a long fade means the roots are older than any firm date. Click any bar to read about it.</p><p><em>All 1,000+</em> shows every tradition, grouped by region.</p></aside>
 </main>
 <script src="religions.js"></script>
 <script>
 {
-const R=window.RELIGIONS,G=window.GROUPS;const $=i=>document.getElementById(i);const M=new Map(R.map(r=>[r.id,r]));
+const R=window.RELIGIONS,G=window.GROUPS;/* card() looks records up in M so the timeline-only Israelite row opens too */const $=i=>document.getElementById(i);const M=new Map(R.map(r=>[r.id,r]));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=y=>y<0?`${-y} BCE`:y===0?'1 CE':`${y}`;
 const fmtc=y=>y<0?`${-y} BCE`:`${y} CE`;
@@ -171,15 +171,19 @@ const FAM=[
   {id:'mes',end:'its temples faded under later empires'},
   {id:'egy',end:'Christianity, then Islam, took its place'},
   {id:'can'},
-  {id:'jud',f:'can',k:'ctx',c:'documented',t:'Israel’s religion appears in Canaan. The name El or Elohim is related to the Canaanite god El in a way we do not know; the word itself simply means “god”. A theory derives YHWH from a Midianite or Kenite god: possible, but the evidence is very thin.'},
-  {id:'chr',f:'jud',k:'grew',c:'documented',t:'Christianity began in the 1st century as a movement within Judaism around Jesus of Nazareth.'},
-  {id:'ort',f:'chr',k:'grew',c:'documented',t:'The split of 1054 between Rome and Constantinople is the conventional marker of a long parting.'},
-  {id:'cat',f:'chr',k:'grew',c:'documented',t:'The split of 1054 between Rome and Constantinople is the conventional marker of a long parting.'},
-  {id:'pro',f:'cat',k:'grew',c:'documented',t:'The Reformation, from 1517, broke from the Catholic Church of western Europe.'},
-  {id:'isl',f:['jud','chr'],k:'drew',c:'documented',t:'Islam teaches that it restores the faith of Abraham; it arose in an Arabia where Jewish and Christian communities lived, and honours their prophets.'},
-  {id:'sia',f:'isl',k:'grew',c:'documented',t:'Shia Islam grew from the party of Ali after the disputes over succession in the 7th century.'},
-  {id:'suf',f:'isl',k:'grew',c:'conventional',t:'Sufism grew from early Muslim ascetics and mystics.'},
-  {id:'bah',f:'sia',k:'grew',c:'documented',t:'The Bahá’í Faith grew from the Bábí movement of 1844 in Shia Iran.'}]],
+  {id:'isr',endT:'continues as Judaism and Samaritanism',f:'can',k:'ctx',c:'documented',t:'Israel’s religion appears in Canaan. The name El or Elohim is related to the Canaanite god El in a way we do not know; the word itself simply means “god”. A theory derives YHWH from a Midianite or Kenite god: possible, but the evidence is very thin.'},
+  {id:'jud',a:-539,f:'isr',k:'cont',c:'documented',t:'Judaism continues the religion of Israel and Judah; when to start calling it “Judaism” (from the exile to the 2nd century BCE) is a question of definition.'},
+  {id:'sam',f:'isr',k:'cont',c:'documented',t:'Samaritans continue Israelite worship centred on Mount Gerizim; when and how they parted from the Jews of Judea is debated.'},
+  {id:'kar',f:'jud',k:'cont',c:'conventional',t:'Karaite Judaism continues Judaism while rejecting the authority of rabbinic oral law (from the 8th–9th century).'},
+  {id:'chr',f:'jud',k:'grew',c:'documented',t:'Christianity began in the 1st century as a movement within Judaism around Jesus of Nazareth, and became something new.'},
+  {id:'ort',f:'chr',k:'part',c:'documented',t:'The split of 1054 between Rome and Constantinople is the conventional marker of a long parting.'},
+  {id:'cat',f:'chr',k:'part',c:'documented',t:'The split of 1054 between Rome and Constantinople is the conventional marker of a long parting.'},
+  {id:'pro',f:'cat',k:'part',c:'documented',t:'The Reformation, from 1517, broke from the Catholic Church of western Europe.'},
+  {id:'ara',end:'Islam took its place'},
+  {id:'isl',f:['jud','ara'],k:'grew',f2:'chr',k2:'drew',c:'conventional',t:'Islam grew out of the Abrahamic world of Judaism and out of Arabian religion (the Kaaba and the pilgrimage to Mecca were already sacred), and became something new. It also honours Jesus and the Christian scriptures. Islam teaches that it restores the faith of Abraham.'},
+  {id:'sia',f:'isl',k:'part',c:'documented',t:'Shia Islam grew from the party of Ali after the disputes over succession in the 7th century.'},
+  {id:'suf',f:'isl',k:'part',c:'conventional',t:'Sufism grew from early Muslim ascetics and mystics.'},
+  {id:'bah',f:'sia',k:'grew',c:'documented',t:'The Bahá’í Faith grew from the Bábí movement of 1844 in Shia Iran, as a new religion.'}]],
  ['Iran',[
   {id:'zor'},
   {id:'man',f:['zor','chr','bud'],k:'drew',c:'documented',t:'Mani taught that he completed the work of Zoroaster, the Buddha and Jesus.',end:'persecuted east and west until it died out'}]],
@@ -191,23 +195,23 @@ const FAM=[
   {id:'sla',end:'Christianity took its place'}]],
  ['India',[
   {id:'ind',end:'its writing is still unread'},
-  {id:'hin',f:'ind',k:'grew',c:'contested',t:'Some scholars see Indus Valley elements in later Hinduism; the link is debated, because the Indus script cannot be read.'},
+  {id:'hin',f:'ind',k:'drew',c:'contested',t:'Some scholars see Indus Valley elements in later Hinduism; the link is debated, because the Indus script cannot be read.'},
   {id:'vai',f:'hin',k:'part',c:'conventional'},
   {id:'sha',f:'hin',k:'part',c:'conventional'},
   {id:'snt',f:'hin',k:'part',c:'conventional'},
-  {id:'sik',f:'snt',k:'ctx',c:'conventional',t:'Guru Nanak’s teaching grew in the devotional Sant world of north India, in dialogue with Hindu and Muslim faith.'},
-  {id:'jai',f:'hin',k:'ctx',c:'conventional',t:'Jainism took shape among the ascetic movements of the Ganges valley, in dialogue with and against Vedic religion.'},
-  {id:'bud',f:'hin',k:'ctx',c:'conventional',t:'Buddhism took shape among the ascetic movements of the Ganges valley, in dialogue with and against Vedic religion.'},
-  {id:'the',f:'bud',k:'grew',c:'conventional'},
-  {id:'pld',f:'bud',k:'grew',c:'conventional'},
-  {id:'tib',f:'bud',k:'grew',c:'conventional'}]],
+  {id:'sik',f:'snt',k:'grew',c:'conventional',t:'Guru Nanak’s teaching grew in the devotional Sant world of north India, in dialogue with Hindu and Muslim faith.'},
+  {id:'jai',f:'hin',k:'grew',c:'conventional',t:'Jainism grew out of the same Ganges world of ascetic movements and broke with Vedic authority; Jains themselves see it as eternal, taught by a long line of tīrthaṅkaras.'},
+  {id:'bud',f:'hin',k:'grew',c:'conventional',t:'Buddhism grew out of the Vedic world of the Ganges valley, among its ascetic movements, and broke with it in revolutionary ways: no Vedic authority, no sacrifice, no caste of priests.'},
+  {id:'the',f:'bud',k:'part',c:'conventional'},
+  {id:'pld',f:'bud',k:'part',c:'conventional'},
+  {id:'tib',f:'bud',k:'part',c:'conventional'}]],
  ['China and Japan',[
   {id:'chf'},
   {id:'con',f:'chf',k:'ctx',c:'conventional',t:'Confucius taught within the older Chinese world of ancestors, Heaven and ritual.'},
   {id:'dao',f:'chf',k:'ctx',c:'conventional',t:'Daoism as a religion grew from older Chinese practice and the Laozi and Zhuangzi.'},
   {id:'tcm',f:'dao',k:'part',c:'conventional'},
   {id:'qzh',f:'dao',k:'part',c:'documented'},
-  {id:'chz',f:'bud',k:'grew',c:'conventional',t:'Chan grew within Chinese Buddhism.'},
+  {id:'chz',f:'bud',k:'part',c:'conventional',t:'Chan grew within Chinese Buddhism.'},
   {id:'shi'}]],
  ['The Americas',[
   {id:'mso'},{id:'olm',f:'mso',k:'part',c:'conventional'},{id:'may',f:'mso',k:'part',c:'conventional'},{id:'teo',f:'mso',k:'part',c:'conventional',end:'the city burned and emptied'},
@@ -215,8 +219,12 @@ const FAM=[
  ['Peoples with no known beginning',[
   {id:'aus'},{id:'waf'},{id:'ban'}]]
 ];
-const fromList=e=>e.f?[].concat(e.f):[];
-const KL={grew:'grew out of',drew:'drew on',ctx:'arose in the world of',shared:'shared roots with',part:'part of'};
+if(M.has('jud')&&!M.has('isr')){const J=M.get('jud');M.set('isr',{id:'isr',g:'ancient',name:'Israelite religion',color:'#6F7FB8',origin:J.origin,virtual:'jud',
+  intro:'The religion of the kingdoms of Israel and Judah, with YHWH as their god, worshipped in the hill country of Canaan and attested by the 9th century BCE. Judaism and Samaritanism both continue it. On the globe it is part of Judaism.',
+  rows:J.rows.slice(0,2),steps:[{y:-1000,a:[[35.2,31.8,120,-450]]}]});SP.set('isr',[-1000,-450])}
+const fromList=e=>(e.f?[].concat(e.f):[]).concat(e.f2?[e.f2]:[]);
+const linkK=(e,f)=>e.f2===f?e.k2:e.k;
+const KL={cont:'continues',grew:'grew out of, as something new',drew:'drew on',ctx:'arose in the world of',shared:'shared roots with',part:'a branch of'};
 const cap=t=>t[0].toUpperCase()+t.slice(1);
 /* how firm the start is: a long fade when the first step is the 3500 BCE floor, otherwise by the first date row */
 function startKind(r){const ys=r.steps.map(s=>s.y).sort((a,b)=>a-b);if(ys[0]<=-3500)return['old',ys[1]??-2000];
@@ -228,45 +236,47 @@ function barBg(r,x,w,X){const [k,y2]=startKind(r);const c=r.color;
   return k==='theo'?`repeating-linear-gradient(90deg,${c} 0 5px,transparent 5px 9px) 0 0/${p}% 100% no-repeat,linear-gradient(90deg,transparent ${p}%,${c} ${p}%)`
     :`linear-gradient(90deg,${c}10,${c} ${p}%,${c})`}
 const DASH={documented:'',conventional:'5 3',theoretical:'1.5 3',contested:'1.5 3'};
-function legend2(){$('lg2').innerHTML=`<span><i style="background:#8A6B2F"></i>Sharp start: documented</span><span><i style="background:linear-gradient(90deg,#8A6B2F10,#8A6B2F)"></i>Soft start: the usual scholarly date</span><span><i style="background:repeating-linear-gradient(90deg,#8A6B2F 0 4px,transparent 4px 7px)"></i>Broken start: a reconstruction</span><span><svg width="26" height="12"><line x1="0" y1="6" x2="26" y2="6" stroke="#C9C4BA" stroke-width="2"/></svg>Link documented</span><span><svg width="26" height="12"><line x1="0" y1="6" x2="26" y2="6" stroke="#C9C4BA" stroke-width="2" stroke-dasharray="5 3"/></svg>usual scholarly account</span><span><svg width="26" height="12"><line x1="0" y1="6" x2="26" y2="6" stroke="#C9C4BA" stroke-width="2" stroke-dasharray="1.5 3"/></svg>theory or debated</span><span><svg width="26" height="12"><line x1="0" y1="6" x2="26" y2="6" stroke="#8E8A81" stroke-width="1.4" stroke-dasharray="5 3"/><circle cx="3" cy="6" r="2.5" fill="#8E8A81"/></svg>thin line: drew on, or arose in the world of (not descent)</span>`}
+function legend2(){$('lg2').innerHTML=`<span><i style="background:#8A6B2F"></i>Sharp start: documented</span><span><i style="background:linear-gradient(90deg,#8A6B2F10,#8A6B2F)"></i>Soft start: the usual scholarly date</span><span><i style="background:repeating-linear-gradient(90deg,#8A6B2F 0 4px,transparent 4px 7px)"></i>Broken start: a reconstruction</span><span><svg width="26" height="12"><line x1="0" y1="6" x2="26" y2="6" stroke="#C9C4BA" stroke-width="3.2"/></svg>continues</span><span><svg width="26" height="12"><line x1="6" y1="6" x2="26" y2="6" stroke="#C9C4BA" stroke-width="2.2"/><path d="M6 1 L11 6 L6 11 L1 6 Z" fill="#14161B" stroke="#C9C4BA" stroke-width="1.4"/></svg>grew out of, as something new</span><span><svg width="26" height="12"><line x1="0" y1="6" x2="26" y2="6" stroke="#C9C4BA" stroke-width="1.6"/></svg>a branch of</span><span><svg width="26" height="12"><line x1="6" y1="6" x2="26" y2="6" stroke="#8E8A81" stroke-width="1.4"/><circle cx="3" cy="6" r="2.5" fill="#8E8A81"/></svg>drew on, or arose in the world of</span><span>Solid line: documented · dashed: the usual scholarly account · dotted: theory or debated</span>`}
 
 function drawFamilies(W,X,ax,grid,yl){
   const PL=8;let h=`<div class="ax">${ax}</div><div style="position:relative;padding:2px 0 10px" id="fbody">${grid}${yl}`;
   const play=yNow!=null;
   for(const [title,rows] of FAM){
-    const rs=rows.filter(e=>M.has(e.id)).filter(e=>{const [a,b]=SP.get(e.id);return b>=y0&&a<=y1});if(!rs.length)continue;
+    const rs=rows.filter(e=>M.has(e.id)).filter(e=>{const [a,b]=SP.get(e.id);return b>=y0&&(e.a??a)<=y1});if(!rs.length)continue;
     h+=`<div class="fam">${esc(title)}</div><div class="fb" style="position:relative">`;
-    for(const e of rs){const r=M.get(e.id);const [a,b]=SP.get(r.id);const depth=e.f&&(e.k==='grew'||e.k==='part')&&rs.some(o=>o.id===[].concat(e.f)[0])?1:0;
-      const big=!e.f||depth===0&&e.k!=='grew'&&e.k!=='part'||['chr','isl','bud','hin','jud','jai','sik','dao','con','zor','man'].includes(r.id);
+    for(const e of rs){const r=M.get(e.id);let [a,b]=SP.get(r.id);if(e.a!=null)a=e.a;
+      const big=!e.f||e.k==='drew'||e.k==='ctx'||['chr','isl','bud','hin','jud','sam','isr','jai','sik','dao','con','zor','man'].includes(r.id);
       const bEnd=play?Math.min(b,yNow):b;const x=X(a),w=Math.max(3,X(bEnd)-x);const hid=play&&yNow<a;
-      const outside=fromList(e).filter(f=>!rs.some(o=>o.id===f)).map(f=>M.get(f)?.name).filter(Boolean);
+      const outF=fromList(e).filter(f=>!rs.some(o=>o.id===f));const outside=outF.map(f=>M.get(f)?.name).filter(Boolean);
       const lbl=r.name+(outside.length?'':'');
       const hasLine=fromList(e).some(f=>rs.some(o=>o.id===f));
       const lw=lbl.length*(big?8.4:7.4);let nx=x+(hasLine?7:0)+(startKind(r)[0]==='old'?Math.max(0,X(startKind(r)[1])-x):0);let nst=`left:${Math.max(PL,nx)}px`;
       if(nx+lw>W-10){if(x-6-lw>=PL){nx=x-6-lw;nst=`right:${W-x+6}px`}else{nx=Math.max(PL,W-10-lw);nst=`left:${nx}px`}}
       const ended=b<2025&&(!play||yNow>=b);
       /* the end: a cap, and a note to the right (wrapping) or, if there is no room, to the left of the bar */
-      let ex='';if(ended){const t=`ended c. ${fmtc(Math.round(b/10)*10)}${e.end?' · '+e.end:''}`;const ox=X(b)+8,room=W-ox-8,tw=t.length*6.3;
+      let ex='';if(ended){const t=e.endT||`ended c. ${fmtc(Math.round(b/10)*10)}${e.end?' · '+e.end:''}`;const ox=X(b)+8,room=W-ox-8,tw=t.length*6.3;
         ex=`<span class="x" style="left:${X(b)-1}px"></span>`;
         if(tw<=room)ex+=`<span class="e" style="left:${ox}px">${esc(t)}</span>`;
         else if(room>=150)ex+=`<span class="e w2" style="left:${ox}px;width:${room}px">${esc(t)}</span>`;
         else if(x-8>tw&&!(outside.length))ex+=`<span class="e" style="right:${W-x+8}px">${esc(t)}</span>`;
         else if(nx+lw+12+tw<W)ex+=`<span class="e" style="left:${nx+lw+12}px;top:4px">${esc(t)}</span>`}
-      const dt=outside.length?`${KL[e.k]||'grew out of'} ${outside.join(', ')}`:'';
+      const dt=outF.length?outF.map(f=>`${KL[linkK(e,f)]||'grew out of'} ${M.get(f)?.name||''}`).join('; '):'';
       const dn=dt?(x-10>dt.length*6.2?`<span class="dn left" style="right:${W-x+10}px">${esc(dt)}</span>`:`<span class="dn" style="left:${Math.min(nx+lbl.length*(big?8.6:7.6)+12,W-dt.length*6.2-6)}px">${esc(dt)}</span>`):'';
-      h+=`<div class="tr ${big?'r0':'r1'}${sel===r.id?' on':''}${hid?' hid':''}" data-id="${r.id}" data-from="${fromList(e).join(',')}" data-c="${e.c||''}" data-k="${e.k||''}" data-a="${a}" title="${esc(r.name)}: ${fmtc(a)} – ${b>=2025?'today':fmtc(b)}"><span class="n" style="${nst}">${esc(r.name)}</span>${dn}<div class="b" style="left:${x}px;width:${w}px;background:${barBg(r,x,Math.max(3,X(b)-x),X)}"></div>${ex}</div>`}
+      h+=`<div class="tr ${big?'r0':'r1'}${sel===r.id?' on':''}${hid?' hid':''}" data-id="${r.id}" data-from="${fromList(e).map(f=>f+':'+linkK(e,f)).join(',')}" data-c="${e.c||''}" data-a="${a}" title="${esc(r.name)}: ${fmtc(a)} – ${b>=2025?'today':fmtc(b)}"><span class="n" style="${nst}">${esc(r.name)}</span>${dn}<div class="b" style="left:${x}px;width:${w}px;background:${e.a!=null?`linear-gradient(90deg,${r.color}10,${r.color} ${Math.min(100,(X(-150)-x)/Math.max(3,X(b)-x)*100).toFixed(1)}%,${r.color})`:barBg(r,x,Math.max(3,X(b)-x),X)}"></div>${ex}</div>`}
     h+=`<svg class="cx"></svg></div>`}
   $('tl').innerHTML=h+'</div>';
   /* connectors: a line drops from the parent bar where the new tradition begins */
   for(const fb of $('tl').querySelectorAll('.fb')){const svg=fb.querySelector('svg.cx');const fr=fb.getBoundingClientRect();svg.setAttribute('width',fr.width);svg.setAttribute('height',fr.height);let p='';
     for(const el of fb.querySelectorAll('.tr[data-from]')){if(!el.dataset.from||el.classList.contains('hid'))continue;const a=+el.dataset.a,x=X(a);
       const cb=el.querySelector('.b').getBoundingClientRect();const cy=cb.top+cb.height/2-fr.top;
-      for(const f of el.dataset.from.split(',')){const pe=fb.querySelector(`.tr[data-id="${f}"]`);if(!pe||pe.classList.contains('hid'))continue;
+      for(const fk of el.dataset.from.split(',')){const [f,kk]=fk.split(':');const pe=fb.querySelector(`.tr[data-id="${f}"]`);if(!pe||pe.classList.contains('hid'))continue;
         const pb=pe.querySelector('.b').getBoundingClientRect();const py=pb.top+pb.height/2-fr.top;const px=Math.max(pb.left-fr.left+2,Math.min(pb.right-fr.left-2,x));
-        const thin=['drew','ctx','shared'].includes(el.dataset.k);const col=thin?'#7A6643':M.get(el.dataset.id).color;const da=DASH[el.dataset.c]||'';
+        const thin=['drew','ctx','shared'].includes(kk);const col=thin?'#7A6643':M.get(el.dataset.id).color;const da=DASH[el.dataset.c]||'';
+        const sw=thin?1.4:kk==='cont'?3.2:kk==='part'?1.6:2.2;
         const up=py<cy;const y2=cy+(up?-5:5);
-        p+=`<path d="M${px} ${py} L${px} ${y2-(up?6:-6)} Q${px} ${y2} ${px+6} ${y2}" fill="none" stroke="${col}" stroke-width="${thin?1.4:2}" stroke-dasharray="${da}" opacity=".9"/>`;
-        if(thin)p+=`<circle cx="${px}" cy="${py}" r="2.5" fill="${col}"/>`}}
+        p+=`<path d="M${px} ${py} L${px} ${y2-(up?6:-6)} Q${px} ${y2} ${px+6} ${y2}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-dasharray="${da}" opacity=".9"/>`;
+        if(thin)p+=`<circle cx="${px}" cy="${py}" r="2.5" fill="${col}"/>`;
+        if(kk==='grew')p+=`<path d="M${px} ${py-5} L${px+5} ${py} L${px} ${py+5} L${px-5} ${py} Z" fill="#FBF7EE" stroke="${col}" stroke-width="1.6"/>`}}
     svg.innerHTML=p}
 }
 
@@ -321,13 +331,13 @@ function draw(){
     h+=`<div class="reg">${g}</div>`+rs.map(r=>row(r,0)).join('')}
   $('tl').innerHTML=h+'</div>';
 }
-function card(id){const r=R.find(x=>x.id===id);if(!r)return;const [a,b]=SP.get(id);const p=r.parent&&R.find(x=>x.id===r.parent);
-  let link='';for(const [,rows] of FAM)for(const e of rows)if(e.id===id&&e.f){const names=fromList(e).map(f=>M.get(f)?.name).filter(Boolean).join(', ');
-    link=`<div class="d"><b>${cap(KL[e.k]||'grew out of')} ${esc(names)}</b>${KIND[e.c]||''}${e.t?' · '+esc(e.t):''}</div>`}
+function card(id){const r=M.get(id);if(!r)return;const [a,b]=SP.get(id);const p=r.parent&&R.find(x=>x.id===r.parent);
+  let link='';for(const [,rows] of FAM)for(const e of rows)if(e.id===id&&e.f){const lab=fromList(e).map(f=>`${KL[linkK(e,f)]||'grew out of'} ${M.get(f)?.name||''}`).join('; ');
+    link=`<div class="d"><b>${esc(cap(lab))}</b>${KIND[e.c]||''}${e.t?' · '+esc(e.t):''}</div>`}
   $('card').innerHTML=`<div class="k">${esc((G.find(x=>x[0]===r.g)||[,''])[1])}${p?` · part of ${esc(p.name)}`:''}</div><h2>${esc(r.name)}</h2>
   <div class="k">On the globe ${fmt(a)} – ${b>=2025?'today':fmt(b)}</div>${link}<p>${esc(r.intro)}</p>
   ${r.rows.map(x=>`<div class="d"><b>${esc(x.w)}: ${esc(x.d)}</b>${KIND[x.kind]||''} · ${esc(x.t)}</div>`).join('')}
-  <p><a href="index.html#${r.id}">Open on the globe →</a></p>`}
+  <p><a href="index.html#${r.virtual||r.id}">Open on the globe →</a></p>`}
 $('tl').addEventListener('click',e=>{const r=e.target.closest('[data-id]');if(!r)return;const id=r.dataset.id;
   if(mode!=='main'&&kids(id).length){open.has(id)?open.delete(id):open.add(id)}sel=id;card(id);draw()});
 $('bar').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(!b)return;[y0,y1]=b.dataset.r.split(',').map(Number);for(const x of $('bar').querySelectorAll('[data-r]'))x.setAttribute('aria-pressed',x===b);draw()});

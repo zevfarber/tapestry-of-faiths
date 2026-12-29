@@ -177,8 +177,8 @@ function openGod(id){const g=GB.get(id);if(!g)return;const r=RB.get(g.r);
   <h4>Images</h4>${imgs}
   <h4>When worshipped</h4>${tl(g)}<p class="note">${g.w?`About ${yr(g.w[0])} to ${yr(g.w[1])}. First attested: ${esc(g.att[1])} (${yr(g.att[0])}, ${esc(g.att[2])}).`:''}</p>
   ${(g.ch||[]).length?`<h4>Changes over time</h4><ul class="chg">${g.ch.map(c=>`<li><b>${yr(c[0])}</b>${esc(c[1])}<span class="kd">${esc(c[2])}</span></li>`).join('')}</ul>`:''}
-  ${(L.myths||[]).length?`<h4>Key myths</h4>${L.myths.map(m=>`<div class="item"><b class="h">${esc(m.n)}</b><p>${esc(m.t)}</p><span class="src">Told in: ${esc(m.told)}</span><span class="kd">${KD[m.k]}</span> ${srcH(m.s)}</div>`).join('')}${pics(L.mimg)}`:''}
-  ${(L.worship||[]).length?`<h4>How worshipped</h4>${L.worship.map(m=>`<div class="item"><p>${esc(m.t)}</p><span class="kd" style="margin-left:0">${KD[m.k]}</span> ${srcH(m.s)}</div>`).join('')}${pics(L.wimg)}`:''}
+  ${(L.myths||[]).length||(L.mimg||[]).length?`<h4>Key myths</h4>${(L.myths||[]).map(m=>`<div class="item"><b class="h">${esc(m.n)}</b><p>${esc(m.t)}</p><span class="src">Told in: ${esc(m.told)}</span><span class="kd">${KD[m.k]}</span> ${srcH(m.s)}</div>`).join('')}${pics(L.mimg)}`:''}
+  ${(L.worship||[]).length||(L.wimg||[]).length?`<h4>How worshipped</h4>${(L.worship||[]).map(m=>`<div class="item"><p>${esc(m.t)}</p><span class="kd" style="margin-left:0">${KD[m.k]}</span> ${srcH(m.s)}</div>`).join('')}${pics(L.wimg)}`:''}
   <h4>Where worshipped</h4>${mapHTML(g.c||[])}
   ${(L.temples||[]).length?`<h4>Temples and holy places</h4>${L.temples.map(m=>`<div class="item"><b class="h">${esc(m.n)}</b>${m.w?`<span class="w">${esc(m.w)}</span>`:''}<p>${esc(m.t)}</p><span class="kd" style="margin-left:0">${KD[m.k]}</span> ${srcH(m.s)}${pics(m.img)}</div>`).join('')}`:''}
   ${g.fam?`<h4>Family</h4><p>${esc(g.fam)}</p>`:''}

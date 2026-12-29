@@ -6,23 +6,6 @@ window.LORE={
  "ra": {
   "temples": [
    {
-    "n": "Heliopolis (Iunu), near Cairo",
-    "w": "Old Kingdom to the Late Period",
-    "t": "The great centre of the sun god. Almost all of it is gone; an obelisk of Senusret I still stands where it was raised, about 1950 BCE.",
-    "k": "documented",
-    "img": [
-     {
-      "src": "gods-img/ra-5.jpg",
-      "cap": "The obelisk of Senusret I, still standing at Heliopolis",
-      "date": "about 1950 BCE",
-      "page": "https://commons.wikimedia.org/wiki/File:CairoObeliskSesostris1.jpg",
-      "by": "Roland Unger, Wikimedia Commons",
-      "lic": "CC BY-SA 3.0",
-      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
-    ]
-   },
-   {
     "n": "Sun temples at Abusir and Abu Gorab",
     "w": "about 2490 to 2400 BCE",
     "t": "Kings of the Fifth Dynasty built Ra temples of a special kind, open to the sky, with a great altar and an obelisk-like tower. Six or seven are known by name and only two have been securely identified on the ground, those of Userkaf and Niuserre.",
@@ -62,12 +45,6 @@ window.LORE={
    }
   ],
   "myths": [
-   {
-    "n": "The night journey",
-    "t": "Each night Ra sails in his boat through the twelve hours of the underworld. The serpent Apophis tries to stop the boat and is defeated, and Ra is born again at dawn.",
-    "told": "Books of the underworld in New Kingdom royal tombs, from about 1500 BCE",
-    "k": "documented"
-   },
    {
     "n": "The destruction of mankind",
     "t": "When people rebel against the ageing Ra, he sends Hathor against them, then takes pity. Beer is dyed red to look like blood; she drinks it, grows drunk and is appeased. Ra withdraws to the sky on the back of the heavenly cow.",
@@ -138,23 +115,6 @@ window.LORE={
  "osiris": {
   "temples": [
    {
-    "n": "Abydos",
-    "w": "Middle Kingdom onward; the standing temple of Seti I, about 1290 BCE",
-    "t": "His chief holy city, thought to hold his tomb. Seti I’s temple has chapels for Osiris, Isis, Horus and others. Behind it is the Osireion, a hall built like an underground tomb of the god.",
-    "k": "documented",
-    "img": [
-     {
-      "src": "gods-img/osiris-5.jpg",
-      "cap": "The temple of Seti I at Abydos",
-      "date": "about 1290 BCE",
-      "page": "https://commons.wikimedia.org/wiki/File:AbydosFacade.jpg",
-      "by": "Roland Unger, Wikimedia Commons",
-      "lic": "CC BY-SA 3.0",
-      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
-     }
-    ]
-   },
-   {
     "n": "The roof chapels at Dendera",
     "w": "first century BCE to early Roman period",
     "t": "Rooms on the roof of Hathor’s temple where the yearly Osiris rites were performed, with the instructions written on the walls.",
@@ -211,12 +171,6 @@ window.LORE={
      "Osiris myth (Wikipedia)",
      "https://en.wikipedia.org/wiki/Osiris_myth"
     ]
-   },
-   {
-    "n": "The weighing of the heart",
-    "t": "The dead come before Osiris, and the heart is weighed against Maat, the feather of truth.",
-    "told": "Book of the Dead, New Kingdom onward",
-    "k": "documented"
    }
   ],
   "img": [
@@ -484,12 +438,6 @@ window.LORE={
       "lu": "https://creativecommons.org/licenses/by/3.0"
      }
     ]
-   },
-   {
-    "n": "Hierakonpolis (Nekhen)",
-    "w": "before 3000 BCE",
-    "t": "A very early centre of the falcon god of kingship, where the Narmer Palette was found.",
-    "k": "documented"
    }
   ],
   "worship": [
@@ -508,10 +456,6 @@ window.LORE={
      "Coppens, Temple Festivals (UCLA Encyclopedia of Egyptology)",
      "https://escholarship.org/content/qt4cd7q9mn/qt4cd7q9mn.pdf"
     ]
-   },
-   {
-    "t": "Water poured over stelae of Horus the child, carved with spells, was used against snakebite and scorpion sting. That it was drunk or washed with is the usual reading.",
-    "k": "conventional"
    }
   ],
   "myths": [
@@ -524,12 +468,6 @@ window.LORE={
      "The Contendings of Horus and Seth (Wikipedia)",
      "https://en.wikipedia.org/wiki/The_Contendings_of_Horus_and_Seth"
     ]
-   },
-   {
-    "n": "The wounded eye",
-    "t": "Seth damages the eye of Horus and it is made whole again. The restored eye, the wedjat, became Egypt’s great sign of healing and protection.",
-    "told": "Pyramid Texts onward",
-    "k": "documented"
    },
    {
     "n": "The harpooner",
@@ -614,45 +552,9 @@ window.LORE={
       "lu": "https://creativecommons.org/licenses/by/4.0"
      }
     ]
-   },
-   {
-    "n": "Deir el-Bahari, western Thebes",
-    "w": "15th century BCE",
-    "t": "Hatshepsut’s temple has a chapel where Hathor is shown as a cow coming out of the western hills.",
-    "k": "documented"
-   },
-   {
-    "n": "Serabit el-Khadim and Timna",
-    "w": "second millennium BCE",
-    "t": "Miners’ shrines in Sinai and the southern desert, where she was honoured as Lady of Turquoise. At Timna the shrine is New Kingdom, about 1300 to 1150 BCE.",
-    "k": "documented",
-    "img": [
-     {
-      "src": "gods-img/hathor-7.jpg",
-      "cap": "The small shrine of Hathor under the cliffs at Timna",
-      "date": "13th to 12th century BCE",
-      "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Hathor_in_Timna_Park_in_summer_2011_(1).JPG",
-      "by": "Chmee2, Wikimedia Commons",
-      "lic": "CC BY 3.0",
-      "lu": "https://creativecommons.org/licenses/by/3.0"
-     }
-    ]
    }
   ],
-  "worship": [
-   {
-    "t": "She was honoured with music, dance and drinking. The sistrum, a rattle often made with her face, was shaken before her.",
-    "k": "documented"
-   },
-   {
-    "t": "At the New Year her image was carried up the stairs of Dendera to the roof, to be touched by the rays of the sun. The procession is carved along the staircase walls.",
-    "k": "documented"
-   },
-   {
-    "t": "Women asked her for children and safe birth, and left small figures and cloths at her shrines.",
-    "k": "conventional"
-   }
-  ],
+  "worship": [],
   "myths": [
    {
     "n": "The Eye of Ra",
@@ -663,18 +565,6 @@ window.LORE={
      "Guilhou, Myth of the Heavenly Cow (UCLA Encyclopedia of Egyptology)",
      "https://escholarship.org/content/qt2vh551hn/qt2vh551hn.pdf"
     ]
-   },
-   {
-    "n": "The distant goddess",
-    "t": "The Eye of Ra goes off in anger to Nubia, and a god is sent to coax her home. Her return is met with music and joy.",
-    "told": "Told at length in late temples and a demotic papyrus, Ptolemaic and Roman periods. The same story is told of Tefnut",
-    "k": "documented"
-   },
-   {
-    "n": "The lady of the west",
-    "t": "She receives the setting sun and the dead at the western hills, offering them food and water.",
-    "told": "Coffins, tombs and the Book of the Dead",
-    "k": "documented"
    }
   ],
   "img": [
@@ -793,18 +683,6 @@ window.LORE={
       "lic": "Public domain"
      }
     ]
-   },
-   {
-    "n": "Siwa oasis",
-    "w": "6th century BCE",
-    "t": "An oracle in the desert, known across the Greek world. Alexander the Great went to consult it in 331 BCE.",
-    "k": "documented"
-   },
-   {
-    "n": "Jebel Barkal, Nubia",
-    "w": "from the 15th century BCE",
-    "t": "Honoured as a home of Amun by Egyptians and then by the kings of Kush.",
-    "k": "documented"
    }
   ],
   "worship": [
@@ -823,32 +701,9 @@ window.LORE={
      "Darnell, Opet Festival (UCLA Encyclopedia of Egyptology)",
      "https://escholarship.org/content/qt4739r3fr/qt4739r3fr.pdf"
     ]
-   },
-   {
-    "t": "Questions were put to the god when his statue was carried out, and its movements were taken as the answer.",
-    "k": "documented"
    }
   ],
-  "myths": [
-   {
-    "n": "The hidden one",
-    "t": "Amun comes before all the other gods, and even they do not know his true form.",
-    "told": "Hymns to Amun on a papyrus in Leiden, about 1200 BCE",
-    "k": "documented"
-   },
-   {
-    "n": "The birth of the king",
-    "t": "Amun comes to the queen in the likeness of her husband, and she bears the ruler.",
-    "told": "Temple scenes of Hatshepsut at Deir el-Bahari, about 1470 BCE, and Amenhotep III at Luxor",
-    "k": "documented"
-   },
-   {
-    "n": "One of the eight",
-    "t": "In the tradition of Hermopolis, Amun and Amaunet are one of four pairs who were there before the world began.",
-    "told": "The full group is known best from late temples; how old it is remains debated",
-    "k": "theoretical"
-   }
-  ],
+  "myths": [],
   "img": [
    {
     "src": "gods-img/amun-1.jpg",
@@ -1077,10 +932,6 @@ window.LORE={
      "Enki (Oracc, Ancient Mesopotamian Gods and Goddesses)",
      "https://oracc.museum.upenn.edu/amgg/listofdeities/enki/"
     ]
-   },
-   {
-    "t": "Fish bones found in the early Eridu temples are usually taken as the remains of offerings.",
-    "k": "conventional"
    }
   ],
   "myths": [
@@ -1169,32 +1020,6 @@ window.LORE={
  "inanna": {
   "temples": [
    {
-    "n": "The Eanna, Uruk",
-    "w": "from the 4th millennium BCE",
-    "t": "“House of Heaven”, her great precinct, where some of the earliest writing was found. The Kassite king Karaindash built her a temple here about 1415 BCE, with gods and goddesses pouring water moulded in its brick walls.",
-    "k": "documented",
-    "img": [
-     {
-      "src": "gods-img/inanna-6.jpg",
-      "cap": "Gods pouring water, from the temple Karaindash built her at Uruk. Berlin",
-      "date": "about 1415 BCE",
-      "page": "https://commons.wikimedia.org/wiki/File:Part_of_front_of_Inanna_temple_of_Kara_Indasch_from_Uruk_Vorderasiatisches_Museum_Berlin.jpg",
-      "by": "Picture taken by Marcus Cyron, Wikimedia Commons",
-      "lic": "CC BY-SA 3.0",
-      "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
-     },
-     {
-      "src": "gods-img/inanna-7.jpg",
-      "cap": "Ruins at Uruk (Warka), Iraq",
-      "date": "",
-      "page": "https://commons.wikimedia.org/wiki/File:Uruk_Ziggurat_(30744982822).jpg",
-      "by": "David Stanley from Nanaimo, Canada, Wikimedia Commons",
-      "lic": "CC BY 2.0",
-      "lu": "https://creativecommons.org/licenses/by/2.0"
-     }
-    ]
-   },
-   {
     "n": "Nineveh and Arbela",
     "w": "second and first millennium BCE",
     "t": "As Ishtar, warrior and giver of oracles, she was honoured in Assyria under the names of these two cities.",
@@ -1250,10 +1075,6 @@ window.LORE={
      "Inana (Oracc, Ancient Mesopotamian Gods and Goddesses)",
      "https://oracc.museum.upenn.edu/amgg/Listofdeities/InanaIshtar/index.html"
     ]
-   },
-   {
-    "t": "Assyrian kings asked her for oracles before war, and prophets, many of them women, spoke in her name at Arbela.",
-    "k": "documented"
    }
   ],
   "myths": [
@@ -1512,12 +1333,6 @@ window.LORE={
       "lic": "CC0"
      }
     ]
-   },
-   {
-    "n": "The Ebabbar, Larsa",
-    "w": "third to first millennium BCE",
-    "t": "His southern temple, with the same name. Nebuchadnezzar II and Nabonidus both rebuilt it.",
-    "k": "documented"
    }
   ],
   "worship": [
@@ -1672,10 +1487,6 @@ window.LORE={
      "Mirelman, Ritual Humiliation of the King (ASOR)",
      "https://anetoday.org/mirelamn-ritual-humiliation-king/"
     ]
-   },
-   {
-    "t": "The king was said to “take the hand of Bel” to lead him out in procession. In years when the king was away the festival could not be held.",
-    "k": "documented"
    }
   ],
   "myths": [
@@ -1858,12 +1669,6 @@ window.LORE={
      "Spar, The Gods and Goddesses of Canaan (Metropolitan Museum)",
      "https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan"
     ]
-   },
-   {
-    "n": "The house of El-berith, Shechem",
-    "w": "Iron Age I, by the Bible’s account",
-    "t": "Judges 9:46 names a temple of El-berith, “El of the covenant”. Excavators have linked it with a large temple found there, which is debated.",
-    "k": "theoretical"
    }
   ],
   "worship": [
@@ -1894,12 +1699,6 @@ window.LORE={
      "Baal Cycle (Wikipedia)",
      "https://en.wikipedia.org/wiki/Baal_Cycle"
     ]
-   },
-   {
-    "n": "King Kirta",
-    "t": "El comes in a dream to a king who has lost his family and tells him how to win a wife. When Kirta falls ill and no other god will act, El makes a healer from clay.",
-    "told": "The Kirta epic, Ugarit",
-    "k": "documented"
    },
    {
     "n": "Dawn and Dusk",

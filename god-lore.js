@@ -7833,6 +7833,3581 @@ window.LORE={
   "wimg": [],
   "mimg": []
  },
+ "zeus": {
+  "temples": [
+   {
+    "n": "Olympia",
+    "w": "temple built in the 5th century BCE",
+    "t": "The home of the Olympic Games. Inside the temple sat a huge Zeus of gold and ivory by Pheidias, one of the Seven Wonders. The statue is lost.",
+    "k": "documented",
+    "s": [
+     [
+      "Temple of Zeus at Olympia (University of Warwick)",
+      "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/template-copy11/"
+     ],
+     [
+      "Olympia (UNESCO World Heritage)",
+      "https://whc.unesco.org/en/list/517"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/zeus-6.jpg",
+      "cap": "The ruins of his temple at Olympia, where the gold and ivory statue by Pheidias stood",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Dias_entrance_EAST_01.jpg",
+      "by": "Pan.stathopoulos, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     },
+     {
+      "src": "gods-img/zeus-7.jpg",
+      "cap": "The lost statue as Quatremère de Quincy pictured it",
+      "date": "drawing of 1815",
+      "page": "https://commons.wikimedia.org/wiki/File:Le_Jupiter_Olympien_ou_l%27art_de_la_sculpture_antique.jpg",
+      "by": "Quatremère de Quincy, Wikimedia Commons",
+      "lic": "Public domain"
+     },
+     {
+      "src": "gods-img/zeus-8.jpg",
+      "cap": "The building at Olympia known as the workshop of Pheidias",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Workshop_of_Phidias.jpg",
+      "by": "Alun Salt, Wikimedia Commons",
+      "lic": "CC BY-SA 2.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+     }
+    ]
+   },
+   {
+    "n": "Dodona, in north-western Greece",
+    "w": "temple built in the 4th century BCE",
+    "t": "His oldest oracle, with a holy oak. People scratched their questions on thin sheets of lead, and many have been found. For a long time there was no temple, only the tree.",
+    "k": "documented",
+    "s": [
+     "Sanctuary of Zeus at Dodona (University of Warwick)",
+     "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/clukcw/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/zeus-9.jpg",
+      "cap": "The theatre at Dodona, beside his oracle",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:D70-0404-dodona.jpg",
+      "by": "Onno Zweers, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   },
+   {
+    "n": "Mount Lykaion, in Arcadia",
+    "w": "before 1000 BCE, probably",
+    "t": "An altar to Zeus on the top of the mountain. Ancient writers told of human sacrifice here. In 2016 the bones of a youth were found at the altar, perhaps of the 11th century BCE. They do not prove the story.",
+    "k": "conventional",
+    "s": [
+     "Excavations at the altar on Mount Lykaion (University of Arizona)",
+     "https://humanities.arizona.edu/news/ua-classical-archaeology-faculty-involved-excavating-3000-year-old-human-bones-greek"
+    ],
+    "img": [
+     {
+      "src": "gods-img/zeus-10.jpg",
+      "cap": "The view from the top of Mount Lykaion towards the lower part of his holy place",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Lykaion_looking_East.jpg",
+      "by": "Danno1, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At Olympia the great altar was built up out of the ashes of the sacrifices.",
+    "k": "documented",
+    "s": [
+     "Pausanias, Description of Greece, books 1 to 6",
+     "https://www.gutenberg.org/ebooks/68946"
+    ]
+   },
+   {
+    "t": "The Olympic Games were held for him every four years.",
+    "k": "documented",
+    "s": [
+     "Olympia (UNESCO World Heritage)",
+     "https://whc.unesco.org/en/list/517"
+    ]
+   },
+   {
+    "t": "At Athens an ox was killed for Zeus of the City. The priest dropped the axe and ran, and the axe was put on trial.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Zeus (Theoi Project)",
+     "https://www.theoi.com/Cult/ZeusCult.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The child in the cave",
+    "t": "Kronos swallows his children. Rhea hides the newborn Zeus in a cave in Crete, and gives Kronos a stone wrapped in cloth.",
+    "told": "Hesiod, Theogony, about 700 BCE",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "The war with the Titans",
+    "t": "Zeus frees his brothers and sisters and fights the older gods for ten years. He throws them down to Tartaros and becomes king.",
+    "told": "Hesiod, Theogony, about 700 BCE",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "Three shares",
+    "t": "Three brothers draw lots for the world. Zeus gets the sky, Poseidon the sea, and Hades the land of the dead.",
+    "told": "Homer, Iliad",
+    "k": "documented",
+    "s": [
+     "Homer, Iliad, translated by S. Butler",
+     "https://www.gutenberg.org/ebooks/2199"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/zeus-1.jpg",
+    "cap": "The bronze god found in the sea off Cape Artemision. He may be Zeus throwing his thunderbolt or Poseidon throwing his trident. Athens",
+    "date": "about 460 BCE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Artemision_in_Museum.jpg",
+    "by": "Nikos Kitsakis, Wikimedia Commons",
+    "lic": "CC BY 4.0",
+    "lu": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "src": "gods-img/zeus-2.jpg",
+    "cap": "Zeus and Hera hold out bowls for wine, and Athena stands between them with the jug. Attic jar by the Berlin Painter",
+    "date": "about 490 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/255899",
+    "by": "Metropolitan Museum of Art, 1988.40",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/zeus-3.jpg",
+    "cap": "Zeus carries off the boy Ganymede. Painted clay group in the museum of Olympia",
+    "date": "early 5th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Zeus_i_Ganimedes,_terracota._Taller_corinti,_480-479_aC._Museu_arqueol%C3%B2gic_d%27Ol%C3%ADmpia.JPG",
+    "by": "Joanbanjo, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/zeus-4.jpg",
+    "cap": "The Zeus of Otricoli, a Roman copy of a Greek head. Vatican",
+    "date": "original of the 4th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Zeus_Otricoli_Pio-Clementino_Inv257.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/zeus-5.jpg",
+    "cap": "Zeus on his throne, crowned by Victory. Wall painting from Pompeii",
+    "date": "62 to 79 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Fresco_of_the_enthroned_Zeus,_crowned_by_Victory.jpg",
+    "by": "Chappsnet, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/zeus-11.jpg",
+    "cap": "Zeus throws his thunderbolt at Typhon. Water jar in Munich",
+    "date": "about 540 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Zeus_Typhon_Staatliche_Antikensammlungen_596.jpg",
+    "by": "User:Bibi Saint-Pol, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/zeus-12.jpg",
+    "cap": "The Idaean cave on Crete, one of the caves linked with his childhood",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Id%C3%A4ische_Grotte_01.JPG",
+    "by": "Olaf Tausch, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   }
+  ]
+ },
+ "hera": {
+  "temples": [
+   {
+    "n": "The Heraion of Argos",
+    "w": "from about the 8th century BCE",
+    "t": "The great holy place of Hera on the mainland. Pausanias saw her here on a throne of gold and ivory, with a pomegranate and a cuckoo.",
+    "k": "documented",
+    "s": [
+     [
+      "The Argive Heraion (University of Warwick)",
+      "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/clumbz/"
+     ],
+     [
+      "Pausanias, Description of Greece, books 1 to 6",
+      "https://www.gutenberg.org/ebooks/68946"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/hera-5.jpg",
+      "cap": "The Heraion of Argos",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Heraion_of_Argos_01.jpg",
+      "by": "Herbert Ortner, Wikimedia Commons",
+      "lic": "CC BY 3.0",
+      "lu": "https://creativecommons.org/licenses/by/3.0"
+     },
+     {
+      "src": "gods-img/hera-6.jpg",
+      "cap": "The Heraion of Argos as the architect Edward Tilton imagined it",
+      "date": "painting of 1902",
+      "page": "https://commons.wikimedia.org/wiki/File:Heraion_of_Argos,_Reconstruction_on_a_1902_painting.jpg",
+      "by": "Edward Lippincott Tilton, Wikimedia Commons",
+      "lic": "Public domain"
+     }
+    ]
+   },
+   {
+    "n": "The Heraion of Samos",
+    "w": "from the 8th century BCE",
+    "t": "One of the earliest great temples of Greece. It was rebuilt several times, each time larger.",
+    "k": "documented",
+    "s": [
+     "Sanctuary of Hera, Samos (University of Warwick)",
+     "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/clunas/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/hera-7.jpg",
+      "cap": "The site of the Heraion of Samos",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Heraion_of_Samos_2.jpg",
+      "by": "Tomisti, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   },
+   {
+    "n": "The temple of Hera at Olympia",
+    "w": "about 600 BCE",
+    "t": "One of the oldest temples at Olympia, older than the temple of Zeus.",
+    "k": "documented",
+    "s": [
+     "Temple of Hera, Olympia (University of Warwick)",
+     "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/template-copy12/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/hera-8.jpg",
+      "cap": "The temple of Hera at Olympia",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Olympia_-_Temple_of_Hera_3.jpg",
+      "by": "Matěj Baťha, Wikimedia Commons",
+      "lic": "CC BY-SA 2.5",
+      "lu": "https://creativecommons.org/licenses/by-sa/2.5"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At Olympia sixteen women wove a robe for her every four years. They also held running races for girls.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Hera (Theoi Project)",
+     "https://www.theoi.com/Cult/HeraCult.html"
+    ]
+   },
+   {
+    "t": "On Samos her statue was carried to the sea, cleansed, and brought back.",
+    "k": "documented",
+    "s": [
+     "Sanctuary of Hera, Samos (University of Warwick)",
+     "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/clunas/"
+    ]
+   },
+   {
+    "t": "The Argives said that she bathed each year in the spring Kanathos and became a maiden again.",
+    "k": "documented",
+    "s": [
+     "Pausanias, Description of Greece, books 1 to 6",
+     "https://www.gutenberg.org/ebooks/68946"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Hera puts Zeus to sleep",
+    "t": "She borrows a charm from Aphrodite and lies with Zeus on Mount Ida. While he sleeps, Poseidon helps the Greeks at Troy.",
+    "told": "Homer, Iliad, book 14",
+    "k": "documented",
+    "s": [
+     "Homer, Iliad, translated by S. Butler",
+     "https://www.gutenberg.org/ebooks/2199"
+    ]
+   },
+   {
+    "n": "The snakes in the cradle",
+    "t": "She sends two snakes to kill the baby Herakles. He strangles them.",
+    "told": "Apollodorus, Library",
+    "k": "documented",
+    "s": [
+     "Apollodorus, Library, book 2 (Theoi Project)",
+     "https://www.theoi.com/Text/Apollodorus2.html"
+    ]
+   },
+   {
+    "n": "The golden chair",
+    "t": "Hephaestus, thrown from heaven, sends her a chair that holds her fast. Dionysus makes him drunk and brings him back to free her.",
+    "told": "a lost hymn, told by Pausanias",
+    "k": "documented",
+    "s": [
+     "Pausanias, Description of Greece, books 1 to 6",
+     "https://www.gutenberg.org/ebooks/68946"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/hera-1.jpg",
+    "cap": "A goddess with sceptre and offering bowl. Part of an inscription suggests that she is Hera. By the Brygos Painter",
+    "date": "about 490 to 480 BCE",
+    "k": "theoretical",
+    "page": "https://www.metmuseum.org/art/collection/search/252964",
+    "by": "Metropolitan Museum of Art, 28.57.12",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/hera-2.jpg",
+    "cap": "Hera, named in the writing beside her. White cup in Munich",
+    "date": "about 470 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Hera_Staatliche_Antikensammlungen_2685_full.jpg",
+    "by": "Sabouroff Painter, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/hera-3.jpg",
+    "cap": "The Hera Barberini, a Roman copy of a Greek type. Vatican",
+    "date": "original of the 5th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Hera_Barberini_Chiaramonti_Inv1210.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/hera-4.jpg",
+    "cap": "The Hera Campana. Louvre",
+    "date": "2nd century CE, Roman",
+    "page": "https://commons.wikimedia.org/wiki/File:Hera_Campana_Louvre_Ma2283.jpg",
+    "by": "Marie-Lan Nguyen, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/hera-9.jpg",
+    "cap": "Zeus and Hera hold out their bowls for a wine offering, and Athena brings the jug",
+    "date": "about 490 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/255899",
+    "by": "Metropolitan Museum of Art, 1988.40",
+    "lic": "CC0"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/hera-10.jpg",
+    "cap": "The child Herakles strangles the snakes that Hera sent. Attic jar",
+    "date": "about 480 to 470 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Herakles_strangling_snakes_Louvre_G192.jpg",
+    "by": "Marie-Lan Nguyen, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/hera-11.jpg",
+    "cap": "Hephaestus comes back to Olympus on a mule, to free Hera from the chair. Bowl by Lydos",
+    "date": "about 550 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/253349",
+    "by": "Metropolitan Museum of Art, 31.11.11",
+    "lic": "CC0"
+   }
+  ]
+ },
+ "poseidon": {
+  "temples": [
+   {
+    "n": "Cape Sounion, in Attica",
+    "w": "built between 444 and 440 BCE",
+    "t": "A marble temple on a cliff above the sea. An older one here was destroyed by the Persians.",
+    "k": "documented",
+    "s": [
+     "Temple of Poseidon at Sounion (University of Warwick)",
+     "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/clunbr/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/poseidon-5.jpg",
+      "cap": "His temple on Cape Sounion",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Poseidon_at_Cape_Sounion,_Greece.jpg",
+      "by": "Petroskaz, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   },
+   {
+    "n": "Isthmia, near Corinth",
+    "w": "from the 7th century BCE",
+    "t": "A holy place at the narrow neck of land between two seas. The Isthmian Games were held here.",
+    "k": "documented",
+    "s": [
+     [
+      "Temple of Poseidon at Isthmia (University of Warwick)",
+      "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/clunay/"
+     ],
+     [
+      "Ancient texts on the worship of Poseidon (Theoi Project)",
+      "https://www.theoi.com/Cult/PoseidonCult.html"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/poseidon-6.jpg",
+      "cap": "The site of his temple at Isthmia",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Poseidon_at_Isthmia,_202722.jpg",
+      "by": "Zde, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   },
+   {
+    "n": "The Erechtheion in Athens",
+    "w": "5th century BCE",
+    "t": "People showed the mark of his trident in the rock, and a well of sea water.",
+    "k": "documented",
+    "s": [
+     "Pausanias, Description of Greece, books 1 to 6",
+     "https://www.gutenberg.org/ebooks/68946"
+    ],
+    "img": [
+     {
+      "src": "gods-img/poseidon-7.jpg",
+      "cap": "The Erechtheion on the Acropolis of Athens",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Erechtheum_Acropolis_Athens.jpg",
+      "by": "Jebulon, Wikimedia Commons",
+      "lic": "CC0",
+      "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "The Isthmian Games were held for him, and the winners were crowned with pine or celery.",
+    "k": "conventional",
+    "s": [
+     "Ancient texts on the worship of Poseidon (Theoi Project)",
+     "https://www.theoi.com/Cult/PoseidonCult.html"
+    ]
+   },
+   {
+    "t": "He was honoured as god of horses too. In Homer, men swear by him with a hand on their horses.",
+    "k": "documented",
+    "s": [
+     [
+      "Homer, Iliad, translated by S. Butler",
+      "https://www.gutenberg.org/ebooks/2199"
+     ],
+     [
+      "Pausanias, Description of Greece, books 7 to 10",
+      "https://www.gutenberg.org/ebooks/68680"
+     ]
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The contest for Athens",
+    "t": "Poseidon strikes the rock and salt water comes out. Athena plants an olive tree. The land is given to her.",
+    "told": "Herodotus and Pausanias",
+    "k": "documented",
+    "s": [
+     [
+      "Pausanias, Description of Greece, books 1 to 6",
+      "https://www.gutenberg.org/ebooks/68946"
+     ],
+     [
+      "Herodotus, History, books 5 to 9",
+      "https://www.gutenberg.org/ebooks/2456"
+     ]
+    ]
+   },
+   {
+    "n": "The anger at Odysseus",
+    "t": "Odysseus blinds his son, the Cyclops Polyphemus. Poseidon keeps him from home for years.",
+    "told": "Homer, Odyssey",
+    "k": "documented",
+    "s": [
+     "Homer, Odyssey, translated by S. Butler",
+     "https://www.gutenberg.org/ebooks/1727"
+    ]
+   },
+   {
+    "n": "The walls of Troy",
+    "t": "He builds the walls of Troy for King Laomedon, who will not pay him.",
+    "told": "Homer, Iliad, book 21",
+    "k": "documented",
+    "s": [
+     "Homer, Iliad, translated by S. Butler",
+     "https://www.gutenberg.org/ebooks/2199"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/poseidon-1.jpg",
+    "cap": "Poseidon with his trident. Painted plaque from Penteskouphia near Corinth. Louvre",
+    "date": "550 to 525 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Poseidon_Penteskouphia_Louvre_CA452.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/poseidon-2.jpg",
+    "cap": "Poseidon with his trident. The youth on the other side may be his son Theseus",
+    "date": "about 470 to 465 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/254184",
+    "by": "Metropolitan Museum of Art, 41.162.17",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/poseidon-3.jpg",
+    "cap": "The bronze god from Cape Artemision, who may be Poseidon or Zeus. Athens",
+    "date": "about 460 BCE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Artemision_in_Museum.jpg",
+    "by": "Nikos Kitsakis, Wikimedia Commons",
+    "lic": "CC BY 4.0",
+    "lu": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "src": "gods-img/poseidon-4.jpg",
+    "cap": "A sea god rides a sea horse. He may be Poseidon or the old sea god Nereus",
+    "date": "about 500 BCE",
+    "k": "theoretical",
+    "page": "https://www.metmuseum.org/art/collection/search/250547",
+    "by": "Metropolitan Museum of Art, 17.230.9",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/poseidon-8.jpg",
+    "cap": "Poseidon pursues Amymone",
+    "date": "about 440 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/250569",
+    "by": "Metropolitan Museum of Art, 17.230.35",
+    "lic": "CC0"
+   }
+  ]
+ },
+ "demeter": {
+  "temples": [
+   {
+    "n": "Eleusis, near Athens",
+    "w": "to Roman times",
+    "t": "The home of the Mysteries, which were held in a great hall, the Telesterion.",
+    "k": "documented",
+    "s": [
+     "Sanctuary of Demeter at Eleusis (University of Warwick)",
+     "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/hypaaq/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/demeter-3.jpg",
+      "cap": "The Telesterion at Eleusis, the hall of the Mysteries",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Overall_view_of_the_Telesterion,_the_%22place_for_initiation%22,_Eleusis_(16177191605).jpg",
+      "by": "Carole Raddato from FRANKFURT, Germany, Wikimedia Commons",
+      "lic": "CC BY-SA 2.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+     }
+    ]
+   },
+   {
+    "n": "Hermione, in the Argolid",
+    "w": "2nd century CE, described",
+    "t": "A temple of Demeter of the Earth on a hill, with a summer festival every year.",
+    "k": "documented",
+    "s": [
+     "Pausanias, Description of Greece, books 1 to 6",
+     "https://www.gutenberg.org/ebooks/68946"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "People came to Eleusis to be led into her Mysteries. What was shown was a secret, and it was kept so well that we do not know it.",
+    "k": "documented",
+    "s": [
+     "Sanctuary of Demeter at Eleusis (University of Warwick)",
+     "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/hypaaq/"
+    ]
+   },
+   {
+    "t": "The Thesmophoria was a festival for women that lasted three to four days. On one of them they fasted, in memory of her grief.",
+    "k": "documented",
+    "s": [
+     "Sanctuary of Demeter at Eleusis (University of Warwick)",
+     "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/hypaaq/"
+    ]
+   },
+   {
+    "t": "Herodotus tells of the cry “Iacchos” that those on the way to Eleusis shouted.",
+    "k": "documented",
+    "s": [
+     "Herodotus, History, books 5 to 9",
+     "https://www.gutenberg.org/ebooks/2456"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The search for her daughter",
+    "t": "Hades carries off Persephone. Demeter walks the earth with torches for nine days, and eats nothing.",
+    "told": "the Homeric Hymn to Demeter",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "The child in the fire",
+    "t": "Disguised as an old woman, she nurses a prince at Eleusis and lays him in the fire at night to make him immortal. His mother sees it and screams.",
+    "told": "the Homeric Hymn to Demeter",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "The hungry year",
+    "t": "She lets no seed grow until her daughter is given back. Then she teaches the leaders of Eleusis her rites.",
+    "told": "the Homeric Hymn to Demeter",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/demeter-1.jpg",
+    "cap": "The Great Eleusinian Relief: Demeter with a sceptre and her daughter with a torch, and a boy between them, usually called Triptolemos. Athens",
+    "date": "about 440 to 430 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Great_Eleusinian_Relief.jpg",
+    "by": "Gleb Simonov, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/demeter-2.jpg",
+    "cap": "Demeter and Persephone send Triptolemos out to teach people to grow grain. By the Niobid Painter",
+    "date": "about 460 to 450 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/254270",
+    "by": "Metropolitan Museum of Art, 41.162.98",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/demeter-4.jpg",
+    "cap": "The Ninnion tablet, the best known picture linked with the Mysteries. Athens",
+    "date": "4th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:NAMA_Myst%C3%A8res_d%27Eleusis.jpg",
+    "by": "Marsyas assumed (based on copyright claims)., Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/demeter-5.jpg",
+    "cap": "Persephone comes back from below. Hermes and Hekate go with her, and Demeter waits on the right",
+    "date": "about 440 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/252973",
+    "by": "Metropolitan Museum of Art, 28.57.23",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/demeter-6.jpg",
+    "cap": "Triptolemos sets out in his winged car. Louvre",
+    "date": "about 480 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Triptolemos_Louvre_G187.jpg",
+    "by": "Triptolemos Painter (eponymous vase), Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "persephone": {
+  "temples": [
+   {
+    "n": "Eleusis, near Athens",
+    "w": "to Roman times",
+    "t": "She was worshipped here beside her mother.",
+    "k": "documented",
+    "s": [
+     "Sanctuary of Demeter at Eleusis (University of Warwick)",
+     "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/hypaaq/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/persephone-4.jpg",
+      "cap": "The Telesterion at Eleusis",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Overall_view_of_the_Telesterion,_the_%22place_for_initiation%22,_Eleusis_(16177191605).jpg",
+      "by": "Carole Raddato from FRANKFURT, Germany, Wikimedia Commons",
+      "lic": "CC BY-SA 2.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+     }
+    ]
+   },
+   {
+    "n": "Locri, in southern Italy",
+    "w": "plaques of about 490 to 450 BCE",
+    "t": "Her holy place at Mannella, near the city. People gave her clay plaques here, many with scenes of her story.",
+    "k": "documented",
+    "s": [
+     "Head of Hades, with the plaques of Locri (Getty Museum)",
+     "https://www.getty.edu/publications/terracottas/catalogue/60"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At Locri people gave her clay plaques. Some show Hades carrying her off, and others show the two enthroned as king and queen of the world below.",
+    "k": "conventional",
+    "s": [
+     "Head of Hades, with the plaques of Locri (Getty Museum)",
+     "https://www.getty.edu/publications/terracottas/catalogue/60"
+    ]
+   },
+   {
+    "t": "In Athens and Eleusis she was often called simply Kore, “the Maiden”.",
+    "k": "documented",
+    "s": [
+     "Sanctuary of Demeter at Eleusis (University of Warwick)",
+     "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/hypaaq/"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The flower",
+    "t": "She is picking flowers in a meadow and reaches for a wonderful narcissus. The earth opens and Hades takes her away in his chariot.",
+    "told": "the Homeric Hymn to Demeter",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "The pomegranate seed",
+    "t": "Hades gives her the seed of a pomegranate to eat. So she must spend a third of each year with him, and the rest with her mother.",
+    "told": "the Homeric Hymn to Demeter",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "Queen of the dead",
+    "t": "Odysseus fears that she will send up a Gorgon’s head against him, and he leaves the land of the dead in haste.",
+    "told": "Homer, Odyssey, book 11",
+    "k": "documented",
+    "s": [
+     "Homer, Odyssey, translated by S. Butler",
+     "https://www.gutenberg.org/ebooks/1727"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/persephone-1.jpg",
+    "cap": "Persephone and Hades on their throne. Clay plaque from Locri",
+    "date": "490 to 450 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Locri_Pinax_Of_Persephone_And_Hades.jpg",
+    "by": "AlMare, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/persephone-2.jpg",
+    "cap": "Persephone and Hades. Attic jar",
+    "date": "about 470 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Amphora_Hades_Louvre_G209_n2.jpg",
+    "by": "Oionokles Painter, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "gods-img/persephone-3.jpg",
+    "cap": "Persephone and Demeter with Triptolemos. By the Niobid Painter",
+    "date": "about 460 to 450 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/254270",
+    "by": "Metropolitan Museum of Art, 41.162.98",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/persephone-5.jpg",
+    "cap": "Persephone opens a basket. One of the plaques given to her at Locri",
+    "date": "490 to 450 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Locri_Pinax_Persephone_Opens_Liknon_Mystikon.jpg",
+    "by": "AlMare assumed (based on copyright claims)., Wikimedia Commons",
+    "lic": "CC BY-SA 2.5",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.5"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/persephone-6.jpg",
+    "cap": "Hades carries Persephone away. Carved stone in a ring",
+    "date": "mid-5th century BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/243611",
+    "by": "Metropolitan Museum of Art, 74.51.4199",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/persephone-7.jpg",
+    "cap": "Hades carries Persephone away in his chariot. Pebble mosaic in the great tomb at Amphipolis",
+    "date": "4th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Abduction_of_Persephone_by_Pluto,_Amphipolis.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/persephone-8.jpg",
+    "cap": "Persephone comes up from below, with Hermes and Hekate",
+    "date": "about 440 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/252973",
+    "by": "Metropolitan Museum of Art, 28.57.23",
+    "lic": "CC0"
+   }
+  ]
+ },
+ "hades": {
+  "temples": [
+   {
+    "n": "Elis",
+    "w": "2nd century CE, described",
+    "t": "Pausanias says that the people of Elis were the only ones he knew who worshipped Hades. The temple was opened once a year, and only the priest could go in.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Hades (Theoi Project)",
+     "https://www.theoi.com/Cult/HaidesCult.html"
+    ]
+   },
+   {
+    "n": "The “Nekromanteion” on the Acheron",
+    "w": "4th to 2nd century BCE",
+    "t": "Long shown as an oracle of the dead. Many now think it was a fortified farm. Parts of catapults were found in it.",
+    "k": "theoretical",
+    "s": [
+     "The oracle of the dead on the Acheron (Archaeology magazine, 1998)",
+     "https://archive.archaeology.org/9805/abstracts/insight.html"
+    ],
+    "img": [
+     {
+      "src": "gods-img/hades-4.jpg",
+      "cap": "The building on the Acheron that was taken for the oracle of the dead",
+      "date": "",
+      "k": "theoretical",
+      "page": "https://commons.wikimedia.org/wiki/File:Nekromanteion_Main_Sanctuary.jpg",
+      "by": "Evilemperorzorg, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "He had few temples. At Elis his temple was opened once a year, because people go down to Hades only once.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Hades (Theoi Project)",
+     "https://www.theoi.com/Cult/HaidesCult.html"
+    ]
+   },
+   {
+    "t": "People called him Plouton, “the rich one”, and Klymenos, “the famous one”. He had a holy place under that name at Hermione.",
+    "k": "conventional",
+    "s": [
+     [
+      "Ancient texts on the worship of Hades (Theoi Project)",
+      "https://www.theoi.com/Cult/HaidesCult.html"
+     ],
+     [
+      "Pausanias, Description of Greece, books 1 to 6",
+      "https://www.gutenberg.org/ebooks/68946"
+     ]
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "He takes his queen",
+    "t": "With the leave of Zeus he carries off Persephone and makes her queen of the dead.",
+    "told": "the Homeric Hymn to Demeter",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "Herakles takes the dog",
+    "t": "Hades lets Herakles have the dog Kerberos, if he can master it without weapons.",
+    "told": "Apollodorus, Library",
+    "k": "documented",
+    "s": [
+     "Apollodorus, Library, book 2 (Theoi Project)",
+     "https://www.theoi.com/Text/Apollodorus2.html"
+    ]
+   },
+   {
+    "n": "The arrow of Herakles",
+    "t": "Herakles once wounds him with an arrow, and he goes up to Olympos to be healed.",
+    "told": "Homer, Iliad, book 5",
+    "k": "documented",
+    "s": [
+     "Homer, Iliad, translated by S. Butler",
+     "https://www.gutenberg.org/ebooks/2199"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/hades-1.jpg",
+    "cap": "Hades at table with his drinking bowl, beside Persephone. Attic cup in the British Museum",
+    "date": "about 440 to 430 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Persephone_Hades_BM_Vase_E82_(cropped).jpg",
+    "by": "Template:Peintre Codrus, Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "lu": "https://creativecommons.org/licenses/by/2.5"
+   },
+   {
+    "src": "gods-img/hades-2.jpg",
+    "cap": "Hades, on the right, with Persephone. Attic jar",
+    "date": "about 470 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Amphora_Hades_Louvre_G209_n2.jpg",
+    "by": "Oionokles Painter, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "gods-img/hades-3.jpg",
+    "cap": "Hades and Persephone on their throne. Clay plaque from Locri",
+    "date": "490 to 450 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Locri_Pinax_Of_Persephone_And_Hades.jpg",
+    "by": "AlMare, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/hades-5.jpg",
+    "cap": "Hades carries Persephone away. Pebble mosaic in the great tomb at Amphipolis",
+    "date": "4th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Abduction_of_Persephone_by_Pluto,_Amphipolis.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/hades-6.jpg",
+    "cap": "Hades carries Persephone away. Carved stone in a ring",
+    "date": "mid-5th century BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/243611",
+    "by": "Metropolitan Museum of Art, 74.51.4199",
+    "lic": "CC0"
+   }
+  ]
+ },
+ "hestia": {
+  "temples": [
+   {
+    "n": "The town halls",
+    "w": "",
+    "t": "Her place was the public hearth in the town hall, the prytaneion. There a fire was kept burning for the whole city.",
+    "k": "conventional",
+    "s": [
+     "Ancient texts on Hestia (Theoi Project)",
+     "https://www.theoi.com/Ouranios/Hestia.html"
+    ],
+    "img": [
+     {
+      "src": "gods-img/hestia-2.jpg",
+      "cap": "The town hall of Olympia, where her fire burned",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Pritaneum_Olympia.jpg",
+      "by": "Davide Mauro, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   },
+   {
+    "n": "Hermione, in the Argolid",
+    "w": "2nd century CE, described",
+    "t": "A temple with no statue. There was only an altar, where they sacrificed to her.",
+    "k": "documented",
+    "s": [
+     [
+      "Pausanias, Description of Greece, books 1 to 6",
+      "https://www.gutenberg.org/ebooks/68946"
+     ],
+     [
+      "Ancient texts on Hestia (Theoi Project)",
+      "https://www.theoi.com/Ouranios/Hestia.html"
+     ]
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At every feast the first and the last wine was poured for her.",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "t": "When people left to found a new city, they took fire with them from her hearth at home.",
+    "k": "conventional",
+    "s": [
+     "Ancient texts on Hestia (Theoi Project)",
+     "https://www.theoi.com/Ouranios/Hestia.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "She will not marry",
+    "t": "Poseidon and Apollo both want her. She touches the head of Zeus and swears to remain a maiden. He gives her the middle of the house.",
+    "told": "the Homeric Hymn to Aphrodite",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "First and last",
+    "t": "She is the first child that Kronos swallows, and so the last to come out again.",
+    "told": "Hesiod, Theogony, about 700 BCE, and the Homeric Hymn to Aphrodite",
+    "k": "conventional",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/hestia-1.jpg",
+    "cap": "The Hestia Giustiniani, a Roman copy of a Greek bronze. She may be another goddess",
+    "date": "original of about 470 BCE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Hestia_Giustiniani.jpg",
+    "by": "anonymous, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/hestia-3.jpg",
+    "cap": "An altar given to Hestia by Karneades of Barke, with his poem. Taormina, Sicily",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Dedication_of_altar_to_Hestia_from_Karneades,_Taormina,_121840.jpg",
+    "by": "Zde, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "mimg": []
+ },
+ "athena": {
+  "temples": [
+   {
+    "n": "The Parthenon in Athens",
+    "w": "built from 447 BCE",
+    "t": "Her great temple on the Acropolis. It held a statue of gold and ivory by Pheidias, now lost.",
+    "k": "documented",
+    "s": [
+     [
+      "Acropolis, Athens (UNESCO World Heritage)",
+      "https://whc.unesco.org/en/list/404"
+     ],
+     [
+      "Ancient texts on the worship of Athena (Theoi Project)",
+      "https://www.theoi.com/Cult/AthenaCult.html"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/athena-5.jpg",
+      "cap": "The Parthenon on the Acropolis of Athens",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Parthenon_from_west.jpg",
+      "by": "User:Mountain, Wikimedia Commons",
+      "lic": "Public domain"
+     }
+    ]
+   },
+   {
+    "n": "The old temple and the Erechtheion",
+    "w": "5th century BCE",
+    "t": "Here stood her oldest statue, which was said to have fallen from heaven. A golden lamp burned before it day and night.",
+    "k": "documented",
+    "s": [
+     [
+      "Ancient texts on the worship of Athena (Theoi Project)",
+      "https://www.theoi.com/Cult/AthenaCult.html"
+     ],
+     [
+      "Pausanias, Description of Greece, books 1 to 6",
+      "https://www.gutenberg.org/ebooks/68946"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/athena-6.jpg",
+      "cap": "The Erechtheion",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Erechtheum_Acropolis_Athens.jpg",
+      "by": "Jebulon, Wikimedia Commons",
+      "lic": "CC0",
+      "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "The frieze of the Parthenon shows a great procession, usually read as the one at her festival, the Panathenaia. A folded cloth is being handed over, perhaps her new robe.",
+    "k": "conventional",
+    "s": [
+     "Ancient texts on the Panathenaia (Theoi Project)",
+     "https://www.theoi.com/Festival/Panathenaia.html"
+    ]
+   },
+   {
+    "t": "Her holy olive tree stood on the Acropolis. The Persians burned it, and people said it put out a new shoot the same day.",
+    "k": "documented",
+    "s": [
+     "Pausanias, Description of Greece, books 1 to 6",
+     "https://www.gutenberg.org/ebooks/68946"
+    ]
+   },
+   {
+    "t": "The best athletes at her festival won jars of oil with her picture on them.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the Panathenaia (Theoi Project)",
+     "https://www.theoi.com/Festival/Panathenaia.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Born from the head of Zeus",
+    "t": "Zeus has swallowed her mother Metis. Athena comes out of his head, fully armed, and heaven and earth shake.",
+    "told": "Hesiod, Theogony, about 700 BCE, and the Homeric Hymn to Athena",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "The olive tree",
+    "t": "She gives Athens the olive and wins the city.",
+    "told": "Herodotus and Pausanias",
+    "k": "documented",
+    "s": [
+     [
+      "Herodotus, History, books 5 to 9",
+      "https://www.gutenberg.org/ebooks/2456"
+     ],
+     [
+      "Pausanias, Description of Greece, books 1 to 6",
+      "https://www.gutenberg.org/ebooks/68946"
+     ]
+    ]
+   },
+   {
+    "n": "She helps Odysseus",
+    "t": "She stands by him all the way home, often in disguise.",
+    "told": "Homer, Odyssey",
+    "k": "documented",
+    "s": [
+     "Homer, Odyssey, translated by S. Butler",
+     "https://www.gutenberg.org/ebooks/1727"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/athena-1.jpg",
+    "cap": "Athena lets her owl fly. Bronze",
+    "date": "about 460 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/254648",
+    "by": "Metropolitan Museum of Art, 50.11.1",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/athena-2.jpg",
+    "cap": "The Varvakeion Athena, a small Roman copy of the gold and ivory statue in the Parthenon. Athens",
+    "date": "original of 438 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Varvakeion_Athena.jpg",
+    "by": "Nikos Kitsakis, Wikimedia Commons",
+    "lic": "CC BY 4.0",
+    "lu": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "src": "gods-img/athena-3.jpg",
+    "cap": "The gold and ivory statue at full size, as Alan LeQuire rebuilt it in Nashville",
+    "date": "1990",
+    "page": "https://commons.wikimedia.org/wiki/File:Athena_Parthenos_LeQuire.jpg",
+    "by": "Photograph by Dean Dixon, Sculpture by Alan LeQuire, Wikimedia Commons",
+    "lic": "FAL",
+    "lu": "http://artlibre.org/licence/lal/en"
+   },
+   {
+    "src": "gods-img/athena-4.jpg",
+    "cap": "Athena leans on her spear. Marble relief from the Acropolis",
+    "date": "about 460 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Pensive_Athena_in_Acropolis_Museum_2024.jpg",
+    "by": "Nikos Kitsakis, Wikimedia Commons",
+    "lic": "CC BY 4.0",
+    "lu": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/athena-7.jpg",
+    "cap": "A folded cloth is handed over, usually seen as Athena’s new robe. Frieze of the Parthenon, British Museum",
+    "date": "about 447 to 433 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Peplos_scene_BM_EV.JPG",
+    "by": "Unknown, under the direction of Pheidias., Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/athena-8.jpg",
+    "cap": "A bull is led to Athena’s altar, and the goddess stands behind it. Berlin",
+    "date": "550 to 540 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Sacrifice_to_Athena,_Amphora_from_Vulci,_550-540_BC,_Berlin_F_1686,_141662.jpg",
+    "by": "Zde, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/athena-9.jpg",
+    "cap": "A prize jar from the Panathenaic games, with runners",
+    "date": "about 560 to 550 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/255627",
+    "by": "Metropolitan Museum of Art, 1978.11.13",
+    "lic": "CC0"
+   }
+  ],
+  "mimg": []
+ },
+ "apollo": {
+  "temples": [
+   {
+    "n": "Delphi",
+    "w": "a great centre by the 6th century BCE",
+    "t": "His great oracle. The Greeks called it the navel of the world.",
+    "k": "documented",
+    "s": [
+     [
+      "Temple of Apollo, Delphi (University of Warwick)",
+      "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/template-copy6/"
+     ],
+     [
+      "Delphi (UNESCO World Heritage)",
+      "https://whc.unesco.org/en/list/393"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/apollo-5.jpg",
+      "cap": "His temple at Delphi",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Delphi_Temple_of_Apollo.jpg",
+      "by": "Skyring, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     },
+     {
+      "src": "gods-img/apollo-6.jpg",
+      "cap": "A copy of the omphalos, the stone that marked the navel of the world, at Delphi",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Sanctuary_of_Delphi_-_Omphalos.jpg",
+      "by": "TimeTravelRome, Wikimedia Commons",
+      "lic": "CC BY 2.0",
+      "lu": "https://creativecommons.org/licenses/by/2.0"
+     }
+    ]
+   },
+   {
+    "n": "The island of Delos",
+    "w": "temples from the 6th century BCE",
+    "t": "Here he and Artemis were born, the Greeks said. People came by ship from all over Greece.",
+    "k": "documented",
+    "s": [
+     "Delos (UNESCO World Heritage)",
+     "https://whc.unesco.org/en/list/530"
+    ],
+    "img": [
+     {
+      "src": "gods-img/apollo-7.jpg",
+      "cap": "The Terrace of the Lions on Delos",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Terrace_of_the_Lions_03.jpg",
+      "by": "Bernard Gagnon, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   },
+   {
+    "n": "Bassae, in the Peloponnese",
+    "w": "5th century BCE",
+    "t": "A temple high in the mountains, built by the people of Phigalia, who thanked him for saving them from a plague.",
+    "k": "documented",
+    "s": [
+     [
+      "Temple of Apollo Epicurius at Bassae (UNESCO World Heritage)",
+      "https://whc.unesco.org/en/list/392"
+     ],
+     [
+      "Pausanias, Description of Greece, books 7 to 10",
+      "https://www.gutenberg.org/ebooks/68680"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/apollo-8.jpg",
+      "cap": "His temple at Bassae in 1982, before it was covered with a tent",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Apollo_Bassae_1982.jpg",
+      "by": "Mark Landon (photographed in 1982; digitized in 2021), Wikimedia Commons",
+      "lic": "CC0",
+      "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "His priestess at Delphi, the Pythia, gave his answers to those who asked.",
+    "k": "documented",
+    "s": [
+     "Temple of Apollo, Delphi (University of Warwick)",
+     "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/template-copy6/"
+    ]
+   },
+   {
+    "t": "The Pythian Games began with contests in music. Sports were added later.",
+    "k": "documented",
+    "s": [
+     "Temple of Apollo, Delphi (University of Warwick)",
+     "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/template-copy6/"
+    ]
+   },
+   {
+    "t": "On Delos the Ionians met with their children for boxing, dance and song.",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Birth on Delos",
+    "t": "No land dares to receive Leto. The poor island of Delos does. She holds a palm tree and gives birth to Apollo.",
+    "told": "the Homeric Hymn to Apollo",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "The dragon of Delphi",
+    "t": "He kills the great she-dragon at the spring, and builds his temple there.",
+    "told": "the Homeric Hymn to Apollo",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "Marsyas",
+    "t": "The satyr Marsyas challenges him to a contest in music and loses. Apollo has him flayed.",
+    "told": "Apollodorus, Library",
+    "k": "documented",
+    "s": [
+     "Apollodorus, Library, book 1 (Theoi Project)",
+     "https://www.theoi.com/Text/Apollodorus1.html"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/apollo-1.jpg",
+    "cap": "A god of ivory and gold found at Delphi, thought to be Apollo",
+    "date": "about 550 BCE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo,_torso_of_cult_statue,_ivory,_gold,_550_BC,_AM_Delphi,_060068.jpg",
+    "by": "Zde, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/apollo-2.jpg",
+    "cap": "Apollo with his bow. Bronze",
+    "date": "about 500 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/247971",
+    "by": "Metropolitan Museum of Art, 07.286.91",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/apollo-3.jpg",
+    "cap": "The Piraeus Apollo, a rare large bronze",
+    "date": "late 6th or early 5th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Piraeus_Apollo_(4)._Late_6th_-_early_5th_cent._B.C.jpg",
+    "by": "George E. Koronaios, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/apollo-4.jpg",
+    "cap": "The Apollo Belvedere. Roman copy of a Greek work. Vatican",
+    "date": "2nd century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Belvedere_Apollo_Pio-Clementino_Inv1015_n5.jpg",
+    "by": "Marie-Lan Nguyen, Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "lu": "https://creativecommons.org/licenses/by/2.5"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/apollo-9.jpg",
+    "cap": "King Aigeus before the Pythia, who sits on the tripod. Cup by the Kodros Painter. Berlin",
+    "date": "440 to 430 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Oracle_of_Delphi,_red-figure_kylix,_440-430_BC,_Kodros_Painter,_Berlin_F_2538,_141668.jpg",
+    "by": "Zde, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/apollo-10.jpg",
+    "cap": "Artemis pours wine into Apollo’s bowl, and he pours it on the altar",
+    "date": "mid-5th century BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/247354",
+    "by": "Metropolitan Museum of Art, 06.1021.191",
+    "lic": "CC0"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/apollo-11.jpg",
+    "cap": "Apollo attacks the giant Tityos, who had seized his mother Leto. Munich",
+    "date": "460 to 450 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Apollo_Tityos_Staatliche_Antikensammlungen_2689.jpg",
+    "by": "Penthesilea Painter, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "artemis": {
+  "temples": [
+   {
+    "n": "Ephesus, in Turkey",
+    "w": "great temple from about 550 BCE",
+    "t": "One of the Seven Wonders. The goddess here looked very different: she stood stiff and upright, with rows of round shapes on her chest.",
+    "k": "documented",
+    "s": [
+     "Temple of Artemis at Ephesus (University of Warwick)",
+     "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/clumak/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/artemis-6.jpg",
+      "cap": "The site of her temple at Ephesus today",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Site_of_Temple_of_Artemis.jpg",
+      "by": "Ronan Reinart, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   },
+   {
+    "n": "Brauron, in Attica",
+    "w": "from the 8th century BCE",
+    "t": "A holy place by a spring, near the sea.",
+    "k": "documented",
+    "s": [
+     "Sanctuary of Artemis at Brauron (University of Warwick)",
+     "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/clulbc/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/artemis-7.jpg",
+      "cap": "Her holy place at Brauron",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Artemis,_Ancient_Brauron_(8188163756).jpg",
+      "by": "Carole Raddato from FRANKFURT, Germany, Wikimedia Commons",
+      "lic": "CC BY-SA 2.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+     }
+    ]
+   },
+   {
+    "n": "Artemis Orthia at Sparta",
+    "w": "from the archaic period",
+    "t": "A temple by the river Eurotas, with a small wooden statue that people held to be very old.",
+    "k": "documented",
+    "s": [
+     [
+      "Temple of Artemis Orthia, Sparta (University of Warwick)",
+      "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/clunbe/"
+     ],
+     [
+      "Ancient texts on the worship of Artemis (Theoi Project)",
+      "https://www.theoi.com/Cult/ArtemisCult.html"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/artemis-8.jpg",
+      "cap": "The remains of the temple of Artemis Orthia at Sparta",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:The_remains_of_the_Temple_of_Artemis_Orthia_in_Sparta_on_15_May_2019.jpg",
+      "by": "George E. Koronaios, Wikimedia Commons",
+      "lic": "CC0",
+      "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At Brauron young girls served her “as bears” before they were old enough to marry.",
+    "k": "documented",
+    "s": [
+     "Sanctuary of Artemis at Brauron (University of Warwick)",
+     "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/clulbc/"
+    ]
+   },
+   {
+    "t": "At Sparta boys were whipped at the altar of Orthia. The priestess held the small statue as she watched.",
+    "k": "documented",
+    "s": [
+     [
+      "Ancient texts on the worship of Artemis (Theoi Project)",
+      "https://www.theoi.com/Cult/ArtemisCult.html"
+     ],
+     [
+      "Temple of Artemis Orthia, Sparta (University of Warwick)",
+      "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/clunbe/"
+     ]
+    ]
+   },
+   {
+    "t": "At Patrai living animals, even bears and wild boars, were driven into a great fire for her every year.",
+    "k": "documented",
+    "s": [
+     "Pausanias, Description of Greece, books 7 to 10",
+     "https://www.gutenberg.org/ebooks/68680"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Actaeon",
+    "t": "The hunter sees her bathing. She turns him into a deer, and his own dogs tear him apart. Others told of a different fault.",
+    "told": "Apollodorus, Library",
+    "k": "documented",
+    "s": [
+     "Apollodorus, Library, book 3 (Theoi Project)",
+     "https://www.theoi.com/Text/Apollodorus3.html"
+    ]
+   },
+   {
+    "n": "The children of Niobe",
+    "t": "Niobe boasts that she has more children than Leto. Artemis kills the daughters and Apollo the sons.",
+    "told": "Homer, Iliad, book 24",
+    "k": "documented",
+    "s": [
+     "Homer, Iliad, translated by S. Butler",
+     "https://www.gutenberg.org/ebooks/2199"
+    ]
+   },
+   {
+    "n": "Orion",
+    "t": "She kills the giant hunter Orion. The story is told in several ways.",
+    "told": "Apollodorus, Library, and the Odyssey",
+    "k": "documented",
+    "s": [
+     [
+      "Apollodorus, Library, book 1 (Theoi Project)",
+      "https://www.theoi.com/Text/Apollodorus1.html"
+     ],
+     [
+      "Homer, Odyssey, translated by S. Butler",
+      "https://www.gutenberg.org/ebooks/1727"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/artemis-1.jpg",
+    "cap": "A winged goddess, perhaps Artemis Orthia. Lead figure from Sparta",
+    "date": "late 7th or 6th century BCE",
+    "k": "theoretical",
+    "page": "https://www.metmuseum.org/art/collection/search/251605",
+    "by": "Metropolitan Museum of Art, 24.195.39",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/artemis-2.jpg",
+    "cap": "The Piraeus Artemis. Bronze",
+    "date": "4th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:7315_-_Piraeus_Arch._Museum,_Athens_-_Artemis_-_Photo_by_Giovanni_Dall%27Orto,_Nov_14_2009_(cropped).jpg",
+    "by": "Giovanni Dall'Orto., Wikimedia Commons",
+    "lic": "Attribution"
+   },
+   {
+    "src": "gods-img/artemis-3.jpg",
+    "cap": "Artemis as a huntress. Bronze",
+    "date": "3rd to 1st century BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/255695",
+    "by": "Metropolitan Museum of Art, 1980.303.3",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/artemis-4.jpg",
+    "cap": "Artemis of Ephesus. The dark head, hands and feet are modern. Naples",
+    "date": "2nd century CE, Roman",
+    "page": "https://commons.wikimedia.org/wiki/File:Artemis_of_Ephesus_MAN_Napoli_Inv6278.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "lu": "https://creativecommons.org/licenses/by/2.5"
+   },
+   {
+    "src": "gods-img/artemis-5.jpg",
+    "cap": "Artemis with a deer, the Diana of Versailles. Louvre",
+    "date": "Roman copy of a Greek work",
+    "page": "https://commons.wikimedia.org/wiki/File:Diane_de_Versailles_-_Mus%C3%A9e_du_Louvre_AGER_Ma_589.jpg",
+    "by": "Shonagon, Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/artemis-9.jpg",
+    "cap": "Families bring an animal to Artemis at Brauron. Marble relief",
+    "date": "4th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Brauron_-_Votive_Relief1.jpg",
+    "by": "anonymous, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/artemis-10.jpg",
+    "cap": "The death of Actaeon, and Artemis in a chariot drawn by deer. Louvre",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Krater_Aktaion_Louvre_CA3482_n2.jpg",
+    "by": "Painter of the Woolly Satyrs, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/artemis-11.jpg",
+    "cap": "Apollo and Artemis shoot the children of Niobe. By the Niobid Painter. Louvre",
+    "date": "about 460 to 450 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Niobid_Krater_-_Niobid_massacre.jpg",
+    "by": "Seudo, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ]
+ },
+ "aphrodite": {
+  "temples": [
+   {
+    "n": "Paphos, on Cyprus",
+    "w": "from the 12th century BCE",
+    "t": "Her most famous temple. The statue was not in human form. It was a rounded stone, broad below and narrow above.",
+    "k": "documented",
+    "s": [
+     [
+      "Paphos (UNESCO World Heritage)",
+      "https://whc.unesco.org/en/list/79"
+     ],
+     [
+      "Tacitus, The Histories",
+      "https://www.gutenberg.org/ebooks/16927"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/aphrodite-5.jpg",
+      "cap": "The museum at Kouklia on Cyprus, with finds from her holy place",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:094Zypern_Kouklia_Museum_(14065286324).jpg",
+      "by": "Rüdiger Stehn from Kiel, Deutschland, Wikimedia Commons",
+      "lic": "CC BY-SA 2.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+     }
+    ]
+   },
+   {
+    "n": "Knidos, in Turkey",
+    "w": "4th century BCE",
+    "t": "Here stood the naked Aphrodite of Praxiteles, the most admired statue of its time. It is lost, but many copies are known.",
+    "k": "documented",
+    "s": [
+     "Aphrodite of Knidos (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Aphrodite_of_Knidos"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At Paphos no blood was poured on her altar. The offerings were prayers and pure fire.",
+    "k": "documented",
+    "s": [
+     "Tacitus, The Histories",
+     "https://www.gutenberg.org/ebooks/16927"
+    ]
+   },
+   {
+    "t": "At the Adonia the women of Athens laid out small images of the dead Adonis and wept for him.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Aphrodite (Theoi Project)",
+     "https://www.theoi.com/Cult/AphroditeCult.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Born from the sea",
+    "t": "Kronos throws the cut-off parts of the sky into the sea. White foam gathers round them, and she grows in it. She steps ashore on Cyprus, and grass springs up under her feet.",
+    "told": "Hesiod, Theogony, about 700 BCE",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "The net",
+    "t": "She lies with Ares while her husband Hephaestus is away. He has hung a fine net of chains over the bed, and all the gods come to laugh.",
+    "told": "Homer, Odyssey, book 8",
+    "k": "documented",
+    "s": [
+     "Homer, Odyssey, translated by S. Butler",
+     "https://www.gutenberg.org/ebooks/1727"
+    ]
+   },
+   {
+    "n": "Anchises",
+    "t": "Zeus makes her love a mortal herdsman. She bears him Aeneas.",
+    "told": "the Homeric Hymn to Aphrodite",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/aphrodite-1.jpg",
+    "cap": "Aphrodite rides on a swan or goose. White cup from Rhodes. British Museum",
+    "date": "about 460 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Aphrodite_swan_BM_D2.jpg",
+    "by": "Pistoxenos Painter, Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "lu": "https://creativecommons.org/licenses/by/2.5"
+   },
+   {
+    "src": "gods-img/aphrodite-2.jpg",
+    "cap": "The Aphrodite of Knidos, a Roman copy of the statue by Praxiteles. Rome",
+    "date": "original of the 4th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Cnidus_Aphrodite_Altemps_Inv8619.jpg",
+    "by": "Copy of Praxiteles; restorer: Ippolito Buzzi (Italian, 1562–1634), Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/aphrodite-3.jpg",
+    "cap": "Aphrodite. Bronze",
+    "date": "about 150 to 100 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/248658",
+    "by": "Metropolitan Museum of Art, 12.173",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/aphrodite-4.jpg",
+    "cap": "Aphrodite in blue-green faience, from Egypt under the Ptolemies",
+    "date": "334 to 30 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/250531",
+    "by": "Metropolitan Museum of Art, 17.194.2531",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/aphrodite-6.jpg",
+    "cap": "Aphrodite and Adonis. The women of Athens mourned him at the Adonia. Louvre",
+    "date": "about 410 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Aphrodite_Adonis_Louvre_MNB2109.jpg",
+    "by": "Aison, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/aphrodite-7.jpg",
+    "cap": "A woman rises between two helpers, usually seen as Aphrodite rising from the sea. The Ludovisi Throne, Rome",
+    "date": "about 460 BCE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Ludovisi_throne_Altemps_Inv8570.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/aphrodite-8.jpg",
+    "cap": "Petra tou Romiou on Cyprus, the rock where today people say she came ashore",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Petra_Tou_Romiou_00669.jpg",
+    "by": "Anna Anichkova, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/aphrodite-9.jpg",
+    "cap": "Ares and Aphrodite. Wall painting from Pompeii",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Wall_painting_-_Ares_and_Aphrodite_-_Pompeii_(VII_2_23)_-_Napoli_MAN_9249_-_03.jpg",
+    "by": "ArchaiOptix, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ]
+ },
+ "hermes": {
+  "temples": [
+   {
+    "n": "Pharai, in Achaia",
+    "w": "2nd century CE, described",
+    "t": "A bearded stone Hermes in the market, with an oracle. You whispered your question in his ear.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Hermes (Theoi Project)",
+     "https://www.theoi.com/Cult/HermesCult.html"
+    ]
+   },
+   {
+    "n": "Tanagra, in Boeotia",
+    "w": "2nd century CE, described",
+    "t": "Two temples, one to Hermes the Ram-bearer. He was said to have kept a plague away by carrying a ram round the walls.",
+    "k": "documented",
+    "s": [
+     "Pausanias, Description of Greece, books 7 to 10",
+     "https://www.gutenberg.org/ebooks/68680"
+    ],
+    "img": [
+     {
+      "src": "gods-img/hermes-4.jpg",
+      "cap": "Hermes with a ram on his shoulders, as at Tanagra. Late copy",
+      "date": "original of the 5th century BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Hermes_crioforo.jpg",
+      "by": "Tetraktys assumed (based on copyright claims)., Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Square pillars with his head stood at house doors, crossroads and borders all over Greece. They were called herms.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Hermes (Theoi Project)",
+     "https://www.theoi.com/Cult/HermesCult.html"
+    ]
+   },
+   {
+    "t": "At Tanagra the most handsome young man carried a ram round the walls on his shoulders at the feast of Hermes.",
+    "k": "documented",
+    "s": [
+     "Pausanias, Description of Greece, books 7 to 10",
+     "https://www.gutenberg.org/ebooks/68680"
+    ]
+   },
+   {
+    "t": "After asking the oracle at Pharai, people stopped their ears and left the market. The first words they heard were the answer.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Hermes (Theoi Project)",
+     "https://www.theoi.com/Cult/HermesCult.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The first day",
+    "t": "On the day he is born he makes a lyre out of a tortoise shell, and steals the cattle of Apollo. He drives them backwards to hide the trail.",
+    "told": "the Homeric Hymn to Hermes",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "Hermes and Argos",
+    "t": "He kills Argos, the watchman with many eyes, who is guarding Io.",
+    "told": "Apollodorus, Library",
+    "k": "documented",
+    "s": [
+     "Apollodorus, Library, book 2 (Theoi Project)",
+     "https://www.theoi.com/Text/Apollodorus2.html"
+    ]
+   },
+   {
+    "n": "Guide of souls",
+    "t": "He leads the souls of the dead men down past the ocean, and they follow him squeaking like bats.",
+    "told": "Homer, Odyssey, book 24",
+    "k": "documented",
+    "s": [
+     "Homer, Odyssey, translated by S. Butler",
+     "https://www.gutenberg.org/ebooks/1727"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/hermes-1.jpg",
+    "cap": "Hermes with his mother Maia. Attic jar",
+    "date": "about 500 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Hermes_Maia_Staatliche_Antikensammlungen_2304.jpg",
+    "by": "Nikoxenos Painter, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/hermes-2.jpg",
+    "cap": "Hermes with the child Dionysus, a statue linked with Praxiteles. Olympia",
+    "date": "4th century BCE or a later copy",
+    "page": "https://commons.wikimedia.org/wiki/File:Hermes_and_the_infant_Dionysus_by_Praxiteles.jpg",
+    "by": "Dwaisman, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/hermes-3.jpg",
+    "cap": "Hermes as a speaker. Roman copy. Rome",
+    "date": "original of the 5th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Hermes_Logios_Altemps_33.jpg",
+    "by": "Phidias (?), Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/hermes-5.jpg",
+    "cap": "A herm, the pillar that stood at doors and roads. From Siphnos. Athens",
+    "date": "about 520 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:0007MAN-Herma.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/hermes-6.jpg",
+    "cap": "A herm beside an altar. Louvre",
+    "date": "475 to 450 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Rustic_sanctuary_Louvre_CA2935.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/hermes-7.jpg",
+    "cap": "Hermes leads three nymphs, and the river god Acheloös looks on. Gift from Attica",
+    "date": "about 320 to 300 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/251841",
+    "by": "Metropolitan Museum of Art, 25.78.59",
+    "lic": "CC0"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/hermes-8.jpg",
+    "cap": "Hermes brings a dead woman to Charon, who waits in his boat",
+    "date": "5th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Thanatos_Painter_ARV_1228_11_Charon_receiving_Hermes_and_a_deceased_woman_(07).jpg",
+    "by": "ArchaiOptix, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ]
+ },
+ "ares": {
+  "temples": [
+   {
+    "n": "Temple of Ares in the Agora of Athens",
+    "w": "5th century BCE, moved in Roman times",
+    "t": "A marble temple that was taken apart elsewhere and built up again here. It seems to have come from Pallene.",
+    "k": "conventional",
+    "s": [
+     [
+      "Temple of Ares, Athenian Agora (ToposText)",
+      "https://topostext.org/place/380237SAre"
+     ],
+     [
+      "Pausanias, Description of Greece, books 1 to 6",
+      "https://www.gutenberg.org/ebooks/68946"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/ares-4.jpg",
+      "cap": "The remains of the altar of Ares in the Agora of Athens",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Remains_of_the_Altar_of_Ares_in_Ancient_Agora_of_Athens_on_March_23,_2021.jpg",
+      "by": "George E. Koronaios, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   },
+   {
+    "n": "Geronthrai, near Sparta",
+    "w": "2nd century CE, described",
+    "t": "A temple and a grove. At the yearly feast no woman was allowed into the grove.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Ares (Theoi Project)",
+     "https://www.theoi.com/Cult/AresCult.html"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At Sparta young men sacrificed a puppy to him at night, before they fought each other.",
+    "k": "documented",
+    "s": [
+     "Pausanias, Description of Greece, books 1 to 6",
+     "https://www.gutenberg.org/ebooks/68946"
+    ]
+   },
+   {
+    "t": "At Sparta there was an old statue of him in chains, so that he should never run away.",
+    "k": "documented",
+    "s": [
+     [
+      "Ancient texts on the worship of Ares (Theoi Project)",
+      "https://www.theoi.com/Cult/AresCult.html"
+     ],
+     [
+      "Pausanias, Description of Greece, books 1 to 6",
+      "https://www.gutenberg.org/ebooks/68946"
+     ]
+    ]
+   },
+   {
+    "t": "At Tegea the women had their own sacrifice to him, because they had won a battle.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Ares (Theoi Project)",
+     "https://www.theoi.com/Cult/AresCult.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Wounded by a mortal",
+    "t": "Diomedes, helped by Athena, drives a spear into him. He cries out as loud as nine or ten thousand men.",
+    "told": "Homer, Iliad, book 5",
+    "k": "documented",
+    "s": [
+     "Homer, Iliad, translated by S. Butler",
+     "https://www.gutenberg.org/ebooks/2199"
+    ]
+   },
+   {
+    "n": "The jar",
+    "t": "Two giants keep him tied up in a bronze jar for thirteen months. Hermes steals him out.",
+    "told": "Homer, Iliad, book 5",
+    "k": "documented",
+    "s": [
+     "Homer, Iliad, translated by S. Butler",
+     "https://www.gutenberg.org/ebooks/2199"
+    ]
+   },
+   {
+    "n": "Caught in the net",
+    "t": "Hephaestus catches him with Aphrodite in a net of chains.",
+    "told": "Homer, Odyssey, book 8",
+    "k": "documented",
+    "s": [
+     "Homer, Odyssey, translated by S. Butler",
+     "https://www.gutenberg.org/ebooks/1727"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/ares-1.jpg",
+    "cap": "The Ares Borghese. Roman copy. Louvre",
+    "date": "original of the 5th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Ares_Borghese_Louvre_Ma_866_n02.jpg",
+    "by": "Marie-Lan Nguyen, Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "lu": "https://creativecommons.org/licenses/by/2.5"
+   },
+   {
+    "src": "gods-img/ares-2.jpg",
+    "cap": "The Ares Ludovisi, a god at rest. Roman copy. Rome",
+    "date": "original of about 320 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Ares_Ludovisi_Altemps_Inv8602_n2.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/ares-3.jpg",
+    "cap": "Gods seated on the Parthenon frieze. Ares is the last on the right, holding his knee. British Museum",
+    "date": "about 447 to 433 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Parthenon_frieze_east_IV_fragment.JPG",
+    "by": "Unknown, under the direction of Pheidias., Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/ares-5.jpg",
+    "cap": "Ares and Aphrodite. Wall painting from Pompeii",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Wall_painting_-_Ares_and_Aphrodite_-_Pompeii_(VII_2_23)_-_Napoli_MAN_9249_-_03.jpg",
+    "by": "ArchaiOptix, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ]
+ },
+ "hephaestus": {
+  "temples": [
+   {
+    "n": "The Hephaisteion in Athens",
+    "w": "5th century BCE",
+    "t": "A temple of marble above the market, one of the best preserved in Greece. He shared it with Athena.",
+    "k": "documented",
+    "s": [
+     "The Hephaisteion (University of Warwick)",
+     "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/clulbx/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/hephaestus-3.jpg",
+      "cap": "The Hephaisteion above the Agora of Athens",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Hephaestus_viewed_from_the_Stoa_of_Attalos_in_Athens,_Greece.jpg",
+      "by": "Julian Lupyan, Wikimedia Commons",
+      "lic": "CC0",
+      "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ]
+   },
+   {
+    "n": "The island of Lemnos",
+    "w": "",
+    "t": "The island where he landed when he was thrown from heaven. It was the other great home of his worship.",
+    "k": "documented",
+    "s": [
+     [
+      "Ancient texts on the worship of Hephaestus (Theoi Project)",
+      "https://www.theoi.com/Cult/HephaistosCult.html"
+     ],
+     [
+      "Homer, Iliad, translated by S. Butler",
+      "https://www.gutenberg.org/ebooks/2199"
+     ]
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Runners raced for him with torches and passed the fire from hand to hand.",
+    "k": "documented",
+    "s": [
+     "Herodotus, History, books 5 to 9",
+     "https://www.gutenberg.org/ebooks/2456"
+    ]
+   },
+   {
+    "t": "At the Chalkeia, at the end of the month Pyanepsion, the bronze smiths and other craftsmen of Athens kept his feast.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Hephaestus (Theoi Project)",
+     "https://www.theoi.com/Cult/HephaistosCult.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Thrown from heaven",
+    "t": "Zeus takes him by the foot and throws him off Olympos. He falls a whole day and lands on Lemnos.",
+    "told": "Homer, Iliad, book 1",
+    "k": "documented",
+    "s": [
+     "Homer, Iliad, translated by S. Butler",
+     "https://www.gutenberg.org/ebooks/2199"
+    ]
+   },
+   {
+    "n": "The shield of Achilles",
+    "t": "He makes a new shield for Achilles and puts the whole world on it: cities, fields, dancers and the stars.",
+    "told": "Homer, Iliad, book 18",
+    "k": "documented",
+    "s": [
+     "Homer, Iliad, translated by S. Butler",
+     "https://www.gutenberg.org/ebooks/2199"
+    ]
+   },
+   {
+    "n": "The first woman",
+    "t": "Zeus orders him to shape Pandora out of earth.",
+    "told": "Hesiod, Theogony, about 700 BCE, and Works and Days",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/hephaestus-1.jpg",
+    "cap": "Hephaestus gives Thetis the arms for Achilles. Attic cup. Berlin",
+    "date": "490 to 480 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Hephaistos_Thetis_at_Kylix_by_the_Foundry_Painter_Antikensammlung_Berlin_F2294.jpg",
+    "by": "Foundry Painter (name vase), Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/hephaestus-2.jpg",
+    "cap": "Hephaestus comes back to Olympus on a donkey",
+    "date": "about 430 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/250952",
+    "by": "Metropolitan Museum of Art, 20.199",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/hephaestus-4.jpg",
+    "cap": "Dionysus brings Hephaestus back to Olympus. Munich",
+    "date": "440 to 430 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Return_Hephaistos_Staatliche_Antikensammlungen_2361.jpg",
+    "by": "Kleophon Painter, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/hephaestus-5.jpg",
+    "cap": "Hephaestus on his mule among satyrs and maenads. Bowl by Lydos",
+    "date": "about 550 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/253349",
+    "by": "Metropolitan Museum of Art, 31.11.11",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/hephaestus-6.jpg",
+    "cap": "Hephaestus and his helpers make the arms of Achilles. Wall painting from Pompeii",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Wall_painting_-_Hephaistos_producing_the_new_arms_for_Achilles_-_Pompeii_(IX_1_7)_-_Napoli_MAN_9529.jpg",
+    "by": "ArchaiOptix, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ]
+ },
+ "dionysus": {
+  "temples": [
+   {
+    "n": "The holy place below the Acropolis in Athens",
+    "w": "from the 6th century BCE",
+    "t": "Two temples stood here, one after the other, next to the theatre. The plays of Athens were performed for him.",
+    "k": "documented",
+    "s": [
+     "Sanctuary of Dionysus, Athens (University of Warwick)",
+     "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/clunap/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/dionysus-5.jpg",
+      "cap": "The theatre of Dionysus below the Acropolis",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Theatre_of_Dionysus_Acropolis_Athens_Greece.jpg",
+      "by": "Jebulon, Wikimedia Commons",
+      "lic": "CC0",
+      "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ]
+   },
+   {
+    "n": "Elis",
+    "w": "2nd century CE, described",
+    "t": "People told that empty pots were sealed in a building overnight, and were found full of wine in the morning.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Dionysus (Theoi Project)",
+     "https://www.theoi.com/Cult/DionysosCult.html"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Tragedies and comedies were first performed at his festival in Athens.",
+    "k": "documented",
+    "s": [
+     "Sanctuary of Dionysus, Athens (University of Warwick)",
+     "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/clunap/"
+    ]
+   },
+   {
+    "t": "At the Anthesteria each man drank from his own jug, and the first to finish won a prize.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Dionysus (Theoi Project)",
+     "https://www.theoi.com/Cult/DionysosCult.html"
+    ]
+   },
+   {
+    "t": "In the play of Euripides women dance for him in the mountains, with ivy in their hair and staffs in their hands. How far real rites were like this is debated.",
+    "k": "theoretical",
+    "s": [
+     "Euripides, The Bacchae, translated by G. Murray",
+     "https://www.gutenberg.org/ebooks/8418"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Born twice",
+    "t": "His mother Semele is burned by the lightning of Zeus. Zeus sews the child into his thigh until it is time for him to be born.",
+    "told": "Euripides, The Bacchae",
+    "k": "documented",
+    "s": [
+     "Euripides, The Bacchae, translated by G. Murray",
+     "https://www.gutenberg.org/ebooks/8418"
+    ]
+   },
+   {
+    "n": "The pirates",
+    "t": "Pirates take him for a prince and tie him up. A vine grows over the sail and he becomes a lion. They jump into the sea and turn into dolphins.",
+    "told": "the Homeric Hymn to Dionysus",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "Pentheus",
+    "t": "The king of Thebes will not accept the new god. His own mother, in a frenzy, tears him apart.",
+    "told": "Euripides, The Bacchae",
+    "k": "documented",
+    "s": [
+     "Euripides, The Bacchae, translated by G. Murray",
+     "https://www.gutenberg.org/ebooks/8418"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/dionysus-1.jpg",
+    "cap": "The face of Dionysus between two eyes. Attic bowl for mixing wine",
+    "date": "about 520 to 510 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/247267",
+    "by": "Metropolitan Museum of Art, 06.1021.101",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/dionysus-2.jpg",
+    "cap": "Dionysus rides a big cat. Pebble mosaic at Pella",
+    "date": "late 4th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Dionysos_on_a_cheetah,_Pella,_Greece.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/dionysus-3.jpg",
+    "cap": "Dionysus leans on a small figure in an old style. Roman copy",
+    "date": "27 BCE to 68 CE",
+    "page": "https://www.metmuseum.org/art/collection/search/255973",
+    "by": "Metropolitan Museum of Art, 1990.247",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/dionysus-4.jpg",
+    "cap": "Dionysus on a mosaic from Antioch",
+    "date": "Roman period",
+    "page": "https://commons.wikimedia.org/wiki/File:Dionysos_Mosaic.jpg",
+    "by": "Public domainPublic domainfalsefalse This work is in the public domain, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/dionysus-6.jpg",
+    "cap": "A small wine jug made for the Anthesteria. Louvre",
+    "date": "5th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Oinoche_Anthesteria_Louvre_L71.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/dionysus-7.jpg",
+    "cap": "A maenad and a satyr. Cup by Makron. Munich",
+    "date": "early 5th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Kylix_by_Makron_Mainade_Satyros_Staatliche_Antikensammlungen_480BC_Kat_94_02.jpg",
+    "by": "User:MatthiasKabel, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/dionysus-8.jpg",
+    "cap": "Dionysus in the ship, with a vine on the mast and dolphins around it. Cup from Vulci by Exekias. Munich",
+    "date": "about 530 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Exekias_Dionysos_Staatliche_Antikensammlungen_2044_n2.jpg",
+    "by": "Exekias, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/dionysus-9.jpg",
+    "cap": "Pentheus is torn apart. Lid of a bowl. Louvre",
+    "date": "about 450 to 425 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Death_Pentheus_Louvre_G445.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "hekate": {
+  "temples": [
+   {
+    "n": "Lagina, in Turkey",
+    "w": "from the 2nd century BCE",
+    "t": "The only great temple known to have been built for her by a city. She was the chief goddess of the city of Stratonikeia nearby.",
+    "k": "documented",
+    "s": [
+     "Hekate of Lagina: a goddess performing her civic duty (Anatolian Studies, 2022)",
+     "https://www.cambridge.org/core/journals/anatolian-studies/article/hekate-of-lagina-a-goddess-performing-her-civic-duty/0401B3D8A944A9027AF24FCCC20E012C"
+    ]
+   },
+   {
+    "n": "The island of Aegina",
+    "w": "2nd century CE, described",
+    "t": "She was honoured here most of all the gods, with yearly Mysteries.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Hekate (Theoi Project)",
+     "https://www.theoi.com/Cult/HekateCult.html"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Small shrines to her stood at doors and crossroads to keep evil away.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Hekate (Theoi Project)",
+     "https://www.theoi.com/Cult/HekateCult.html"
+    ]
+   },
+   {
+    "t": "Dogs were sacrificed to her.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Hekate (Theoi Project)",
+     "https://www.theoi.com/Cult/HekateCult.html"
+    ]
+   },
+   {
+    "t": "Every five years Stratonikeia held a great festival with games for Hekate and the goddess Roma.",
+    "k": "documented",
+    "s": [
+     "Hekate of Lagina: a goddess performing her civic duty (Anatolian Studies, 2022)",
+     "https://www.cambridge.org/core/journals/anatolian-studies/article/hekate-of-lagina-a-goddess-performing-her-civic-duty/0401B3D8A944A9027AF24FCCC20E012C"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Honoured by Zeus",
+    "t": "Zeus honours her above all and lets her keep her share of earth, sea and sky. She helps whom she wishes, in war, in games, at sea and with the herds.",
+    "told": "Hesiod, Theogony, about 700 BCE",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "She hears the cry",
+    "t": "She hears Persephone scream as she is carried off. She comes to Demeter with a torch in her hands.",
+    "told": "the Homeric Hymn to Demeter",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/hekate-1.jpg",
+    "cap": "Hekate with two torches lights the way for Persephone",
+    "date": "about 440 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/252973",
+    "by": "Metropolitan Museum of Art, 28.57.23",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/hekate-2.jpg",
+    "cap": "Hekate in three bodies. Wood, from Egypt",
+    "date": "304 to 30 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/253575",
+    "by": "Metropolitan Museum of Art, 39.11.3",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/hekate-3.jpg",
+    "cap": "Hekate in three bodies, with the three Graces around her",
+    "date": "1st to 2nd century CE",
+    "page": "https://www.metmuseum.org/art/collection/search/255881",
+    "by": "Metropolitan Museum of Art, 1987.11.2",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/hekate-4.jpg",
+    "cap": "Hekate, on the left with a torch and shield, fights the giants. The Pergamon Altar. Berlin",
+    "date": "2nd century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Altar_P%C3%A9rgamo_%C3%81rtemis_01.JPG",
+    "by": "Miguel Hermoso Cuesta, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/hekate-5.jpg",
+    "cap": "A small hekataion from Attica: the goddess in three bodies and three dancers",
+    "date": "about 3rd century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Hekate_Kharites_Glyptothek_Munich_60.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/hekate-6.jpg",
+    "cap": "A goddess with two torches, called Hekate by the museum, dances before an altar",
+    "date": "4th century BCE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Hekate_BM_G17.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "mimg": []
+ },
+ "asklepios": {
+  "temples": [
+   {
+    "n": "Epidaurus",
+    "w": "from the 6th century BCE",
+    "t": "The most famous place of healing in Greece, with a temple, a hall for sleeping and a great theatre.",
+    "k": "documented",
+    "s": [
+     [
+      "Sanctuary of Asklepios, Epidaurus (University of Warwick)",
+      "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/clumcc/"
+     ],
+     [
+      "Sanctuary of Asklepios at Epidaurus (UNESCO World Heritage)",
+      "https://whc.unesco.org/en/list/491"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/asklepios-4.jpg",
+      "cap": "Part of his temple at Epidaurus",
+      "date": "380 to 370 BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Asclepius,_380-370_BC,_AM_Epidaurus,_091151.jpg",
+      "by": "Zde, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     },
+     {
+      "src": "gods-img/asklepios-5.jpg",
+      "cap": "The theatre at Epidaurus",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Epidaurus_Theater.jpg",
+      "by": "Morn, Wikimedia Commons",
+      "lic": "Public domain"
+     }
+    ]
+   },
+   {
+    "n": "The island of Kos",
+    "w": "from the 4th century BCE",
+    "t": "A large holy place on terraces. Strabo says it was full of votive tablets that told of cures.",
+    "k": "conventional",
+    "s": [
+     "Ancient texts on the worship of Asklepios (Theoi Project)",
+     "https://www.theoi.com/Cult/AsklepiosCult.html"
+    ],
+    "img": [
+     {
+      "src": "gods-img/asklepios-6.jpg",
+      "cap": "The Asklepieion on Kos",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Kos_Asklepeion.jpg",
+      "by": "Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "The sick slept in a special hall and hoped that the god would come to them in a dream.",
+    "k": "documented",
+    "s": [
+     "Sanctuary of Asklepios, Epidaurus (University of Warwick)",
+     "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/clumcc/"
+    ]
+   },
+   {
+    "t": "Tablets on the walls told of the cures.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Asklepios (Theoi Project)",
+     "https://www.theoi.com/Cult/AsklepiosCult.html"
+    ]
+   },
+   {
+    "t": "Tame snakes were holy to him. His statue at Epidaurus had one hand over the head of a snake.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Asklepios (Theoi Project)",
+     "https://www.theoi.com/Cult/AsklepiosCult.html"
+    ]
+   },
+   {
+    "t": "A cock was a usual gift. The last words of Socrates were that he owed one to Asklepios.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Asklepios (Theoi Project)",
+     "https://www.theoi.com/Cult/AsklepiosCult.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Saved from the fire",
+    "t": "His mother dies before he is born. Apollo takes the child from her body on the funeral pyre and gives him to the centaur Chiron, who teaches him to heal.",
+    "told": "Pindar, and Apollodorus",
+    "k": "documented",
+    "s": [
+     "Ancient texts on Asklepios (Theoi Project)",
+     "https://www.theoi.com/Ouranios/Asklepios.html"
+    ]
+   },
+   {
+    "n": "He raises the dead",
+    "t": "He becomes so skilled that he brings back the dead. Zeus strikes him down with lightning.",
+    "told": "Hesiod, Pindar and Apollodorus",
+    "k": "documented",
+    "s": [
+     "Ancient texts on Asklepios (Theoi Project)",
+     "https://www.theoi.com/Ouranios/Asklepios.html"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/asklepios-1.jpg",
+    "cap": "Asklepios with his staff and snake. Museum of Epidaurus",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Asklepios_-_Epidauros.jpg",
+    "by": "original file by Michael F. Mehnert, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/asklepios-2.jpg",
+    "cap": "Head of a small statue of Asklepios. Marble",
+    "date": "3rd to 2nd century BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/250062",
+    "by": "Metropolitan Museum of Art, 17.194.836",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/asklepios-3.jpg",
+    "cap": "Asklepios. Louvre",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Esculape,_Ma_639_(201).jpg",
+    "by": "Darafsh, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/asklepios-7.jpg",
+    "cap": "The hall at Epidaurus where the sick slept and hoped for a dream",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:The_stoa_of_Abaton_or_Enkoimeterion_at_the_Sanctuary_of_Asclepius_in_Epidaurus.jpg",
+    "by": "George E. Koronaios, Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  ],
+  "mimg": []
+ },
+ "heracles": {
+  "temples": [
+   {
+    "n": "The island of Thasos",
+    "w": "from the 7th century BCE",
+    "t": "A large holy place with an altar and halls for feasting. Herodotus says that the Phoenicians founded it. He is the same here as Melqart of Tyre.",
+    "k": "conventional",
+    "s": [
+     [
+      "Sanctuary of Heracles, Thasos (University of Warwick)",
+      "https://warwick.ac.uk/fac/arts/classics/students/modules/greekreligion/database/template-copyh/"
+     ],
+     [
+      "Herodotus, History, books 1 to 4",
+      "https://www.gutenberg.org/ebooks/2707"
+     ]
+    ]
+   },
+   {
+    "n": "Marathon and Kynosarges, near Athens",
+    "w": "5th century BCE",
+    "t": "Before and after the battle of Marathon the Athenian army camped in his holy places.",
+    "k": "documented",
+    "s": [
+     "Herodotus, History, books 5 to 9",
+     "https://www.gutenberg.org/ebooks/2456"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Herodotus says that some Greeks rightly have two kinds of worship for him: one as a god who does not die, and one as a dead hero.",
+    "k": "documented",
+    "s": [
+     "Herodotus, History, books 1 to 4",
+     "https://www.gutenberg.org/ebooks/2707"
+    ]
+   },
+   {
+    "t": "He was honoured in the places where young men trained, together with Hermes.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Hermes (Theoi Project)",
+     "https://www.theoi.com/Cult/HermesCult.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The labours",
+    "t": "He must serve King Eurystheus. He kills the lion of Nemea and the Hydra, cleans the stables of Augeas, fetches the golden apples and brings up the dog of Hades.",
+    "told": "Apollodorus, Library",
+    "k": "documented",
+    "s": [
+     "Apollodorus, Library, book 2 (Theoi Project)",
+     "https://www.theoi.com/Text/Apollodorus2.html"
+    ]
+   },
+   {
+    "n": "The robe and the fire",
+    "t": "His wife sends him a robe with poison on it, which she takes for a love charm. In terrible pain he has himself burned on Mount Oita. A cloud lifts him to heaven, and he becomes a god.",
+    "told": "Apollodorus, Library",
+    "k": "documented",
+    "s": [
+     "Apollodorus, Library, book 2 (Theoi Project)",
+     "https://www.theoi.com/Text/Apollodorus2.html"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/heracles-1.jpg",
+    "cap": "Herakles with his club. Bronze",
+    "date": "late 6th century BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/252975",
+    "by": "Metropolitan Museum of Art, 28.77",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/heracles-2.jpg",
+    "cap": "Herakles with his lion skin. Marble",
+    "date": "1st century CE, Roman",
+    "page": "https://www.metmuseum.org/art/collection/search/254608",
+    "by": "Metropolitan Museum of Art, 48.161.1",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/heracles-3.jpg",
+    "cap": "Herakles at rest after his labours. Roman copy",
+    "date": "original of the 4th or 3rd century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Herakles_Farnese_MAN_Napoli_Inv6001_n01.jpg",
+    "by": "Glycon of Athens (copy), Lysippos (original type), Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "lu": "https://creativecommons.org/licenses/by/2.5"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/heracles-4.jpg",
+    "cap": "Herakles and the lion of Nemea. British Museum",
+    "date": "about 520 to 500 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Herakles_Nemean_lion_BM_B621.jpg",
+    "by": "Painter of London B 620, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/heracles-5.jpg",
+    "cap": "Herakles brings the great boar, and the king hides in a jar",
+    "date": "about 525 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Herakles_Eurystheus_boar_Louvre_F202.jpg",
+    "by": "Antimenes Painter, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/heracles-6.jpg",
+    "cap": "The child Herakles and the snakes, with his parents and Athena",
+    "date": "about 460 to 450 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/251790",
+    "by": "Metropolitan Museum of Art, 25.28",
+    "lic": "CC0"
+   }
+  ]
+ },
+ "pan": {
+  "temples": [
+   {
+    "n": "Mount Lykaion, in Arcadia",
+    "w": "",
+    "t": "A holy place of Pan in a grove, near the altar of Zeus. Arcadia was his home.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Pan (Theoi Project)",
+     "https://www.theoi.com/Cult/PanCult.html"
+    ]
+   },
+   {
+    "n": "The cave below the Acropolis in Athens",
+    "w": "from 490 BCE",
+    "t": "The Athenians gave it to him after the battle of Marathon.",
+    "k": "documented",
+    "s": [
+     "Herodotus, History, books 5 to 9",
+     "https://www.gutenberg.org/ebooks/2456"
+    ]
+   },
+   {
+    "n": "The Corycian Cave above Delphi",
+    "w": "",
+    "t": "A huge cave, holy to the nymphs and to Pan.",
+    "k": "documented",
+    "s": [
+     [
+      "Pausanias, Description of Greece, books 7 to 10",
+      "https://www.gutenberg.org/ebooks/68680"
+     ],
+     [
+      "Ancient texts on the worship of Pan (Theoi Project)",
+      "https://www.theoi.com/Cult/PanCult.html"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/pan-5.jpg",
+      "cap": "The entrance of the Corycian Cave on Mount Parnassus",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Corycian_Cave.jpg",
+      "by": "Claire.Kittridge, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "The Athenians honoured him every year with sacrifices and a race with torches.",
+    "k": "documented",
+    "s": [
+     "Herodotus, History, books 5 to 9",
+     "https://www.gutenberg.org/ebooks/2456"
+    ]
+   },
+   {
+    "t": "Near Lykosoura a fire burned before him that was never allowed to go out.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Pan (Theoi Project)",
+     "https://www.theoi.com/Cult/PanCult.html"
+    ]
+   },
+   {
+    "t": "Hunters and herdsmen brought him gifts from what they caught.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Pan (Theoi Project)",
+     "https://www.theoi.com/Cult/PanCult.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The gods laugh",
+    "t": "He is born with goat’s feet and horns. His nurse runs away, but Hermes wraps him in hare skins and carries him to Olympos. All the gods are glad.",
+    "told": "the Homeric Hymn to Pan",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "The runner",
+    "t": "Before Marathon the runner Philippides meets Pan in the mountains. Pan asks why the Athenians do not honour him.",
+    "told": "Herodotus, 5th century BCE",
+    "k": "documented",
+    "s": [
+     "Herodotus, History, books 5 to 9",
+     "https://www.gutenberg.org/ebooks/2456"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/pan-1.jpg",
+    "cap": "Pan, or a man dressed as Pan, with the strap of a flute player. Bronze",
+    "date": "late 5th to 4th century BCE",
+    "k": "theoretical",
+    "page": "https://www.metmuseum.org/art/collection/search/255932",
+    "by": "Metropolitan Museum of Art, 1989.281.55",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/pan-2.jpg",
+    "cap": "Pan. Marble",
+    "date": "1st century CE, Roman",
+    "page": "https://www.metmuseum.org/art/collection/search/256127",
+    "by": "Metropolitan Museum of Art, 1992.11.71",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/pan-3.jpg",
+    "cap": "Pan teaches Daphnis to play the pipes. Naples",
+    "date": "Roman copy of a Greek work",
+    "page": "https://commons.wikimedia.org/wiki/File:PanandDaphnis.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/pan-4.jpg",
+    "cap": "Pan, Aphrodite and Eros, from Delos. Athens",
+    "date": "about 100 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Group_of_Aphrodite,_Pan_and_Eros._About_100_BC_(3470784387).jpg",
+    "by": "Tilemahos Efthimiadis from Athens, Greece, Wikimedia Commons",
+    "lic": "CC BY-SA 2.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "helios": {
+  "temples": [
+   {
+    "n": "The city of Rhodes",
+    "w": "from the late 5th century BCE",
+    "t": "He was the chief god of the city, and his priest gave the year its name. The Colossus, one of the Seven Wonders, was his statue. Where his holy place lay is not certain.",
+    "k": "documented",
+    "s": [
+     "Paul, Local Pantheons in Motion: Rhodes (Harvard CHS)",
+     "https://research-bulletin.chs.harvard.edu/2015/08/03/local-pantheons-hellenistic-rhodes"
+    ],
+    "img": [
+     {
+      "src": "gods-img/helios-5.jpg",
+      "cap": "Helios and a rose on a silver coin of Rhodes",
+      "date": "4th to 3rd century BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Rhodes_Didrachm_Helios_305-275_BCE.jpg",
+      "by": "Asi7777, Wikimedia Commons",
+      "lic": "CC0",
+      "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     },
+     {
+      "src": "gods-img/helios-6.jpg",
+      "cap": "The Colossus of Rhodes as an artist of the 19th century imagined it",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Colosse_de_Rhodes_(Barclay).jpg",
+      "by": "gravure sur bois de Sidney Barclay numérisée Google, Wikimedia Commons",
+      "lic": "Public domain"
+     }
+    ]
+   },
+   {
+    "n": "Acrocorinth",
+    "w": "2nd century CE, described",
+    "t": "The Corinthians said that the height above their city belonged to him, until he gave it to Aphrodite.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the worship of Helios (Theoi Project)",
+     "https://www.theoi.com/Cult/HeliosCult.html"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "The Halieia on Rhodes was his festival, with a procession, a sacrifice and contests in sport and music.",
+    "k": "documented",
+    "s": [
+     "Paul, Local Pantheons in Motion: Rhodes (Harvard CHS)",
+     "https://research-bulletin.chs.harvard.edu/2015/08/03/local-pantheons-hellenistic-rhodes"
+    ]
+   },
+   {
+    "t": "On the peak of Taleton, near Sparta, horses were sacrificed to him.",
+    "k": "documented",
+    "s": [
+     "Pausanias, Description of Greece, books 1 to 6",
+     "https://www.gutenberg.org/ebooks/68946"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The chariot",
+    "t": "He drives his horses across the sky each day, and looks down on gods and men from under his golden helmet.",
+    "told": "the Homeric Hymn to Helios",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "The cattle of the Sun",
+    "t": "The men of Odysseus eat his cattle. Helios threatens to shine among the dead, and Zeus breaks their ship.",
+    "told": "Homer, Odyssey, book 12",
+    "k": "documented",
+    "s": [
+     "Homer, Odyssey, translated by S. Butler",
+     "https://www.gutenberg.org/ebooks/1727"
+    ]
+   },
+   {
+    "n": "He sees everything",
+    "t": "He is the one who tells Demeter who has taken her daughter.",
+    "told": "the Homeric Hymn to Demeter",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/helios-1.jpg",
+    "cap": "Helios rises in his chariot. Above him Night leaves and Dawn comes, and Herakles offers at an altar",
+    "date": "about 500 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/254196",
+    "by": "Metropolitan Museum of Art, 41.162.29",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/helios-2.jpg",
+    "cap": "Helios on a clay disc. Museum of the Agora, Athens",
+    "date": "about 480 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Helios,_painting_on_a_terracotta_disk,_480_BC,_Agora_Museum_Athens,_080646.jpg",
+    "by": "Zde, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/helios-3.jpg",
+    "cap": "Helios with his four horses, from the temple of Athena at Troy. Berlin",
+    "date": "early 3rd century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Ilion---metopa.jpg",
+    "by": "original file by Gryffindor, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/helios-4.jpg",
+    "cap": "A head of Helios found on Rhodes",
+    "date": "Hellenistic period",
+    "page": "https://commons.wikimedia.org/wiki/File:Head_Helios_AM_Rhodes_E49.jpg",
+    "by": "Anonymous.Lysippan model, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "kronos": {
+  "temples": [
+   {
+    "n": "The Hill of Kronos at Olympia",
+    "w": "2nd century CE, described",
+    "t": "Priests called the Basilai, “the Kings”, sacrificed to him on the top at the spring equinox.",
+    "k": "documented",
+    "s": [
+     [
+      "Pausanias, Description of Greece, books 1 to 6",
+      "https://www.gutenberg.org/ebooks/68946"
+     ],
+     [
+      "Ancient texts on Kronos (Theoi Project)",
+      "https://www.theoi.com/Titan/TitanKronos.html"
+     ]
+    ]
+   },
+   {
+    "n": "Athens",
+    "w": "2nd century CE, described",
+    "t": "A temple of Kronos and Rhea stood inside the holy place of Olympian Zeus.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on Kronos (Theoi Project)",
+     "https://www.theoi.com/Titan/TitanKronos.html"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "The Kronia was a summer feast in Athens at which masters and slaves ate together.",
+    "k": "documented",
+    "s": [
+     "Kronia (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Kronia"
+    ]
+   },
+   {
+    "t": "At Delphi people poured oil each day on a small stone. It was said to be the one that Kronos had swallowed.",
+    "k": "documented",
+    "s": [
+     "Pausanias, Description of Greece, books 7 to 10",
+     "https://www.gutenberg.org/ebooks/68680"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The sickle",
+    "t": "His mother Earth gives him a sickle. He cuts his father, the Sky, and takes his place.",
+    "told": "Hesiod, Theogony, about 700 BCE",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "He swallows his children",
+    "t": "He has heard that one of them will overthrow him. Rhea gives him a stone in place of Zeus.",
+    "told": "Hesiod, Theogony, about 700 BCE",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "The golden race",
+    "t": "When he was king, people lived like gods, without work or grief.",
+    "told": "Hesiod, Works and Days",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/kronos-1.jpg",
+    "cap": "Rhea hands Kronos a stone wrapped as a child. Attic jar",
+    "date": "about 460 to 450 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Rhea_handing_a_swaddled_stone_to_Cronus,_Attic_terracotta_pelike,_c._460%E2%80%93450_BC,_Met_06.1021.144.jpg_(cropped).jpg",
+    "by": "Original painter: Unknown, attributed to the Nausicaä Painter Photogra, Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   },
+   {
+    "src": "gods-img/kronos-2.jpg",
+    "cap": "A bearded head under a mantle, which the museum calls Kronos. Carved stone",
+    "date": "1st century BCE to 3rd century CE",
+    "k": "theoretical",
+    "page": "https://www.metmuseum.org/art/collection/search/244924",
+    "by": "Metropolitan Museum of Art, 81.6.53",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/kronos-3.jpg",
+    "cap": "Saturn, the Roman name of Kronos, and his child, by Peter Paul Rubens",
+    "date": "1636 to 1638 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Rubens_saturn.jpg",
+    "by": "Peter Paul Rubens, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/kronos-4.jpg",
+    "cap": "Kronos and Ouranos, by Giorgio Vasari and Cristofano Gherardi. Florence",
+    "date": "16th century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Mutilation_of_Uranus_by_Saturn.jpg",
+    "by": "Giorgio Vasari / Cristoforo Gherardi, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "ouranos": {
+  "temples": [
+   {
+    "n": "No temple known",
+    "w": "",
+    "t": "No temple to him is known from the sources read here.",
+    "k": "conventional",
+    "s": [
+     "Ancient texts on Ouranos (Theoi Project)",
+     "https://www.theoi.com/Protogenos/Ouranos.html"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "People called on the wide sky as a witness when they swore an oath. In Homer even Hera does so.",
+    "k": "documented",
+    "s": [
+     "Homer, Iliad, translated by S. Butler",
+     "https://www.gutenberg.org/ebooks/2199"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Earth and Sky",
+    "t": "Earth bears him, as wide as herself, to cover her. He is the father of the Titans, but he hates them and hides them inside her.",
+    "told": "Hesiod, Theogony, about 700 BCE",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "Heaven is cut from Earth",
+    "t": "Their son Kronos cuts him with a sickle. From the drops of blood come the Furies and the Giants, and from the foam of the sea comes Aphrodite. A very similar story was told earlier of the sky god Anu in a Hurrian song.",
+    "told": "Hesiod, Theogony, about 700 BCE",
+    "k": "documented",
+    "s": [
+     [
+      "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+      "https://www.gutenberg.org/ebooks/348"
+     ],
+     [
+      "Kumarbi (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Kumarbi"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/ouranos-1.jpg",
+    "cap": "Ouranos with wings and a sword, fighting the giants. The Pergamon Altar. Berlin",
+    "date": "2nd century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Altar_P%C3%A9rgamo_Urano_01.JPG",
+    "by": "Miguel Hermoso Cuesta, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/ouranos-2.jpg",
+    "cap": "Kronos turns the sickle on Ouranos, by Giorgio Vasari and Cristofano Gherardi. Florence",
+    "date": "16th century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Mutilation_of_Uranus_by_Saturn.jpg",
+    "by": "Giorgio Vasari / Cristoforo Gherardi, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "moirai": {
+  "temples": [
+   {
+    "n": "Sparta",
+    "w": "2nd century CE, described",
+    "t": "A holy place of theirs in the city.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the Moirai (Theoi Project)",
+     "https://www.theoi.com/Daimon/Moirai.html"
+    ]
+   },
+   {
+    "n": "Near Sikyon",
+    "w": "2nd century CE, described",
+    "t": "An altar in the open air, in a grove of oaks.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the Moirai (Theoi Project)",
+     "https://www.theoi.com/Daimon/Moirai.html"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At Sikyon there was one feast a year with sheep that were with young. People poured out honey with water, and used flowers in place of wreaths.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the Moirai (Theoi Project)",
+     "https://www.theoi.com/Daimon/Moirai.html"
+    ]
+   },
+   {
+    "t": "Two of them stood as statues in the temple at Delphi, beside Zeus and Apollo.",
+    "k": "documented",
+    "s": [
+     "Ancient texts on the Moirai (Theoi Project)",
+     "https://www.theoi.com/Daimon/Moirai.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Three sisters",
+    "t": "Klotho, Lachesis and Atropos give people good and evil at their birth. Hesiod calls them once the daughters of Night, and once the daughters of Zeus and Themis.",
+    "told": "Hesiod, Theogony, about 700 BCE",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "The thread",
+    "t": "What fate has spun for a man at his birth will come to him.",
+    "told": "Homer, Iliad, and the Odyssey",
+    "k": "documented",
+    "s": [
+     [
+      "Homer, Iliad, translated by S. Butler",
+      "https://www.gutenberg.org/ebooks/2199"
+     ],
+     [
+      "Homer, Odyssey, translated by S. Butler",
+      "https://www.gutenberg.org/ebooks/1727"
+     ]
+    ]
+   },
+   {
+    "n": "Sarpedon",
+    "t": "Zeus wants to save his son Sarpedon from the death that is fixed for him. Hera warns him, and he lets him die.",
+    "told": "Homer, Iliad, book 16",
+    "k": "documented",
+    "s": [
+     "Homer, Iliad, translated by S. Butler",
+     "https://www.gutenberg.org/ebooks/2199"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/moirai-1.jpg",
+    "cap": "The François vase, with the gods coming to the wedding of Peleus and Thetis. The Moirai are among them. Florence",
+    "date": "about 570 to 565 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Attic_Black-Figure_Volute-Krater,_known_as_the_Francois_vase,_ca._570-565_BCE.jpg",
+    "by": "Ergotimos / Kleitias, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/moirai-2.jpg",
+    "cap": "The three Moirai, on the right, come to the child Achilles. Mosaic at Paphos",
+    "date": "Roman period",
+    "page": "https://commons.wikimedia.org/wiki/File:Paphos_Haus_des_Theseus_-_Mosaik_Achilles_3_Moiren.jpg",
+    "by": "Wolfgang Sauber, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/moirai-3.jpg",
+    "cap": "Two of the Moirai stand by as Prometheus makes the first human being. Sarcophagus",
+    "date": "Roman period",
+    "page": "https://commons.wikimedia.org/wiki/File:Sarcophagus_Prometheus_Louvre_Ma339.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "typhon": {
+  "temples": [
+   {
+    "n": "No temple known",
+    "w": "",
+    "t": "No worship of him is known from the sources read here. Stories place him under Mount Etna, or in Cilicia in southern Turkey.",
+    "k": "conventional",
+    "s": [
+     "Ancient texts on Typhon (Theoi Project)",
+     "https://www.theoi.com/Gigante/Typhoeus.html"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "The Greeks called the Egyptian god Seth by his name.",
+    "k": "documented",
+    "s": [
+     [
+      "Ancient texts on Typhon (Theoi Project)",
+      "https://www.theoi.com/Gigante/Typhoeus.html"
+     ],
+     [
+      "Herodotus, History, books 1 to 4",
+      "https://www.gutenberg.org/ebooks/2707"
+     ]
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The last rival",
+    "t": "Earth bears him after the Titans have fallen. A hundred snake heads grow from his shoulders. Zeus burns him with lightning and throws him into Tartaros.",
+    "told": "Hesiod, Theogony, about 700 BCE",
+    "k": "documented",
+    "s": [
+     "Hesiod and the Homeric Hymns, translated by H. G. Evelyn-White",
+     "https://www.gutenberg.org/ebooks/348"
+    ]
+   },
+   {
+    "n": "The stolen sinews",
+    "t": "He cuts the sinews from the hands and feet of Zeus and hides them in a cave in Cilicia. Hermes and Aigipan steal them back.",
+    "told": "Apollodorus, Library",
+    "k": "documented",
+    "s": [
+     "Apollodorus, Library, book 1 (Theoi Project)",
+     "https://www.theoi.com/Text/Apollodorus1.html"
+    ]
+   },
+   {
+    "n": "A story from the east?",
+    "t": "The fight looks much like the Hittite and Hurrian tales in which the storm god fights a serpent or a giant. Whether the Greeks learned it there is debated.",
+    "told": "A comparison with the Illuyanka text from Hattusa",
+    "k": "theoretical",
+    "s": [
+     [
+      "Ancient texts on Typhon (Theoi Project)",
+      "https://www.theoi.com/Gigante/Typhoeus.html"
+     ],
+     [
+      "Beckman, The Anatolian Myth of Illuyanka (JANES 14, 1982)",
+      "https://janes.jtsa.edu/volumes/14/1/article-4/"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/typhon-1.jpg",
+    "cap": "Typhon with wings and snakes for legs, facing the thunderbolt of Zeus. Water jar in Munich",
+    "date": "about 540 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Zeus_Typhon_Staatliche_Antikensammlungen_596.jpg",
+    "by": "User:Bibi Saint-Pol, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
  "teshub": {
   "temples": [
    {

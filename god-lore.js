@@ -4754,5 +4754,1668 @@ window.LORE={
   ],
   "wimg": [],
   "mimg": []
+ },
+ "an": {
+  "temples": [
+   {
+    "n": "The Eanna, Uruk",
+    "w": "from the third millennium BCE",
+    "t": "“House of Heaven”, which he shared with Inanna.",
+    "k": "documented",
+    "s": [
+     "An (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/listofdeities/an/"
+    ]
+   },
+   {
+    "n": "The White Temple, Uruk",
+    "w": "late 4th millennium BCE",
+    "t": "A whitewashed temple on a high terrace, which could be seen far across the plain. It is usually called his, but nothing found there proves that An was worshipped in it.",
+    "k": "theoretical",
+    "s": [
+     [
+      "The White Temple and ziggurat, Uruk (Lumen Learning)",
+      "https://courses.lumenlearning.com/suny-ncc-zeliart/chapter/white-temple-and-ziggurat-uruk/"
+     ],
+     [
+      "Anu ziggurat (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Anu_ziggurat"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/an-2.jpg",
+      "cap": "The terrace of the White Temple at Uruk today",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:White_Temple_ziggurat_in_Uruk.jpg",
+      "by": "tobeytravels, Wikimedia Commons",
+      "lic": "CC BY-SA 2.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+     },
+     {
+      "src": "gods-img/an-3.jpg",
+      "cap": "Drawing of the White Temple on its terrace",
+      "date": "a modern reconstruction",
+      "page": "https://commons.wikimedia.org/wiki/File:White_Temple_%27E_at_Uruk,_3500-3000_BCE.jpg",
+      "by": "Fletcher Banister, published in 1898, Wikimedia Commons",
+      "lic": "Public domain"
+     }
+    ]
+   },
+   {
+    "n": "The Resh temple, Uruk",
+    "w": "5th century BCE and after",
+    "t": "When his worship revived, a huge new temple was built for him and his wife Antu. It dominated the city under the Seleucid kings.",
+    "k": "documented",
+    "s": [
+     [
+      "An (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+      "https://oracc.museum.upenn.edu/amgg/listofdeities/an/"
+     ],
+     [
+      "Temples, Shrines, and Ziggurats of Uruk (Oracc)",
+      "https://oracc.museum.upenn.edu/btmao/uruk/"
+     ]
+    ]
+   },
+   {
+    "n": "The temple of Anu and Adad, Assur",
+    "w": "Middle Assyrian period, about 1350 to 1050 BCE",
+    "t": "A double temple for the sky god and the storm god, restored by Tiglath-pileser I.",
+    "k": "documented",
+    "s": [
+     "An (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/listofdeities/an/"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "A tablet from Uruk sets out his New Year festival day by day. The gods are clothed, chariots and musicians go to the festival house, an ox and a ram are offered, libations are poured from gold vessels, and meals are set before him twice a day.",
+    "k": "documented",
+    "s": [
+     "New Year festival at Uruk, tablet TCL 6, 39 (Oracc)",
+     "https://oracc.museum.upenn.edu/cams/gkab/P363711"
+    ]
+   },
+   {
+    "t": "No certain image of him in human form is known. He was shown by a horned crown resting on a shrine, and his animal was the bull.",
+    "k": "documented",
+    "s": [
+     "An (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/listofdeities/an/"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The sharing of the world",
+    "t": "When heaven is parted from earth, An takes the heavens and Enlil takes the earth.",
+    "told": "Gilgamesh, Enkidu and the Netherworld, Old Babylonian copies",
+    "k": "documented",
+    "s": [
+     "An (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/listofdeities/an/"
+    ]
+   },
+   {
+    "n": "The Bull of Heaven",
+    "t": "Inanna asks her father An for the Bull of Heaven, to send it against Gilgamesh, and he gives way.",
+    "told": "Sumerian poem, Old Babylonian copies; also the Epic of Gilgamesh, tablet VI",
+    "k": "documented",
+    "s": [
+     "An (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/listofdeities/an/"
+    ]
+   },
+   {
+    "n": "“Your word is Anu”",
+    "t": "An turns back before Tiamat. When Marduk is chosen to face her, the gods tell him that his word now has the authority of An.",
+    "told": "Enuma Elish, tablets II and IV",
+    "k": "documented",
+    "s": [
+     "An (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/listofdeities/an/"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/an-1.jpg",
+    "cap": "Horned crowns resting on shrines, the sign of An and of the highest gods. Boundary stone of Ritti-Marduk, British Museum",
+    "date": "about 1125 to 1104 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Detail,_middle_part,_Kudurru_of_Ritti-Marduk,_from_Sippar,_Iraq,_1125-1104_BCE._British_Museum.jpg",
+    "by": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "ninlil": {
+  "temples": [
+   {
+    "n": "The Ekiur, Nippur",
+    "w": "",
+    "t": "Her main temple, in the city of her husband Enlil.",
+    "k": "documented",
+    "s": [
+     "Ninlil (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/listofdeities/ninlil/index.html"
+    ],
+    "img": [
+     {
+      "src": "gods-img/ninlil-1.jpg",
+      "cap": "Excavations in the temple quarter of Nippur, the city she shared with Enlil",
+      "date": "1890s",
+      "page": "https://commons.wikimedia.org/wiki/File:Nippur,_Temple_of_Bel_excavation.jpg",
+      "by": "Hilprecht, H. V. (Hermann Vollrat), 1859-1925, Wikimedia Commons",
+      "lic": "Public domain"
+     }
+    ]
+   },
+   {
+    "n": "Tummal",
+    "w": "",
+    "t": "Her sanctuary outside the city. The place has not been found, but was probably near Nippur.",
+    "k": "conventional",
+    "s": [
+     "Ninlil (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/listofdeities/ninlil/index.html"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "King Shu-Suen built a boat for her, and a whole year of his reign was named after it, about 2030 BCE.",
+    "k": "conventional",
+    "s": [
+     "Zettler and Sallaberger, Inana’s Festival at Nippur (2011)",
+     "https://www.assyriologie.uni-muenchen.de/personen/professoren/sallaberger/publ_sallaberger/zettler_wasa_2011_za101.pdf"
+    ]
+   },
+   {
+    "t": "In Assyria she was honoured as Mullissu, wife of Ashur. Herodotus still knew her name as Mylitta.",
+    "k": "documented",
+    "s": [
+     [
+      "Ninlil (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+      "https://oracc.museum.upenn.edu/amgg/listofdeities/ninlil/index.html"
+     ],
+     [
+      "Aššur, divine embodiment of Assyria (Oracc, Nimrud)",
+      "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/ashur/index.html"
+     ]
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Enlil and Sud",
+    "t": "Enlil meets the young Sud at Eresh and she turns him away. He sends his minister to her mother with an offer of marriage and rich gifts. They marry in the Ekur, and he gives her the name Ninlil, with charge over grain and the arts of the scribe.",
+    "told": "Sumerian poem",
+    "k": "documented",
+    "s": [
+     "Enlil and Sud, translation (Oxford ETCSL)",
+     "https://etcsl.orinst.ox.ac.uk/section1/tr122.htm"
+    ]
+   },
+   {
+    "n": "Enlil and Ninlil",
+    "t": "In a very different story Enlil forces himself on her by the river and is banished. She follows him, and becomes the mother of the moon god and of three gods of the world below.",
+    "told": "Sumerian poem, copies mostly 18th century BCE",
+    "k": "documented",
+    "s": [
+     [
+      "Enlil and Ninlil, translation (Oxford ETCSL)",
+      "https://etcsl.orinst.ox.ac.uk/section1/tr121.htm"
+     ],
+     [
+      "Ninlil (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+      "https://oracc.museum.upenn.edu/amgg/listofdeities/ninlil/index.html"
+     ]
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [],
+  "mimg": []
+ },
+ "ninhursag": {
+  "temples": [
+   {
+    "n": "Kesh",
+    "w": "from the Early Dynastic period",
+    "t": "Her chief city, praised in a famous hymn. It has not been found for certain, and may have been near Adab.",
+    "k": "documented",
+    "s": [
+     "Mother goddess (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/Listofdeities/MotherGoddess/index.html"
+    ],
+    "img": [
+     {
+      "src": "gods-img/ninhursag-1.jpg",
+      "cap": "The Kesh temple hymn on a four-sided clay block. Walters Art Museum",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Babylonian_-_Sumerian_Temple_Hymn_-_Walters_481802_-_View_A.jpg",
+      "by": "Anonymous (Babylon), Wikimedia Commons",
+      "lic": "Public domain"
+     }
+    ]
+   },
+   {
+    "n": "The temple at Tell al-Ubaid",
+    "w": "about 2500 BCE",
+    "t": "A small temple near Ur, known for its copper frieze of a lion-headed eagle holding two stags, probably set over the doorway.",
+    "k": "documented",
+    "s": [
+     "Copper frieze from the temple of Ninhursag (World History Encyclopedia)",
+     "https://www.worldhistory.org/image/2869/imdugud-copper-frieze-from-the-ninhursag-temple/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/ninhursag-2.jpg",
+      "cap": "The copper frieze from her temple at Tell al-Ubaid. The lion-headed eagle holds two stags. British Museum",
+      "date": "about 2500 BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Frieze_of_Imdugud_(Anzu)_grasping_a_pair_of_deer,_from_Tell_Al-Ubaid..JPG",
+      "by": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   },
+   {
+    "n": "Adab and other cities",
+    "w": "third and second millennium BCE",
+    "t": "She was also worshipped at Adab, Lagash, Nippur, Mari, Susa and elsewhere.",
+    "k": "documented",
+    "s": [
+     "Mother goddess (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/Listofdeities/MotherGoddess/index.html"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "The Kesh hymn describes her temple at work: priests in their ranks, the bull’s horn growling, drums sounding, a singer with the great ala drum. Its refrain asks who has ever seen anyone as great as its lady, Nintud.",
+    "k": "documented",
+    "s": [
+     "The Kesh temple hymn, translation (Oxford ETCSL)",
+     "https://etcsl.orinst.ox.ac.uk/section4/tr4802.htm"
+    ]
+   },
+   {
+    "t": "She was the goddess of birth, who formed the child in the womb. Her sign, like the letter omega, is thought to show a womb.",
+    "k": "conventional",
+    "s": [
+     "Mother goddess (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/Listofdeities/MotherGoddess/index.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Clay and blood",
+    "t": "The gods are weary of their labour. The mother goddess mixes clay with the blood of a slain god, and makes humankind to carry the work.",
+    "told": "Atrahasis, Old Babylonian copies",
+    "k": "documented",
+    "s": [
+     "Mother goddess (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/Listofdeities/MotherGoddess/index.html"
+    ]
+   },
+   {
+    "n": "Enki and Ninhursag",
+    "t": "In the pure land of Dilmun, Enki eats eight plants that she has grown, and she curses him. When he is close to death she comes back, and heals him by giving birth to a god for each part that hurts.",
+    "told": "Sumerian poem",
+    "k": "documented",
+    "s": [
+     "Enki and Ninhursaja, translation (Oxford ETCSL)",
+     "https://etcsl.orinst.ox.ac.uk/section1/tr111.htm"
+    ]
+   },
+   {
+    "n": "Enki and Ninmah",
+    "t": "At a feast, she shapes people with bodies that are impaired, and Enki finds each one a place in the world. Then he makes one she cannot help.",
+    "told": "Sumerian poem",
+    "k": "documented",
+    "s": [
+     "Enki and Ninmah, translation (Oxford ETCSL)",
+     "https://etcsl.orinst.ox.ac.uk/section1/tr112.htm"
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [],
+  "mimg": []
+ },
+ "dumuzi": {
+  "temples": [
+   {
+    "n": "Bad-tibira",
+    "w": "",
+    "t": "The Sumerian King List names him as a king of this city before the flood.",
+    "k": "documented",
+    "s": [
+     "Dumuzid (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Dumuzid"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Each summer, in the month that carried his name, people wept for him in public. Women led the mourning.",
+    "k": "documented",
+    "s": [
+     [
+      "Dumuzid (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Dumuzid"
+     ],
+     [
+      "Ehara, The Weeping Ritual for Tammuz (Orient, 2024)",
+      "https://www.jstage.jst.go.jp/article/orient/59/0/59_91/_article"
+     ]
+    ]
+   },
+   {
+    "t": "The Bible tells of women weeping for Tammuz at the north gate of the Temple in Jerusalem.",
+    "k": "documented",
+    "s": [
+     "Dumuzid (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Dumuzid"
+    ]
+   },
+   {
+    "t": "The mourning went on into Islamic times at Harran and in southern Iraq, more than two thousand years after the Sumerian laments.",
+    "k": "documented",
+    "s": [
+     "Ehara, The Weeping Ritual for Tammuz (Orient, 2024)",
+     "https://www.jstage.jst.go.jp/article/orient/59/0/59_91/_article"
+    ]
+   },
+   {
+    "t": "His name lives on in the month of Tammuz.",
+    "k": "documented",
+    "s": [
+     "Dumuzid (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Dumuzid"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Taken in Inanna’s place",
+    "t": "Inanna comes up from the underworld and finds her husband on his throne and not in mourning. She gives him to the demons in her place. In the end he and his sister Geshtinanna each spend half the year below.",
+    "told": "Inana’s Descent, Sumerian poem",
+    "k": "documented",
+    "s": [
+     [
+      "Inana’s descent, translation (Oxford ETCSL)",
+      "https://etcsl.orinst.ox.ac.uk/section1/tr141.htm"
+     ],
+     [
+      "Dumuzid (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Dumuzid"
+     ]
+    ]
+   },
+   {
+    "n": "Dumuzi’s dream",
+    "t": "He dreams of his own death, and his sister tells him what it means. The sun god turns his hands and feet into those of a gazelle so that he can flee, but the demons catch him in his sister’s sheepfold.",
+    "told": "Sumerian poem",
+    "k": "documented",
+    "s": [
+     "Dumuzid’s dream, translation (Oxford ETCSL)",
+     "https://etcsl.orinst.ox.ac.uk/section1/tr143.htm"
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [
+   {
+    "src": "gods-img/dumuzi-2.jpg",
+    "cap": "A tablet of laments for Dumuzi. Louvre",
+    "date": "about 2000 to 1600 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Mythe_du_dieu_dumuzi.jpg",
+    "by": "Applejuice, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/dumuzi-3.jpg",
+    "cap": "Greek women keep the Adonia, the mourning for Adonis, a festival like that of Tammuz. Louvre",
+    "date": "about 430 to 420 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Women_Adonia_Louvre_CA1679.jpg",
+    "by": "Painter of Athens 1454, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/dumuzi-1.jpg",
+    "cap": "A seal that may show Dumuzi held in the underworld",
+    "date": "",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Dumuzi_aux_enfers.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "ereshkigal": {
+  "temples": [
+   {
+    "n": "Kutha",
+    "w": "rebuilt in the 6th century BCE",
+    "t": "Her temple in the city of Nergal, rebuilt by Nebuchadnezzar.",
+    "k": "documented",
+    "s": [
+     "Ereškigal (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/Listofdeities/Ereshkigal/index.html"
+    ]
+   },
+   {
+    "n": "Umma and Assur",
+    "w": "",
+    "t": "Inscriptions name temples of hers here too.",
+    "k": "documented",
+    "s": [
+     "Ereškigal (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/Listofdeities/Ereshkigal/index.html"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "She seems to have had little worship of her own, and is met mostly in stories. In a Sumerian poem King Ur-Namma, newly dead, brings her gifts.",
+    "k": "documented",
+    "s": [
+     "Ereškigal (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/Listofdeities/Ereshkigal/index.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Inanna at the seven gates",
+    "t": "Inanna comes down to her sister’s kingdom, and at each gate something she wears is taken. Before Ereshkigal she is killed and hung on a hook, until Enki’s messengers comfort the queen and ask for the body.",
+    "told": "Inana’s Descent, Sumerian poem",
+    "k": "documented",
+    "s": [
+     "Inana’s descent, translation (Oxford ETCSL)",
+     "https://etcsl.orinst.ox.ac.uk/section1/tr141.htm"
+    ]
+   },
+   {
+    "n": "Nergal and Ereshkigal",
+    "t": "Nergal insults her messenger at a feast of the gods. In the older version he storms her palace and nearly kills her, and she offers him marriage and her kingdom. In the later one they fall into bed, he slips away, and she demands him back.",
+    "told": "A 14th century BCE copy from Amarna in Egypt; longer copies from the first millennium BCE",
+    "k": "documented",
+    "s": [
+     "Gomes de Almeida, Nergal and Ereškigal (Database of Religious History)",
+     "https://run.unl.pt/bitstream/10362/169328/1/2295-Nergal_and_Ere_kigal-en.pdf"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/ereshkigal-1.jpg",
+    "cap": "The “Queen of the Night” relief. Some see Ereshkigal in it, others Ishtar or a demoness. British Museum",
+    "date": "about 1800 BCE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Relieve_Reina_de_la_Noche_(ca._1800_a.C).jpg",
+    "by": "Gennadii Saus i Segura, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "nergal": {
+  "temples": [
+   {
+    "n": "The Emeslam, Kutha",
+    "w": "repaired by Shulgi, 21st century BCE; in use to Seleucid times",
+    "t": "His chief temple. Later kings who rebuilt it include Hammurabi and Nebuchadnezzar II.",
+    "k": "documented",
+    "s": [
+     [
+      "Nergal (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+      "https://oracc.museum.upenn.edu/amgg/listofdeities/nergal/"
+     ],
+     [
+      "Nergal (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Nergal"
+     ]
+    ]
+   },
+   {
+    "n": "Tarbisu, near Nineveh",
+    "w": "Assyrian period",
+    "t": "An important Assyrian temple of his, also called Emeslam.",
+    "k": "documented",
+    "s": [
+     "Nergal (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Nergal"
+    ],
+    "img": [
+     {
+      "src": "gods-img/nergal-5.jpg",
+      "cap": "Pieces of a vessel given to his temple at Tarbisu. King Shalmaneser III kneels before a god, probably Nergal. British Museum",
+      "date": "9th century BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Fragments_of_a_vessel_dedicated_to_the_temple_of_god_Nergal._Shalmaneser_III_kneels_before_Nergal._From_Nineveh,_Iraq._The_British_Museum,_London.jpg",
+      "by": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   },
+   {
+    "n": "Mashkan-shapir",
+    "w": "",
+    "t": "A city under his protection.",
+    "k": "documented",
+    "s": [
+     "Nergal (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/listofdeities/nergal/"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "He went beside the king into battle, and was called on for protection against the demons he commanded.",
+    "k": "documented",
+    "s": [
+     "Nergal (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/listofdeities/nergal/"
+    ]
+   },
+   {
+    "t": "The Bible remembers that when people from Kutha were settled in Samaria, they made an image of Nergal there.",
+    "k": "documented",
+    "s": [
+     "Nergal (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Nergal"
+    ]
+   },
+   {
+    "t": "At Hatra, in Parthian times, he was matched with the Greek Heracles.",
+    "k": "documented",
+    "s": [
+     "Nergal (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Nergal"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Nergal and Ereshkigal",
+    "t": "He is sent to the underworld to answer for an insult to its queen, and becomes king there beside her.",
+    "told": "A 14th century BCE copy from Amarna; longer copies from the first millennium BCE",
+    "k": "documented",
+    "s": [
+     "Gomes de Almeida, Nergal and Ereškigal (Database of Religious History)",
+     "https://run.unl.pt/bitstream/10362/169328/1/2295-Nergal_and_Ere_kigal-en.pdf"
+    ]
+   },
+   {
+    "n": "Erra and Ishum",
+    "t": "Erra, the plague god who came to be one with Nergal, lets loose war and death on Babylonia after he has tricked Marduk into leaving the city. His minister Ishum speaks of a remnant that will survive.",
+    "told": "Akkadian poem, perhaps 8th century BCE (the date is debated)",
+    "k": "documented",
+    "s": [
+     [
+      "Erra (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+      "https://oracc.museum.upenn.edu/amgg/Listofdeities/Erra/index.html"
+     ],
+     [
+      "Nergal (World History Encyclopedia)",
+      "https://www.worldhistory.org/Nergal/"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/nergal-1.jpg",
+    "cap": "Nergal on a seal impression from Larsa",
+    "date": "second millennium BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Nergal.png",
+    "by": "Umbisaĝ, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/nergal-2.jpg",
+    "cap": "The lion-headed mace of Nergal between two small figures, on a clay plaque from Nippur",
+    "date": "about 2000 to 1600 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Nergal_symbol,_Old-Babylonian_fired_clay_plaque_from_Nippur,_Southern_Mesopotamian,_Iraq.jpg",
+    "by": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/nergal-3.jpg",
+    "cap": "The sword god carved in the rock at Yazılıkaya, in the land of the Hittites, usually taken as Nergal",
+    "date": "13th century BCE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Yazilikaya_B_Nergal.jpg",
+    "by": "Klaus-Peter Simon, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "gods-img/nergal-4.jpg",
+    "cap": "Nergal with his dog, a painted relief from Hatra",
+    "date": "Parthian period",
+    "page": "https://commons.wikimedia.org/wiki/File:Ancient_Parthian_relief_carving_of_the_god_Nergal_from_Hatra.jpg",
+    "by": "Unknown ancient Hatran relief sculptor, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "ishkur": {
+  "temples": [
+   {
+    "n": "Karkar",
+    "w": "third millennium BCE",
+    "t": "His earliest centre in Sumer.",
+    "k": "documented",
+    "s": [
+     "Iškur (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/Listofdeities/Ishkur/index.html"
+    ]
+   },
+   {
+    "n": "The temple on the citadel of Aleppo",
+    "w": "third millennium to about the 9th century BCE",
+    "t": "One of the great temples of the storm god. Rulers of Ebla came here as pilgrims. Its last builders lined it with carved stones, and he stands among them in his chariot.",
+    "k": "documented",
+    "s": [
+     [
+      "Temple of the Storm God, Aleppo (Archaeology Magazine)",
+      "https://archive.archaeology.org/0911/abstracts/storm_god.html"
+     ],
+     [
+      "Temple of the Storm God, Aleppo (World Monuments Fund)",
+      "https://www.wmf.org/projects/temple-storm-god-citadel-aleppo"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/ishkur-4.jpg",
+      "cap": "The temple of the storm god under excavation on the citadel of Aleppo, with its row of carved stones",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Aleppo_citadel_Temple_of_weather_god_0015.jpg",
+      "by": "Dosseman, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   },
+   {
+    "n": "The temple of Anu and Adad, Assur",
+    "w": "from Shamshi-Adad I, 18th century BCE",
+    "t": "A double temple, restored by Tiglath-pileser I.",
+    "k": "documented",
+    "s": [
+     "Iškur (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/Listofdeities/Ishkur/index.html"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "With the sun god Shamash he was a lord of divination. Diviners prayed to both before they read the signs in a sheep’s organs.",
+    "k": "documented",
+    "s": [
+     "Iškur (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/Listofdeities/Ishkur/index.html"
+    ]
+   },
+   {
+    "t": "Kings asked him for rain and full rivers. He was a witness in matters of law, and curses in his name protected tablets.",
+    "k": "documented",
+    "s": [
+     "Iškur (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/Listofdeities/Ishkur/index.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Drought and flood",
+    "t": "To thin out noisy humankind, Adad first holds back the rain, and later brings on the storm of the great flood.",
+    "told": "Atrahasis, Old Babylonian and later copies",
+    "k": "documented",
+    "s": [
+     "Iškur (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/Listofdeities/Ishkur/index.html"
+    ]
+   },
+   {
+    "n": "Wheat on the mountain",
+    "t": "In the contest between Uruk and Aratta, his storm breaks over the dry mountainside and wheat springs up by itself.",
+    "told": "Enmerkar and the Lord of Aratta, Sumerian poem",
+    "k": "documented",
+    "s": [
+     "Iškur (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/Listofdeities/Ishkur/index.html"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/ishkur-1.jpg",
+    "cap": "Adad with a bull that stands on a lion-dragon, on a clay plaque",
+    "date": "about 2000 to 1600 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/327545",
+    "by": "Metropolitan Museum of Art, 1999.1",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/ishkur-2.jpg",
+    "cap": "A colossal statue of Hadad set up by King Panamuwa near Sam’al, in the south of Turkey. Berlin",
+    "date": "8th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Colossal_statue_of_God_Hadad,_from_Gerdshin_near_Sam%27al,_775_BCE,_Pergamon_Museum.jpg",
+    "by": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/ishkur-3.jpg",
+    "cap": "A bull-headed god on a stone from Bethsaida, perhaps Hadad. Israel Museum",
+    "date": "",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:IMJ_view_20130115_202912.jpg",
+    "by": "יעל י, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/ishkur-5.jpg",
+    "cap": "Assyrian soldiers carry off the statue of a storm god. Drawing after an Assyrian relief",
+    "date": "original 8th or 7th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Ramman.png",
+    "by": "Drawn by Henri Faucher-Gudin after Austen Henry Layard, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "mimg": []
+ },
+ "zarpanit": {
+  "temples": [
+   {
+    "n": "The Esagil, Babylon",
+    "w": "second and first millennium BCE",
+    "t": "She had her own chamber in the temple of her husband Marduk.",
+    "k": "documented",
+    "s": [
+     "Sarpanit (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Sarpanit"
+    ],
+    "img": [
+     {
+      "src": "gods-img/zarpanit-1.jpg",
+      "cap": "The sacred quarter of Babylon as its excavator Robert Koldewey imagined it",
+      "date": "a modern reconstruction",
+      "page": "https://commons.wikimedia.org/wiki/File:Reconstruction_of_the_peribolos_at_Babylon,_including_the_temple_of_Esagila.jpg",
+      "by": "Koldewey, Robert, 1855-1925; Johns, A. S. (Agnes Sophia), 1859-1949, t, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   },
+   {
+    "n": "Zarpan",
+    "w": "",
+    "t": "A village near Babylon, from which her name probably comes.",
+    "k": "conventional",
+    "s": [
+     "Sarpanit (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Sarpanit"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "A year of King Sumu-la-El, in the 19th century BCE, was named for the making of her statue.",
+    "k": "documented",
+    "s": [
+     "Sarpanit (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Sarpanit"
+    ]
+   },
+   {
+    "t": "She took part in the New Year festival at Babylon, and Sargon II of Assyria lists gifts to her there.",
+    "k": "documented",
+    "s": [
+     "Sarpanit (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Sarpanit"
+    ]
+   },
+   {
+    "t": "People asked her to speak to Marduk for them.",
+    "k": "conventional",
+    "s": [
+     "Sarpanit (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Sarpanit"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The girl from Zarpan",
+    "t": "In a story known only from a broken tablet, Enlil names the town of Zarpan after her, and Ea proposes that she marry Marduk.",
+    "told": "A tablet from the library of Ashurbanipal, 7th century BCE",
+    "k": "documented",
+    "s": [
+     "Sarpanit (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Sarpanit"
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [
+   {
+    "src": "gods-img/zarpanit-2.jpg",
+    "cap": "A hymn by King Ashurbanipal to Marduk and Zarpanitu. The first signs of its lines spell out his name",
+    "date": "7th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Assurbanipal%E2%80%99s_Acrostic_Hymn_to_Marduk_and_Zarpanitu.jpg",
+    "by": "Zunkir, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "mimg": []
+ },
+ "nabu": {
+  "temples": [
+   {
+    "n": "The Ezida, Borsippa",
+    "w": "rebuilt in the 12th century BCE and again by Nebuchadnezzar II",
+    "t": "His chief temple, with a ziggurat beside it. The ruin still stands about 50 metres high.",
+    "k": "documented",
+    "s": [
+     [
+      "Nabu (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+      "https://oracc.museum.upenn.edu/amgg/listofdeities/nabu/"
+     ],
+     [
+      "Borsippa (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Borsippa"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/nabu-2.jpg",
+      "cap": "The ruined ziggurat of Nabu at Borsippa",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Ruins_of_the_ziggurat_and_temple_of_god_Nabu,_Borsippa,_Babel_Governorate,_Iraq,_sixth_century_BC.jpg",
+      "by": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     },
+     {
+      "src": "gods-img/nabu-3.jpg",
+      "cap": "The split tower on top of the ziggurat at Borsippa",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:The_ruins_of_the_so-called_Tongue_Tower_of_the_ziggurat_and_temple_of_Nabu_at_Borsippa,_Iraq.jpg",
+      "by": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     },
+     {
+      "src": "gods-img/nabu-4.jpg",
+      "cap": "A brick of Nebuchadnezzar II that records his work on the Ezida at Borsippa",
+      "date": "about 604 to 562 BCE",
+      "page": "https://www.metmuseum.org/art/collection/search/321979",
+      "by": "Metropolitan Museum of Art, 86.11.355",
+      "lic": "CC0"
+     }
+    ]
+   },
+   {
+    "n": "The Ezida, Kalhu (Nimrud)",
+    "w": "about 800 BCE",
+    "t": "His temple on the citadel, with its tablet store. Statues at the door carry the words: “Trust in Nabu! Do not trust in another god!”",
+    "k": "documented",
+    "s": [
+     "Nabu, god of wisdom (Oracc, Nimrud)",
+     "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/nabu/index.html"
+    ],
+    "img": [
+     {
+      "src": "gods-img/nabu-5.jpg",
+      "cap": "One of the attendant gods from the doorway of Nabu’s temple at Nimrud. British Museum",
+      "date": "about 810 to 800 BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Divine_attendant_(810%E2%80%93800_BCE,_Nimrud,_Northern_Iraq)_from_the_British_Museum_collection,_National_Museum_of_Singapore_-_20160214.jpg",
+      "by": "Smuconlaw, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   },
+   {
+    "n": "His shrine in the Esagil, Babylon",
+    "w": "by about 1600 BCE",
+    "t": "A place in the temple of his father Marduk.",
+    "k": "documented",
+    "s": [
+     "Nabu (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/listofdeities/nabu/"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At the New Year his statue came from Borsippa to Babylon. On the 11th day he wrote the fate of the land on the Tablet of Destinies.",
+    "k": "documented",
+    "s": [
+     "Nabu (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/listofdeities/nabu/"
+    ]
+   },
+   {
+    "t": "At Kalhu the statues of Nabu and his wife Tashmetu were brought together as bride and groom. A letter tells how they stayed in the bedroom for six days and seven nights, and then he went out to the garden and the hunt.",
+    "k": "documented",
+    "s": [
+     "Tašmetu (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/Listofdeities/Tashmetu/index.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Scribe of the gods",
+    "t": "No long story about him survives. He is the son who writes down what the gods decide, and in time he ruled beside Marduk.",
+    "told": "Prayers, hymns and royal inscriptions",
+    "k": "conventional",
+    "s": [
+     [
+      "Nabu (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+      "https://oracc.museum.upenn.edu/amgg/listofdeities/nabu/"
+     ],
+     [
+      "Marduk (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+      "https://oracc.museum.upenn.edu/amgg/listofdeities/marduk/index.html"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/nabu-1.jpg",
+    "cap": "A colossal statue from Nimrud, called Nabu by the Iraq Museum. It may be a god who served him",
+    "date": "8th century BCE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Colossal_statue_of_the_god_Nabu,_8th_century_BCE,_from_Nimrud,_Iraq_Museum.jpg",
+    "by": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "ninurta": {
+  "temples": [
+   {
+    "n": "The Eshumesha, Nippur",
+    "w": "",
+    "t": "His chief temple in Babylonia, in the city of his father Enlil.",
+    "k": "documented",
+    "s": [
+     "Ninurta, god of victory (Oracc, Nimrud)",
+     "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/ninurta/index.html"
+    ]
+   },
+   {
+    "n": "The Eninnu, Girsu",
+    "w": "rebuilt by Gudea, about 2125 BCE",
+    "t": "The house of Ningirsu, “the white thunderbird”. British Museum and Iraqi archaeologists have lately found its walls.",
+    "k": "documented",
+    "s": [
+     [
+      "The Eninnu temple at Girsu (Live Science)",
+      "https://www.livescience.com/4500-year-old-sumerian-temple-dedicated-to-mighty-thunder-god-discovered-in-iraq"
+     ],
+     [
+      "Gudea cylinders (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Gudea_cylinders"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/ninurta-3.jpg",
+      "cap": "Gudea with the plan of a temple on his knees, dedicated to Ningirsu. Louvre",
+      "date": "about 2125 BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Gudea,_statue_d%C3%A9di%C3%A9e_au_dieu_Ningirsu_(Louvre,_AO_2).jpg",
+      "by": "Tangopaso, Wikimedia Commons",
+      "lic": "Public domain"
+     },
+     {
+      "src": "gods-img/ninurta-4.jpg",
+      "cap": "A clay cone set in the wall when Gudea built the Eninnu",
+      "date": "about 2090 BCE",
+      "page": "https://www.metmuseum.org/art/collection/search/324015",
+      "by": "Metropolitan Museum of Art, 45.90",
+      "lic": "CC0"
+     }
+    ]
+   },
+   {
+    "n": "The temple and ziggurat at Kalhu (Nimrud)",
+    "w": "9th century BCE",
+    "t": "One of the first buildings of Ashurnasirpal II’s new capital, with his battle carved on its walls. It fell with the empire.",
+    "k": "documented",
+    "s": [
+     "Ninurta, god of victory (Oracc, Nimrud)",
+     "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/ninurta/index.html"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Ningirsu came to Gudea in a dream, a giant with wings and a crown, and asked for a temple. The goddess Nanshe explained the dream, and Gudea had the whole story written on two great clay cylinders.",
+    "k": "documented",
+    "s": [
+     "Gudea cylinders (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Gudea_cylinders"
+    ]
+   },
+   {
+    "t": "At Kalhu, contracts named a fine to be paid “in the lap of Ninurta”.",
+    "k": "documented",
+    "s": [
+     "Ninurta, god of victory (Oracc, Nimrud)",
+     "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/ninurta/index.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The war with the Asag",
+    "t": "A monster born of heaven and earth raises an army of stones in the mountains. Ninurta defeats it, heaps up the stones to guide the water into the fields, and gives every stone its fate.",
+    "told": "Lugale, Sumerian poem, later with an Akkadian translation",
+    "k": "documented",
+    "s": [
+     [
+      "The exploits of Ninurta, translation (Oxford ETCSL)",
+      "https://etcsl.orinst.ox.ac.uk/section1/tr162.htm"
+     ],
+     [
+      "Ninurta, god of victory (Oracc, Nimrud)",
+      "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/ninurta/index.html"
+     ]
+    ]
+   },
+   {
+    "n": "Anzu",
+    "t": "The lion-headed bird Anzu steals the Tablet of Destinies from Enlil and uses its power to turn time backwards. Ninurta tricks it and brings the tablet home.",
+    "told": "Akkadian poem, second millennium BCE",
+    "k": "documented",
+    "s": [
+     "Ninurta, god of victory (Oracc, Nimrud)",
+     "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/ninurta/index.html"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/ninurta-1.jpg",
+    "cap": "Ningirsu holds the enemies of Lagash in his net. Stele of the Vultures, Louvre",
+    "date": "about 2450 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Stele_of_Vultures_detail_01_reverse.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/ninurta-2.jpg",
+    "cap": "The lion-headed eagle, sign of Ningirsu, above two lions. Louvre",
+    "date": "about 2500 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Relief_Im-dugud_Louvre_AO2783.jpg",
+    "by": "Marie-Lan Nguyen, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/ninurta-5.jpg",
+    "cap": "The two cylinders that tell of Gudea’s dream and the building of the Eninnu. Louvre",
+    "date": "about 2125 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Cylindres_de_Gudea_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_orientales_AO_MNB_1511_;_MNB_1512.jpg",
+    "by": "Shonagon, Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   },
+   {
+    "src": "gods-img/ninurta-6.jpg",
+    "cap": "A mace head given to Ningirsu. British Museum",
+    "date": "about 2400 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Inscribed_head_of_a_mace_with_Imdugud_(Anzu)_and_Enannatum,_the_British_Museum,_London..JPG",
+    "by": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/ninurta-7.jpg",
+    "cap": "A god with thunderbolts drives off a monster, from the temple of Ninurta at Nimrud. Usually taken as Ninurta and Anzu. Drawing",
+    "date": "original 9th century BCE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Chaos_Monster_and_Sun_God.png",
+    "by": "editor Austen Henry Layard , drawing by L. Gruner, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "gula": {
+  "temples": [
+   {
+    "n": "The Dog Temple, Isin",
+    "w": "second millennium BCE",
+    "t": "Her chief temple. More than thirty dogs were buried by the ramp that led up to it.",
+    "k": "documented",
+    "s": [
+     [
+      "Gula (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+      "https://oracc.museum.upenn.edu/amgg/Listofdeities/GulaNinkarrak/index.html"
+     ],
+     [
+      "Dogs in the temple of Gula at Isin (LMU Munich)",
+      "https://www.en.vorderas-archaeologie.uni-muenchen.de/research/from-mesopotamia-with-love/dogs1/index.html"
+     ]
+    ]
+   },
+   {
+    "n": "Her temple at Nippur",
+    "w": "early second millennium to the 6th century BCE",
+    "t": "Found by archaeologists from Chicago in 1990. It was rebuilt again and again on the same place for well over a thousand years.",
+    "k": "documented",
+    "s": [
+     [
+      "Gula (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+      "https://oracc.museum.upenn.edu/amgg/Listofdeities/GulaNinkarrak/index.html"
+     ],
+     [
+      "Nippur (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Nippur"
+     ]
+    ]
+   },
+   {
+    "n": "Borsippa, Babylon and Assur",
+    "w": "first millennium BCE",
+    "t": "Each of these cities had three temples to her.",
+    "k": "documented",
+    "s": [
+     "Gula (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/Listofdeities/GulaNinkarrak/index.html"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "The sick and their families came to ask and to give thanks. They left clay dogs, and small figures holding the part of the body that hurt.",
+    "k": "documented",
+    "s": [
+     "Gula (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/Listofdeities/GulaNinkarrak/index.html"
+    ]
+   },
+   {
+    "t": "Why dogs were buried at Isin is not known. One idea is that an illness was passed on to the dog.",
+    "k": "theoretical",
+    "s": [
+     "Dogs in the temple of Gula at Isin (LMU Munich)",
+     "https://www.en.vorderas-archaeologie.uni-muenchen.de/research/from-mesopotamia-with-love/dogs1/index.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The great physician",
+    "t": "No long story about her survives. In prayers and curses she can heal and can also send sickness, and her dog sits at her feet.",
+    "told": "Prayers, curses and boundary stones",
+    "k": "conventional",
+    "s": [
+     "Gula (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/Listofdeities/GulaNinkarrak/index.html"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/gula-1.jpg",
+    "cap": "Gula on her throne, with the moon, the evening star and the sun above, on a boundary stone found at Susa. Louvre",
+    "date": "Kassite period",
+    "page": "https://commons.wikimedia.org/wiki/File:The_goddess_Gula,_known_as_The_Great_Physician._Wellcome_M0006293.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC BY 4.0",
+    "lu": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "src": "gods-img/gula-2.jpg",
+    "cap": "Gula on another boundary stone, below the shrines and signs of the great gods. Louvre",
+    "date": "Kassite period",
+    "page": "https://commons.wikimedia.org/wiki/File:Kudurru_de_Gula_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_orientales_SB_27_;_AS_6029.jpg",
+    "by": "Shonagon, Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/gula-3.jpg",
+    "cap": "A stone dog given to the healing goddess of Isin. Louvre",
+    "date": "early second millennium BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Votive_dog_Louvre_AO4349_n2.jpg",
+    "by": "Marie-Lan Nguyen, Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "lu": "https://creativecommons.org/licenses/by/2.5"
+   },
+   {
+    "src": "gods-img/gula-4.jpg",
+    "cap": "A healing spell of Gula on a clay tablet",
+    "date": "mid to late first millennium BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/321719",
+    "by": "Metropolitan Museum of Art, 86.11.130",
+    "lic": "CC0"
+   }
+  ],
+  "mimg": []
+ },
+ "nisaba": {
+  "temples": [
+   {
+    "n": "Eresh",
+    "w": "",
+    "t": "Her city. It has not been found for certain, and Abu Salabikh is one suggestion.",
+    "k": "documented",
+    "s": [
+     "Nidaba (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/listofdeities/nidaba/"
+    ]
+   },
+   {
+    "n": "The temple of Ninlil, Nippur",
+    "w": "",
+    "t": "No temple of Nisaba’s own has been dug up, but she was honoured here, in the house of her daughter.",
+    "k": "documented",
+    "s": [
+     "Nidaba (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/listofdeities/nidaba/"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Scribes ended their poems with the words “Praise be to Nisaba!”",
+    "k": "documented",
+    "s": [
+     "Nidaba (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/listofdeities/nidaba/"
+    ]
+   },
+   {
+    "t": "A hymn calls her the chief scribe of An, who holds a tablet of lapis lazuli and makes the barley and the flax grow.",
+    "k": "documented",
+    "s": [
+     "A hymn to Nisaba, translation (Oxford ETCSL)",
+     "https://etcsl.orinst.ox.ac.uk/section4/tr4161.htm"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The mother of the bride",
+    "t": "When Enlil wants to marry her daughter Sud, he must first ask her, and she accepts his gifts and gives consent.",
+    "told": "Enlil and Sud, Sumerian poem",
+    "k": "documented",
+    "s": [
+     "Enlil and Sud, translation (Oxford ETCSL)",
+     "https://etcsl.orinst.ox.ac.uk/section1/tr122.htm"
+    ]
+   },
+   {
+    "n": "The woman with the stylus",
+    "t": "In Gudea’s dream a woman studies a tablet of the stars. It is Nisaba, showing him how to lay out the temple by the holy stars.",
+    "told": "The cylinders of Gudea, about 2125 BCE",
+    "k": "documented",
+    "s": [
+     "Gudea cylinders (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Gudea_cylinders"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/nisaba-1.jpg",
+    "cap": "A goddess with a cluster of dates, on a vase of King Entemena. She may be Nisaba, Bau or Inanna. Berlin",
+    "date": "about 2430 BCE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Sumerian_goddess_Nisaba,_the_name_of_Entemena_is_inscribed,_c._2430_BC,_from_Southern_Mesopotamia,_Iraq.jpg",
+    "by": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/nisaba-2.jpg",
+    "cap": "A goddess on a stele of King Ur-Nanshe, named by the Iraq Museum as Nisaba",
+    "date": "about 2550 to 2500 BCE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Stele_or_obelisk_of_Ur-Nanshe_with_goddess_Nisaba,_ruler_of_Lagash,_from_Lagash,_Iraq,_26th_century_BCE._Iraq_Museum.jpg",
+    "by": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "tiamat": {
+  "temples": [
+   {
+    "n": "No temple",
+    "w": "",
+    "t": "She had no temple and no worship of her own.",
+    "k": "documented",
+    "s": [
+     "Tiamat (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/listofdeities/tiamat/"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Her story was recited before Marduk at Babylon on the fourth day of the New Year festival.",
+    "k": "documented",
+    "s": [
+     "Tiamat (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+     "https://oracc.museum.upenn.edu/amgg/listofdeities/tiamat/"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Mother of the gods",
+    "t": "Before heaven and earth are named, Tiamat and Apsu, the salt and the sweet waters, mingle, and the first gods are born inside them.",
+    "told": "Enuma Elish, tablet I",
+    "k": "documented",
+    "s": [
+     [
+      "Enuma Elish, translated by W. G. Lambert",
+      "https://open.maricopa.edu/worldmythologyvolume1godsandcreation/chapter/the-enuma-elish/"
+     ],
+     [
+      "Tiamat (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+      "https://oracc.museum.upenn.edu/amgg/listofdeities/tiamat/"
+     ]
+    ]
+   },
+   {
+    "n": "The war",
+    "t": "Ea kills Apsu. Tiamat then makes eleven kinds of monster, gives the Tablet of Destinies to Qingu, and goes to war. Marduk drives the winds into her, kills her with an arrow, and makes sky and earth from her body.",
+    "told": "Enuma Elish, tablets I to V",
+    "k": "documented",
+    "s": [
+     [
+      "Enuma Elish, translated by W. G. Lambert",
+      "https://open.maricopa.edu/worldmythologyvolume1godsandcreation/chapter/the-enuma-elish/"
+     ],
+     [
+      "Tiamat (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+      "https://oracc.museum.upenn.edu/amgg/listofdeities/tiamat/"
+     ]
+    ]
+   },
+   {
+    "n": "No certain picture",
+    "t": "No Mesopotamian picture has been shown to be Tiamat. The relief often printed with her name comes from the temple of Ninurta at Nimrud and shows a different battle.",
+    "told": "The relief is on Ninurta’s card",
+    "k": "documented",
+    "s": [
+     [
+      "Tiamat (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+      "https://oracc.museum.upenn.edu/amgg/listofdeities/tiamat/"
+     ],
+     [
+      "Ninurta, god of victory (Oracc, Nimrud)",
+      "https://oracc.museum.upenn.edu/nimrud/ancientkalhu/thepeople/ninurta/index.html"
+     ]
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [],
+  "mimg": []
+ },
+ "lamashtu": {
+  "temples": [
+   {
+    "n": "No temple",
+    "w": "",
+    "t": "People gave her offerings to make her leave, and did not worship her.",
+    "k": "conventional",
+    "s": [
+     [
+      "Amulet with Lamashtu (Metropolitan Museum)",
+      "https://www.metmuseum.org/art/collection/search/326961"
+     ],
+     [
+      "Barkowsky, The Lamaštu ritual series (Journal of Near Eastern Studies, 2024)",
+      "https://www.tara.tcd.ie/bitstreams/9f5a53f2-c79b-4c1c-a9ca-c0d113fd3426/download"
+     ]
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "To drive her from a sick child, a figure of her was made and set by the bed. It was given food for a journey, and later taken out to the wild and buried or stabbed.",
+    "k": "documented",
+    "s": [
+     "Barkowsky, The Lamaštu ritual series (Journal of Near Eastern Studies, 2024)",
+     "https://www.tara.tcd.ie/bitstreams/9f5a53f2-c79b-4c1c-a9ca-c0d113fd3426/download"
+    ]
+   },
+   {
+    "t": "Stone and metal amulets show her with the comb, spindle and pin offered to her as gifts, and with prayers that call on the gods to send her away.",
+    "k": "documented",
+    "s": [
+     "Amulet with Lamashtu (Metropolitan Museum)",
+     "https://www.metmuseum.org/art/collection/search/326961"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Daughter of Anu",
+    "t": "She is the child of the sky god himself, which is why her name was written with the sign for a god. She harms by her own will, and not on the orders of the gods.",
+    "told": "Incantations from the early second millennium BCE on",
+    "k": "documented",
+    "s": [
+     [
+      "Amulet with Lamashtu (Metropolitan Museum)",
+      "https://www.metmuseum.org/art/collection/search/326961"
+     ],
+     [
+      "Lamashtu (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Lamashtu"
+     ]
+    ]
+   },
+   {
+    "n": "The danger to mothers",
+    "t": "The spells say of her that “her hands are a net, her grip means death”. She has the head of a lion, the long ears of a donkey and the claws of a bird, and she threatens mothers and the newborn.",
+    "told": "Lamashtu incantations",
+    "k": "documented",
+    "s": [
+     [
+      "Meet the Mesopotamian Demons (Getty)",
+      "https://www.getty.edu/news/meet-the-mesopotamian-demons/"
+     ],
+     [
+      "Amulet with Lamashtu (Metropolitan Museum)",
+      "https://www.metmuseum.org/art/collection/search/326961"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/lamashtu-1.jpg",
+    "cap": "Lamashtu on an amulet of obsidian",
+    "date": "early first millennium BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/326961",
+    "by": "Metropolitan Museum of Art, 1984.348",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/lamashtu-2.jpg",
+    "cap": "Lamashtu on a limestone amulet",
+    "date": "about 7th to 6th century BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/321626",
+    "by": "Metropolitan Museum of Art, 86.11.2",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/lamashtu-3.jpg",
+    "cap": "A bronze plaque against Lamashtu. A sick person lies in bed in the middle, and she flees by boat below. Louvre",
+    "date": "first millennium BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Plaque_against_Lamashtu-AO_22205-IMG_9971-gradient.jpg",
+    "by": "Rama, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0 fr",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en"
+   },
+   {
+    "src": "gods-img/lamashtu-4.jpg",
+    "cap": "Lamashtu in her boat, a detail of the same kind of plaque. Louvre",
+    "date": "first millennium BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Lamashtu_plaque_9165.jpg",
+    "by": "Rama, Wikimedia Commons",
+    "lic": "CC BY-SA 2.0 fr",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en"
+   }
+  ],
+  "mimg": []
+ },
+ "pazuzu": {
+  "temples": [
+   {
+    "n": "No temple known",
+    "w": "",
+    "t": "His place was the house, the sickbed and the body of the person he guarded.",
+    "k": "conventional",
+    "s": [
+     [
+      "Pazuzu (Iconography of Deities and Demons, University of Zurich)",
+      "https://www.religionswissenschaft.uzh.ch/idd/prepublications/e_idd_pazuzu.pdf"
+     ],
+     [
+      "Meet the Mesopotamian Demons (Getty)",
+      "https://www.getty.edu/news/meet-the-mesopotamian-demons/"
+     ]
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Expectant and new mothers wore his head as an amulet, or had it near them, to keep Lamashtu away.",
+    "k": "documented",
+    "s": [
+     [
+      "Pazuzu (Iconography of Deities and Demons, University of Zurich)",
+      "https://www.religionswissenschaft.uzh.ch/idd/prepublications/e_idd_pazuzu.pdf"
+     ],
+     [
+      "Pazuzu (Metropolitan Museum)",
+      "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/pazuzu"
+     ]
+    ]
+   },
+   {
+    "t": "The oldest dated image is on a gold pin from the grave of a royal woman at Nimrud. His images travelled as far as Megiddo and the Greek island of Samos.",
+    "k": "documented",
+    "s": [
+     [
+      "Pazuzu (Metropolitan Museum)",
+      "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/pazuzu"
+     ],
+     [
+      "Pazuzu (Iconography of Deities and Demons, University of Zurich)",
+      "https://www.religionswissenschaft.uzh.ch/idd/prepublications/e_idd_pazuzu.pdf"
+     ]
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "King of the wind demons",
+    "t": "“I am Pazuzu”, begins the spell written on many of his images. It names him the son of Hanbu and king of the wind demons. No longer story about him is known. His terror is turned against worse things.",
+    "told": "Inscriptions on amulets and statuettes, 8th to 6th century BCE",
+    "k": "documented",
+    "s": [
+     [
+      "Pazuzu (Metropolitan Museum)",
+      "https://www.metmuseum.org/exhibitions/listings/2014/assyria-to-iberia/blog/posts/pazuzu"
+     ],
+     [
+      "Pazuzu (Iconography of Deities and Demons, University of Zurich)",
+      "https://www.religionswissenschaft.uzh.ch/idd/prepublications/e_idd_pazuzu.pdf"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/pazuzu-1.jpg",
+    "cap": "Pazuzu in bronze, about 15 cm high. Louvre",
+    "date": "first millennium BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:PazuzuDemonAssyria1stMillenniumBCE_no_CGI_dropshadow_-_gradient_based_on.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "lu": "https://creativecommons.org/licenses/by/2.5"
+   },
+   {
+    "src": "gods-img/pazuzu-2.jpg",
+    "cap": "Head of Pazuzu in bronze. British Museum",
+    "date": "about 900 to 612 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:British_Museum_Bronze_head_Pazuzu_B_27072013.jpg",
+    "by": "Vassil, Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/pazuzu-3.jpg",
+    "cap": "A pendant with his head, to be worn",
+    "date": "about 8th to 7th century BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/327485",
+    "by": "Metropolitan Museum of Art, 1993.181",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/pazuzu-4.jpg",
+    "cap": "An amulet of Pazuzu. The other side shows a sick man on his bed. British Museum",
+    "date": "about 900 to 500 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Pazuzu_amulet_108979.jpg",
+    "by": "Zunkir, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "mimg": []
  }
 };

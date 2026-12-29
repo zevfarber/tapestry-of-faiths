@@ -2784,13 +2784,19 @@ window.LORE={
   ],
   "myths": [
    {
-    "n": "The sun reborn",
-    "t": "Each evening Nut swallows the sun, and each morning she gives birth to it. The stars pass through her in the same way.",
-    "told": "Ceilings of New Kingdom royal tombs",
+    "n": "The sun inside the night",
+    "t": "Each evening Nut swallows the sun. All night it travels through her body, from her mouth to her thighs, and at dawn she gives birth to it again. Her body is the night sky itself, covered in stars.",
+    "told": "The Book of the Night and the Book of Nut, on the ceilings of royal tombs from about 1290 BCE",
     "k": "documented",
     "s": [
-     "Nut (EBSCO Research Starters)",
-     "https://www.ebsco.com/research-starters/religion-and-philosophy/nut-deity"
+     [
+      "Funerary compositions (Theban Mapping Project)",
+      "https://thebanmappingproject.com/articles/funerary-compositions"
+     ],
+     [
+      "Nut (EBSCO Research Starters)",
+      "https://www.ebsco.com/research-starters/religion-and-philosophy/nut-deity"
+     ]
     ]
    },
    {
@@ -2813,7 +2819,24 @@ window.LORE={
   "img": [
    {
     "src": "gods-img/nut-1.jpg",
-    "cap": "Nut on the ceiling of the tomb of Ramesses VI",
+    "cap": "Nut’s whole body, arched over the earth on her toes and fingertips and held up by Shu, the air. The Greenfield Papyrus, British Museum",
+    "date": "about 950 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Geb,_Nut,_Shu.jpg",
+    "by": "Photographed by the British Museum; original artist unknown, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/nut-2.jpg",
+    "cap": "Nut at full length along the ceiling of the burial chamber of Ramesses VI. She is painted twice, back to back, for the sky of the day and the sky of the night. Red suns pass along one body, and stars cover both",
+    "date": "about 1140 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Tumba_de_Rams%C3%A9s_V_y_de_Rams%C3%A9s_VI,_Valle_de_las_Reyes,_Luxor,_Egipto,_2022-04-03,_DD_56.jpg",
+    "by": "Diego Delso, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/nut-3.jpg",
+    "cap": "Her face and arms on the ceiling of the tomb of Ramesses VI, with the sun at her mouth",
     "date": "about 1140 BCE",
     "page": "https://commons.wikimedia.org/wiki/File:Goddess_Nut_2.JPG",
     "by": "Hans Bernhard (Schnobby), Wikimedia Commons",
@@ -2821,7 +2844,7 @@ window.LORE={
     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
    },
    {
-    "src": "gods-img/nut-2.jpg",
+    "src": "gods-img/nut-4.jpg",
     "cap": "A winged goddess, probably Nut, from a chest ornament",
     "date": "about 1300 to 1200 BCE",
     "k": "theoretical",
@@ -2832,7 +2855,16 @@ window.LORE={
   ],
   "wimg": [
    {
-    "src": "gods-img/nut-3.jpg",
+    "src": "gods-img/nut-5.jpg",
+    "cap": "Nut stands at full length inside the lid of the coffin of Harsiese, over the dead man",
+    "date": "about 650 to 600 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Esquife_de_Harsiese_(tampa,_interior)_01.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/nut-6.jpg",
     "cap": "A vessel for offerings made for a man named Penmin, with Nut as a tree goddess",
     "date": "332 to 30 BCE",
     "page": "https://www.metmuseum.org/art/collection/search/545871",
@@ -2842,12 +2874,13 @@ window.LORE={
   ],
   "mimg": [
    {
-    "src": "gods-img/nut-4.jpg",
-    "cap": "Nut arched over the earth, held up by Shu. The Greenfield Papyrus, British Museum",
-    "date": "about 950 BCE",
-    "page": "https://commons.wikimedia.org/wiki/File:Geb,_Nut,_Shu.jpg",
-    "by": "Photographed by the British Museum; original artist unknown, Wikimedia Commons",
-    "lic": "Public domain"
+    "src": "gods-img/nut-7.jpg",
+    "cap": "Nut bends over the world on a ceiling at Dendera. The evening sun is at her mouth, and the morning sun, just born, shines on the face of Hathor",
+    "date": "1st century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Nut_at_Dendera_Nut_Chapel_ceiling.jpg",
+    "by": "HoremWeb, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
    }
   ]
  },

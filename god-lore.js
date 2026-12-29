@@ -55,11 +55,17 @@ window.LORE={
   ],
   "worship": [
    {
-    "t": "In the sun temples the offerings were laid on altars in the open air, under the sun itself, not before a statue in a dark inner room. This is read from the ruins and from the offering lists.",
-    "k": "conventional",
+    "t": "In the sun temples the offerings were laid on a large altar in an open court, directly under the sky. The best preserved is the one that King Nyuserre built at Abu Ghurab.",
+    "k": "documented",
     "s": [
-     "Egyptian sun temple (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Egyptian_sun_temple"
+     [
+      "Sun temple (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=363"
+     ],
+     [
+      "Altar (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=50"
+     ]
     ]
    },
    {
@@ -211,11 +217,11 @@ window.LORE={
     ]
    },
    {
-    "t": "Two women took the parts of Isis and Nephthys and chanted laments for him, in rites known from the Ptolemaic period.",
+    "t": "Two women were seated in the temple with the names of Isis and Nephthys written on their arms, and they chanted laments for him. The papyrus with their words dates from the Ptolemaic period.",
     "k": "documented",
     "s": [
-     "Isis (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Isis"
+     "The Lamentations of Isis and Nephthys, translation (Attalus)",
+     "https://www.attalus.org/egypt/lamentations.html"
     ]
    }
   ],
@@ -363,11 +369,11 @@ window.LORE={
    {
     "n": "Behbeit el-Hagar, in the Delta",
     "w": "4th to 3rd century BCE",
-    "t": "Her great northern temple, built of granite; today a field of fallen carved blocks.",
+    "t": "Built as a great centre for her worship in the Delta. Carved blocks from it are now in museums.",
     "k": "documented",
     "s": [
-     "Isis (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Isis"
+     "Nectanebo II offers to Osiris Hemag, from Behbeit el-Hagar (Metropolitan Museum)",
+     "https://www.metmuseum.org/art/collection/search/544888"
     ]
    },
    {
@@ -595,12 +601,18 @@ window.LORE={
   "myths": [
    {
     "n": "The contest with Seth",
-    "t": "Horus claims the throne of his father Osiris. The gods argue the case for years while he and Seth meet in contest after contest, until Horus is made king.",
-    "told": "Papyrus Chester Beatty I, about 1147 BCE; the conflict itself is already in the Pyramid Texts",
+    "t": "Horus claims the throne of his father Osiris. The gods argue the case at length while he and Seth meet in contest after contest, until the court decides for Horus.",
+    "told": "Papyrus Chester Beatty I, 20th Dynasty",
     "k": "documented",
     "s": [
-     "The Contendings of Horus and Seth (Wikipedia)",
-     "https://en.wikipedia.org/wiki/The_Contendings_of_Horus_and_Seth"
+     [
+      "Maydana, The Contendings of Horus and Seth (TheCollector)",
+      "https://www.thecollector.com/contendings-horus-and-seth-egyptian-titans/"
+     ],
+     [
+      "Seth (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=343"
+     ]
     ]
    },
    {
@@ -615,12 +627,12 @@ window.LORE={
    },
    {
     "n": "The harpooner",
-    "t": "Horus hunts Seth in the form of a hippopotamus and destroys him.",
-    "told": "Reliefs and texts on the walls of Edfu, about 100 BCE",
+    "t": "Horus hunts Seth in the form of a hippopotamus. Harpoon after harpoon strikes home while Isis urges him on, and the throne is his.",
+    "told": "A sacred drama carved on the walls of the temple of Edfu, about 110 BCE",
     "k": "documented",
     "s": [
-     "Temple of Edfu (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Temple_of_Edfu"
+     "The Sacred Drama of Horus at Edfu, translation (Attalus)",
+     "https://attalus.org/egypt/drama.html"
     ]
    }
   ],
@@ -669,12 +681,22 @@ window.LORE={
   "temples": [
    {
     "n": "Dendera",
-    "w": "present temple begun 54 BCE; earlier ones from about 2250 BCE",
-    "t": "Her chief temple, with her face on every column of the great hall. The hall itself was added under the emperor Tiberius.",
+    "w": "present temple 1st century BCE; earlier ones from the Old Kingdom",
+    "t": "Her most important place of worship, with her face at the top of the columns. The great hall at the front was added under the emperor Tiberius.",
     "k": "documented",
     "s": [
-     "Dendera Temple complex (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Dendera_Temple_complex"
+     [
+      "Dendera (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=131"
+     ],
+     [
+      "Temple of Hathor at Dendera (Ancient Egypt Online)",
+      "https://ancientegyptonline.co.uk/hathortempledendera/"
+     ],
+     [
+      "The pronaos of Tiberius at Dendera (Smithsonian Institution)",
+      "https://www.si.edu/object/archives/components/sova-eepa-1973-001-ref33375"
+     ]
     ],
     "img": [
      {
@@ -5592,11 +5614,17 @@ window.LORE={
    {
     "n": "Leontopolis, in the Delta",
     "w": "",
-    "t": "Shu and Tefnut were honoured here together as a pair of lions.",
-    "k": "documented",
+    "t": "Shu and Tefnut were honoured here together in the form of lions. The chief god of the town was another lion, Mahes.",
+    "k": "conventional",
     "s": [
-     "Tefnut (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Tefnut"
+     [
+      "Johnson, Shu and Tefnut (EBSCO Research Starters)",
+      "https://www.ebsco.com/research-starters/literature-and-writing/shu-and-tefnut"
+     ],
+     [
+      "Tefnut (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=369"
+     ]
     ]
    },
    {
@@ -5668,21 +5696,33 @@ window.LORE={
    {
     "n": "Heliopolis",
     "w": "",
-    "t": "Her main centre, as one of the Nine Gods of the city. She had a sanctuary there called the Lower Menset.",
+    "t": "She was honoured here as one of the Nine Gods of the city.",
     "k": "documented",
     "s": [
-     "Tefnut (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Tefnut"
+     [
+      "Johnson, Shu and Tefnut (EBSCO Research Starters)",
+      "https://www.ebsco.com/research-starters/literature-and-writing/shu-and-tefnut"
+     ],
+     [
+      "Tefnut (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=369"
+     ]
     ]
    },
    {
     "n": "Leontopolis, in the Delta",
     "w": "",
-    "t": "Honoured with her brother Shu as a pair of lions.",
-    "k": "documented",
+    "t": "Honoured with her brother Shu in the form of lions.",
+    "k": "conventional",
     "s": [
-     "Tefnut (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Tefnut"
+     [
+      "Johnson, Shu and Tefnut (EBSCO Research Starters)",
+      "https://www.ebsco.com/research-starters/literature-and-writing/shu-and-tefnut"
+     ],
+     [
+      "Tefnut (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=369"
+     ]
     ]
    }
   ],
@@ -5737,26 +5777,23 @@ window.LORE={
  "geb": {
   "temples": [
    {
-    "n": "No temple of his own",
-    "w": "",
-    "t": "No temple built for Geb alone is known. The oldest known relief of him comes from Heliopolis, from the time of King Djoser, about 2650 BCE.",
+    "n": "Heliopolis",
+    "w": "from about 2600 BCE",
+    "t": "He had a shrine here, but no city of his own. One of the oldest images of him, on a throne, comes from here, from the time of King Djoser.",
     "k": "documented",
     "s": [
-     "Geb (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Geb"
+     [
+      "Uth, Geb (EBSCO Research Starters)",
+      "https://www.ebsco.com/research-starters/religion-and-philosophy/geb-deity"
+     ],
+     [
+      "Relief of King Djoser from Heliopolis (Museo Egizio, Turin)",
+      "https://collezioni.museoegizio.it/en-GB/material/S_2671"
+     ]
     ]
    }
   ],
-  "worship": [
-   {
-    "t": "At Tebtunis in the Faiyum, in Greek and Roman times, he was honoured alongside Sobek, and Greeks called him Cronus.",
-    "k": "documented",
-    "s": [
-     "Geb (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Geb"
-    ]
-   }
-  ],
+  "worship": [],
   "myths": [
    {
     "n": "Parted from the sky",
@@ -5770,12 +5807,22 @@ window.LORE={
    },
    {
     "n": "The throne of Geb",
-    "t": "Geb rules on earth, and his throne passes to his son Osiris and then to Horus. He sits as a judge among the gods.",
-    "told": "The Book of the Heavenly Cow and other texts",
+    "t": "Geb was the last of the gods to rule on earth in person. He judges between Horus and Seth, first divides the land between them, then gives the whole of it to Horus. Kings were called his heirs.",
+    "told": "The Shabaka Stone and other texts",
     "k": "documented",
     "s": [
-     "Geb (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Geb"
+     [
+      "Geb (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=156"
+     ],
+     [
+      "Uth, Geb (EBSCO Research Starters)",
+      "https://www.ebsco.com/research-starters/religion-and-philosophy/geb-deity"
+     ],
+     [
+      "The Shabaka Stone, translation (Attalus)",
+      "https://www.attalus.org/egypt/shabaka_stone.html"
+     ]
     ]
    },
    {
@@ -5962,13 +6009,13 @@ window.LORE={
     ]
    },
    {
-    "n": "The Dakhla oasis",
-    "w": "",
-    "t": "In the oases his worship lasted long after he was shunned in the Nile valley.",
+    "n": "Mut el-Kharab, Dakhla oasis",
+    "w": "to the 4th century CE",
+    "t": "His worship flourished in the oasis until it became Christian, long after he was shunned in the Nile valley.",
     "k": "documented",
     "s": [
-     "Set (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Set_(deity)"
+     "Mut el-Kharab (Monash University, Dakhleh Oasis Project)",
+     "https://www.monash.edu/arts/philosophical-historical-indigenous-studies/dakhleh-oasis-project/excavations/mut-el-kharab"
     ]
    }
   ],
@@ -6083,21 +6130,27 @@ window.LORE={
    {
     "n": "Hut-Sekhem (Diospolis Parva)",
     "w": "",
-    "t": "Her main place of worship.",
-    "k": "documented",
+    "t": "Named as one of her places of worship. Little is known for certain about temples of her own, and she was mostly honoured beside another god.",
+    "k": "conventional",
     "s": [
-     "Nephthys (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Nephthys"
+     [
+      "Mark, Nephthys (World History Encyclopedia)",
+      "https://www.worldhistory.org/Nephthys/"
+     ],
+     [
+      "Nephthys (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=267"
+     ]
     ]
    },
    {
     "n": "Sepermeru",
     "w": "13th century BCE",
-    "t": "A “House of Nephthys” of Ramesses II, with its own land and staff, inside the precinct of Seth.",
-    "k": "documented",
+    "t": "By the time of Ramesses II she had a temple of her own here, inside the precinct of Seth.",
+    "k": "conventional",
     "s": [
-     "Nephthys (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Nephthys"
+     "Mark, Nephthys (World History Encyclopedia)",
+     "https://www.worldhistory.org/Nephthys/"
     ]
    }
   ],
@@ -6174,12 +6227,18 @@ window.LORE={
   "temples": [
    {
     "n": "The precinct of Mut, Karnak",
-    "w": "18th Dynasty to Roman period",
-    "t": "Her temple stands south of Amun’s. A sacred lake, the isheru, curves around three sides of it. King Taharqa made large changes in the 7th century BCE.",
+    "w": "18th Dynasty to about the 2nd century BCE",
+    "t": "Her temple stands south of Amun’s. A sacred lake, the isheru, curves around three sides of it. King Taharqa made the precinct larger in the 7th century BCE.",
     "k": "documented",
     "s": [
-     "Precinct of Mut (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Precinct_of_Mut"
+     [
+      "The Precinct of Mut (American Research Center in Egypt)",
+      "https://arce.org/?p=2717"
+     ],
+     [
+      "Brooklyn Museum and the Precinct of Mut (Google Arts and Culture)",
+      "https://artsandculture.google.com/exhibit/brooklyn-museum-and-the-precinct-of-mut/QQ4KslNP"
+     ]
     ],
     "img": [
      {
@@ -6207,8 +6266,14 @@ window.LORE={
     "t": "One building in the precinct became a birth house, where the birth of her son Khonsu was celebrated.",
     "k": "documented",
     "s": [
-     "Precinct of Mut (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Precinct_of_Mut"
+     [
+      "Brooklyn Museum and the Precinct of Mut (Google Arts and Culture)",
+      "https://artsandculture.google.com/exhibit/brooklyn-museum-and-the-precinct-of-mut/QQ4KslNP"
+     ],
+     [
+      "The Precinct of Mut (American Research Center in Egypt)",
+      "https://arce.org/?p=2717"
+     ]
     ]
    }
   ],
@@ -6334,19 +6399,31 @@ window.LORE={
   ],
   "worship": [
    {
-    "t": "Large ears were carved on the walls around his sanctuary at Memphis, for Ptah was the god who hears prayers.",
+    "t": "People gave small stones carved with ears at his temple in Memphis, for Ptah was the god who hears prayers.",
     "k": "documented",
     "s": [
-     "Ptah (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Ptah"
+     [
+      "Ear stela from the temple of Ptah (Bristol Museums)",
+      "https://museums.bristol.gov.uk/details.php?irn=83278"
+     ],
+     [
+      "Tablet to Ptah with six ears (Penn Museum)",
+      "https://collections.penn.museum/collections/object/329202"
+     ]
     ]
    },
    {
-    "t": "The Apis bull lived at Memphis as his living form. When it died it was buried in the Serapeum at Saqqara.",
+    "t": "The Apis bull lived near his temple at Memphis and was seen as the living spirit of Ptah. When it died it was mummified and buried in the Serapeum at Saqqara.",
     "k": "documented",
     "s": [
-     "Ptah (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Ptah"
+     [
+      "Apis (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=70"
+     ],
+     [
+      "Serapeum (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=340"
+     ]
     ]
    }
   ],
@@ -6777,11 +6854,17 @@ window.LORE={
    {
     "n": "Per-Bastet (Bubastis), in the Delta",
     "w": "from the 3rd millennium BCE",
-    "t": "The city grew around her temple. Ramesses II enlarged it, and it was a royal city from about 945 to 715 BCE. Herodotus says canals ran around the temple.",
+    "t": "Kings added to her granite temple for centuries, from the Old Kingdom to Ramesses II and the 22nd Dynasty. Herodotus describes it, and excavation has shown many of his details to be right.",
     "k": "documented",
     "s": [
-     "Bubastis (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Bubastis"
+     [
+      "Bubastis (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=96"
+     ],
+     [
+      "Bubastis, the City of the Cat Goddess (University of Würzburg)",
+      "https://www.phil.uni-wuerzburg.de/en/tell-basta-bubastis/"
+     ]
     ],
     "img": [
      {
@@ -6806,11 +6889,11 @@ window.LORE={
     ]
    },
    {
-    "t": "Great numbers of cats were mummified and buried at Bubastis.",
+    "t": "The cat was her sacred animal. A large cemetery of cat mummies lies near her temple at Bubastis.",
     "k": "documented",
     "s": [
-     "Bubastis (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Bubastis"
+     "Bubastis (Global Egyptian Museum)",
+     "https://www.globalegyptianmuseum.org/glossary.aspx?id=96"
     ]
    }
   ],
@@ -6978,23 +7061,29 @@ window.LORE={
   ],
   "worship": [
    {
-    "t": "Live crocodiles were kept as living forms of the god. After death they were mummified, and mummies and eggs were also given to him.",
+    "t": "Priests raised crocodiles in the Faiyum. At Medinet Madi a nursery was found, with a place for eggs and a shallow pool for the young. Many were mummified as gifts to him.",
     "k": "documented",
     "s": [
-     "Sobek (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Sobek"
+     "Aziz, Crocodiles (Nile Magazine)",
+     "https://static1.squarespace.com/static/547abd24e4b0780d55c0bb4a/t/5937f9c0414fb5b7a34ee708/1496840683173/Crocodiles%2C+Sofia+Aziz%2C+Nile+Magazine.pdf"
     ]
    }
   ],
   "myths": [
    {
-    "n": "Rising from the lake",
-    "t": "As Sobek-Ra he rises from the first waters in the lake of the Faiyum.",
-    "told": "The Book of the Faiyum, Greek and Roman periods",
+    "n": "Lord of the lake",
+    "t": "As Sobek-Ra he brings the sun to the Faiyum. The papyrus shows him inside its great lake, where the creation of the world is told in pictures.",
+    "told": "The Book of the Faiyum, Greek and Roman period",
     "k": "documented",
     "s": [
-     "Sobek (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Sobek"
+     [
+      "The Book of the Faiyum (Walters Art Museum)",
+      "https://art.thewalters.org/object/W.738/"
+     ],
+     [
+      "Aziz, Crocodiles (Nile Magazine)",
+      "https://static1.squarespace.com/static/547abd24e4b0780d55c0bb4a/t/5937f9c0414fb5b7a34ee708/1496840683173/Crocodiles%2C+Sofia+Aziz%2C+Nile+Magazine.pdf"
+     ]
     ]
    }
   ],
@@ -7101,11 +7190,11 @@ window.LORE={
     ]
    },
    {
-    "t": "Sacred rams were mummified at Elephantine, given gilded headgear and laid in stone coffins.",
+    "t": "Rams sacred to him were mummified at Elephantine, in painted casings with gilded heads.",
     "k": "documented",
     "s": [
-     "Khnum (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Khnum"
+     "Mummy of a ram from Elephantine (Egyptian Ministry of Antiquities)",
+     "https://egymonuments.gov.eg/collections/mummy-of-ram-7/"
     ]
    }
   ],
@@ -7187,13 +7276,13 @@ window.LORE={
     ]
    },
    {
-    "n": "Elephantine, Aswan",
+    "n": "Aswan",
     "w": "",
-    "t": "His worship was centred here. Priests held rites for a steady flood and watched the height of the river on an official gauge.",
+    "t": "One of his two main places of worship, near the first cataract, where the flood was said to enter Egypt.",
     "k": "documented",
     "s": [
-     "Hapi (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Hapi_(Nile_god)"
+     "Hapi (Global Egyptian Museum)",
+     "https://www.globalegyptianmuseum.org/glossary.aspx?id=166"
     ]
    }
   ],
@@ -7236,11 +7325,17 @@ window.LORE={
    {
     "n": "Gebtu (Koptos)",
     "w": "from about 3300 BCE",
-    "t": "Huge stone figures of a god, found here by Flinders Petrie, are among the oldest large statues in Egypt. They are usually taken as Min.",
+    "t": "Huge stone figures of a god, found here by Flinders Petrie in 1893 to 1894, are among the oldest large statues in Egypt. They are taken as Min.",
     "k": "conventional",
     "s": [
-     "Min (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Min_(god)"
+     [
+      "Colossal statue of Min from Koptos (Metropolitan Museum)",
+      "https://www.metmuseum.org/art/collection/search/896550"
+     ],
+     [
+      "Min (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=246"
+     ]
     ]
    },
    {
@@ -7256,19 +7351,25 @@ window.LORE={
   ],
   "worship": [
    {
-    "t": "At his harvest festival his image was carried out to the fields. The feast is shown and listed at the temple of Ramesses III at Medinet Habu.",
+    "t": "At his harvest festival his image was carried in procession, with priests behind it bearing a small garden of lettuce. The feast is shown in the temple of Ramesses III at Medinet Habu.",
     "k": "documented",
     "s": [
-     "Min (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Min_(god)"
+     "When Lettuce Was a Sacred Sex Symbol (Smithsonian Magazine)",
+     "https://www.smithsonianmag.com/legacy_blog/when-lettuce-was-a-sacred-sex-symbol/"
     ]
    },
    {
-    "t": "Lettuce, thought to give strength in love, was offered to him.",
-    "k": "documented",
+    "t": "Tall lettuce plants stand beside him in his images. Their white sap may have been linked with the power to beget life.",
+    "k": "conventional",
     "s": [
-     "Min (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Min_(god)"
+     [
+      "Min (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=246"
+     ],
+     [
+      "When Lettuce Was a Sacred Sex Symbol (Smithsonian Magazine)",
+      "https://www.smithsonianmag.com/legacy_blog/when-lettuce-was-a-sacred-sex-symbol/"
+     ]
     ]
    }
   ],
@@ -7317,12 +7418,12 @@ window.LORE={
   "temples": [
    {
     "n": "Medamud, near Thebes",
-    "w": "Old Kingdom to Roman period",
-    "t": "Rebuilt by kings of the 12th Dynasty, by Thutmose III and by the Ptolemies. Several tall columns still stand.",
+    "w": "12th Dynasty to Roman period",
+    "t": "Senusret III built a sanctuary here, Thutmose III built over it, and the Ptolemies raised the temple whose front columns still stand. Roman emperors added to it.",
     "k": "documented",
     "s": [
-     "Temple of Montu, Medamud (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Temple_of_Montu_(Medamud)"
+     "Medamud (French Institute, Cairo)",
+     "https://www.ifao.egnet.net/recherche/archeologie/medamoud/"
     ],
     "img": [
      {
@@ -7409,11 +7510,11 @@ window.LORE={
    {
     "n": "Per-Wadjet (Buto), in the Delta",
     "w": "from before 3000 BCE",
-    "t": "The city of the cobra goddess Wadjet, known for an oracle.",
+    "t": "The city of the cobra goddess, who guarded Lower Egypt. Its oracle was famous, and Herodotus calls it very reliable.",
     "k": "documented",
     "s": [
-     "Wadjet (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Wadjet"
+     "Buto (Global Egyptian Museum)",
+     "https://www.globalegyptianmuseum.org/glossary.aspx?id=101"
     ]
    },
    {
@@ -7450,13 +7551,13 @@ window.LORE={
   ],
   "myths": [
    {
-    "n": "Nurse of Horus",
-    "t": "In the marshes of the Delta, Wadjet helps Isis hide and nurse the infant Horus.",
-    "told": "Egyptian religious texts",
+    "n": "The island of Chemmis",
+    "t": "Isis hides the infant Horus from Seth on the island of Chemmis, close to the city of Wadjet.",
+    "told": "Herodotus, 5th century BCE, and Egyptian texts",
     "k": "documented",
     "s": [
-     "Wadjet (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Wadjet"
+     "Buto (Global Egyptian Museum)",
+     "https://www.globalegyptianmuseum.org/glossary.aspx?id=101"
     ]
    }
   ],

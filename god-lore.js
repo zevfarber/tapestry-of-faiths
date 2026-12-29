@@ -2351,12 +2351,12 @@ window.LORE={
    },
    {
     "n": "Kuntillet Ajrud, Sinai",
-    "w": "about 800 BCE (dates proposed range from the 10th to the 8th century)",
-    "t": "A desert way station, not a temple of hers, where blessings “by Yahweh and his asherah” were painted on jars and plaster.",
+    "w": "about 800 BCE",
+    "t": "A way station for travellers in the desert, not a temple of hers. Blessings that name Yahweh and “his asherah” were written on large jars here. Whether that means the goddess or a sacred object is debated.",
     "k": "documented",
     "s": [
-     "Kuntillet Ajrud inscriptions (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Kuntillet_Ajrud_inscriptions"
+     "Kuntillet Ajrud inscriptions (Center for Online Judaic Studies)",
+     "https://cojs.org/?p=6524"
     ]
    },
    {
@@ -2419,12 +2419,12 @@ window.LORE={
    },
    {
     "n": "Elkunirsa and Ashertu",
-    "t": "The goddess wants the storm god, who refuses her, and she complains of him to her husband Elkunirsa.",
-    "told": "A Canaanite story in a Hittite translation, about 1300 BCE, broken",
+    "t": "The goddess wants the storm god, who refuses her and tells her husband Elkunirsa. On his advice the storm god humbles her, and she plans revenge.",
+    "told": "A Canaanite story kept in broken Hittite tablets, 14th to 13th century BCE",
     "k": "documented",
     "s": [
-     "El (Wikipedia)",
-     "https://en.wikipedia.org/wiki/El_(deity)"
+     "Darshan, Canaanite Parallelism in Hittite and Egyptian Texts (Religions, 2026)",
+     "https://doi.org/10.3390/rel17060675"
     ]
    },
    {
@@ -3779,11 +3779,17 @@ window.LORE={
    {
     "n": "Ugarit",
     "w": "Late Bronze Age, to about 1200 BCE",
-    "t": "One of the chief goddesses of the city, with regular offerings of rams and bulls. No temple there has been shown to be hers.",
+    "t": "Lists of offerings from the city name her again and again, with a ram among her gifts. The two great temples there are linked with Baal and Dagan, not with her.",
     "k": "documented",
     "s": [
-     "Anat (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Anat"
+     [
+      "Burns, Contents, Texts and Contexts: the Ugaritic texts and their cultic vocabulary, vol. 2 (University of Sheffield, 2002)",
+      "https://etheses.whiterose.ac.uk/15038/2/269335_vol2.pdf"
+     ],
+     [
+      "Canaanite Religion: An Overview (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/canaanite-religion-overview"
+     ]
     ]
    },
    {
@@ -3810,16 +3816,6 @@ window.LORE={
     "s": [
      "Cornelius, Anat (Iconography of Deities and Demons, University of Zurich)",
      "https://www.religionswissenschaft.uzh.ch/idd/prepublications/e_idd_anat.pdf"
-    ]
-   },
-   {
-    "n": "Hanat on the Euphrates",
-    "w": "second and first millennium BCE",
-    "t": "A town that carried her name, with a temple of hers.",
-    "k": "documented",
-    "s": [
-     "Anat (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Anat"
     ]
    }
   ],
@@ -3956,27 +3952,21 @@ window.LORE={
    {
     "n": "Tyre",
     "w": "10th century BCE",
-    "t": "King Hiram I is said to have built temples to her and to Melqart.",
+    "t": "King Hiram is said to have pulled down the old temples and built new ones to her and to Melqart. The report was written down many centuries later.",
     "k": "conventional",
     "s": [
-     "Astarte (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Astarte"
+     "Josephus, Against Apion 1.18, quoting Menander (Project Gutenberg)",
+     "https://www.gutenberg.org/ebooks/2849"
     ]
    },
    {
     "n": "Kition, Cyprus",
-    "w": "from the 9th century BCE",
-    "t": "A Phoenician sanctuary of hers has been dug up here. An inscription lists payments to its builders, priests, bakers, barbers and scribes.",
+    "w": "from the 9th or 8th century BCE",
+    "t": "Phoenicians rebuilt a great Bronze Age temple here. A plaque from the 5th century BCE lists the wages paid for service in the temple, and names Astarte and the god Mikal.",
     "k": "documented",
     "s": [
-     [
-      "Kition (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Kition"
-     ],
-     [
-      "Kition Tariffs (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Kition_Tariffs"
-     ]
+     "Fourrier, Kition: the city beneath the city (Kyprios Character)",
+     "https://kyprioscharacter.eie.gr/en/t/AY"
     ],
     "img": [
      {
@@ -4001,11 +3991,11 @@ window.LORE={
    {
     "n": "Afqa, Lebanon",
     "w": "to the 4th century CE",
-    "t": "A famous temple at the spring of the Adonis river. The emperor Constantine had it pulled down.",
+    "t": "A temple and grove high on Mount Lebanon, given to the goddess whom the Greeks called Aphrodite. The emperor Constantine had it pulled down. The only full account is by a bishop who was hostile to it.",
     "k": "documented",
     "s": [
-     "Astarte (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Astarte"
+     "Eusebius, Life of Constantine 3.55 (CCEL)",
+     "https://www.ccel.org/ccel/schaff/npnf201.iv.vi.iii.lv.html"
     ],
     "img": [
      {
@@ -4021,12 +4011,12 @@ window.LORE={
    },
    {
     "n": "Memphis, Egypt",
-    "w": "",
-    "t": "Her temple here belonged to the precinct of Ptah.",
-    "k": "documented",
+    "w": "from the New Kingdom",
+    "t": "Herodotus saw a temple of the “foreign Aphrodite” in the Phoenician quarter of the city, south of the temple of Ptah. It is taken to be hers.",
+    "k": "conventional",
     "s": [
-     "Astarte (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Astarte"
+     "Astarte (Global Egyptian Museum)",
+     "https://globalegyptianmuseum.org/glossary.aspx?id=75"
     ]
    }
   ],
@@ -4146,11 +4136,11 @@ window.LORE={
    {
     "n": "No temple known",
     "w": "",
-    "t": "No temple or regular offering to Death is known from Ugarit.",
-    "k": "conventional",
+    "t": "His name never appears in the ritual texts of Ugarit, so no offerings to Death are recorded.",
+    "k": "documented",
     "s": [
-     "Mot (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Mot_(god)"
+     "Canaanite Religion: An Overview (Encyclopedia of Religion)",
+     "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/canaanite-religion-overview"
     ]
    }
   ],
@@ -4178,18 +4168,12 @@ window.LORE={
    },
    {
     "n": "The last fight",
-    "t": "After seven years Mot comes back and the two fight like equals. The sun goddess warns him that El is now on Baal’s side, and Death gives way.",
+    "t": "Mot comes back and the two fight like equals. They gore like buffaloes and bite like snakes, and both fall. The sun goddess warns Mot that El will take away his throne, and Death is afraid.",
     "told": "The Baal Cycle, last tablet",
     "k": "documented",
     "s": [
-     [
-      "Baal Cycle (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Baal_Cycle"
-     ],
-     [
-      "Mot (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Mot_(god)"
-     ]
+     "Wikander, Drought, Death, and the Sun in Ugarit and Ancient Israel (Lund University, 2014)",
+     "https://lup.lub.lu.se/search/files/96387483/Ola_Wikander_2014_Drought_Death_and_the_Sun_in_Ugarit_and_Ancient_Israel_a_Philological_and_Comparative_Study.pdf"
     ]
    },
    {
@@ -4233,16 +4217,6 @@ window.LORE={
       "Yamm (World History Encyclopedia)",
       "https://www.worldhistory.org/Yamm/"
      ]
-    ]
-   },
-   {
-    "n": "Emar, on the Euphrates",
-    "w": "Late Bronze Age",
-    "t": "The sea received offerings here in the great zukru festival, held every seven years.",
-    "k": "documented",
-    "s": [
-     "Yam (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Yam_(god)"
     ]
    }
   ],
@@ -4475,12 +4449,12 @@ window.LORE={
   "temples": [
    {
     "n": "Ebla",
-    "w": "about 2450 to 2200 BCE",
-    "t": "One of the main gods of the city. A city gate carried his name, and the royal family made him offerings.",
+    "w": "about 2300 BCE",
+    "t": "The oldest place where his worship is known. A city gate carried his name, and offerings went to his sanctuaries.",
     "k": "documented",
     "s": [
-     "Resheph (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Resheph"
+     "Lipiński, Reshef (Encyclopedia of Religion)",
+     "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/reshef"
     ],
     "img": [
      {
@@ -4497,11 +4471,17 @@ window.LORE={
    {
     "n": "Ugarit",
     "w": "14th to 13th century BCE",
-    "t": "Among the most popular gods in the rituals and in people’s names.",
+    "t": "He received many offerings. One text gives them for the time “when the Reshefs enter the house of the king”.",
     "k": "documented",
     "s": [
-     "Resheph (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Resheph"
+     [
+      "Lipiński, Reshef (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/reshef"
+     ],
+     [
+      "Canaanite Religion: An Overview (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/canaanite-religion-overview"
+     ]
     ]
    },
    {
@@ -4518,16 +4498,6 @@ window.LORE={
       "Lipiński, Reshef (Encyclopedia of Religion)",
       "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/reshef"
      ]
-    ]
-   },
-   {
-    "n": "Memphis, Egypt",
-    "w": "New Kingdom",
-    "t": "He was honoured here too, though it is not clear whether he had a temple of his own.",
-    "k": "theoretical",
-    "s": [
-     "Resheph (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Resheph"
     ]
    }
   ],
@@ -4622,21 +4592,21 @@ window.LORE={
    {
     "n": "No temple known",
     "w": "",
-    "t": "The poems of Ugarit place his homes far away, in Memphis in Egypt and in Caphtor, usually taken as Crete.",
-    "k": "documented",
+    "t": "The poems of Ugarit place his homes far away, in Caphtor, which is Crete, and in a place whose name is read as Memphis in Egypt.",
+    "k": "conventional",
     "s": [
-     "Kothar-wa-Khasis (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Kothar-wa-Khasis"
+     "Rendsburg, Gen 10:13-14 and the origin of the Philistines (Journal of Northwest Semitic Languages)",
+     "https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/archive/19_JNSL_Philistines.pdf"
     ]
    }
   ],
   "worship": [
    {
-    "t": "At Ugarit he was given a cow in one ritual, and rams in another. Fifteen people are known whose names call on him.",
+    "t": "Lists of offerings from Ugarit give him a ram, as they do for many of the gods.",
     "k": "documented",
     "s": [
-     "Kothar-wa-Khasis (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Kothar-wa-Khasis"
+     "Burns, Contents, Texts and Contexts: the Ugaritic texts and their cultic vocabulary, vol. 2 (University of Sheffield, 2002)",
+     "https://etheses.whiterose.ac.uk/15038/2/269335_vol2.pdf"
     ]
    }
   ],
@@ -4675,12 +4645,12 @@ window.LORE={
    },
    {
     "n": "The bow",
-    "t": "He makes the bow that comes to the young Aqhat and leads to his death.",
+    "t": "He gives a wonderful bow to Danel for his son Aqhat. Anat wants it, and it leads to the young man’s death.",
     "told": "The Epic of Aqhat, Ugarit",
     "k": "documented",
     "s": [
-     "Kothar-wa-Khasis (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Kothar-wa-Khasis"
+     "Canaanite Religion: The Literature (Encyclopedia of Religion)",
+     "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/canaanite-religion-literature"
     ]
    }
   ],
@@ -4701,51 +4671,51 @@ window.LORE={
  "shapash": {
   "temples": [
    {
-    "n": "No temple known",
-    "w": "",
-    "t": "None has been found, but the lists of offerings put her among the main gods of Ugarit.",
+    "n": "Ugarit",
+    "w": "14th to 13th century BCE",
+    "t": "No temple has been linked with her, but the lists of offerings name her among the gods of the city, with gifts of rams, ewes and gold.",
     "k": "documented",
     "s": [
-     "Shapshu (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Shapshu"
+     "Burns, Contents, Texts and Contexts: the Ugaritic texts and their cultic vocabulary, vol. 2 (University of Sheffield, 2002)",
+     "https://etheses.whiterose.ac.uk/15038/2/269335_vol2.pdf"
     ]
    }
   ],
   "worship": [
    {
-    "t": "She was given offerings when a new king took the throne of Ugarit and the dead kings were called on.",
+    "t": "She was called on in a ritual for the dead kings of Ugarit. Some scholars take it as the funeral of a king, others as part of the crowning of the next.",
     "k": "documented",
     "s": [
-     "Shapshu (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Shapshu"
+     "Wikander, Drought, Death, and the Sun in Ugarit and Ancient Israel (Lund University, 2014)",
+     "https://lup.lub.lu.se/search/files/96387483/Ola_Wikander_2014_Drought_Death_and_the_Sun_in_Ugarit_and_Ancient_Israel_a_Philological_and_Comparative_Study.pdf"
     ]
    }
   ],
   "myths": [
    {
     "n": "The sun and the dead",
-    "t": "She helps Anat lift and bury the body of Baal, and later warns Mot to give up the fight. The poem ends with a hymn to her.",
+    "t": "She helps Anat find the body of Baal and bring it up for burial, and later warns Mot to give up the fight. The poem ends with a hymn to her.",
     "told": "The Baal Cycle, last tablet",
     "k": "documented",
     "s": [
      [
-      "Shapshu (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Shapshu"
+      "Wikander, Drought, Death, and the Sun in Ugarit and Ancient Israel (Lund University, 2014)",
+      "https://lup.lub.lu.se/search/files/96387483/Ola_Wikander_2014_Drought_Death_and_the_Sun_in_Ugarit_and_Ancient_Israel_a_Philological_and_Comparative_Study.pdf"
      ],
      [
-      "Baal Cycle (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Baal_Cycle"
+      "Canaanite Religion: The Literature (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/canaanite-religion-literature"
      ]
     ]
    },
    {
     "n": "The mare and the snakebite",
-    "t": "A mare calls to her mother, the Sun, for a cure against snakebite. Shapash asks one god after another, until Horon gathers plants and takes the poison away.",
+    "t": "A mare calls on her mother, the Sun, to carry her plea to one god after another for a cure against snakebite. At last Horon pulls up a tamarisk, and the poison drains away like a stream.",
     "told": "A spell from Ugarit",
     "k": "documented",
     "s": [
-     "Shapshu (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Shapshu"
+     "Burns, Contents, Texts and Contexts: the Ugaritic texts and their cultic vocabulary, vol. 2 (University of Sheffield, 2002)",
+     "https://etheses.whiterose.ac.uk/15038/2/269335_vol2.pdf"
     ]
    }
   ],
@@ -4766,69 +4736,69 @@ window.LORE={
  "yarikh": {
   "temples": [
    {
-    "n": "Larugadu, near Ebla",
-    "w": "third and second millennium BCE",
-    "t": "Probably his chief centre. No temple of his at Ugarit is known.",
-    "k": "conventional",
+    "n": "Ugarit",
+    "w": "14th to 13th century BCE",
+    "t": "No temple has been linked with him, but the lists of offerings name him among the gods of the city.",
+    "k": "documented",
     "s": [
-     "Yarikh (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Yarikh"
+     "Burns, Contents, Texts and Contexts: the Ugaritic texts and their cultic vocabulary, vol. 2 (University of Sheffield, 2002)",
+     "https://etheses.whiterose.ac.uk/15038/2/269335_vol2.pdf"
     ]
    },
    {
     "n": "Jericho",
     "w": "",
-    "t": "The name of the town is usually taken to come from his.",
-    "k": "conventional",
+    "t": "The name of the town may come from his. The scholar W. F. Albright made the link, but the meaning is still open.",
+    "k": "theoretical",
     "s": [
-     "Yarikh (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Yarikh"
+     "Jericho (Encyclopedia of the Bible, Bible Gateway)",
+     "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/JERICHO"
     ]
    }
   ],
   "worship": [
    {
-    "t": "At the full moon, two bulls were offered to him at Ugarit.",
+    "t": "On the day of the full moon, two oxen were offered to him at Ugarit.",
     "k": "documented",
     "s": [
-     "Yarikh (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Yarikh"
+     "Burns, Contents, Texts and Contexts: the Ugaritic texts and their cultic vocabulary, vol. 2 (University of Sheffield, 2002)",
+     "https://etheses.whiterose.ac.uk/15038/2/269335_vol2.pdf"
     ]
    },
    {
-    "t": "Moon crescents on seals of the Ammonites, east of the Jordan, show that he was honoured there in the 7th century BCE.",
+    "t": "Among the Ammonites, east of the Jordan, a temple entrance near Amman carried a crescent moon, and crescents appear on seals. A name on a statue means “Moon is help”. These date to the 8th to 6th centuries BCE.",
     "k": "conventional",
     "s": [
-     "Yarikh (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Yarikh"
+     "Tyson, The Religion of the Ammonites (Religions, 2019)",
+     "https://doi.org/10.3390/rel10030153"
     ]
    }
   ],
   "myths": [
    {
     "n": "The marriage of the moon",
-    "t": "Yarikh wants to marry Nikkal. He offers silver, gold and lapis lazuli, and wins her. The poem may have been taken from the Hurrians.",
+    "t": "Yarikh wants to marry Nikkal. Hirhib arranges the match, the price for the bride is paid, and the poem sings their wedding.",
     "told": "A poem from Ugarit, 14th to 13th century BCE",
     "k": "documented",
     "s": [
-     [
-      "Nikkal (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Nikkal"
-     ],
-     [
-      "Yarikh (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Yarikh"
-     ]
+     "Canaanite Religion: The Literature (Encyclopedia of Religion)",
+     "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/canaanite-religion-literature"
     ]
    },
    {
     "n": "Under the table",
-    "t": "At El’s feast the moon crawls beneath the tables like a dog, and Astarte and Anat give him meat.",
+    "t": "At El’s feast the moon arches his back like a dog and looks for scraps beneath the tables. Astarte and Anat give him meat, and the doorman scolds them for it.",
     "told": "A tablet from Ugarit, with a cure for drinking too much at the end",
     "k": "documented",
     "s": [
-     "Yarikh (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Yarikh"
+     [
+      "Burns, Contents, Texts and Contexts: the Ugaritic texts and their cultic vocabulary, vol. 2 (University of Sheffield, 2002)",
+      "https://etheses.whiterose.ac.uk/15038/2/269335_vol2.pdf"
+     ],
+     [
+      "Fink, Why did Yarih play the dog? (Aula Orientalis, 2003)",
+      "https://ub.edu/ipoa/wp-content/uploads/2021/09/20031AuOrSumarkai.pdf"
+     ]
     ]
    }
   ],
@@ -4856,17 +4826,17 @@ window.LORE={
    },
    {
     "n": "Gades (Cádiz), Spain",
-    "w": "from about the 8th century BCE",
-    "t": "A flame burned always on the altar, and there was no statue of the god. Hannibal came here to make his vows before he marched on Italy.",
+    "w": "to Roman times",
+    "t": "A temple founded by settlers from Tyre. Roman writers tell of priests with bare feet and shaven heads, a fire that never went out, and no statue of the god. Hannibal came here to make his vows before he marched on Italy.",
     "k": "documented",
     "s": [
      [
-      "Temple of Hercules Gaditanus (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Temple_of_Hercules_Gaditanus"
+      "Álvarez-Martí-Aguilar, The Egyptian Heracles of Gades (University of Málaga)",
+      "https://riuma.uma.es/bitstreams/733d171c-f25c-4e2a-8bb1-6c2685db04c6/download"
      ],
      [
-      "Melqart (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Melqart"
+      "Livy, History of Rome, books 9 to 26",
+      "https://www.gutenberg.org/ebooks/10907"
      ]
     ],
     "img": [
@@ -4884,11 +4854,11 @@ window.LORE={
    {
     "n": "Kition, Cyprus",
     "w": "from the 9th century BCE",
-    "t": "A sanctuary by the harbour.",
-    "k": "documented",
+    "t": "A sanctuary with a courtyard near the harbour. Statuettes from it show a god with his arm raised to strike, often called Heracles-Melqart. An inscription calls the god of the place Mikal.",
+    "k": "conventional",
     "s": [
-     "Kition (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Kition"
+     "Fourrier, Kition: the city beneath the city (Kyprios Character)",
+     "https://kyprioscharacter.eie.gr/en/t/AY"
     ],
     "img": [
      {
@@ -4899,16 +4869,6 @@ window.LORE={
       "by": "John Lindros, Wikimedia Commons",
       "lic": "Public domain"
      }
-    ]
-   },
-   {
-    "n": "Carthage",
-    "w": "",
-    "t": "The daughter city had its own temple to him.",
-    "k": "documented",
-    "s": [
-     "Punic religion (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Punic_religion"
     ]
    }
   ],
@@ -4959,12 +4919,18 @@ window.LORE={
    },
    {
     "n": "The purple dye",
-    "t": "His dog bites a sea snail and its mouth turns purple. So he finds the dye that made Tyre rich.",
-    "told": "A late Greek story",
+    "t": "Heracles, whom the Tyrians called Melqart, walks by the sea with the nymph Tyros. His dog bites a sea snail and its mouth turns purple. She asks for a robe of that colour, and he makes it for her.",
+    "told": "Julius Pollux, 2nd century CE, a Greek telling",
     "k": "documented",
     "s": [
-     "Melqart (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Melqart"
+     [
+      "The purple dye of the Phoenicians (National Geographic History)",
+      "https://www.nationalgeographic.com/history/world-history-magazine/article/purple-reign-passion-phoenician-dye-built-vast-trading-empire"
+     ],
+     [
+      "Melqart, his dog and the purple of Tyre (Libnanews)",
+      "https://en.libnanews.com/melqart-his-dog-and-the-purple-of-tyre-when-a-shell-changed-the-color-of-power/"
+     ]
     ]
    }
   ],
@@ -5107,12 +5073,12 @@ window.LORE={
   "myths": [
    {
     "n": "The hunter who became a god",
-    "t": "Eshmun is a young hunter from Beirut. The goddess Astronoe, perhaps Astarte, will not leave him alone, and he wounds himself and dies. She warms him back to life and makes him a god.",
+    "t": "Eshmun is a beautiful young hunter. The goddess Astronoe will not leave him alone, and to escape her he cuts himself with an axe. She brings back his warmth and life and makes him a god.",
     "told": "Damascius, about 500 CE, a late Greek telling",
     "k": "documented",
     "s": [
-     "Eshmun (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Eshmun"
+     "The legend of Eshmun, with the text of Damascius (University of Le Mans)",
+     "https://hemed.univ-lemans.fr/?p=2021"
     ]
    }
   ],
@@ -5133,17 +5099,17 @@ window.LORE={
   "temples": [
    {
     "n": "The tophet, Carthage",
-    "w": "8th to 2nd century BCE",
-    "t": "An open sacred ground with thousands of stones that carry vows to him and Tanit. Below them lie urns with the ashes of small children and animals.",
+    "w": "about 800 to 146 BCE",
+    "t": "An open sacred ground with many stones that carry vows to him, and from the 5th century BCE to Tanit too. Below them lie urns with the ashes of very young children, lambs and kids.",
     "k": "documented",
     "s": [
      [
-      "Carthage tophet (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Carthage_tophet"
+      "Xella, “Tophet”: an Overall Interpretation (2013)",
+      "https://www.academia.edu/8556951"
      ],
      [
-      "Punic religion (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Punic_religion"
+      "Cartwright, Carthaginian Religion (World History Encyclopedia)",
+      "https://www.worldhistory.org/Carthaginian_Religion/"
      ]
     ],
     "img": [
@@ -5160,22 +5126,28 @@ window.LORE={
    },
    {
     "n": "Jebel Boukornine",
-    "w": "",
-    "t": "An open sanctuary on the mountain with two peaks across the bay from Carthage. As Saturn he was honoured here in Roman times.",
+    "w": "Roman period",
+    "t": "Many stones with Latin words to Saturn come from this mountain near Carthage. Saturn was the Roman name for the god once called Baal Hammon.",
     "k": "conventional",
     "s": [
-     "Baal Hammon (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Baal_Hammon"
+     [
+      "Dedication to Saturn from Djebel Bou-Korneïn (DEPHis, Universidad Carlos III)",
+      "https://humanidadesdigitales.uc3m.es/s/dephis/item/50789"
+     ],
+     [
+      "Xella, “Tophet”: an Overall Interpretation (2013)",
+      "https://www.academia.edu/8556951"
+     ]
     ]
    }
   ],
   "worship": [
    {
-    "t": "A vow at the tophet names Tanit and Baal Hammon and then the giver, who makes a wish or gives thanks for one granted.",
-    "k": "conventional",
+    "t": "A vow at the tophet names the gods and then the giver. Nearly all of the vows at Carthage give thanks for a wish granted, because the god “heard the voice” and blessed.",
+    "k": "documented",
     "s": [
-     "Carthage tophet (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Carthage_tophet"
+     "Xella, “Tophet”: an Overall Interpretation (2013)",
+     "https://www.academia.edu/8556951"
     ]
    },
    {
@@ -5193,23 +5165,29 @@ window.LORE={
     ]
    },
    {
-    "t": "In Roman Africa he became Saturn, and his temples numbered well over a hundred.",
-    "k": "documented",
+    "t": "After Rome took Carthage, sacred grounds of this kind were given to Saturn and Caelestis, who followed Baal Hammon and Tanit. Thousands of stones to Saturn survive. How much of the older worship lived on is debated.",
+    "k": "conventional",
     "s": [
-     "Baal Hammon (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Baal_Hammon"
+     [
+      "Xella, “Tophet”: an Overall Interpretation (2013)",
+      "https://www.academia.edu/8556951"
+     ],
+     [
+      "D’Andrea, Gasparini and McCarty, Beyond Culture-Historical Models (Libyan Studies, 2026)",
+      "https://www.cambridge.org/core/product/742042579D4B62585CDBA7CA8222B322/core-reader"
+     ]
     ]
    }
   ],
   "myths": [
    {
     "n": "No story survives",
-    "t": "No Carthaginian myths have come down to us. Greeks called him Cronus, and Romans Saturn.",
+    "t": "No writings about the myths of Carthage have come down to us. We know the god from vows, images and the reports of others.",
     "told": "Inscriptions, and Greek and Roman writers",
     "k": "conventional",
     "s": [
-     "Baal Hammon (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Baal_Hammon"
+     "Cartwright, Carthaginian Religion (World History Encyclopedia)",
+     "https://www.worldhistory.org/Carthaginian_Religion/"
     ]
    }
   ],
@@ -5250,18 +5228,12 @@ window.LORE={
   "temples": [
    {
     "n": "The tophet, Carthage",
-    "w": "8th to 2nd century BCE",
-    "t": "From the 5th century BCE her name comes first in the vows, before Baal Hammon.",
+    "w": "5th century to 146 BCE",
+    "t": "From the 5th century BCE her name stands beside that of Baal Hammon in the vows.",
     "k": "documented",
     "s": [
-     [
-      "Punic religion (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Punic_religion"
-     ],
-     [
-      "Tanit (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Tanit"
-     ]
+     "Xella, “Tophet”: an Overall Interpretation (2013)",
+     "https://www.academia.edu/8556951"
     ],
     "img": [
      {
@@ -5303,30 +5275,48 @@ window.LORE={
    },
    {
     "n": "The temple of Caelestis, Carthage",
-    "w": "Roman period",
-    "t": "Under her Roman name, Caelestis, she had one of the greatest temples in the city, and pilgrims came from all over North Africa and Spain.",
-    "k": "documented",
+    "w": "Roman period, to 421 CE",
+    "t": "Under her Roman name, Caelestis, she had a famous temple in the city, probably on a hill near the old tophet. It was pulled down in 421 CE, after a bishop had taken it over.",
+    "k": "conventional",
     "s": [
-     "Tanit (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Tanit"
+     [
+      "Gassman, The Downfall of Caelestis (Historia, 2024)",
+      "https://ora.ox.ac.uk/objects/uuid:68cdfb98-0e20-47f4-8013-68402cbc2f5f/files/rzp38wd61s"
+     ],
+     [
+      "Xella, “Tophet”: an Overall Interpretation (2013)",
+      "https://www.academia.edu/8556951"
+     ]
     ]
    }
   ],
   "worship": [
    {
-    "t": "Her title was “Face of Baal”. She may have carried prayers to him.",
+    "t": "Her title was “Face of Baal”. It may mean that she carried prayers to him.",
     "k": "conventional",
     "s": [
-     "Punic religion (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Punic_religion"
+     [
+      "Xella, “Tophet”: an Overall Interpretation (2013)",
+      "https://www.academia.edu/8556951"
+     ],
+     [
+      "Cartwright, Carthaginian Religion (World History Encyclopedia)",
+      "https://www.worldhistory.org/Carthaginian_Religion/"
+     ]
     ]
    },
    {
-    "t": "Her sign, a triangle with a bar and a circle, stands on hundreds of stones. What it first showed is debated.",
+    "t": "Her sign is a triangle with a bar and a circle, and it stands on many stones. It looks like a woman with her arms held out, but what it first showed is debated.",
     "k": "theoretical",
     "s": [
-     "Tanit (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Tanit"
+     [
+      "Cartwright, Carthaginian Religion (World History Encyclopedia)",
+      "https://www.worldhistory.org/Carthaginian_Religion/"
+     ],
+     [
+      "The sign of Tanit (Arkeonews)",
+      "https://arkeonews.net/the-mysterious-sign-of-tanit-the-phoenician-goddess-who-outlived-carthage/"
+     ]
     ]
    },
    {
@@ -5347,12 +5337,12 @@ window.LORE={
   "myths": [
    {
     "n": "No story survives",
-    "t": "She is known from vows and pictures, and no Carthaginian myth about her has been found.",
+    "t": "She is known from vows and pictures. No writings about the myths of Carthage have come down to us.",
     "told": "Inscriptions from the 5th century BCE on",
     "k": "conventional",
     "s": [
-     "Tanit (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Tanit"
+     "Cartwright, Carthaginian Religion (World History Encyclopedia)",
+     "https://www.worldhistory.org/Carthaginian_Religion/"
     ]
    }
   ],
@@ -5411,17 +5401,21 @@ window.LORE={
   "temples": [
    {
     "n": "Her temple at Byblos",
-    "w": "from about 2800 BCE to Roman times",
-    "t": "The largest sanctuary in the city. It was dug up in the 1920s, and many Egyptian vessels were found in it, some with the names of kings.",
-    "k": "conventional",
+    "w": "from the early 3rd millennium BCE",
+    "t": "The largest shrine in the city in its early days. It was dug up in the 1920s and later, and many Egyptian stone vessels were found in it, some with the names of kings.",
+    "k": "documented",
     "s": [
      [
-      "Temple of Baalat Gebal (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Temple_of_Baalat_Gebal"
+      "Espinel, The Role of the Temple of Ba’alat Gebal (Studien zur Altägyptischen Kultur, 2002)",
+      "https://www.academia.edu/776900"
      ],
      [
-      "Baalat Gebal (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Baalat_Gebal"
+      "Byblos and the Early Egyptian State (Byblos: A Legacy Unearthed, 2024)",
+      "https://research-management.mq.edu.au/ws/portalfiles/portal/399881752/12_Byblos_Byblos_and_the_Early_Egyptian_State_2024.pdf"
+     ],
+     [
+      "Nigro, Byblos, an ancient capital of the Levant (Revue Phénicienne, 2020)",
+      "https://www.academia.edu/49635763"
      ]
     ],
     "img": [
@@ -5450,24 +5444,28 @@ window.LORE={
     "t": "Egyptians saw in her their own Hathor, whom they called Lady of Byblos.",
     "k": "documented",
     "s": [
-     "Baalat Gebal (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Baalat_Gebal"
+     [
+      "Espinel, The Role of the Temple of Ba’alat Gebal (Studien zur Altägyptischen Kultur, 2002)",
+      "https://www.academia.edu/776900"
+     ],
+     [
+      "Byblos and the Early Egyptian State (Byblos: A Legacy Unearthed, 2024)",
+      "https://research-management.mq.edu.au/ws/portalfiles/portal/399881752/12_Byblos_Byblos_and_the_Early_Egyptian_State_2024.pdf"
+     ]
     ]
    },
    {
-    "t": "King Yehawmilk says that she made him king. He gives her an altar of bronze and work in gold, builds her a porch with columns, and asks for a long life.",
+    "t": "King Yehawmilk says that the Lady of Byblos made him king. He gives her a metal altar, work in gold and a porch with columns, asks for a long life, and calls on her against anyone who harms his gift.",
     "k": "documented",
     "s": [
-     "Yehawmilk Stele (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Yehawmilk_Stele"
-    ]
-   },
-   {
-    "t": "In later times she was matched with Isis.",
-    "k": "documented",
-    "s": [
-     "Baalat Gebal (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Baalat_Gebal"
+     [
+      "Inscription of Yehawmilk, with Donner and Röllig’s translation (DEAPS, Ohio State University)",
+      "https://deaps.osu.edu/text_objects/11450"
+     ],
+     [
+      "Espinel, The Role of the Temple of Ba’alat Gebal (Studien zur Altägyptischen Kultur, 2002)",
+      "https://www.academia.edu/776900"
+     ]
     ]
    }
   ],

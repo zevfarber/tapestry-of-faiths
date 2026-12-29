@@ -2468,6 +2468,1300 @@ window.LORE={
   ],
   "mimg": []
  },
+ "tarhunna": {
+  "temples": [
+   {
+    "n": "The Great Temple of Hattusa",
+    "w": "from the 16th century BCE at the latest to the early 12th",
+    "t": "The largest temple of the Hittite capital. It had two holy rooms side by side, probably one for the storm god and one for the Sun-goddess of Arinna, with more than 200 storerooms around them.",
+    "k": "conventional",
+    "s": [
+     "The Great Temple of Hattusa (Turkish Archaeological News)",
+     "https://www.turkisharchaeonews.net/object/grand-temple-and-lower-city-hattusa"
+    ],
+    "img": [
+     {
+      "src": "gods-img/tarhunna-5.jpg",
+      "cap": "The Great Temple of Hattusa, with its storerooms",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Hattusa,_capital_of_the_Hittite_Empire_04.jpg",
+      "by": "Carole Raddato from FRANKFURT, Germany, Wikimedia Commons",
+      "lic": "CC BY-SA 2.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+     },
+     {
+      "src": "gods-img/tarhunna-6.jpg",
+      "cap": "The green stone near the Great Temple. Its purpose is not known",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Hattusa_Green_Stone_2019-12-08.jpg",
+      "by": "Bangolicious, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   },
+   {
+    "n": "Nerik, probably Oymaağaç Höyük",
+    "w": "second millennium BCE",
+    "t": "The holy city of the Storm-god of Nerik, son of the Sun-goddess of Arinna. King Hattusili III won the city back and rebuilt it. At Oymaağaç a great building and pieces of bull figures were found, and it is probably his temple.",
+    "k": "conventional",
+    "s": [
+     [
+      "Singer, Hittite Prayers (Society of Biblical Literature, 2002)",
+      "https://www.sbl-site.org/wp-content/uploads/2024/11/Singer.pdf"
+     ],
+     [
+      "The Oymaağaç project (Freie Universität Berlin)",
+      "https://www.geschkult.fu-berlin.de/en/e/altorient/forschungsprojekte/forschung/abgeschlossen_Oymaagac/index.html"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/tarhunna-7.jpg",
+      "cap": "Oymaağaç Höyük, probably Nerik",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Oymaa%C4%9Fac_H%C3%B6y%C3%BCk_01.jpg",
+      "by": "Ingeborg Simon, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   },
+   {
+    "n": "Yazılıkaya, near Hattusa",
+    "w": "13th century BCE",
+    "t": "An open-air sanctuary in the rock. The storm god, here under his Hurrian name Teshub, leads the gods along one wall and meets the goddess Hebat, who leads the goddesses.",
+    "k": "documented",
+    "s": [
+     "Yazılıkaya (Hittite Monuments, T. Bilgin)",
+     "https://www.hittitemonuments.com/yazilikaya/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/tarhunna-8.jpg",
+      "cap": "The main chamber at Yazılıkaya",
+      "date": "13th century BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Yazilikaya_Kammer_A.jpg",
+      "by": "Klaus-Peter Simon, Wikimedia Commons",
+      "lic": "CC BY 3.0",
+      "lu": "https://creativecommons.org/licenses/by/3.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "In local cults a great jar was filled in autumn. When spring came and the first thunder was heard, the jar was opened for the god and the grain was ground.",
+    "k": "documented",
+    "s": [
+     "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+    ]
+   },
+   {
+    "t": "The Purulli festival was held so that the land would thrive. The story of his battle with the serpent belonged to it.",
+    "k": "documented",
+    "s": [
+     "Beckman, The Anatolian Myth of Illuyanka (JANES 14, 1982)",
+     "https://janes.jtsa.edu/volumes/14/1/article-4/"
+    ]
+   },
+   {
+    "t": "The gods were given drinking vessels in the shape of their animals. A silver vessel in the shape of a bull may have been made for the storm god.",
+    "k": "conventional",
+    "s": [
+     "Silver vessel in the shape of a bull (Metropolitan Museum of Art)",
+     "https://www.metmuseum.org/art/collection/search/327400"
+    ]
+   },
+   {
+    "t": "A rock relief at Fraktin shows King Hattusili III pouring out an offering to a god, usually taken as the storm god, while Queen Puduhepa does the same for Hebat.",
+    "k": "conventional",
+    "s": [
+     [
+      "Fraktin relief (Hittite Monuments, T. Bilgin)",
+      "https://www.hittitemonuments.com/fraktin/"
+     ],
+     [
+      "Fraktin relief (Wikipedia)",
+      "https://en.wikipedia.org/wiki/F%C4%B1rakt%C4%B1n_relief"
+     ]
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The battle with the serpent",
+    "t": "The serpent Illuyanka defeats the storm god. The goddess Inara prepares a feast, a mortal named Hupasiya ties up the serpent, and the storm god kills it.",
+    "told": "The Illuyanka text from Hattusa, first version",
+    "k": "documented",
+    "s": [
+     "Beckman, The Anatolian Myth of Illuyanka (JANES 14, 1982)",
+     "https://janes.jtsa.edu/volumes/14/1/article-4/"
+    ]
+   },
+   {
+    "n": "The stolen heart and eyes",
+    "t": "The serpent takes the heart and eyes of the storm god. His son marries the serpent’s daughter and asks for them back. The storm god is whole again and kills the serpent, and his son dies with it.",
+    "told": "The Illuyanka text from Hattusa, second version",
+    "k": "documented",
+    "s": [
+     "Beckman, The Anatolian Myth of Illuyanka (JANES 14, 1982)",
+     "https://janes.jtsa.edu/volumes/14/1/article-4/"
+    ]
+   },
+   {
+    "n": "The search for Telipinu",
+    "t": "When his son Telipinu vanishes, the storm god goes to look for him and cannot find him.",
+    "told": "The Telipinu myth",
+    "k": "documented",
+    "s": [
+     "The Telepenus myth (University of Texas, Hittite Online)",
+     "https://lrc.la.utexas.edu/eieol/hitol/20"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/tarhunna-1.jpg",
+    "cap": "The storm god, under his Hurrian name Teshub, meets Hebat. Yazılıkaya",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Chamber_A,_Yazilikaya_06.jpg",
+    "by": "Bernard Gagnon, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/tarhunna-2.jpg",
+    "cap": "The storm god on a bull, on a stone now in Aleppo",
+    "date": "after the Hittite empire",
+    "page": "https://commons.wikimedia.org/wiki/File:Hetite_God_in_Aleppo.jpg",
+    "by": "Verity Cridland, Wikimedia Commons",
+    "lic": "CC BY 2.0",
+    "lu": "https://creativecommons.org/licenses/by/2.0"
+   },
+   {
+    "src": "gods-img/tarhunna-3.jpg",
+    "cap": "Tarhunza with King Warpalawas before him. Istanbul",
+    "date": "8th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Tarhunta_Warpalawas_IstArchMu.jpg",
+    "by": "QuartierLatin1968, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/tarhunna-4.jpg",
+    "cap": "Tarhunza with grapes and ears of wheat, on the rock at İvriz",
+    "date": "8th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:IvrizRelief.JPG",
+    "by": "Klaus-Peter Simon, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/tarhunna-9.jpg",
+    "cap": "A silver drinking vessel in the shape of a bull",
+    "date": "about 14th to 13th century BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/327400",
+    "by": "Metropolitan Museum of Art, 1989.281.11",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/tarhunna-10.jpg",
+    "cap": "The relief at Fraktin: King Hattusili III on the left, Queen Puduhepa on the right",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Felsrelief_von_Firaktin.jpg",
+    "by": "Krähenstein, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/tarhunna-11.jpg",
+    "cap": "A god attacks a coiling serpent, usually taken as Illuyanka. From Malatya",
+    "date": "about 1050 to 850 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Anatolian_Civilizations082_kopie1jpg.jpg",
+    "by": "Georges Jansoone (JoJan), Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  ]
+ },
+ "arinna": {
+  "temples": [
+   {
+    "n": "Arinna, perhaps Alaca Höyük",
+    "w": "second millennium BCE",
+    "t": "Her holy city, near Hattusa. Many scholars place it at Alaca Höyük, where a gate with sphinxes still stands. Others think Alaca Höyük was Zippalanda.",
+    "k": "theoretical",
+    "s": [
+     "Alacahöyük (Hittite Monuments, T. Bilgin)",
+     "https://www.hittitemonuments.com/alacahoyuk/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/arinna-3.jpg",
+      "cap": "The Sphinx Gate at Alaca Höyük",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Sphinx_Gate,_Alaca_H%C3%B6y%C3%BCk_02.jpg",
+      "by": "Bernard Gagnon, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   },
+   {
+    "n": "The Great Temple of Hattusa",
+    "w": "from the 16th century BCE at the latest to the early 12th",
+    "t": "One of its two holy rooms was probably hers. A base for a statue was found in the right-hand room.",
+    "k": "conventional",
+    "s": [
+     "The Great Temple of Hattusa (Turkish Archaeological News)",
+     "https://www.turkisharchaeonews.net/object/grand-temple-and-lower-city-hattusa"
+    ],
+    "img": [
+     {
+      "src": "gods-img/arinna-4.jpg",
+      "cap": "The Great Temple of Hattusa, with its storerooms",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Hattusa,_capital_of_the_Hittite_Empire_04.jpg",
+      "by": "Carole Raddato from FRANKFURT, Germany, Wikimedia Commons",
+      "lic": "CC BY-SA 2.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+     }
+    ]
+   },
+   {
+    "n": "The spring sanctuary of Eflatunpınar",
+    "w": "13th century BCE",
+    "t": "A wall of carved stone beside a pool. A storm god and a sun goddess sit at its centre under winged suns.",
+    "k": "conventional",
+    "s": [
+     "Eflatunpınar (Hittite Monuments, T. Bilgin)",
+     "https://www.hittitemonuments.com/eflatunpinar/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/arinna-5.jpg",
+      "cap": "The spring sanctuary of Eflatunpınar",
+      "date": "13th century BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Eflatunpinar.jpg",
+      "by": "Noumenon, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At daybreak her priest went up on the roof of her temple and prayed facing the sun.",
+    "k": "documented",
+    "s": [
+     "Singer, Hittite Prayers (Society of Biblical Literature, 2002)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/Singer.pdf"
+    ]
+   },
+   {
+    "t": "In an early prayer for the king, pure water is brought at dawn, three thin breads are laid out and water is poured three times before the altar.",
+    "k": "documented",
+    "s": [
+     "Singer, Hittite Prayers (Society of Biblical Literature, 2002)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/Singer.pdf"
+    ]
+   },
+   {
+    "t": "The king was her priest and the queen her priestess. Queens gave discs of the sun to her cult.",
+    "k": "documented",
+    "s": [
+     "Sun goddess of Arinna (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Sun_goddess_of_Arinna"
+    ]
+   },
+   {
+    "t": "Local lists of cult images describe her as a silver stone with rays on top. She could also be shown as a disc of the sun or as a seated woman.",
+    "k": "documented",
+    "s": [
+     "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+    ]
+   },
+   {
+    "t": "A small gold pendant of a seated goddess with a child may show her, because her round headdress looks like the sun.",
+    "k": "theoretical",
+    "s": [
+     "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The name in the land of cedars",
+    "t": "Queen Puduhepa prays: “In Hatti you gave yourself the name Sun-goddess of Arinna, but the land which you made, that of the cedar, there you gave yourself the name Hebat.”",
+    "told": "Prayer of Queen Puduhepa, 13th century BCE",
+    "k": "documented",
+    "s": [
+     "Singer, Hittite Prayers (Society of Biblical Literature, 2002)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/Singer.pdf"
+    ]
+   },
+   {
+    "n": "The giver of victory",
+    "t": "The goddess gives the king a strong spear and tells him that hostile lands will fall by his hand.",
+    "told": "An early Hittite prayer for the king",
+    "k": "documented",
+    "s": [
+     "Singer, Hittite Prayers (Society of Biblical Literature, 2002)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/Singer.pdf"
+    ]
+   },
+   {
+    "n": "The plague",
+    "t": "Hatti is dying of plague and enemies attack from every side. King Mursili II asks her to have pity and to turn the plague away.",
+    "told": "Hymn and prayer of Mursili II, 14th century BCE",
+    "k": "documented",
+    "s": [
+     "Singer, Hittite Prayers (Society of Biblical Literature, 2002)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/Singer.pdf"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/arinna-1.jpg",
+    "cap": "A seated goddess with a child, in gold, perhaps the Sun-goddess of Arinna",
+    "date": "about 14th to 13th century BCE",
+    "k": "theoretical",
+    "page": "https://www.metmuseum.org/art/collection/search/327401",
+    "by": "Metropolitan Museum of Art, 1989.281.12",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/arinna-2.jpg",
+    "cap": "A bronze standard from the royal tombs of Alaca Höyük, often called a sun disc. It is older than the Hittite kingdom",
+    "date": "third millennium BCE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:AlacaStandarte.jpg",
+    "by": "Klaus-Peter Simon, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/arinna-6.jpg",
+    "cap": "Queen Puduhepa, on the right, pours out an offering to Hebat. Fraktin",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Felsrelief_von_Firaktin.jpg",
+    "by": "Krähenstein, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "mimg": []
+ },
+ "istanu": {
+  "temples": [
+   {
+    "n": "Yazılıkaya, near Hattusa",
+    "w": "13th century BCE",
+    "t": "He is carved in the procession of the gods, with a winged sun above his head, a long cloak and a curved staff. The Hittite king is shown in almost the same way.",
+    "k": "documented",
+    "s": [
+     "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+    ],
+    "img": [
+     {
+      "src": "gods-img/istanu-2.jpg",
+      "cap": "The Sun-god of Heaven, left, and the moon god, right, at Yazılıkaya",
+      "date": "13th century BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Yazilikaya_Sonnengott_des_Himmels.jpg",
+      "by": "Klaus-Peter Simon, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "People who believed that a god was angry with them prayed to the Sun-god and asked him to carry their words to that god.",
+    "k": "documented",
+    "s": [
+     "Singer, Hittite Prayers (Society of Biblical Literature, 2002)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/Singer.pdf"
+    ]
+   },
+   {
+    "t": "King Muwatalli II prayed to him as “shepherd of mankind” and asked him to call the other gods to listen.",
+    "k": "documented",
+    "s": [
+     "Singer, Hittite Prayers (Society of Biblical Literature, 2002)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/Singer.pdf"
+    ]
+   },
+   {
+    "t": "He and the storm god were called on together in a ritual against slander.",
+    "k": "documented",
+    "s": [
+     "Steitler, a Hittite invocation against slander (Zeitschrift für Assyriologie, 2015)",
+     "https://epub.ub.uni-muenchen.de/59569/1/Steitler_Like_an_iron_peg.pdf"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The judge of every creature",
+    "t": "The Sun-god rises from the sea and takes his place in heaven. Each day he judges people, and also the dog, the pig and the wild animals.",
+    "told": "Prayer of Muwatalli II, 13th century BCE",
+    "k": "documented",
+    "s": [
+     "Singer, Hittite Prayers (Society of Biblical Literature, 2002)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/Singer.pdf"
+    ]
+   },
+   {
+    "n": "The gate of heaven",
+    "t": "The door of heaven opens for him alone, and the other gods bow. He is father and mother to the lonely and the bereaved.",
+    "told": "Hittite prayers to the Sun-god, 14th century BCE",
+    "k": "documented",
+    "s": [
+     "Singer, Hittite Prayers (Society of Biblical Literature, 2002)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/Singer.pdf"
+    ]
+   },
+   {
+    "n": "The feast without fullness",
+    "t": "Telipinu has vanished. The Sun-god invites the thousand gods to a feast, and they eat and drink but are not satisfied. He sends the eagle to search, and it finds nothing.",
+    "told": "The Telipinu myth",
+    "k": "documented",
+    "s": [
+     "The Telepenus myth (University of Texas, Hittite Online)",
+     "https://lrc.la.utexas.edu/eieol/hitol/20"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/istanu-1.jpg",
+    "cap": "A king pours out an offering before a god with a winged sun above him, on the right. From Malatya",
+    "date": "after the Hittite empire",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Anatolian_Civilizations_1320143_nevit.jpg",
+    "by": "Nevit Dilmen, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "telipinu": {
+  "temples": [
+   {
+    "n": "Hanhana and Kasha",
+    "w": "second millennium BCE",
+    "t": "The cities where his great festival was held. King Muwatalli II also names a Telipinu of Hanhana in his prayer.",
+    "k": "documented",
+    "s": [
+     [
+      "Telipinu (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Telipinu_(mythology)"
+     ],
+     [
+      "Singer, Hittite Prayers (Society of Biblical Literature, 2002)",
+      "https://www.sbl-site.org/wp-content/uploads/2024/11/Singer.pdf"
+     ]
+    ]
+   },
+   {
+    "n": "Nerik",
+    "w": "13th century BCE",
+    "t": "He shared a shrine here with the stag god and had a priest and four servants. His image was a small silver tankard on the altar.",
+    "k": "documented",
+    "s": [
+     "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Every ninth year, in autumn, a great festival was held for him. About a thousand sheep and fifty oxen were offered, and an oak tree, his symbol, was planted anew.",
+    "k": "conventional",
+    "s": [
+     "Telipinu (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Telipinu_(mythology)"
+    ]
+   },
+   {
+    "t": "A scribe read a prayer to him every day for King Mursili II. It offers him bread, drink, cedar and oil and begs him to come back to his temple.",
+    "k": "documented",
+    "s": [
+     "Singer, Hittite Prayers (Society of Biblical Literature, 2002)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/Singer.pdf"
+    ]
+   },
+   {
+    "t": "At Nerik he had twelve monthly festivals, one in autumn and one in spring, with flour, beer, beans and sheep.",
+    "k": "documented",
+    "s": [
+     "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The god who vanished",
+    "t": "Telipinu goes away in such anger that he puts his shoes on the wrong feet. Fires go out, grain does not ripen, animals and people have no young, and gods and people starve.",
+    "told": "The Telipinu myth",
+    "k": "documented",
+    "s": [
+     "The Telepenus myth (University of Texas, Hittite Online)",
+     "https://lrc.la.utexas.edu/eieol/hitol/20"
+    ]
+   },
+   {
+    "n": "The bee",
+    "t": "The gods cannot find him. The goddess Hannahanna sends a bee, which finds him asleep in a meadow and stings him awake. He is angrier than before.",
+    "told": "The Telipinu myth",
+    "k": "documented",
+    "s": [
+     [
+      "The Myth of Telepinu, translated by J. Aragona after R. Della Casa (Maricopa Open Digital Press)",
+      "https://open.maricopa.edu/worldmythologyvolume1godsandcreation/chapter/the-myth-of-telepinu-hittite-god-of-fertility/"
+     ],
+     [
+      "The Telepenus myth (University of Texas, Hittite Online)",
+      "https://lrc.la.utexas.edu/eieol/hitol/20"
+     ]
+    ]
+   },
+   {
+    "n": "The anger is shut away",
+    "t": "Kamrusepa and a human priest calm him. His anger goes down to the dark earth and is shut in bronze vessels, and does not come out. He comes home, and a fleece is hung on a pole before him as a sign of plenty.",
+    "told": "The Telipinu myth",
+    "k": "documented",
+    "s": [
+     "The Myth of Telepinu, translated by J. Aragona after R. Della Casa (Maricopa Open Digital Press)",
+     "https://open.maricopa.edu/worldmythologyvolume1godsandcreation/chapter/the-myth-of-telepinu-hittite-god-of-fertility/"
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [
+   {
+    "src": "gods-img/telipinu-1.jpg",
+    "cap": "A vase with scenes of a festival, from İnandık. The god of the festival is not named",
+    "date": "mid 17th century BCE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:The_%C4%B0nand%C4%B1k_vase,_a_Hittite_four-handled_large_terracota_vase_with_scenes_in_relief_depicting_a_sacred_wedding_ceremony,_mid_17th_century,_found_in_%C4%B0nand%C4%B1ktepe,_Museum_of_Anatolian_Civilizations,_Ankara_(26167755270).jpg",
+    "by": "Carole Raddato from Frankfurt, Germany, Wikimedia Commons",
+    "lic": "CC BY-SA 2.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+   }
+  ],
+  "mimg": []
+ },
+ "inara": {
+  "temples": [
+   {
+    "n": "Nerik",
+    "w": "second millennium BCE",
+    "t": "She, or a god with nearly the same name, receives a drink offering in a text about the cult of Nerik.",
+    "k": "conventional",
+    "s": [
+     "Steitler, Solar and Chthonic Deities in Ancient Anatolia (Firenze University Press, 2023)",
+     "https://media.fupress.com/files/pdf/24/13746/37862"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "The feast she prepares in the story was linked with the Purulli festival, held so that the land would thrive.",
+    "k": "conventional",
+    "s": [
+     [
+      "Beckman, The Anatolian Myth of Illuyanka (JANES 14, 1982)",
+      "https://janes.jtsa.edu/volumes/14/1/article-4/"
+     ],
+     [
+      "Inara (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Inara_(goddess)"
+     ]
+    ]
+   },
+   {
+    "t": "Stag gods were called by a similar name, Innara. Whether they and the goddess were once the same is not certain.",
+    "k": "theoretical",
+    "s": [
+     "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The serpent’s feast",
+    "t": "To help the storm god, Inara prepares a feast with plenty to drink and finds a mortal, Hupasiya, to help her. The serpent comes out with its children, they drink until they are drunk, and Hupasiya ties the serpent up.",
+    "told": "The Illuyanka text from Hattusa",
+    "k": "documented",
+    "s": [
+     [
+      "Beckman, The Anatolian Myth of Illuyanka (JANES 14, 1982)",
+      "https://janes.jtsa.edu/volumes/14/1/article-4/"
+     ],
+     [
+      "Hoffner, Hittite Religion (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hittite-religion"
+     ]
+    ]
+   },
+   {
+    "n": "The window",
+    "t": "Inara gives Hupasiya a house on a cliff and forbids him to look out of the window. He looks, sees his family, and begs to go home. The end of the story is lost.",
+    "told": "The Illuyanka text from Hattusa",
+    "k": "documented",
+    "s": [
+     "Inara (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Inara_(goddess)"
+    ]
+   },
+   {
+    "n": "Inara goes missing",
+    "t": "Inara disappears, and Hannahanna begins a search for her.",
+    "told": "A broken Hittite text",
+    "k": "documented",
+    "s": [
+     [
+      "Hannahanna (Wikipedia)",
+      "https://en.wikipedia.org/wiki/%E1%B8%AAanna%E1%B8%ABanna"
+     ],
+     [
+      "Inara (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Inara_(goddess)"
+     ]
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/inara-1.jpg",
+    "cap": "A god attacks a coiling serpent, usually taken as Illuyanka. From Malatya",
+    "date": "about 1050 to 850 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Museum_of_Anatolian_Civilizations082_kopie1jpg.jpg",
+    "by": "Georges Jansoone (JoJan), Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  ]
+ },
+ "hannahanna": {
+  "temples": [
+   {
+    "n": "Karahna",
+    "w": "13th century BCE",
+    "t": "A tablet about the temples of Karahna lists three small statues of mother goddesses, newly covered in silver, who shared one shrine. They are taken as three local forms of Hannahanna.",
+    "k": "conventional",
+    "s": [
+     "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "When she was angry, brushwood was burned for her so that the smoke would calm her.",
+    "k": "conventional",
+    "s": [
+     "Hannahanna (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%E1%B8%AAanna%E1%B8%ABanna"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The bee and Telipinu",
+    "t": "When every other search has failed, Hannahanna sends a small bee to find Telipinu. The storm god doubts that it can do what the great gods could not, but the bee finds him.",
+    "told": "The Telipinu myth",
+    "k": "documented",
+    "s": [
+     "The Myth of Telepinu, translated by J. Aragona after R. Della Casa (Maricopa Open Digital Press)",
+     "https://open.maricopa.edu/worldmythologyvolume1godsandcreation/chapter/the-myth-of-telepinu-hittite-god-of-fertility/"
+    ]
+   },
+   {
+    "n": "The bride of Telipinu",
+    "t": "She advises the storm god to pay the Sea a bride price, so that Telipinu can marry the Sea’s daughter.",
+    "told": "A Hittite myth of Telipinu and the daughter of the Sea",
+    "k": "documented",
+    "s": [
+     "Hannahanna (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%E1%B8%AAanna%E1%B8%ABanna"
+    ]
+   },
+   {
+    "n": "Her own anger",
+    "t": "Hannahanna herself goes away in anger. Cattle and sheep are stifled and mothers neglect their children, until her anger is sent down to the dark earth.",
+    "told": "A broken Hittite text",
+    "k": "documented",
+    "s": [
+     "Hannahanna (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%E1%B8%AAanna%E1%B8%ABanna"
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [],
+  "mimg": []
+ },
+ "kamrusepa": {
+  "temples": [
+   {
+    "n": "Taniwanda",
+    "w": "second millennium BCE",
+    "t": "A prayer of a Hittite king lists her among the gods of the land as Kamrusepa of Taniwanda. ",
+    "k": "documented",
+    "s": [
+     "Singer, Hittite Prayers (Society of Biblical Literature, 2002)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/Singer.pdf"
+    ]
+   },
+   {
+    "n": "Kanesh (Kültepe) and Taurisa",
+    "w": "second millennium BCE",
+    "t": "Two more places linked with her. She appears in the oldest texts from Kanesh.",
+    "k": "conventional",
+    "s": [
+     "Kamrusepa (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Kamru%C5%A1epa"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Healing rituals said that she had first worked them out herself and that people had learned them from her. She was also called on at births.",
+    "k": "conventional",
+    "s": [
+     "Kamrusepa (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Kamru%C5%A1epa"
+    ]
+   },
+   {
+    "t": "Luwian spells from Kizzuwatna, in the south, call on her.",
+    "k": "conventional",
+    "s": [
+     "Kamrusepa (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Kamru%C5%A1epa"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Calming Telipinu",
+    "t": "The Sun-god asks her to soothe Telipinu. She speaks over cedar, sap, grain, sesame, figs and grapes, and asks him to let his anger go.",
+    "told": "The Telipinu myth",
+    "k": "documented",
+    "s": [
+     "The Myth of Telepinu, translated by J. Aragona after R. Della Casa (Maricopa Open Digital Press)",
+     "https://open.maricopa.edu/worldmythologyvolume1godsandcreation/chapter/the-myth-of-telepinu-hittite-god-of-fertility/"
+    ]
+   },
+   {
+    "n": "The moon that fell",
+    "t": "When the moon falls from heaven, she and the goddess Hapantali speak spells to help him. In the Hattic version the goddess is Katahziwuri.",
+    "told": "A myth in Hattic and Hittite",
+    "k": "documented",
+    "s": [
+     [
+      "Arma (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Arma_(deity)"
+     ],
+     [
+      "Kashku (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Ka%C5%A1ku"
+     ]
+    ]
+   },
+   {
+    "n": "The combing of the sheep",
+    "t": "She and the Sun-god quarrel, and grow calm as they comb sheep together.",
+    "told": "A broken text",
+    "k": "documented",
+    "s": [
+     "Kamrusepa (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Kamru%C5%A1epa"
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [],
+  "mimg": []
+ },
+ "lelwani": {
+  "temples": [
+   {
+    "n": "The hesta house",
+    "w": "Old Hittite period and later",
+    "t": "A building tied to the dead and to the gods of the underworld. Festivals for Lelwani took place there, and a priest of the god belonged to it.",
+    "k": "conventional",
+    "s": [
+     [
+      "Lelwani (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Lelwani"
+     ],
+     [
+      "Steitler, Solar and Chthonic Deities in Ancient Anatolia (Firenze University Press, 2023)",
+      "https://media.fupress.com/files/pdf/24/13746/37862"
+     ]
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "In an Old Hittite festival the meat of five sheep was offered to Lelwani, followed by offerings to other gods.",
+    "k": "documented",
+    "s": [
+     "Steitler, Solar and Chthonic Deities in Ancient Anatolia (Firenze University Press, 2023)",
+     "https://media.fupress.com/files/pdf/24/13746/37862"
+    ]
+   },
+   {
+    "t": "When Gassuliyawiya, probably the wife of King Mursili II, lay sick, a woman in festive dress was sent to Lelwani to stand in her place, with a cow, a ewe, a goat, bread and drink. The prayer did not save her.",
+    "k": "documented",
+    "s": [
+     "Singer, Hittite Prayers (Society of Biblical Literature, 2002)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/Singer.pdf"
+    ]
+   },
+   {
+    "t": "Queen Puduhepa promised Lelwani a silver statue of her husband, as big as he was, with head, hands and feet of gold, if the goddess would grant him long years.",
+    "k": "documented",
+    "s": [
+     "Singer, Hittite Prayers (Society of Biblical Literature, 2002)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/Singer.pdf"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "From lord to lady",
+    "t": "Older texts call Lelwani “my lord”. By the time of Queen Puduhepa Lelwani is “my lady”. The ruler of the dead was matched with the Mesopotamian queen of the underworld.",
+    "told": "Hittite prayers, 14th and 13th centuries BCE",
+    "k": "documented",
+    "s": [
+     [
+      "Singer, Hittite Prayers (Society of Biblical Literature, 2002)",
+      "https://www.sbl-site.org/wp-content/uploads/2024/11/Singer.pdf"
+     ],
+     [
+      "Lelwani (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Lelwani"
+     ]
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [
+   {
+    "src": "gods-img/lelwani-1.jpg",
+    "cap": "Twelve gods of the underworld at Yazılıkaya. Lelwani is not named among them",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Yazilikaya_B_12erGruppe.jpg",
+    "by": "Klaus-Peter Simon, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "gods-img/lelwani-2.jpg",
+    "cap": "The sword god at Yazılıkaya, a god of the underworld",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Yazilikaya_B_Nergal.jpg",
+    "by": "Klaus-Peter Simon, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   }
+  ],
+  "mimg": []
+ },
+ "kurunta": {
+  "temples": [
+   {
+    "n": "Nerik",
+    "w": "13th century BCE",
+    "t": "The stag god shared a shrine here with Telipinu.",
+    "k": "documented",
+    "s": [
+     "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+    ]
+   },
+   {
+    "n": "The Altınyayla stone",
+    "w": "13th century BCE",
+    "t": "A stone that shows the god standing on a stag above a mountain, with antlers in his hand and a bow on his shoulder. A man pours out an offering to him.",
+    "k": "documented",
+    "s": [
+     "Altınyayla stele (Hittite Monuments, T. Bilgin)",
+     "https://www.hittitemonuments.com/altinyayla/index.htm"
+    ]
+   },
+   {
+    "n": "The Karasu relief",
+    "w": "about 10th or 9th century BCE",
+    "t": "A god on a stag, carved in the rock above a river after the fall of the Hittite empire. About thirty hollows for liquid offerings were found nearby.",
+    "k": "conventional",
+    "s": [
+     "Karasu relief (Hittite Monuments, T. Bilgin)",
+     "https://www.hittitemonuments.com/karasu/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/kurunta-3.jpg",
+      "cap": "The god on a stag in the rock above the Karasu",
+      "date": "about 10th or 9th century BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Karasu1.jpg",
+      "by": "Klaus-Peter Simon, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At the town of Wiyanawanta his image was a golden man on a golden stag, with a bow in one hand and an eagle and a hare in the other.",
+    "k": "documented",
+    "s": [
+     "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+    ]
+   },
+   {
+    "t": "A hunting bag could stand for the god. When a new bag was made, the old one was renamed and sent on to another town.",
+    "k": "documented",
+    "s": [
+     "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+    ]
+   },
+   {
+    "t": "A silver cup shaped like a stag shows three men bringing offerings to a god on a stag and a seated goddess.",
+    "k": "documented",
+    "s": [
+     "Silver vessel in the shape of a stag (Metropolitan Museum of Art)",
+     "https://www.metmuseum.org/art/collection/search/327399"
+    ]
+   },
+   {
+    "t": "King Tudhaliya IV gave him special honour and set up monuments to him.",
+    "k": "documented",
+    "s": [
+     [
+      "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+      "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+     ],
+     [
+      "Kurunta (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Kurunta_(god)"
+     ]
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The kingship of the god LAMMA",
+    "t": "LAMMA becomes king of the gods and boasts that he can control them all. He loses the kingship and is cut to pieces. The god of this story is written with the same sign as Kurunta, and may be him.",
+    "told": "The Song of LAMMA, part of the Kumarbi stories",
+    "k": "conventional",
+    "s": [
+     [
+      "Hoffner, Hittite Religion (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hittite-religion"
+     ],
+     [
+      "Kurunta (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Kurunta_(god)"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/kurunta-1.jpg",
+    "cap": "A silver drinking vessel in the shape of a stag, the animal of the god",
+    "date": "about 14th to 13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Rhyton_en_forme_de_cerf_hittite,_exposition_Royaumes_oubli%C3%A9s,_Louvre_2019.jpg",
+    "by": "Eunostos, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/kurunta-2.jpg",
+    "cap": "A stag between two big cats, on a standard from Alaca Höyük, older than the Hittite kingdom. A link with the stag god is not certain",
+    "date": "third millennium BCE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Alacastandarte_Hirsch%26L%C3%B6wen.jpg",
+    "by": "Klaus-Peter Simon, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "arma": {
+  "temples": [
+   {
+    "n": "Yazılıkaya, near Hattusa",
+    "w": "13th century BCE",
+    "t": "The moon god is carved in the procession next to the Sun-god of Heaven, with wings and a crescent on his cap. The carving uses his Hurrian name, Kushuh.",
+    "k": "documented",
+    "s": [
+     "Kushuh (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Ku%C5%A1u%E1%B8%AB"
+    ],
+    "img": [
+     {
+      "src": "gods-img/arma-2.jpg",
+      "cap": "The Sun-god of Heaven, left, and the moon god, right, at Yazılıkaya",
+      "date": "13th century BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Yazilikaya_Sonnengott_des_Himmels.jpg",
+      "by": "Klaus-Peter Simon, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "He guarded pregnant women and helped at births, because the months of pregnancy were counted by the moon.",
+    "k": "conventional",
+    "s": [
+     "Arma (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Arma_(deity)"
+    ]
+   },
+   {
+    "t": "He was named among the gods who guarded the oaths of state treaties.",
+    "k": "documented",
+    "s": [
+     "Arma (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Arma_(deity)"
+    ]
+   },
+   {
+    "t": "A stone from Malatya (Arslantepe) shows a king pouring out an offering before the winged moon god.",
+    "k": "conventional",
+    "s": [
+     "Arma (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Arma_(deity)"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The moon that fell from heaven",
+    "t": "The moon falls from the sky into the marketplace of the city of Lahzan. The storm god sends heavy rain after him, and goddesses come to help him with spells. The story belonged to a ritual for times of fearful thunder.",
+    "told": "A myth in Hattic and Hittite",
+    "k": "documented",
+    "s": [
+     [
+      "Arma (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Arma_(deity)"
+     ],
+     [
+      "Kashku (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Ka%C5%A1ku"
+     ]
+    ]
+   },
+   {
+    "n": "Silver drags down the moon",
+    "t": "Silver, who has seized power over the gods, pulls the sun and the moon down from heaven and means to kill them. They bow and beg, because without them he would rule in darkness.",
+    "told": "The Song of Silver, a Hurrian story in Hittite",
+    "k": "documented",
+    "s": [
+     "Kushuh (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Ku%C5%A1u%E1%B8%AB"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/arma-1.jpg",
+    "cap": "A king pours out an offering before the winged moon god. From Malatya",
+    "date": "after the Hittite empire",
+    "page": "https://commons.wikimedia.org/wiki/File:Turkey-1598_(2216641612).jpg",
+    "by": "Dennis G. Jarvis, Wikimedia Commons",
+    "lic": "CC BY-SA 2.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "halki": {
+  "temples": [
+   {
+    "n": "The temple of Halki at Hattusa",
+    "w": "probably from the Old Hittite period",
+    "t": "A temple that was also a storehouse for grain.",
+    "k": "conventional",
+    "s": [
+     "Halki (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%E1%B8%AAalki"
+    ]
+   },
+   {
+    "n": "The shrine of Halki at Nerik",
+    "w": "13th century BCE",
+    "t": "When the prince came to Nerik he went to the shrine of Halki before he did anything else. King Muwatalli II had a statuette of Halki made, which stood before the Storm-god.",
+    "k": "documented",
+    "s": [
+     "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At the KI.LAM festival in Hattusa, governors of the towns brought grain before the temple of Halki.",
+    "k": "conventional",
+    "s": [
+     "Halki (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%E1%B8%AAalki"
+    ]
+   },
+   {
+    "t": "Priestesses called “mother of the god” looked after the cult at Hattusa.",
+    "k": "conventional",
+    "s": [
+     "Halki (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%E1%B8%AAalki"
+    ]
+   },
+   {
+    "t": "Halki was mostly a goddess at Hattusa. At Nerik, some texts seem to know a male Halki.",
+    "k": "conventional",
+    "s": [
+     "Halki (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%E1%B8%AAalki"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Mother and daughter",
+    "t": "No long story of Halki has come down to us. Halki had a daughter, also called Halki, who seems to have been the young seed. One scholar compared the two with Demeter and Kore.",
+    "told": "Hittite cult texts",
+    "k": "theoretical",
+    "s": [
+     "Halki (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%E1%B8%AAalki"
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [
+   {
+    "src": "gods-img/halki-1.jpg",
+    "cap": "Great storage jars at Hattusa",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Hattusa_magazzini_per_cereali.jpg",
+    "by": "The original uploader was Ernesto at Italian Wikipedia., Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  ],
+  "mimg": []
+ },
+ "zababa": {
+  "temples": [
+   {
+    "n": "Nerik",
+    "w": "13th century BCE",
+    "t": "The war god is one of six gods on a tablet that lists the cults of Nerik.",
+    "k": "documented",
+    "s": [
+     "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+    ]
+   },
+   {
+    "n": "Tarammeka",
+    "w": "13th century BCE",
+    "t": "Here he had a silver fist, two great copper shields, a lance, daggers, a spear, a mace and an axe.",
+    "k": "documented",
+    "s": [
+     "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+    ]
+   },
+   {
+    "n": "Kish, in Mesopotamia",
+    "w": "third to first millennium BCE",
+    "t": "The home of the Mesopotamian Zababa, whose name the Hittites used to write the names of their own war gods.",
+    "k": "documented",
+    "s": [
+     "Zababa (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Zababa"
+    ],
+    "img": [
+     {
+      "src": "gods-img/zababa-1.jpg",
+      "cap": "A mound at Kish",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:An_ancient_mound_at_Kish,_Babel_Governorate,_Iraq.jpg",
+      "by": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "One of his images was a silver man standing on a lion, with a mace in his right hand and a shield in his left. The people of Kammama held two festivals for him, in autumn and in spring.",
+    "k": "documented",
+    "s": [
+     "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+    ]
+   },
+   {
+    "t": "The Hattian war god Wurunkatte received offerings at Hattusa during the KI.LAM festival.",
+    "k": "conventional",
+    "s": [
+     "Wurunkatte (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Wurunkatte"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Giver of victory",
+    "t": "No long story of the Hittite war god has come down to us. Texts speak of him as the god who gives victory to the Hittite armies.",
+    "told": "Hittite texts",
+    "k": "documented",
+    "s": [
+     "Hoffner, Hittite Religion (Encyclopedia of Religion)",
+     "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hittite-religion"
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [],
+  "mimg": []
+ },
  "anat": {
   "temples": [
    {

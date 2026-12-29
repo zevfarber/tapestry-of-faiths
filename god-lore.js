@@ -2808,11 +2808,11 @@ window.LORE={
     ]
    },
    {
-    "t": "The king was her priest and the queen her priestess. Queens gave discs of the sun to her cult.",
+    "t": "In an early Hittite prayer the king is called the priest of the sun god and the queen his priestess. The same prayer begs the sun goddess to keep their household alive.",
     "k": "documented",
     "s": [
-     "Sun goddess of Arinna (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Sun_goddess_of_Arinna"
+     "Singer, Hittite Prayers (Society of Biblical Literature, 2002)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/Singer.pdf"
     ]
    },
    {
@@ -2997,14 +2997,14 @@ window.LORE={
  "telipinu": {
   "temples": [
    {
-    "n": "Hanhana and Kasha",
-    "w": "second millennium BCE",
-    "t": "The cities where his great festival was held. King Muwatalli II also names a Telipinu of Hanhana in his prayer.",
+    "n": "Hanhana, Tawinia and Durmitta",
+    "w": "14th to 13th century BCE",
+    "t": "A Hittite treaty calls on a Telipinu of each of these cities to guard its oath. King Muwatalli II also names a Telipinu of Hanhana in his prayer.",
     "k": "documented",
     "s": [
      [
-      "Telipinu (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Telipinu_(mythology)"
+      "Luckenbill, Hittite Treaties and Letters (1921)",
+      "https://ia800808.us.archive.org/7/items/jstor-528149/528149.pdf"
      ],
      [
       "Singer, Hittite Prayers (Society of Biblical Literature, 2002)",
@@ -3024,14 +3024,6 @@ window.LORE={
    }
   ],
   "worship": [
-   {
-    "t": "Every ninth year, in autumn, a great festival was held for him. About a thousand sheep and fifty oxen were offered, and an oak tree, his symbol, was planted anew.",
-    "k": "conventional",
-    "s": [
-     "Telipinu (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Telipinu_(mythology)"
-    ]
-   },
    {
     "t": "A scribe read a prayer to him every day for King Mursili II. It offers him bread, drink, cedar and oil and begs him to come back to his temple.",
     "k": "documented",
@@ -3120,14 +3112,8 @@ window.LORE={
     "t": "The feast she prepares in the story was linked with the Purulli festival, held so that the land would thrive.",
     "k": "conventional",
     "s": [
-     [
-      "Beckman, The Anatolian Myth of Illuyanka (JANES 14, 1982)",
-      "https://janes.jtsa.edu/volumes/14/1/article-4/"
-     ],
-     [
-      "Inara (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Inara_(goddess)"
-     ]
+     "Beckman, The Anatolian Myth of Illuyanka (JANES 14, 1982)",
+     "https://janes.jtsa.edu/volumes/14/1/article-4/"
     ]
    },
    {
@@ -3162,24 +3148,24 @@ window.LORE={
     "told": "The Illuyanka text from Hattusa",
     "k": "documented",
     "s": [
-     "Inara (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Inara_(goddess)"
+     [
+      "Beckman, The Anatolian Myth of Illuyanka (JANES 14, 1982)",
+      "https://janes.jtsa.edu/volumes/14/1/article-4/"
+     ],
+     [
+      "Siren, Hittite and Hurrian mythology reference (faqs.org)",
+      "http://www.faqs.org/faqs/mythology/hittite-ref/"
+     ]
     ]
    },
    {
     "n": "Inara goes missing",
-    "t": "Inara disappears, and Hannahanna begins a search for her.",
+    "t": "Inara disappears. The storm god sends a bee with the news to Hannahanna, who begins to search for her.",
     "told": "A broken Hittite text",
     "k": "documented",
     "s": [
-     [
-      "Hannahanna (Wikipedia)",
-      "https://en.wikipedia.org/wiki/%E1%B8%AAanna%E1%B8%ABanna"
-     ],
-     [
-      "Inara (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Inara_(goddess)"
-     ]
+     "Siren, Hittite and Hurrian mythology reference (faqs.org)",
+     "http://www.faqs.org/faqs/mythology/hittite-ref/"
     ]
    }
   ],
@@ -3212,11 +3198,11 @@ window.LORE={
   ],
   "worship": [
    {
-    "t": "When she was angry, brushwood was burned for her so that the smoke would calm her.",
+    "t": "To drive out her anger, brushwood was burned so that its smoke would enter her body.",
     "k": "conventional",
     "s": [
-     "Hannahanna (Wikipedia)",
-     "https://en.wikipedia.org/wiki/%E1%B8%AAanna%E1%B8%ABanna"
+     "Siren, Hittite and Hurrian mythology reference (faqs.org)",
+     "http://www.faqs.org/faqs/mythology/hittite-ref/"
     ]
    }
   ],
@@ -3233,22 +3219,22 @@ window.LORE={
    },
    {
     "n": "The bride of Telipinu",
-    "t": "She advises the storm god to pay the Sea a bride price, so that Telipinu can marry the Sea’s daughter.",
+    "t": "She advises the storm god to pay the Sea a bride price, so that Telipinu can marry the Sea’s daughter. He pays a thousand cattle and a thousand sheep.",
     "told": "A Hittite myth of Telipinu and the daughter of the Sea",
     "k": "documented",
     "s": [
-     "Hannahanna (Wikipedia)",
-     "https://en.wikipedia.org/wiki/%E1%B8%AAanna%E1%B8%ABanna"
+     "Siren, Hittite and Hurrian mythology reference (faqs.org)",
+     "http://www.faqs.org/faqs/mythology/hittite-ref/"
     ]
    },
    {
     "n": "Her own anger",
-    "t": "Hannahanna herself goes away in anger. Cattle and sheep are stifled and mothers neglect their children, until her anger is sent down to the dark earth.",
+    "t": "Hannahanna herself goes away in anger. Cattle and sheep are stifled and mothers neglect their children, until her anger is sent down to the dark earth and she comes back rejoicing.",
     "told": "A broken Hittite text",
     "k": "documented",
     "s": [
-     "Hannahanna (Wikipedia)",
-     "https://en.wikipedia.org/wiki/%E1%B8%AAanna%E1%B8%ABanna"
+     "Siren, Hittite and Hurrian mythology reference (faqs.org)",
+     "http://www.faqs.org/faqs/mythology/hittite-ref/"
     ]
    }
   ],
@@ -3269,31 +3255,23 @@ window.LORE={
     ]
    },
    {
-    "n": "Kanesh (Kültepe) and Taurisa",
+    "n": "Kanesh (Kültepe)",
     "w": "second millennium BCE",
-    "t": "Two more places linked with her. She appears in the oldest texts from Kanesh.",
+    "t": "She belongs to the group of gods whom the Hittites linked with this old city.",
     "k": "conventional",
     "s": [
-     "Kamrusepa (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Kamru%C5%A1epa"
+     "Warbinek, Defining the Hittite Pantheon (Firenze University Press, 2023)",
+     "https://media.fupress.com/files/pdf/24/13747/37863"
     ]
    }
   ],
   "worship": [
    {
-    "t": "Healing rituals said that she had first worked them out herself and that people had learned them from her. She was also called on at births.",
-    "k": "conventional",
+    "t": "In a healing text she speaks the spell of fire. Sicknesses turn to mist and rise from the dark earth to heaven.",
+    "k": "documented",
     "s": [
-     "Kamrusepa (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Kamru%C5%A1epa"
-    ]
-   },
-   {
-    "t": "Luwian spells from Kizzuwatna, in the south, call on her.",
-    "k": "conventional",
-    "s": [
-     "Kamrusepa (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Kamru%C5%A1epa"
+     "Siren, Hittite and Hurrian mythology reference (faqs.org)",
+     "http://www.faqs.org/faqs/mythology/hittite-ref/"
     ]
    }
   ],
@@ -3310,28 +3288,18 @@ window.LORE={
    },
    {
     "n": "The moon that fell",
-    "t": "When the moon falls from heaven, she and the goddess Hapantali speak spells to help him. In the Hattic version the goddess is Katahziwuri.",
+    "t": "When the moon falls from heaven, she sees it and tells the gods. In the Hattic version the goddess is Katahziwuri.",
     "told": "A myth in Hattic and Hittite",
     "k": "documented",
     "s": [
      [
-      "Arma (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Arma_(deity)"
+      "Siren, Hittite and Hurrian mythology reference (faqs.org)",
+      "http://www.faqs.org/faqs/mythology/hittite-ref/"
      ],
      [
-      "Kashku (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Ka%C5%A1ku"
+      "Hoffner, Hittite Religion (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hittite-religion"
      ]
-    ]
-   },
-   {
-    "n": "The combing of the sheep",
-    "t": "She and the Sun-god quarrel, and grow calm as they comb sheep together.",
-    "told": "A broken text",
-    "k": "documented",
-    "s": [
-     "Kamrusepa (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Kamru%C5%A1epa"
     ]
    }
   ],
@@ -3556,11 +3524,17 @@ window.LORE={
    {
     "n": "Yazılıkaya, near Hattusa",
     "w": "13th century BCE",
-    "t": "The moon god is carved in the procession next to the Sun-god of Heaven, with wings and a crescent on his cap. The carving uses his Hurrian name, Kushuh.",
+    "t": "The moon god is carved in the procession of the gods, next to the Sun-god of Heaven.",
     "k": "documented",
     "s": [
-     "Kushuh (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Ku%C5%A1u%E1%B8%AB"
+     [
+      "Zangger and Gautschy, Celestial Aspects of Hittite Religion (Journal of Skyscape Archaeology, 2019)",
+      "https://core.ac.uk/download/286379936.pdf"
+     ],
+     [
+      "Zangger, Krupp, Demirel and Gautschy, Cosmic Symbolism at Yazılıkaya (Journal of Skyscape Archaeology, 2021)",
+      "https://journal.equinoxpub.com/JSA/article/download/17829/22037/43096"
+     ]
     ],
     "img": [
      {
@@ -3577,55 +3551,61 @@ window.LORE={
   ],
   "worship": [
    {
-    "t": "He guarded pregnant women and helped at births, because the months of pregnancy were counted by the moon.",
+    "t": "He could send bad omens, and people offered him sheep to calm him.",
     "k": "conventional",
     "s": [
-     "Arma (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Arma_(deity)"
+     "Siren, Hittite and Hurrian mythology reference (faqs.org)",
+     "http://www.faqs.org/faqs/mythology/hittite-ref/"
     ]
    },
    {
-    "t": "He was named among the gods who guarded the oaths of state treaties.",
+    "t": "A Hittite treaty with Mitanni calls the moon god “lord of the oath”.",
     "k": "documented",
     "s": [
-     "Arma (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Arma_(deity)"
+     "Luckenbill, Hittite Treaties and Letters (1921)",
+     "https://ia800808.us.archive.org/7/items/jstor-528149/528149.pdf"
     ]
    },
    {
-    "t": "A stone from Malatya (Arslantepe) shows a king pouring out an offering before the winged moon god.",
-    "k": "conventional",
+    "t": "A stone from Malatya (Arslantepe) shows a king pouring out an offering before the moon god, and in a second scene before the sun god.",
+    "k": "documented",
     "s": [
-     "Arma (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Arma_(deity)"
+     "Arslantepe orthostat with the Moon God (Hittite Monuments)",
+     "https://www.hittitemonuments.com/arslantepe/arslantepe07.htm"
     ]
    }
   ],
   "myths": [
    {
     "n": "The moon that fell from heaven",
-    "t": "The moon falls from the sky into the marketplace of the city of Lahzan. The storm god sends heavy rain after him, and goddesses come to help him with spells. The story belonged to a ritual for times of fearful thunder.",
+    "t": "The moon falls from the sky onto the gatehouse and disappears. The storm god sends rain after him and frightens him. The god Hapantali goes to him and speaks a spell.",
     "told": "A myth in Hattic and Hittite",
     "k": "documented",
     "s": [
      [
-      "Arma (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Arma_(deity)"
+      "Siren, Hittite and Hurrian mythology reference (faqs.org)",
+      "http://www.faqs.org/faqs/mythology/hittite-ref/"
      ],
      [
-      "Kashku (Wikipedia)",
-      "https://en.wikipedia.org/wiki/Ka%C5%A1ku"
+      "Hoffner, Hittite Religion (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hittite-religion"
      ]
     ]
    },
    {
     "n": "Silver drags down the moon",
-    "t": "Silver, who has seized power over the gods, pulls the sun and the moon down from heaven and means to kill them. They bow and beg, because without them he would rule in darkness.",
+    "t": "Silver, who has seized power, pulls the sun and the moon down from heaven. They bow and beg him not to kill them, because then he would have to rule the dark lands himself.",
     "told": "The Song of Silver, a Hurrian story in Hittite",
     "k": "documented",
     "s": [
-     "Kushuh (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Ku%C5%A1u%E1%B8%AB"
+     [
+      "Hoffner, Hittite Myths, Song of Silver (excerpt, Mesopotamian Politics)",
+      "https://4banks.net/Mes-Pol/Excerpts/Hoffner1998Myths.htm"
+     ],
+     [
+      "James and van der Sluijs, ‘Silver’: A Hurrian Phaethon (2012)",
+      "https://www.researchgate.net/publication/274336666"
+     ]
     ]
    }
   ],
@@ -3646,16 +3626,6 @@ window.LORE={
  "halki": {
   "temples": [
    {
-    "n": "The temple of Halki at Hattusa",
-    "w": "probably from the Old Hittite period",
-    "t": "A temple that was also a storehouse for grain.",
-    "k": "conventional",
-    "s": [
-     "Halki (Wikipedia)",
-     "https://en.wikipedia.org/wiki/%E1%B8%AAalki"
-    ]
-   },
-   {
     "n": "The shrine of Halki at Nerik",
     "w": "13th century BCE",
     "t": "When the prince came to Nerik he went to the shrine of Halki before he did anything else. King Muwatalli II had a statuette of Halki made, which stood before the Storm-god.",
@@ -3668,39 +3638,43 @@ window.LORE={
   ],
   "worship": [
    {
-    "t": "At the KI.LAM festival in Hattusa, governors of the towns brought grain before the temple of Halki.",
-    "k": "conventional",
+    "t": "In a prayer of King Mursili II, Halki is one of the gods called on to hear him.",
+    "k": "documented",
     "s": [
-     "Halki (Wikipedia)",
-     "https://en.wikipedia.org/wiki/%E1%B8%AAalki"
+     "Singer, Hittite Prayers (Society of Biblical Literature, 2002)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/Singer.pdf"
     ]
    },
    {
-    "t": "Priestesses called “mother of the god” looked after the cult at Hattusa.",
+    "t": "Halki was one of the gods who guarded the oaths of treaties. The scribes could write the name with the sign of Nisaba, the Mesopotamian goddess of grain.",
     "k": "conventional",
     "s": [
-     "Halki (Wikipedia)",
-     "https://en.wikipedia.org/wiki/%E1%B8%AAalki"
-    ]
-   },
-   {
-    "t": "Halki was mostly a goddess at Hattusa. At Nerik, some texts seem to know a male Halki.",
-    "k": "conventional",
-    "s": [
-     "Halki (Wikipedia)",
-     "https://en.wikipedia.org/wiki/%E1%B8%AAalki"
+     [
+      "Luckenbill, Hittite Treaties and Letters (1921)",
+      "https://ia800808.us.archive.org/7/items/jstor-528149/528149.pdf"
+     ],
+     [
+      "Steitler, Solar and Chthonic Deities in Ancient Anatolia (Firenze University Press, 2023)",
+      "https://media.fupress.com/files/pdf/24/13746/37862"
+     ]
     ]
    }
   ],
   "myths": [
    {
-    "n": "Mother and daughter",
-    "t": "No long story of Halki has come down to us. Halki had a daughter, also called Halki, who seems to have been the young seed. One scholar compared the two with Demeter and Kore.",
-    "told": "Hittite cult texts",
-    "k": "theoretical",
+    "n": "The grain itself",
+    "t": "The sources read here tell no long story of Halki. Halki, and Kait among the Hattians, were the gods of grain, on which every life depended.",
+    "told": "Hittite texts",
+    "k": "conventional",
     "s": [
-     "Halki (Wikipedia)",
-     "https://en.wikipedia.org/wiki/%E1%B8%AAalki"
+     [
+      "Hundley, The God Collectors (Academia.edu)",
+      "https://www.academia.edu/9596009"
+     ],
+     [
+      "Hoffner, Hittite Religion (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hittite-religion"
+     ]
     ]
    }
   ],
@@ -3743,11 +3717,17 @@ window.LORE={
    {
     "n": "Kish, in Mesopotamia",
     "w": "third to first millennium BCE",
-    "t": "The home of the Mesopotamian Zababa, whose name the Hittites used to write the names of their own war gods.",
+    "t": "The city of the Mesopotamian Zababa. Hittite scribes used his name to write the names of their own war gods.",
     "k": "documented",
     "s": [
-     "Zababa (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Zababa"
+     [
+      "Zababa (Ancient Mesopotamian Gods and Goddesses, Oracc)",
+      "https://oracc.museum.upenn.edu/amgg/Listofdeities/Zababa/index.html"
+     ],
+     [
+      "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+      "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+     ]
     ],
     "img": [
      {
@@ -3772,11 +3752,11 @@ window.LORE={
     ]
    },
    {
-    "t": "The Hattian war god Wurunkatte received offerings at Hattusa during the KI.LAM festival.",
-    "k": "conventional",
+    "t": "In Anatolia he was taken to be the same as the Hattian war god Wurunkatte.",
+    "k": "documented",
     "s": [
-     "Wurunkatte (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Wurunkatte"
+     "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
     ]
    }
   ],
@@ -9713,11 +9693,11 @@ window.LORE={
    {
     "n": "Knidos, in Turkey",
     "w": "4th century BCE",
-    "t": "Here stood the naked Aphrodite of Praxiteles, the most admired statue of its time. It is lost, but many copies are known.",
+    "t": "Here the naked Aphrodite of Praxiteles stood in a shrine open on all sides. The statue is lost, but copies are known.",
     "k": "documented",
     "s": [
-     "Aphrodite of Knidos (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Aphrodite_of_Knidos"
+     "Aphrodite of Knidos (Museum of Classical Archaeology, Cambridge)",
+     "https://museum.classics.cam.ac.uk/collections/casts/aphrodite-knidos-0"
     ]
    }
   ],
@@ -11155,11 +11135,17 @@ window.LORE={
   ],
   "worship": [
    {
-    "t": "The Kronia was a summer feast in Athens at which masters and slaves ate together.",
+    "t": "The Kronia was a feast in Athens at which masters and slaves ate together.",
     "k": "documented",
     "s": [
-     "Kronia (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Kronia"
+     [
+      "Kronia (Hellenion)",
+      "https://www.hellenion.org/kronia/"
+     ],
+     [
+      "Greek festivals: Kronia (University of Turin)",
+      "https://leportedellanno.unito.it/eng_grecia_cicli_grande_8.htm"
+     ]
     ]
    },
    {
@@ -13184,11 +13170,11 @@ window.LORE={
    {
     "n": "Bad-tibira",
     "w": "",
-    "t": "The Sumerian King List names him as a king of this city before the flood.",
+    "t": "The Sumerian King List names “divine Dumuzi, the shepherd” as a king of this city before the flood.",
     "k": "documented",
     "s": [
-     "Dumuzid (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Dumuzid"
+     "The Sumerian King List (Livius)",
+     "https://www.livius.org/sources/content/anet/266-the-sumerian-king-list/"
     ]
    }
   ],
@@ -13224,11 +13210,11 @@ window.LORE={
     ]
    },
    {
-    "t": "His name lives on in the month of Tammuz.",
+    "t": "His name lives on in the month of Tammuz, July in calendars of the Middle East.",
     "k": "documented",
     "s": [
-     "Dumuzid (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Dumuzid"
+     "Mander, Dumuzi (Encyclopedia of Religion)",
+     "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/dumuzi"
     ]
    }
   ],
@@ -13382,12 +13368,12 @@ window.LORE={
    },
    {
     "n": "Tarbisu, near Nineveh",
-    "w": "Assyrian period",
-    "t": "An important Assyrian temple of his, also called Emeslam.",
+    "w": "rebuilt by Sennacherib, about 700 BCE",
+    "t": "An important Assyrian temple of his, called Egallammes.",
     "k": "documented",
     "s": [
-     "Nergal (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Nergal"
+     "Sennacherib’s buildings at Tarbisu (RINAP, Oracc)",
+     "https://oracc.museum.upenn.edu/rinap/rinap3/rinap32textintroductions/kalhutarbisukilizusibanibaandtululallak/index.html"
     ],
     "img": [
      {
@@ -13433,8 +13419,8 @@ window.LORE={
     "t": "At Hatra, in Parthian times, he was matched with the Greek Heracles.",
     "k": "documented",
     "s": [
-     "Nergal (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Nergal"
+     "Al-Salihi, Hercules-Nergal at Hatra (Iraq, Cambridge)",
+     "https://www.cambridge.org/core/journals/iraq/article/herculesnergal-at-hatra/B7974C3D1DEDC227EEC73FDA235B8A87"
     ]
    }
   ],
@@ -13643,11 +13629,11 @@ window.LORE={
    {
     "n": "The Esagil, Babylon",
     "w": "second and first millennium BCE",
-    "t": "She had her own chamber in the temple of her husband Marduk.",
+    "t": "Her cult statue stood with that of her husband Marduk in the holiest part of the temple.",
     "k": "documented",
     "s": [
-     "Sarpanit (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Sarpanit"
+     "Babylon, the Esagila (Livius)",
+     "https://livius.org/articles/place/babylon/esagila"
     ],
     "img": [
      {
@@ -13660,56 +13646,41 @@ window.LORE={
       "lu": "https://creativecommons.org/licenses/by-sa/4.0"
      }
     ]
-   },
-   {
-    "n": "Zarpan",
-    "w": "",
-    "t": "A village near Babylon, from which her name probably comes.",
-    "k": "conventional",
-    "s": [
-     "Sarpanit (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Sarpanit"
-    ]
    }
   ],
   "worship": [
    {
-    "t": "A year of King Sumu-la-El, in the 19th century BCE, was named for the making of her statue.",
+    "t": "She is first named in a year of King Sumu-la-El of Babylon, in the 19th century BCE.",
     "k": "documented",
     "s": [
-     "Sarpanit (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Sarpanit"
+     "Johandi, Some Remarks about the Beginnings of Marduk (2018)",
+     "https://www.academia.edu/43063718"
     ]
    },
    {
-    "t": "She took part in the New Year festival at Babylon, and Sargon II of Assyria lists gifts to her there.",
+    "t": "She took part in the New Year rituals at Babylon, in which curtains were drawn before the images of Marduk and Zarpanit.",
     "k": "documented",
     "s": [
-     "Sarpanit (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Sarpanit"
+     "Da Riva and Galetti, Two Temple Rituals from Babylon (2018)",
+     "https://www.academia.edu/44652717"
     ]
    },
    {
-    "t": "People asked her to speak to Marduk for them.",
+    "t": "She was a goddess of pregnancy and childbirth, also under the name Erua.",
     "k": "conventional",
     "s": [
-     "Sarpanit (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Sarpanit"
+     [
+      "Johandi, Some Remarks about the Beginnings of Marduk (2018)",
+      "https://www.academia.edu/43063718"
+     ],
+     [
+      "Sarpanitum (Babylone, French Ministry of Culture)",
+      "https://archeologie.culture.gouv.fr/babylone/en/glossary/sarpanitum"
+     ]
     ]
    }
   ],
-  "myths": [
-   {
-    "n": "The girl from Zarpan",
-    "t": "In a story known only from a broken tablet, Enlil names the town of Zarpan after her, and Ea proposes that she marry Marduk.",
-    "told": "A tablet from the library of Ashurbanipal, 7th century BCE",
-    "k": "documented",
-    "s": [
-     "Sarpanit (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Sarpanit"
-    ]
-   }
-  ],
+  "myths": [],
   "img": [],
   "wimg": [
    {
@@ -14776,11 +14747,11 @@ window.LORE={
     ]
    },
    {
-    "t": "People wore small hammers on a chain. About a thousand have been found.",
+    "t": "People wore small hammers on a chain. More than a thousand have been found.",
     "k": "documented",
     "s": [
-     "Thor (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Thor"
+     "Small Viking charms do represent Thor’s hammer (Smithsonian Magazine)",
+     "https://www.smithsonianmag.com/smart-news/small-viking-charms-really-do-represent-thors-hammer-180951912/"
     ]
    },
    {
@@ -15448,23 +15419,15 @@ window.LORE={
    {
     "n": "No temple known",
     "w": "",
-    "t": "Nothing shows that he was worshipped. He is known from stories.",
+    "t": "Loki had no worship that we know of. He is known from stories.",
     "k": "conventional",
     "s": [
-     "Loki (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Loki"
+     "Loki (World History Encyclopedia)",
+     "https://www.worldhistory.org/Loki/"
     ]
    }
   ],
   "worship": [
-   {
-    "t": "No prayer or offering to Loki is known from any source.",
-    "k": "conventional",
-    "s": [
-     "Loki (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Loki"
-    ]
-   },
    {
     "t": "A stone from Snaptun held the bellows of a smith’s fire. The face on it has lips with marks of stitches, so it is taken to be Loki.",
     "k": "conventional",
@@ -15822,8 +15785,8 @@ window.LORE={
     "t": "A lead spindle weight from Saltfleetby in England has runes that seem to ask Odin, Heimdall and a third figure for help. The reading is not certain.",
     "k": "theoretical",
     "s": [
-     "Heimdall (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Heimdall"
+     "Saltfleetby spindle whorl (East Midlands Vikings)",
+     "https://emidsvikings.ac.uk/items/saltfleetby-spindle-whorl/"
     ]
    }
   ],
@@ -15992,31 +15955,37 @@ window.LORE={
  "hel": {
   "temples": [
    {
-    "n": "No temple known",
+    "n": "The land of Hel",
     "w": "",
-    "t": "No worship of Hel is known from the sources read here. Her name is also the name of the land of the dead.",
-    "k": "conventional",
+    "t": "Her name is also the name of the land of the dead, down and to the north, behind a high gate.",
+    "k": "documented",
     "s": [
-     "Hel (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Hel_(mythological_being)"
+     [
+      "Hel (Store norske leksikon)",
+      "https://snl.no/Hel_-_i_norr%C3%B8n_mytologi"
+     ],
+     [
+      "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+      "https://www.gutenberg.org/ebooks/18947"
+     ]
     ]
    }
   ],
   "worship": [
    {
-    "t": "Old poets say of a dead king that he has gone to her.",
+    "t": "Old poets say of men killed in battle that they were driven to Hel.",
     "k": "documented",
     "s": [
-     "Hel (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Hel_(mythological_being)"
+     "Snorri Sturluson, Heimskringla",
+     "https://www.gutenberg.org/ebooks/598"
     ]
    },
    {
-    "t": "Some think the word first meant only the grave, and that the woman came later.",
-    "k": "theoretical",
+    "t": "After Norway became Christian her name lived on in helvíti, the word for hell, now a place of punishment. In the old stories it was not that.",
+    "k": "conventional",
     "s": [
-     "Hel (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Hel_(mythological_being)"
+     "Hel (Store norske leksikon)",
+     "https://snl.no/Hel_-_i_norr%C3%B8n_mytologi"
     ]
    }
   ],
@@ -16073,25 +16042,14 @@ window.LORE={
   ]
  },
  "idun": {
-  "temples": [
-   {
-    "n": "No temple known",
-    "w": "",
-    "t": "No temple or place of worship is known for her.",
-    "k": "conventional",
-    "s": [
-     "Iðunn (Wikipedia)",
-     "https://en.wikipedia.org/wiki/I%C3%B0unn"
-    ]
-   }
-  ],
+  "temples": [],
   "worship": [
    {
-    "t": "No worship of Idun is recorded. Buckets of apples lay in the Oseberg ship grave, and some see a link between apples and the dead or the gods.",
-    "k": "theoretical",
+    "t": "She is seldom mentioned, and what we know of her comes from poems and from Snorri. The oldest poem says she keeps the cure for old age. The apples first appear in Snorri.",
+    "k": "documented",
     "s": [
-     "Iðunn (Wikipedia)",
-     "https://en.wikipedia.org/wiki/I%C3%B0unn"
+     "Idunn (World History Encyclopedia)",
+     "https://worldhistory.org/Idunn"
     ]
    }
   ],
@@ -16144,25 +16102,14 @@ window.LORE={
   ]
  },
  "sif": {
-  "temples": [
-   {
-    "n": "No temple known",
-    "w": "",
-    "t": "No temple or place of worship is known for her.",
-    "k": "conventional",
-    "s": [
-     "Sif (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Sif"
-    ]
-   }
-  ],
+  "temples": [],
   "worship": [
    {
-    "t": "Nothing about her worship has come down to us. Some have called her a goddess of the fields, because of her golden hair. Others reject this.",
+    "t": "The old sources show no worship of her. Some have seen ripe grain in her golden hair. Others reject this.",
     "k": "theoretical",
     "s": [
-     "Sif (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Sif"
+     "Sif (World History Encyclopedia)",
+     "https://www.worldhistory.org/Sif/"
     ]
    }
   ],
@@ -16260,8 +16207,8 @@ window.LORE={
     "t": "An old poem speaks of an oath sworn on the ring of Ull.",
     "k": "documented",
     "s": [
-     "Ullr (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Ullr"
+     "The Poetic Edda, translated by H. A. Bellows",
+     "https://www.gutenberg.org/ebooks/73533"
     ]
    }
   ],
@@ -16330,7 +16277,7 @@ window.LORE={
    {
     "n": "The island of Læsø, in Denmark",
     "w": "",
-    "t": "Its old name, Hlésey, means “the island of Hlér”, which is another name of Ægir. No temple is known.",
+    "t": "Its old name, Hlésey, means “the island of Hlér”, which is another name of Ægir.",
     "k": "conventional",
     "s": [
      [
@@ -16338,8 +16285,8 @@ window.LORE={
       "https://www.gutenberg.org/ebooks/73533"
      ],
      [
-      "Ægir (Wikipedia)",
-      "https://en.wikipedia.org/wiki/%C3%86gir"
+      "Snorri Sturluson, Prose Edda, translated by R. B. Anderson",
+      "https://www.gutenberg.org/ebooks/18947"
      ]
     ]
    }
@@ -16351,14 +16298,6 @@ window.LORE={
     "s": [
      "Eyrbyggja saga (Icelandic Saga Database)",
      "https://sagadb.org/eyrbyggja_saga.en"
-    ]
-   },
-   {
-    "t": "No offering to Ægir is known from the sources read here.",
-    "k": "conventional",
-    "s": [
-     "Ægir (Wikipedia)",
-     "https://en.wikipedia.org/wiki/%C3%86gir"
     ]
    }
   ],
@@ -16439,8 +16378,8 @@ window.LORE={
     "t": "In the stave church of Borgund a man carved in runes that the norns had done him both good and evil. By then Norway was Christian.",
     "k": "documented",
     "s": [
-     "Norns (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Norns"
+     "Borgund inscription N 351 (Rundata)",
+     "https://rundata.info/inscription/n-351/"
     ]
    }
   ],

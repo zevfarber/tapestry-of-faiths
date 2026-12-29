@@ -2365,8 +2365,14 @@ window.LORE={
     "t": "2 Kings says that King Manasseh set up an image of Asherah there, that women wove for her, and that Josiah had it removed and burned.",
     "k": "conventional",
     "s": [
-     "Asherah (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Asherah"
+     [
+      "2 Kings 21:7 (Sefaria)",
+      "https://www.sefaria.org/II_Kings.21.7?lang=en"
+     ],
+     [
+      "2 Kings 23:6-7 (Sefaria)",
+      "https://www.sefaria.org/II_Kings.23.6-7?lang=en"
+     ]
     ]
    }
   ],
@@ -2375,8 +2381,14 @@ window.LORE={
     "t": "The Bible speaks of wooden “asherahs” standing beside altars and under green trees, and tells Israel to cut them down. Whether the word means the goddess, her sacred pole or tree, or both, changes from verse to verse.",
     "k": "documented",
     "s": [
-     "Asherah (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Asherah"
+     [
+      "Deuteronomy 16:21 (Sefaria)",
+      "https://www.sefaria.org/Deuteronomy.16.21?lang=en"
+     ],
+     [
+      "Asherah (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Asherah"
+     ]
     ]
    },
    {
@@ -3830,16 +3842,28 @@ window.LORE={
     "t": "On Cyprus she was matched with the Greek Athena.",
     "k": "documented",
     "s": [
-     "Anat (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Anat"
+     [
+      "Walls, Anat (Encyclopedia of Religion)",
+      "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/anat"
+     ],
+     [
+      "Anat (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Anat"
+     ]
     ]
    },
    {
     "t": "In the 5th century BCE, her name still appears in the papyri of the Jewish soldiers at Elephantine in Egypt. What that says about their worship is debated.",
     "k": "theoretical",
     "s": [
-     "Anat (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Anat"
+     [
+      "Walls, Anat (Encyclopedia of Religion)",
+      "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/anat"
+     ],
+     [
+      "Anat (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Anat"
+     ]
     ]
    }
   ],
@@ -3866,8 +3890,14 @@ window.LORE={
     "told": "The Epic of Aqhat, Ugarit",
     "k": "documented",
     "s": [
-     "Anat (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Anat"
+     [
+      "Walls, Anat (Encyclopedia of Religion)",
+      "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/anat"
+     ],
+     [
+      "Anat (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Anat"
+     ]
     ]
    }
   ],
@@ -4019,8 +4049,14 @@ window.LORE={
     "t": "The Bible says that Solomon brought her worship to Jerusalem. How much history lies behind this is debated.",
     "k": "theoretical",
     "s": [
-     "Astarte (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Astarte"
+     [
+      "1 Kings 11:5 (Sefaria)",
+      "https://www.sefaria.org/I_Kings.11.5?lang=en"
+     ],
+     [
+      "Holm, Astarte (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/astarte"
+     ]
     ]
    }
   ],
@@ -4031,6 +4067,10 @@ window.LORE={
     "told": "The Astarte Papyrus, Egypt, reign of Amenhotep II, about 1425 BCE",
     "k": "documented",
     "s": [
+     [
+      "Holm, Astarte (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/astarte"
+     ],
      [
       "Yam (Wikipedia)",
       "https://en.wikipedia.org/wiki/Yam_(god)"
@@ -4047,8 +4087,14 @@ window.LORE={
     "told": "A tablet from Ugarit",
     "k": "documented",
     "s": [
-     "Yarikh (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Yarikh"
+     [
+      "Holm, Astarte (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/astarte"
+     ],
+     [
+      "Yarikh (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Yarikh"
+     ]
     ]
    }
   ],
@@ -4152,8 +4198,8 @@ window.LORE={
     "told": "Philo of Byblos, kept in the work of Eusebius",
     "k": "documented",
     "s": [
-     "Mot (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Mot_(god)"
+     "Eusebius, Preparation for the Gospel 1.10, quoting Philo of Byblos",
+     "https://www.tertullian.org/fathers/eusebius_pe_01_book1.htm"
     ]
    }
   ],
@@ -4224,8 +4270,14 @@ window.LORE={
     "told": "Psalm 74:13",
     "k": "documented",
     "s": [
-     "Yam (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Yam_(god)"
+     [
+      "Psalm 74:13 (Sefaria)",
+      "https://www.sefaria.org/Psalms.74.13?lang=en"
+     ],
+     [
+      "Yam (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Yam_(god)"
+     ]
     ]
    }
   ],
@@ -4532,8 +4584,14 @@ window.LORE={
     "told": "Habakkuk 3:5; how far a god is still meant is debated",
     "k": "theoretical",
     "s": [
-     "Resheph (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Resheph"
+     [
+      "Habakkuk 3:5 (Sefaria)",
+      "https://www.sefaria.org/Habakkuk.3.5?lang=en"
+     ],
+     [
+      "Resheph (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Resheph"
+     ]
     ]
    }
   ],
@@ -4860,6 +4918,10 @@ window.LORE={
     "k": "conventional",
     "s": [
      [
+      "Bonnet, Melqart (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/melqart"
+     ],
+     [
       "Melqart (Wikipedia)",
       "https://en.wikipedia.org/wiki/Melqart"
      ],
@@ -4873,8 +4935,14 @@ window.LORE={
     "t": "Carthage sent a tenth of its public income to his temple in Tyre every year.",
     "k": "documented",
     "s": [
-     "Melqart (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Melqart"
+     [
+      "Bonnet, Melqart (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/melqart"
+     ],
+     [
+      "Melqart (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Melqart"
+     ]
     ]
    }
   ],
@@ -4885,8 +4953,8 @@ window.LORE={
     "told": "Eudoxus of Cnidus, 4th century BCE, a Greek telling",
     "k": "documented",
     "s": [
-     "Melqart (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Melqart"
+     "Athenaeus 9.392, quoting Eudoxus (LacusCurtius)",
+     "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Athenaeus/9C*.html"
     ]
    },
    {
@@ -6210,8 +6278,8 @@ window.LORE={
     "told": "The Bentresh stela, Louvre. Set in the 13th century BCE but written much later, between about 525 and 300 BCE",
     "k": "documented",
     "s": [
-     "Bentresh stela (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Bentresh_stela"
+     "The Bentresh stela, translation (Attalus)",
+     "https://www.attalus.org/egypt/bentresh_stela.html"
     ]
    }
   ],
@@ -8132,8 +8200,8 @@ window.LORE={
     "t": "The Bible tells of women weeping for Tammuz at the north gate of the Temple in Jerusalem.",
     "k": "documented",
     "s": [
-     "Dumuzid (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Dumuzid"
+     "Ezekiel 8:14 (Sefaria)",
+     "https://www.sefaria.org/Ezekiel.8.14?lang=en"
     ]
    },
    {
@@ -8346,8 +8414,8 @@ window.LORE={
     "t": "The Bible remembers that when people from Kutha were settled in Samaria, they made an image of Nergal there.",
     "k": "documented",
     "s": [
-     "Nergal (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Nergal"
+     "2 Kings 17:30 (Sefaria)",
+     "https://www.sefaria.org/II_Kings.17.30?lang=en"
     ]
    },
    {
@@ -8836,8 +8904,8 @@ window.LORE={
     "t": "Ningirsu came to Gudea in a dream, a giant with wings and a crown, and asked for a temple. The goddess Nanshe explained the dream, and Gudea had the whole story written on two great clay cylinders.",
     "k": "documented",
     "s": [
-     "Gudea cylinders (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Gudea_cylinders"
+     "The cylinders of Gudea, translation (Oxford ETCSL)",
+     "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.2.1.7"
     ]
    },
    {
@@ -9102,8 +9170,8 @@ window.LORE={
     "told": "The cylinders of Gudea, about 2125 BCE",
     "k": "documented",
     "s": [
-     "Gudea cylinders (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Gudea_cylinders"
+     "The cylinders of Gudea, translation (Oxford ETCSL)",
+     "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.2.1.7"
     ]
    }
   ],

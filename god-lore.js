@@ -6,13 +6,40 @@ window.LORE={
  "ra": {
   "temples": [
    {
+    "n": "Heliopolis (Iunu), near Cairo",
+    "w": "Old Kingdom to the Late Period",
+    "t": "The great centre of the sun god. Almost all of it is gone; the obelisk of Senusret I, about 1950 BCE, still stands where it was raised.",
+    "k": "documented",
+    "s": [
+     [
+      "Heliopolis excavations (Harvard, White Levy Program)",
+      "https://whitelevy.fas.harvard.edu/heliopolis-excavations-italian-archaeological-mission-1903-1906"
+     ],
+     [
+      "Obelisk of Senusret I (World History Encyclopedia)",
+      "https://www.worldhistory.org/image/6010/obelisk-of-senusret-i-heliopolis/"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/ra-5.jpg",
+      "cap": "The obelisk of Senusret I, still standing at Heliopolis",
+      "date": "about 1950 BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:CairoObeliskSesostris1.jpg",
+      "by": "Roland Unger, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   },
+   {
     "n": "Sun temples at Abusir and Abu Gorab",
     "w": "about 2490 to 2400 BCE",
     "t": "Kings of the Fifth Dynasty built Ra temples of a special kind, open to the sky, with a great altar and an obelisk-like tower. Six or seven are known by name and only two have been securely identified on the ground, those of Userkaf and Niuserre.",
     "k": "documented",
     "s": [
-     "Egyptian sun temple (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Egyptian_sun_temple"
+     "Sun temple (Global Egyptian Museum)",
+     "https://globalegyptianmuseum.org/glossary.aspx?id=363"
     ],
     "img": [
      {
@@ -46,6 +73,16 @@ window.LORE={
   ],
   "myths": [
    {
+    "n": "The night journey",
+    "t": "Each night Ra sails in his boat through the twelve hours of the underworld. In the seventh hour the serpent Apophis swallows the water to strand the boat. Isis and Seth hold him with magic, other gods bind him, and at dawn Ra is born again.",
+    "told": "The Amduat, in royal tombs from about 1500 BCE",
+    "k": "documented",
+    "s": [
+     "The seventh hour of the Amduat, papyrus (Royal Collection Trust)",
+     "https://www.rct.uk/collection/1145260/section-of-the-papyrus-belonging-to-nesmin-with-the-seventh-hour-of-the-amduat"
+    ]
+   },
+   {
     "n": "The destruction of mankind",
     "t": "When people rebel against the ageing Ra, he sends Hathor against them, then takes pity. Beer is dyed red to look like blood; she drinks it, grows drunk and is appeased. Ra withdraws to the sky on the back of the heavenly cow.",
     "told": "The Book of the Heavenly Cow, first found on a shrine of Tutankhamun, about 1325 BCE",
@@ -61,8 +98,8 @@ window.LORE={
     "told": "A healing spell on papyrus, New Kingdom",
     "k": "documented",
     "s": [
-     "Isis (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Isis"
+     "Isis and the secret name of Ra, translation (UCL Digital Egypt)",
+     "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/isisandra.html"
     ]
    }
   ],
@@ -115,6 +152,37 @@ window.LORE={
  "osiris": {
   "temples": [
    {
+    "n": "Abydos",
+    "w": "Middle Kingdom onward; the standing temple of Seti I, about 1290 BCE",
+    "t": "His chief holy city. An old royal tomb of the First Dynasty was honoured there as his own. Seti I’s temple has seven chapels, among them those of Osiris, Isis and Horus. Behind it lies the Osireion, a mostly underground hall that recalls a royal tomb.",
+    "k": "documented",
+    "s": [
+     [
+      "Abydos (Brown University)",
+      "https://sites.brown.edu/archaeology/?p=626"
+     ],
+     [
+      "The Temple of King Sethos I at Abydos (University of Chicago)",
+      "https://isac.uchicago.edu/publications/temple-king-sethos-i-abydos-volume-i-chapels-osiris-isis-and-horus"
+     ],
+     [
+      "Osireion (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Osireion"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/osiris-5.jpg",
+      "cap": "The temple of Seti I at Abydos",
+      "date": "about 1290 BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:AbydosFacade.jpg",
+      "by": "Roland Unger, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   },
+   {
     "n": "The roof chapels at Dendera",
     "w": "first century BCE to early Roman period",
     "t": "Rooms on the roof of Hathor’s temple where the yearly Osiris rites were performed, with the instructions written on the walls.",
@@ -138,8 +206,8 @@ window.LORE={
     "t": "At Abydos a public procession acted out part of his story. An official named Ikhernofret describes taking part under Senusret III, in the 19th century BCE.",
     "k": "documented",
     "s": [
-     "Osiris myth (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Osiris_myth"
+     "Stela of Ikhernofret, translation (University of St Andrews)",
+     "https://sites.cs.st-andrews.ac.uk/people/mn31/egyptian/texts/corpus/pdf/IkhernofretStela.pdf"
     ]
    },
    {
@@ -158,8 +226,14 @@ window.LORE={
     "told": "Alluded to in the Pyramid Texts, about 2350 BCE. No early Egyptian text tells it from start to finish; the fullest version is Greek, by Plutarch, early 2nd century CE",
     "k": "documented",
     "s": [
-     "Osiris myth (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Osiris_myth"
+     [
+      "Plutarch, Isis and Osiris, translation (University of Chicago)",
+      "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/a.html"
+     ],
+     [
+      "Osiris myth (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Osiris_myth"
+     ]
     ]
    },
    {
@@ -168,8 +242,24 @@ window.LORE={
     "told": "Developed by the end of the New Kingdom; Plutarch gives a full account",
     "k": "documented",
     "s": [
-     "Osiris myth (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Osiris_myth"
+     [
+      "Plutarch, Isis and Osiris, translation (University of Chicago)",
+      "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/a.html"
+     ],
+     [
+      "Osiris myth (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Osiris_myth"
+     ]
+    ]
+   },
+   {
+    "n": "The weighing of the heart",
+    "t": "The dead come before Osiris, and the heart is weighed against Maat, truth. Those who pass may join him.",
+    "told": "Book of the Dead, spell 125, New Kingdom onward",
+    "k": "documented",
+    "s": [
+     "Funerary papyrus of Tiye (Metropolitan Museum)",
+     "https://www.metmuseum.org/art/collection/search/551142"
     ]
    }
   ],
@@ -252,11 +342,11 @@ window.LORE={
    {
     "n": "Philae, near Aswan",
     "w": "begun in the 4th century BCE, enlarged by the Ptolemies and Rome",
-    "t": "Her most famous temple and one of the last in Egypt to stay open. The last dated hieroglyphs were carved here in 394 CE and the last demotic in 452. Procopius says Justinian closed it in the 6th century. It was moved to a nearby island in the 1970s, above the waters of the Aswan dams.",
+    "t": "Her most famous temple and one of the last in Egypt to stay open. The last dated hieroglyphs in Egypt were carved here in 394 CE, and an agreement of 451 or 452 still let worshippers come to her image. Justinian had the temple closed between 535 and 537, though regular worship had probably ended by then. Between 1972 and 1980 it was moved to a higher island, out of reach of the Aswan dams.",
     "k": "documented",
     "s": [
-     "Decline of ancient Egyptian religion (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Decline_of_ancient_Egyptian_religion"
+     "Philae (UCLA Encyclopedia of Egyptology)",
+     "https://journalpub.escholarship.org/nelc_uee/article/4488/galley/2644/download"
     ],
     "img": [
      {
@@ -286,8 +376,14 @@ window.LORE={
     "t": "Her worship travelled with traders to Delos, Pompeii, Rome and far beyond. The temple at Pompeii was rebuilt after the earthquake of 62 CE and buried by Vesuvius in 79.",
     "k": "documented",
     "s": [
-     "Isis (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Isis"
+     [
+      "The Temple of Isis in Pompeii (World History Encyclopedia)",
+      "https://www.worldhistory.org/image/11295/the-temple-of-isis-in-pompeii/"
+     ],
+     [
+      "Isis (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Isis"
+     ]
     ],
     "img": [
      {
@@ -303,27 +399,35 @@ window.LORE={
   ],
   "worship": [
    {
-    "t": "Each day priests dressed her image and set food before it. In Roman temples the statue was dressed at morning and water was poured out.",
+    "t": "In Egypt priests dressed her image and set food before it each day, as they did for other gods.",
     "k": "documented",
     "s": [
-     "Isis (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Isis"
+     "Daily offering ritual (UCL Digital Egypt)",
+     "https://www.ucl.ac.uk/museums-static/digitalegypt/religion/dailycult.html"
     ]
    },
    {
-    "t": "In March a procession carried a ship to the water to open the sailing season, the Navigium Isidis.",
+    "t": "In Apuleius’ account of a temple in the Roman world, the doors open at morning and a priest goes round the altars pouring spring water.",
     "k": "documented",
     "s": [
-     "Isis (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Isis"
+     "Apuleius, The Golden Ass, book 11, translation",
+     "https://poetryintranslation.com/PITBR/Latin/TheGoldenAssXI.php"
+    ]
+   },
+   {
+    "t": "In early spring a procession carried a ship to the sea to open the sailing season, the Navigium Isidis.",
+    "k": "documented",
+    "s": [
+     "Apuleius, The Golden Ass, book 11, translation",
+     "https://poetryintranslation.com/PITBR/Latin/TheGoldenAssXI.php"
     ]
    },
    {
     "t": "Some worshippers were initiated in night-time mysteries. The only detailed account is in a novel, Apuleius’ Golden Ass, 2nd century CE.",
     "k": "documented",
     "s": [
-     "Isis (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Isis"
+     "Apuleius, The Golden Ass, book 11, translation",
+     "https://poetryintranslation.com/PITBR/Latin/TheGoldenAssXI.php"
     ]
    }
   ],
@@ -334,18 +438,24 @@ window.LORE={
     "told": "Pyramid Texts onward; fullest in Plutarch, early 2nd century CE",
     "k": "documented",
     "s": [
-     "Osiris myth (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Osiris_myth"
+     [
+      "Plutarch, Isis and Osiris, translation (University of Chicago)",
+      "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/Isis_and_Osiris*/a.html"
+     ],
+     [
+      "Osiris myth (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Osiris_myth"
+     ]
     ]
    },
    {
     "n": "The child in the marshes",
-    "t": "She hides the infant Horus in the papyrus thickets of the Delta and heals him of poison. Healers called on this story for sick children.",
+    "t": "She hides the infant Horus in the marshes. When he falls ill there she cries for help, and Thoth is sent from the boat of the sun to heal him. Healers called on this story for the sick.",
     "told": "Healing spells and stelae, especially of the first millennium BCE",
     "k": "documented",
     "s": [
-     "Osiris myth (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Osiris_myth"
+     "Magical stela (Metropolitan Museum)",
+     "https://www.metmuseum.org/art/collection/search/546037"
     ]
    },
    {
@@ -354,8 +464,8 @@ window.LORE={
     "told": "A healing spell on papyrus, New Kingdom",
     "k": "documented",
     "s": [
-     "Isis (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Isis"
+     "Isis and the secret name of Ra, translation (UCL Digital Egypt)",
+     "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/isisandra.html"
     ]
    }
   ],
@@ -415,8 +525,14 @@ window.LORE={
     "t": "The best preserved large temple in Egypt. Its walls hold the building’s own history, the rites performed there, and the drama of Horus’ victory over Seth.",
     "k": "documented",
     "s": [
-     "Temple of Edfu (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Temple_of_Edfu"
+     [
+      "Edfu (University of Memphis)",
+      "https://www.memphis.edu/egypt/resources/colortour/edfu.php"
+     ],
+     [
+      "Temple of Edfu (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Temple_of_Edfu"
+     ]
     ],
     "img": [
      {
@@ -438,6 +554,16 @@ window.LORE={
       "lu": "https://creativecommons.org/licenses/by/3.0"
      }
     ]
+   },
+   {
+    "n": "Hierakonpolis (Nekhen)",
+    "w": "before 3000 BCE",
+    "t": "A very early centre of the falcon god of kingship, where the Narmer Palette was found.",
+    "k": "documented",
+    "s": [
+     "Palette of King Narmer (Smarthistory)",
+     "https://smarthistory.org/?p=1068"
+    ]
    }
   ],
   "worship": [
@@ -456,6 +582,14 @@ window.LORE={
      "Coppens, Temple Festivals (UCLA Encyclopedia of Egyptology)",
      "https://escholarship.org/content/qt4cd7q9mn/qt4cd7q9mn.pdf"
     ]
+   },
+   {
+    "t": "Water was poured over stelae of Horus the child, carved with spells and images. The sick, above all those stung or bitten, drank it or recited the words.",
+    "k": "documented",
+    "s": [
+     "Magical stela (Metropolitan Museum)",
+     "https://www.metmuseum.org/art/collection/search/546037"
+    ]
    }
   ],
   "myths": [
@@ -467,6 +601,16 @@ window.LORE={
     "s": [
      "The Contendings of Horus and Seth (Wikipedia)",
      "https://en.wikipedia.org/wiki/The_Contendings_of_Horus_and_Seth"
+    ]
+   },
+   {
+    "n": "The wounded eye",
+    "t": "Seth injures or steals the eye of Horus, and Thoth makes it whole. The restored eye, the wedjat, “the one that is sound”, became a sign of healing and protection for the living and the dead.",
+    "told": "Known from religious texts and from countless amulets",
+    "k": "documented",
+    "s": [
+     "Wedjat eye amulet (Metropolitan Museum)",
+     "https://www.metmuseum.org/art/collection/search/550997"
     ]
    },
    {
@@ -552,9 +696,77 @@ window.LORE={
       "lu": "https://creativecommons.org/licenses/by/4.0"
      }
     ]
+   },
+   {
+    "n": "Deir el-Bahari, western Thebes",
+    "w": "15th century BCE",
+    "t": "Hatshepsut’s temple has a large sanctuary of Hathor, who was already honoured in the area. Small copper plaques of her as a cow with the sun between her horns were found in its debris, probably gifts to her.",
+    "k": "documented",
+    "s": [
+     [
+      "Cow plaque from the Hathor shrine (Metropolitan Museum)",
+      "https://www.metmuseum.org/art/collection/search/547587"
+     ],
+     [
+      "The temple of Hatshepsut (Metropolitan Museum)",
+      "https://www.metmuseum.org/ja/essays/2012-139-hatshepsut-model"
+     ]
+    ]
+   },
+   {
+    "n": "Serabit el-Khadim and Timna",
+    "w": "second millennium BCE",
+    "t": "Shrines beside the mines. In Sinai she was honoured as Lady of Turquoise. The shrine at Timna, in the southern desert, dates to the 13th and 12th centuries BCE, and both Egyptian and local objects were found in it.",
+    "k": "documented",
+    "s": [
+     [
+      "The temple of Hathor at Serabit el-Khadim (Ancient Egypt Magazine)",
+      "https://the-past.com/review/travel/the-temple-of-hathor-at-serabit-el-khadim/"
+     ],
+     [
+      "Nehushtan Pavilion (Eretz Israel Museum)",
+      "https://www.eretzmuseum.org.il/en/nehushtan-pavilion/"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/hathor-7.jpg",
+      "cap": "The small shrine of Hathor under the cliffs at Timna",
+      "date": "13th to 12th century BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Hathor_in_Timna_Park_in_summer_2011_(1).JPG",
+      "by": "Chmee2, Wikimedia Commons",
+      "lic": "CC BY 3.0",
+      "lu": "https://creativecommons.org/licenses/by/3.0"
+     }
+    ]
    }
   ],
-  "worship": [],
+  "worship": [
+   {
+    "t": "She was honoured with music, dance and drinking. The best known instrument of her worship was the sistrum, a rattle.",
+    "k": "documented",
+    "s": [
+     "Who was Hathor? (Getty)",
+     "https://www.getty.edu/news/who-was-hathor-egyptian-goddess-ancient-nubia/"
+    ]
+   },
+   {
+    "t": "At the New Year her image was carried up to the roof of Dendera, to be touched by the rays of the sun. The small roof kiosk used for the rite still stands.",
+    "k": "documented",
+    "s": [
+     "Richter, The Theology of Hathor of Dendera (UC Berkeley, 2012)",
+     "https://escholarship.org/content/qt8np4d4hf/qt8np4d4hf.pdf"
+    ]
+   },
+   {
+    "t": "Women and men left small gifts at her shrines: figures of women and children, model rattles, painted cloths. Her ties with love and birth may explain why so many came to her.",
+    "k": "conventional",
+    "s": [
+     "Pinch and Waraksa, Votive Practices (UCLA Encyclopedia of Egyptology)",
+     "https://escholarship.org/content/qt7kp4n7rk/qt7kp4n7rk.pdf"
+    ]
+   }
+  ],
   "myths": [
    {
     "n": "The Eye of Ra",
@@ -564,6 +776,26 @@ window.LORE={
     "s": [
      "Guilhou, Myth of the Heavenly Cow (UCLA Encyclopedia of Egyptology)",
      "https://escholarship.org/content/qt2vh551hn/qt2vh551hn.pdf"
+    ]
+   },
+   {
+    "n": "The distant goddess",
+    "t": "The Eye of Ra goes off in anger to Nubia, and Shu and Thoth bring her home. Her return was kept as a festival of song, dance and drink.",
+    "told": "Temples of the Ptolemaic and Roman periods",
+    "k": "documented",
+    "s": [
+     "Richter, The Theology of Hathor of Dendera (UC Berkeley, 2012)",
+     "https://escholarship.org/content/qt8np4d4hf/qt8np4d4hf.pdf"
+    ]
+   },
+   {
+    "n": "The lady of the west",
+    "t": "As a cow she comes out of the western mountain at Thebes, where the tombs are. The west is the land of the dead, and she is its patroness.",
+    "told": "Pictures in the Book of the Dead, such as Ani’s, 13th century BCE",
+    "k": "documented",
+    "s": [
+     "Vignette of Hathor and Opet (British Museum EA91055)",
+     "https://www.britishmuseum.org/collection/object/Y_EA91055"
     ]
    }
   ],
@@ -640,8 +872,14 @@ window.LORE={
     "t": "The largest temple precinct in Egypt, built and rebuilt by almost every great king for some two thousand years. The great columned hall was begun by Seti I and finished by Ramesses II.",
     "k": "documented",
     "s": [
-     "Precinct of Amun-Re (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Precinct_of_Amun-Re"
+     [
+      "Hypostyle Hall (Digital Karnak, UC Santa Cruz)",
+      "https://digitalkarnak.ucsc.edu/hypostyle-hall"
+     ],
+     [
+      "Precinct of Amun-Re (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Precinct_of_Amun-Re"
+     ]
     ],
     "img": [
      {
@@ -683,6 +921,32 @@ window.LORE={
       "lic": "Public domain"
      }
     ]
+   },
+   {
+    "n": "Siwa oasis",
+    "w": "6th century BCE onward",
+    "t": "An oracle in the desert, known across the Greek world. King Amasis (570 to 526 BCE) built the first shrine, and Nectanebo II a second in the 4th century. Alexander the Great went to consult it in 331 BCE.",
+    "k": "documented",
+    "s": [
+     [
+      "Ammon, Siwa (Livius)",
+      "https://www.livius.org/place/ammon-siwa/"
+     ],
+     [
+      "Ammon, the deity (Livius)",
+      "https://www.livius.org/place/ammon-siwa/ammon-deity/"
+     ]
+    ]
+   },
+   {
+    "n": "Jebel Barkal, Nubia",
+    "w": "from the 15th century BCE",
+    "t": "Honoured as a home of Amun by Egyptians and then by the kings of Kush.",
+    "k": "documented",
+    "s": [
+     "Kendall, Jebel Barkal and Ancient Napata (University of Michigan)",
+     "https://sites.lsa.umich.edu/jbap/wp-content/uploads/sites/934/2021/08/1-Jebel-Barkal-and-Ancient-Napata.pdf"
+    ]
    }
   ],
   "worship": [
@@ -701,9 +965,60 @@ window.LORE={
      "Darnell, Opet Festival (UCLA Encyclopedia of Egyptology)",
      "https://escholarship.org/content/qt4739r3fr/qt4739r3fr.pdf"
     ]
+   },
+   {
+    "t": "When his boat-shrine was carried out on the shoulders of priests, its movements were read as his will. Hatshepsut said that he chose her as ruler during such a procession.",
+    "k": "documented",
+    "s": [
+     "Stadler, Procession (UCLA Encyclopedia of Egyptology)",
+     "https://escholarship.org/content/qt679146w5/qt679146w5.pdf"
+    ]
    }
   ],
-  "myths": [],
+  "myths": [
+   {
+    "n": "The hidden one",
+    "t": "Amun comes before all the other gods, and even they do not know his true form.",
+    "told": "Hymns to Amun on a papyrus in Leiden, about 1213 BCE",
+    "k": "documented",
+    "s": [
+     "Hymns to Amun, Papyrus Leiden I 350, translation (sofiatopia.org)",
+     "https://maat.sofiatopia.org/amun.htm"
+    ]
+   },
+   {
+    "n": "The birth of the king",
+    "t": "Amun comes to the queen in the likeness of her husband, and she bears the ruler.",
+    "told": "Temple scenes of Hatshepsut at Deir el-Bahari, about 1470 BCE",
+    "k": "documented",
+    "s": [
+     [
+      "Queen Ahmose led to the birth chamber (Metropolitan Museum)",
+      "https://www.metmuseum.org/art/collection/search/566763"
+     ],
+     [
+      "Hatshepsut’s birth and coronation (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Depiction_of_Hatshepsut%27s_birth_and_coronation"
+     ]
+    ]
+   },
+   {
+    "n": "One of the eight",
+    "t": "In the tradition of Hermopolis, Amun and Amaunet are one of four pairs who were there before the world began.",
+    "told": "The group is first surely mentioned in an inscription of Hatshepsut, 15th century BCE. Its members vary from text to text",
+    "k": "conventional",
+    "s": [
+     [
+      "Ogdoad (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Ogdoad_(Egyptian)"
+     ],
+     [
+      "Hymns to Amun, Papyrus Leiden I 350, translation (sofiatopia.org)",
+      "https://maat.sofiatopia.org/amun.htm"
+     ]
+    ]
+   }
+  ],
   "img": [
    {
     "src": "gods-img/amun-1.jpg",
@@ -890,8 +1205,14 @@ window.LORE={
     "t": "Temple was built over temple on one spot for some two thousand years. The later ones are Enki’s “house of the deep”. Whether the first small shrines were already his is not known, since there was no writing yet.",
     "k": "theoretical",
     "s": [
-     "Eridu (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Eridu"
+     [
+      "Eridu (National Geographic)",
+      "https://www.nationalgeographic.com/history/article/eridu-sumer-ancient-city-discovery"
+     ],
+     [
+      "Eridu (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Eridu"
+     ]
     ]
    },
    {
@@ -900,8 +1221,14 @@ window.LORE={
     "t": "A stepped tower raised over the old temples by the kings of Ur and never finished. It is now a low mound in the desert.",
     "k": "documented",
     "s": [
-     "Eridu (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Eridu"
+     [
+      "Eridu (National Geographic)",
+      "https://www.nationalgeographic.com/history/article/eridu-sumer-ancient-city-discovery"
+     ],
+     [
+      "Eridu (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Eridu"
+     ]
     ],
     "img": [
      {
@@ -1020,6 +1347,42 @@ window.LORE={
  "inanna": {
   "temples": [
    {
+    "n": "The Eanna, Uruk",
+    "w": "from the 4th millennium BCE",
+    "t": "“House of Heaven”, her great precinct, already a place of worship for nearly two thousand years when the Kassite kings renewed it. One of them, Karaindash, built her a temple about 1413 BCE with gods and goddesses pouring water moulded in its brick walls.",
+    "k": "documented",
+    "s": [
+     [
+      "Kassite stele from the Eanna (Metropolitan Museum)",
+      "https://www.metmuseum.org/art/collection/search/325092"
+     ],
+     [
+      "Façade of Inanna’s temple at Uruk (World History Encyclopedia)",
+      "https://www.worldhistory.org/image/2958/facade-of-inannas-temple-at-uruk"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/inanna-6.jpg",
+      "cap": "Gods pouring water, from the temple Karaindash built her at Uruk. Berlin",
+      "date": "about 1415 BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Part_of_front_of_Inanna_temple_of_Kara_Indasch_from_Uruk_Vorderasiatisches_Museum_Berlin.jpg",
+      "by": "Picture taken by Marcus Cyron, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+     },
+     {
+      "src": "gods-img/inanna-7.jpg",
+      "cap": "Ruins at Uruk (Warka), Iraq",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Uruk_Ziggurat_(30744982822).jpg",
+      "by": "David Stanley from Nanaimo, Canada, Wikimedia Commons",
+      "lic": "CC BY 2.0",
+      "lu": "https://creativecommons.org/licenses/by/2.0"
+     }
+    ]
+   },
+   {
     "n": "Nineveh and Arbela",
     "w": "second and first millennium BCE",
     "t": "As Ishtar, warrior and giver of oracles, she was honoured in Assyria under the names of these two cities.",
@@ -1074,6 +1437,14 @@ window.LORE={
     "s": [
      "Inana (Oracc, Ancient Mesopotamian Gods and Goddesses)",
      "https://oracc.museum.upenn.edu/amgg/Listofdeities/InanaIshtar/index.html"
+    ]
+   },
+   {
+    "t": "As Ishtar of Arbela she spoke to the Assyrian kings Esarhaddon and Ashurbanipal, 7th century BCE, through prophets. Several of them were women whose names are recorded.",
+    "k": "documented",
+    "s": [
+     "De Jong, Isaiah among the Ancient Near Eastern Prophets (Leiden University)",
+     "https://scholarlypublications.universiteitleiden.nl/access/item%3A2928948/view"
     ]
    }
   ],
@@ -1186,8 +1557,14 @@ window.LORE={
     "t": "The ziggurat was begun by Ur-Namma and finished by his son Shulgi, and rebuilt by Nabonidus in the 6th century BCE. The lowest stage was restored in the 1980s. How high it once stood is a guess.",
     "k": "documented",
     "s": [
-     "Ziggurat of Ur (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Ziggurat_of_Ur"
+     [
+      "Nanna (Oracc, Ancient Mesopotamian Gods and Goddesses)",
+      "https://oracc.museum.upenn.edu/amgg/listofdeities/nannasuen/"
+     ],
+     [
+      "Ziggurat of Ur (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Ziggurat_of_Ur"
+     ]
     ],
     "img": [
      {
@@ -1332,6 +1709,16 @@ window.LORE={
       "by": "Metropolitan Museum of Art, 85.15",
       "lic": "CC0"
      }
+    ]
+   },
+   {
+    "n": "The Ebabbar, Larsa",
+    "w": "rebuilt in the 6th century BCE",
+    "t": "His southern temple, with the same name, shared with his wife Aya. Nebuchadnezzar II rebuilt it and left an inscription that says so.",
+    "k": "documented",
+    "s": [
+     "Inscription of Nebuchadnezzar II for the Ebabbar at Larsa (Oracc)",
+     "https://oracc.museum.upenn.edu/ribo/babylon7/Q005490"
     ]
    }
   ],
@@ -1486,6 +1873,20 @@ window.LORE={
     "s": [
      "Mirelman, Ritual Humiliation of the King (ASOR)",
      "https://anetoday.org/mirelamn-ritual-humiliation-king/"
+    ]
+   },
+   {
+    "t": "The king “took the hand of Bel” to lead him out in procession. While King Nabonidus stayed in Arabia, a Babylonian chronicle repeats year after year that Bel did not come out and the festival did not take place.",
+    "k": "documented",
+    "s": [
+     [
+      "Akitu (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/akitu"
+     ],
+     [
+      "The Nabonidus Chronicle, translation (Livius)",
+      "https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-7-nabonidus-chronicle/"
+     ]
     ]
    }
   ],
@@ -1669,6 +2070,16 @@ window.LORE={
      "Spar, The Gods and Goddesses of Canaan (Metropolitan Museum)",
      "https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan"
     ]
+   },
+   {
+    "n": "The house of El-berith, Shechem",
+    "w": "Iron Age I, by the Bible’s account",
+    "t": "Judges 9:46 names a temple of El-berith, “El of the covenant”. It has been linked with the great fortress-temple found there. Its excavators dated that building to about 1650 to 1550 BCE, which would be too early; others date it later.",
+    "k": "theoretical",
+    "s": [
+     "Stager, The Shechem Temple",
+     "https://cojs.org/the-shechem-temple/"
+    ]
    }
   ],
   "worship": [
@@ -1696,8 +2107,30 @@ window.LORE={
     "told": "The Baal Cycle, Ugarit, 14th to 13th century BCE",
     "k": "documented",
     "s": [
-     "Baal Cycle (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Baal_Cycle"
+     [
+      "Spar, The Gods and Goddesses of Canaan (Metropolitan Museum)",
+      "https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan"
+     ],
+     [
+      "Baal Cycle (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Baal_Cycle"
+     ]
+    ]
+   },
+   {
+    "n": "King Kirta",
+    "t": "El comes in a dream to a king who has lost his family and tells him how to win a wife. When Kirta falls ill and no other god will act, El makes a healer from clay.",
+    "told": "The Kirta epic, Ugarit, KTU 1.14 to 1.16",
+    "k": "documented",
+    "s": [
+     [
+      "Canaanite Religion: An Overview (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/canaanite-religion-overview"
+     ],
+     [
+      "Shatiqatu (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Shatiqatu"
+     ]
     ]
    },
    {
@@ -1706,8 +2139,8 @@ window.LORE={
     "told": "A ritual text from Ugarit, KTU 1.23",
     "k": "documented",
     "s": [
-     "El (Wikipedia)",
-     "https://en.wikipedia.org/wiki/El_(deity)"
+     "Canaanite Religion: An Overview (Encyclopedia of Religion)",
+     "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/canaanite-religion-overview"
     ]
    }
   ],
@@ -1811,8 +2244,14 @@ window.LORE={
     "told": "The Baal Cycle, tablets 1 and 2, Ugarit, 14th to 13th century BCE",
     "k": "documented",
     "s": [
-     "Baal Cycle (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Baal_Cycle"
+     [
+      "Spar, The Gods and Goddesses of Canaan (Metropolitan Museum)",
+      "https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan"
+     ],
+     [
+      "Baal Cycle (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Baal_Cycle"
+     ]
     ]
    },
    {
@@ -1821,8 +2260,14 @@ window.LORE={
     "told": "The Baal Cycle, tablets 3 and 4",
     "k": "documented",
     "s": [
-     "Baal Cycle (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Baal_Cycle"
+     [
+      "Spar, The Gods and Goddesses of Canaan (Metropolitan Museum)",
+      "https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan"
+     ],
+     [
+      "Baal Cycle (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Baal_Cycle"
+     ]
     ]
    },
    {
@@ -1831,8 +2276,14 @@ window.LORE={
     "told": "The Baal Cycle, tablets 5 and 6",
     "k": "documented",
     "s": [
-     "Baal Cycle (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Baal_Cycle"
+     [
+      "Canaanite Religion: An Overview (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/canaanite-religion-overview"
+     ],
+     [
+      "Spar, The Gods and Goddesses of Canaan (Metropolitan Museum)",
+      "https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan"
+     ]
     ]
    }
   ],
@@ -1929,11 +2380,11 @@ window.LORE={
     ]
    },
    {
-    "t": "Hundreds of clay pillar figurines of women have been found in Judah, 8th to 7th century BCE. Many scholars connect them with Asherah; others see protective or votive figures with no name attached.",
+    "t": "Hundreds of clay pillar figurines of women have been found in Judah, late 8th to early 6th century BCE. Many scholars connect them with Asherah; others see protective or votive figures with no name attached.",
     "k": "theoretical",
     "s": [
-     "Asherah (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Asherah"
+     "Judean Pillar Figurines (World History Encyclopedia)",
+     "https://www.worldhistory.org/Judean_Pillar_Figurines"
     ]
    }
   ],
@@ -1944,8 +2395,14 @@ window.LORE={
     "told": "The Baal Cycle, tablet 4, Ugarit",
     "k": "documented",
     "s": [
-     "Baal Cycle (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Baal_Cycle"
+     [
+      "Spar, The Gods and Goddesses of Canaan (Metropolitan Museum)",
+      "https://www.metmuseum.org/essays/the-gods-and-goddesses-of-canaan"
+     ],
+     [
+      "Baal Cycle (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Baal_Cycle"
+     ]
     ]
    },
    {
@@ -1964,8 +2421,14 @@ window.LORE={
     "told": "Kuntillet Ajrud and Khirbet el-Qom inscriptions, about 800 BCE",
     "k": "theoretical",
     "s": [
-     "Kuntillet Ajrud inscriptions (Wikipedia)",
-     "https://en.wikipedia.org/wiki/Kuntillet_Ajrud_inscriptions"
+     [
+      "Yahweh and His Asherah: The Debate Continues (Biblical Archaeology Society)",
+      "https://library.biblicalarchaeology.org/sidebar/yahweh-and-his-asherah-the-debate-continues"
+     ],
+     [
+      "Kuntillet Ajrud inscriptions (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Kuntillet_Ajrud_inscriptions"
+     ]
     ]
    }
   ],

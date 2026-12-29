@@ -93,6 +93,7 @@ section.blk{padding:0 clamp(14px,3vw,36px) 22px}
 .tr .e{position:absolute;white-space:nowrap;font-family:var(--text);font-style:italic;font-size:12.5px;color:var(--plate-ink-3);pointer-events:none}
 .tr.r0 .e{top:21px}.tr.r1 .e{top:14px}
 .tr .x{position:absolute;width:2px;background:var(--plate-ink-2)}
+.tr.r0 .b.tk{top:28px;height:3px;opacity:.7}.tr.r1 .b.tk{top:21px;height:2px;opacity:.7}
 .tr.r0 .x{top:19px;height:20px}.tr.r1 .x{top:16px;height:13px}
 .tr .dn{position:absolute;white-space:nowrap;font-family:var(--sans);font-size:11px;color:#8A6B2F;pointer-events:none}
 .tr.r0 .dn.left{top:22px}.tr.r1 .dn.left{top:15px}
@@ -168,7 +169,7 @@ let y0=-3500,y1=2025,open=new Set(),sel=null,q='',mode='main',yNow=null;
    end: what followed, only where the record is clear */
 const FAM=[
  ['The ancient Near East and the Abrahamic traditions',[
-  {id:'mes',end:'its temples faded under later empires'},
+  {id:'mes',main:100,endT:'a trickle at Harran until the 11th century'},
   {id:'egy',end:'Christianity, then Islam, took its place'},
   {id:'can'},
   {id:'isr',endT:'continues as Judaism and Samaritanism',f:'can',k:'ctx',c:'documented',t:'Israel’s religion appears in Canaan. The name El or Elohim is related to the Canaanite god El in a way we do not know; the word itself simply means “god”. A theory derives YHWH from a Midianite or Kenite god: possible, but the evidence is very thin.'},
@@ -246,7 +247,8 @@ function drawFamilies(W,X,ax,grid,yl){
     h+=`<div class="fam">${esc(title)}</div><div class="fb" style="position:relative">`;
     for(const e of rs){const r=M.get(e.id);let [a,b]=SP.get(r.id);if(e.a!=null)a=e.a;
       const big=!e.f||e.k==='drew'||e.k==='ctx'||['chr','isl','bud','hin','jud','sam','isr','jai','sik','dao','con','zor','man'].includes(r.id);
-      const bEnd=play?Math.min(b,yNow):b;const x=X(a),w=Math.max(3,X(bEnd)-x);const hid=play&&yNow<a;
+      const bMain=e.main??b;const bEnd=play?Math.min(bMain,yNow):bMain;const x=X(a),w=Math.max(3,X(bEnd)-x);
+      const tr=e.main!=null&&(!play||yNow>e.main)?`<div class="b tk" style="left:${X(e.main)}px;width:${Math.max(2,X(play?Math.min(b,yNow):b)-X(e.main))}px;background:${r.color}"></div>`:'';const hid=play&&yNow<a;
       const outF=fromList(e).filter(f=>!rs.some(o=>o.id===f));const outside=outF.map(f=>M.get(f)?.name).filter(Boolean);
       const lbl=r.name+(outside.length?'':'');
       const hasLine=fromList(e).some(f=>rs.some(o=>o.id===f));
@@ -262,7 +264,7 @@ function drawFamilies(W,X,ax,grid,yl){
         else if(nx+lw+12+tw<W)ex+=`<span class="e" style="left:${nx+lw+12}px;top:4px">${esc(t)}</span>`}
       const dt=outF.length?outF.map(f=>`${KL[linkK(e,f)]||'grew out of'} ${M.get(f)?.name||''}`).join('; '):'';
       const dn=dt?(x-10>dt.length*6.2?`<span class="dn left" style="right:${W-x+10}px">${esc(dt)}</span>`:`<span class="dn" style="left:${Math.min(nx+lbl.length*(big?8.6:7.6)+12,W-dt.length*6.2-6)}px">${esc(dt)}</span>`):'';
-      h+=`<div class="tr ${big?'r0':'r1'}${sel===r.id?' on':''}${hid?' hid':''}" data-id="${r.id}" data-from="${fromList(e).map(f=>f+':'+linkK(e,f)).join(',')}" data-c="${e.c||''}" data-a="${a}" title="${esc(r.name)}: ${fmtc(a)} – ${b>=2025?'today':fmtc(b)}"><span class="n" style="${nst}">${esc(r.name)}</span>${dn}<div class="b" style="left:${x}px;width:${w}px;background:${e.a!=null?`linear-gradient(90deg,${r.color}10,${r.color} ${Math.min(100,(X(-150)-x)/Math.max(3,X(b)-x)*100).toFixed(1)}%,${r.color})`:barBg(r,x,Math.max(3,X(b)-x),X)}"></div>${ex}</div>`}
+      h+=`<div class="tr ${big?'r0':'r1'}${sel===r.id?' on':''}${hid?' hid':''}" data-id="${r.id}" data-from="${fromList(e).map(f=>f+':'+linkK(e,f)).join(',')}" data-c="${e.c||''}" data-a="${a}" title="${esc(r.name)}: ${fmtc(a)} – ${b>=2025?'today':fmtc(b)}"><span class="n" style="${nst}">${esc(r.name)}</span>${dn}<div class="b" style="left:${x}px;width:${w}px;background:${e.main!=null?barBg(r,x,Math.max(3,X(bMain)-x),X):e.a!=null?`linear-gradient(90deg,${r.color}10,${r.color} ${Math.min(100,(X(-150)-x)/Math.max(3,X(b)-x)*100).toFixed(1)}%,${r.color})`:barBg(r,x,Math.max(3,X(b)-x),X)}"></div>${tr}${ex}</div>`}
     h+=`<svg class="cx"></svg></div>`}
   $('tl').innerHTML=h+'</div>';
   /* connectors: a line drops from the parent bar where the new tradition begins */

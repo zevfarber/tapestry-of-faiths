@@ -5809,7 +5809,7 @@ window.RELIGIONS=[
     ['Khipu','Knotted cords that kept records; whether they also held narrative is unknown.'],
     ['Huarochirí Manuscript','A Quechua account of the gods and huacas of one province, c. 1600.']]},
   steps:[
-   {y:1438,t:'Cusco and the Inca heartland',a:[[-72,-13.6,300]]},
+   {y:1438,t:'Cusco and the Inca heartland',a:[[-72,-13.6,300,1572]]},
    {y:1471,t:'The empire across the Andes, from Ecuador to Chile',a:[[-72,-14,1300,1572]]}]},
 
 /* ============ indigenous and ancestral traditions ============ */

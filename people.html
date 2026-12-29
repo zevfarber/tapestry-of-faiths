@@ -162,7 +162,8 @@ function open(id){
    <p>${esc(f.t)}</p>
    ${inf?`<h3>Influence and connection</h3><ul>${inf}</ul>`:''}
    <h3>At the same time, in other traditions</h3><ul>${same.map(o=>`<li>${esc(o.name)} <span class="k">(${esc(topOf(o.r[0])?.name||'')})</span></li>`).join('')||'<li>None on the page yet</li>'}</ul>
-   <p class="hint"><a href="index.html" style="color:#8A6B2F">See on the globe</a></p>`;
+   <p class="hint">Everyone alive during this life stays lit on the chart.</p>
+   ${topOf(f.r[0])?`<p class="hint"><a href="index.html#${topOf(f.r[0]).id}" style="color:#8A6B2F">${esc(topOf(f.r[0]).name)} on the globe →</a></p>`:''}`;
   draw();
 }
 addEventListener('resize',draw);

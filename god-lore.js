@@ -7833,6 +7833,1281 @@ window.LORE={
   "wimg": [],
   "mimg": []
  },
+ "teshub": {
+  "temples": [
+   {
+    "n": "Kumme",
+    "w": "second and first millennium BCE",
+    "t": "His own city. It has not been found. An Assyrian king still made offerings there in 895 BCE.",
+    "k": "conventional",
+    "s": [
+     [
+      "Hoffner, Teshub (Encyclopedia of Religion)",
+      "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/teshub"
+     ],
+     [
+      "Teshub (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Teshub"
+     ]
+    ]
+   },
+   {
+    "n": "The temple on the citadel of Aleppo",
+    "w": "third millennium to about 900 BCE",
+    "t": "The old temple of the storm god Hadad, which became Teshub’s as well. Carved stones were added under the Hittites and again in the last rebuilding.",
+    "k": "documented",
+    "s": [
+     "Temple of the Storm God, Aleppo (Archaeology Magazine)",
+     "https://archive.archaeology.org/0911/abstracts/storm_god.html"
+    ],
+    "img": [
+     {
+      "src": "gods-img/teshub-2.jpg",
+      "cap": "The dig in the temple of the storm god, on the citadel of Aleppo",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Udgravning_(Citadellet_Aleppo).jpg",
+      "by": "Orf3us, Wikimedia Commons",
+      "lic": "CC BY 3.0",
+      "lu": "https://creativecommons.org/licenses/by/3.0"
+     },
+     {
+      "src": "gods-img/teshub-3.jpg",
+      "cap": "The citadel of Aleppo today",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Aleppo_Citadel_01.jpg",
+      "by": "Bernard Gagnon, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   },
+   {
+    "n": "Yazılıkaya, near Hattusa",
+    "w": "13th century BCE",
+    "t": "Teshub stands on two mountain gods and faces his wife Hebat. The gods follow behind him.",
+    "k": "documented",
+    "s": [
+     [
+      "Yazılıkaya (Hittite Monuments, T. Bilgin)",
+      "https://www.hittitemonuments.com/yazilikaya/"
+     ],
+     [
+      "Hoffner, Teshub (Encyclopedia of Religion)",
+      "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/teshub"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/teshub-4.jpg",
+      "cap": "The main chamber at Yazılıkaya",
+      "date": "13th century BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Yazilikaya_Kammer_A.jpg",
+      "by": "Klaus-Peter Simon, Wikimedia Commons",
+      "lic": "CC BY 3.0",
+      "lu": "https://creativecommons.org/licenses/by/3.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "A long hymn or prayer in Hurrian, probably by the Hittite queen Taduhepa, calls him “the great (divine) king of the gods”. Much of it cannot yet be translated.",
+    "k": "documented",
+    "s": [
+     "Singer, Hittite Prayers (Society of Biblical Literature, 2002)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/Singer.pdf"
+    ]
+   },
+   {
+    "t": "At Hattusa thirteen festivals were held for him and Hebat together.",
+    "k": "conventional",
+    "s": [
+     "Teshub (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Teshub"
+    ]
+   },
+   {
+    "t": "Hurrian worship gave the gods food and drink, offered birds, rubbed the images with scented oil and used music and choirs.",
+    "k": "conventional",
+    "s": [
+     "Fulco and Bernabé, Hurrian Religion (Encyclopedia of Religion)",
+     "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Born from Kumarbi",
+    "t": "Kumarbi bites off and swallows the manhood of the sky god Anu, and so becomes pregnant with Teshub. The gods split Kumarbi’s skull to let Teshub out, and the fate goddesses mend it like a garment.",
+    "told": "The Song of Emergence, also called Kingship in Heaven, 14th century BCE",
+    "k": "documented",
+    "s": [
+     [
+      "Kumarbi (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Kumarbi"
+     ],
+     [
+      "Fulco and Bernabé, Hurrian Religion (Encyclopedia of Religion)",
+      "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion"
+     ]
+    ]
+   },
+   {
+    "n": "The stone giant",
+    "t": "Kumarbi fathers a giant of stone to destroy Teshub. Teshub fights and loses, and wins only with the help of the wise god Ea.",
+    "told": "The Song of Ullikummi",
+    "k": "documented",
+    "s": [
+     "Hoffner, Teshub (Encyclopedia of Religion)",
+     "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/teshub"
+    ]
+   },
+   {
+    "n": "The feast in the underworld",
+    "t": "Teshub goes down to the dark earth, where the goddess Allani holds a feast for him. The former gods, once his enemies, sit at the table.",
+    "told": "The Song of Release",
+    "k": "documented",
+    "s": [
+     "Allani (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Allani"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/teshub-1.jpg",
+    "cap": "Teshub on two mountain gods, facing Hebat. Yazılıkaya",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Chamber_A,_Yazilikaya_06.jpg",
+    "by": "Bernard Gagnon, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/teshub-5.jpg",
+    "cap": "A stand for offerings in the shape of a house, from the Hurrian town of Nuzi",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:House-shaped_offering_stand,_Yorghan_Tepe,_ancient_Nuzi,_Iraq,_Stratum_II,_ceramic_-_Harvard_Semitic_Museum_-_Cambridge,_MA_-_DSC06061.jpg",
+    "by": "Daderot, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "mimg": []
+ },
+ "hebat": {
+  "temples": [
+   {
+    "n": "Aleppo",
+    "w": "from the third millennium BCE",
+    "t": "Her oldest known home. Texts from Ebla already name her there, beside the storm god.",
+    "k": "documented",
+    "s": [
+     "Hebat (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%E1%B8%AAepat"
+    ]
+   },
+   {
+    "n": "Kummanni and Lawazantiya, in Kizzuwatna",
+    "w": "second millennium BCE",
+    "t": "The holy cities of the land in the south of Anatolia from which Queen Puduhepa came. Hebat was the highest goddess there.",
+    "k": "documented",
+    "s": [
+     "Hebat (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%E1%B8%AAepat"
+    ],
+    "img": [
+     {
+      "src": "gods-img/hebat-2.jpg",
+      "cap": "Şar in the south of Turkey, the later Comana, often taken as Kummanni. The building is from a later time",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Sar-Comana.jpg",
+      "by": "Katpatuka, Wikimedia Commons",
+      "lic": "FAL",
+      "lu": "http://artlibre.org/licence/lal/en"
+     }
+    ]
+   },
+   {
+    "n": "Yazılıkaya, near Hattusa",
+    "w": "13th century BCE",
+    "t": "She stands on a great cat and leads the goddesses toward Teshub.",
+    "k": "documented",
+    "s": [
+     [
+      "Yazılıkaya (Hittite Monuments, T. Bilgin)",
+      "https://www.hittitemonuments.com/yazilikaya/"
+     ],
+     [
+      "Hebat (Wikipedia)",
+      "https://en.wikipedia.org/wiki/%E1%B8%AAepat"
+     ]
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At Emar a standing stone was hers. It was rubbed with oil when a priestess of the storm god took office.",
+    "k": "documented",
+    "s": [
+     "Hebat (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%E1%B8%AAepat"
+    ]
+   },
+   {
+    "t": "Queen Puduhepa served her as priestess, and is shown at Fraktin pouring out an offering to her.",
+    "k": "documented",
+    "s": [
+     "Fraktin relief (Hittite Monuments, T. Bilgin)",
+     "https://www.hittitemonuments.com/fraktin/"
+    ]
+   },
+   {
+    "t": "The goddesses at Yazılıkaya walk in the same order as the lists of offerings made to Hebat and her circle.",
+    "k": "conventional",
+    "s": [
+     "Hebat (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%E1%B8%AAepat"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The blocked temple",
+    "t": "The stone giant Ullikummi grows until he shuts her inside her temple. She cannot hear what has become of Teshub, and sends her servant Takitu to find out.",
+    "told": "The Song of Ullikummi",
+    "k": "documented",
+    "s": [
+     "Hebat (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%E1%B8%AAepat"
+    ]
+   },
+   {
+    "n": "The message on the roof",
+    "t": "Tashmishu brings her word from Teshub. She almost falls from the roof of the temple, and her women catch her.",
+    "told": "The Song of Ullikummi",
+    "k": "documented",
+    "s": [
+     "Hebat (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%E1%B8%AAepat"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/hebat-1.jpg",
+    "cap": "Hebat, on the right, facing Teshub. Yazılıkaya",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Yazilikaya_reliefs_42_43.JPG",
+    "by": "Rita1234, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/hebat-3.jpg",
+    "cap": "Queen Puduhepa, on the right, pours out an offering to Hebat. Fraktin",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Felsrelief_von_Firaktin.jpg",
+    "by": "Krähenstein, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "mimg": []
+ },
+ "sharruma": {
+  "temples": [
+   {
+    "n": "Yazılıkaya, near Hattusa",
+    "w": "13th century BCE",
+    "t": "He stands on a leopard behind his mother. In the smaller chamber he holds King Tudhaliya IV in his arm. That chamber was probably the king’s memorial.",
+    "k": "documented",
+    "s": [
+     [
+      "Yazılıkaya (Hittite Monuments, T. Bilgin)",
+      "https://www.hittitemonuments.com/yazilikaya/"
+     ],
+     [
+      "Sharruma (Wikipedia)",
+      "https://en.wikipedia.org/wiki/%C5%A0arruma"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/sharruma-3.jpg",
+      "cap": "The smaller chamber at Yazılıkaya",
+      "date": "13th century BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Chamber_B,_Yazilikaya_01.jpg",
+      "by": "Bernard Gagnon, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   },
+   {
+    "n": "Aleppo",
+    "w": "14th century BCE",
+    "t": "A ruler of Aleppo from the Hittite royal house built a temple there for Hebat and Sharruma together.",
+    "k": "documented",
+    "s": [
+     "Sharruma (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%C5%A0arruma"
+    ]
+   },
+   {
+    "n": "Kummanni and Lawazantiya, in Kizzuwatna",
+    "w": "second millennium BCE",
+    "t": "Probably his first home.",
+    "k": "conventional",
+    "s": [
+     "Sharruma (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%C5%A0arruma"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "King Tudhaliya IV took him as his own guardian god.",
+    "k": "documented",
+    "s": [
+     "Sharruma (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%C5%A0arruma"
+    ]
+   },
+   {
+    "t": "Queen Puduhepa dreamed that he asked her to build him twelve sanctuaries.",
+    "k": "documented",
+    "s": [
+     "Sharruma (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%C5%A0arruma"
+    ]
+   },
+   {
+    "t": "People asked him to carry their prayers to his father and mother.",
+    "k": "conventional",
+    "s": [
+     "Sharruma (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%C5%A0arruma"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The calf of Teshub",
+    "t": "No long story of Sharruma has come down to us. Texts call him the calf of Teshub, and at Hanyeri he is carved as a bull with the title “king of the mountains”.",
+    "told": "Hittite texts and a rock carving",
+    "k": "documented",
+    "s": [
+     "Sharruma (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%C5%A0arruma"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/sharruma-1.jpg",
+    "cap": "Sharruma with his arm around King Tudhaliya IV. Yazılıkaya",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Yazilikaya_B_Thudalija.jpg",
+    "by": "Klaus-Peter Simon, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "gods-img/sharruma-2.jpg",
+    "cap": "The rock carving at Hanyeri, where Sharruma is a bull",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Hanyeri.jpg",
+    "by": "Klaus-Peter Simon, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "kumarbi": {
+  "temples": [
+   {
+    "n": "Urkesh (Tell Mozan), in Syria",
+    "w": "from at least 2700 BCE",
+    "t": "A temple on a high stone terrace with a great stairway. Its excavators think that it was his. An underground pit nearby, the abi, was used to reach the gods below.",
+    "k": "theoretical",
+    "s": [
+     "Buccellati and Kelly-Buccellati, Urkesh as a Hurrian Religious Center (2005)",
+     "https://urkesh.org/el-mz/buccellati_and_kelly-buccellati_2005_urkesh_as_hurrian_religious_center_-_smea_47.pdf"
+    ],
+    "img": [
+     {
+      "src": "gods-img/kumarbi-1.jpg",
+      "cap": "Tell Mozan, ancient Urkesh",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Tell_Mozan_1.jpg",
+      "by": "Zoeperkoe, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     },
+     {
+      "src": "gods-img/kumarbi-2.jpg",
+      "cap": "The palace at Urkesh, near the temple terrace",
+      "date": "about 2250 BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:General_view_of_the_Palace_at_Urkesh.jpg",
+      "by": "Uqnitum, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     },
+     {
+      "src": "gods-img/kumarbi-3.jpg",
+      "cap": "A bronze lion that guards a temple text of King Tish-atal of Urkesh. Louvre",
+      "date": "third millennium BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Hurrian_foundation_document-AO_19937-IMG_3470-gradient.jpg",
+      "by": "Rama, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0 fr",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "He was known in all the Hurrian lands, but he had a small part in daily worship.",
+    "k": "conventional",
+    "s": [
+     [
+      "Fulco and Bernabé, Hurrian Religion (Encyclopedia of Religion)",
+      "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion"
+     ],
+     [
+      "Kumarbi (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Kumarbi"
+     ]
+    ]
+   },
+   {
+    "t": "The Hurrians placed him beside other fathers of gods: Enlil of Nippur, Dagan and El.",
+    "k": "conventional",
+    "s": [
+     "Kumarbi (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Kumarbi"
+    ]
+   },
+   {
+    "t": "At Ugarit he received offerings in the Hurrian lists of gods.",
+    "k": "documented",
+    "s": [
+     "Kumarbi (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Kumarbi"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Kingship in heaven",
+    "t": "Kumarbi serves Anu for nine years and then drives him from the throne. He bites off Anu’s manhood and swallows it, and finds that he carries the gods who will overthrow him.",
+    "told": "The Song of Emergence, also called Kingship in Heaven, 14th century BCE",
+    "k": "documented",
+    "s": [
+     [
+      "Hoffner, Hittite Religion (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hittite-religion"
+     ],
+     [
+      "Fulco and Bernabé, Hurrian Religion (Encyclopedia of Religion)",
+      "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion"
+     ]
+    ]
+   },
+   {
+    "n": "The stone instead of the child",
+    "t": "He wants to crush the newborn Teshub. He is given a stone and breaks his teeth on it.",
+    "told": "The Song of Emergence, also called Kingship in Heaven, 14th century BCE",
+    "k": "documented",
+    "s": [
+     "Kumarbi (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Kumarbi"
+    ]
+   },
+   {
+    "n": "Silver",
+    "t": "A boy named Silver is mocked because he has no father. His mother tells him that his father is Kumarbi, and he goes to Urkesh to find him, but Kumarbi is not at home.",
+    "told": "The Song of Silver",
+    "k": "documented",
+    "s": [
+     "Kumarbi (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Kumarbi"
+    ]
+   },
+   {
+    "n": "Hesiod’s gods",
+    "t": "The Greek poet Hesiod also tells of a god who cuts his father, swallows a stone and loses his throne to the storm god. Many scholars think the story travelled west.",
+    "told": "A comparison with the Theogony of Hesiod",
+    "k": "conventional",
+    "s": [
+     "Kumarbi (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Kumarbi"
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [],
+  "mimg": []
+ },
+ "alalu": {
+  "temples": [
+   {
+    "n": "No temple known",
+    "w": "",
+    "t": "He belonged to the former gods, who lived in the underworld.",
+    "k": "conventional",
+    "s": [
+     "Alalu (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Alalu"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "He was called on among the former gods as a witness to treaties.",
+    "k": "documented",
+    "s": [
+     "Alalu (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Alalu"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The first king",
+    "t": "In ancient times Alalu is king in heaven, and Anu is his cupbearer. In the ninth year Anu overthrows him, and he flees to the dark earth.",
+    "told": "The Song of Emergence, also called Kingship in Heaven, 14th century BCE",
+    "k": "documented",
+    "s": [
+     [
+      "Alalu (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Alalu"
+     ],
+     [
+      "Hoffner, Hittite Religion (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hittite-religion"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/alalu-1.jpg",
+    "cap": "Twelve gods at Yazılıkaya, sometimes taken as the former gods of the underworld",
+    "date": "13th century BCE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Yazilikaya_B_12erGruppe.jpg",
+    "by": "Klaus-Peter Simon, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "anu_h": {
+  "temples": [
+   {
+    "n": "No temple known in Hurrian lands",
+    "w": "",
+    "t": "His name and his worship came from Mesopotamia, where his home was Uruk.",
+    "k": "conventional",
+    "s": [
+     "Fulco and Bernabé, Hurrian Religion (Encyclopedia of Religion)",
+     "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Offering lists for Teshub keep the old order of the kings in heaven, with Alalu, Anu and Kumarbi one after the other.",
+    "k": "conventional",
+    "s": [
+     "Kumarbi (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Kumarbi"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The second king",
+    "t": "Anu rules for nine years. Then his cupbearer Kumarbi fights him, drags him down as he flees to the sky and swallows his manhood.",
+    "told": "The Song of Emergence, also called Kingship in Heaven, 14th century BCE",
+    "k": "documented",
+    "s": [
+     "Hoffner, Hittite Religion (Encyclopedia of Religion)",
+     "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hittite-religion"
+    ]
+   },
+   {
+    "n": "The burden",
+    "t": "Anu tells Kumarbi not to be glad. He has put the storm god, the river Tigris and Tashmishu into him as a burden.",
+    "told": "The Song of Emergence, also called Kingship in Heaven, 14th century BCE",
+    "k": "documented",
+    "s": [
+     "Kumarbi (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Kumarbi"
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [],
+  "mimg": []
+ },
+ "ea_h": {
+  "temples": [
+   {
+    "n": "Yazılıkaya, near Hattusa",
+    "w": "13th century BCE",
+    "t": "He walks among the gods who follow Teshub, close to Shaushka.",
+    "k": "conventional",
+    "s": [
+     "Yazılıkaya (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Yaz%C4%B1l%C4%B1kaya"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "In Mitanni, “Ea the king” was one of the greatest gods of the state, beside Teshub, Shaushka and Shimige.",
+    "k": "documented",
+    "s": [
+     "Shimige (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%C5%A0imige"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The warning",
+    "t": "Teshub and Kumarbi’s war threatens to destroy mankind. Ea warns both sides that without people the gods would have to work for their own food.",
+    "told": "The Song of Hedammu",
+    "k": "documented",
+    "s": [
+     [
+      "Kumarbi (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Kumarbi"
+     ],
+     [
+      "Hebat (Wikipedia)",
+      "https://en.wikipedia.org/wiki/%E1%B8%AAepat"
+     ]
+    ]
+   },
+   {
+    "n": "The old blade",
+    "t": "Ea asks the former gods for the tool that once cut heaven from earth. With it he cuts the stone giant from the shoulder of Ubelluri.",
+    "told": "The Song of Ullikummi",
+    "k": "documented",
+    "s": [
+     [
+      "Kumarbi (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Kumarbi"
+     ],
+     [
+      "Fulco and Bernabé, Hurrian Religion (Encyclopedia of Religion)",
+      "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/ea_h-1.jpg",
+    "cap": "Ninatta and Kulitta, Shaushka and Ea at Yazılıkaya",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Yaz%C4%B1l%C4%B1kaya_room_A_Ninatta,_Kulitta,_%C5%A0awu%C5%A1ka,_Ea_3442.jpg",
+    "by": "Dosseman, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "shaushka": {
+  "temples": [
+   {
+    "n": "Nineveh, in Assyria",
+    "w": "from the third millennium BCE",
+    "t": "Her chief city. She is first named in a text of the 21st century BCE.",
+    "k": "documented",
+    "s": [
+     "Shaushka (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%C5%A0au%C5%A1ka"
+    ],
+    "img": [
+     {
+      "src": "gods-img/shaushka-3.jpg",
+      "cap": "A gate of Nineveh, rebuilt in modern times",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Nineveh_-_Mashki_Gate.jpg",
+      "by": "Omar Siddeeq Yousif, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   },
+   {
+    "n": "Samuha, probably Kayalıpınar",
+    "w": "14th to 13th century BCE",
+    "t": "The home of the Ishtar of Samuha, the guardian of King Hattusili III. His father made him her priest.",
+    "k": "conventional",
+    "s": [
+     "Samuha (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%C5%A0amu%E1%B8%ABa"
+    ],
+    "img": [
+     {
+      "src": "gods-img/shaushka-4.jpg",
+      "cap": "Kayalıpınar, probably Samuha",
+      "date": "",
+      "page": "https://commons.wikimedia.org/wiki/File:Kayal%C4%B1p%C4%B1nar_01.jpg",
+      "by": "Ingeborg Simon, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   },
+   {
+    "n": "Yazılıkaya, near Hattusa",
+    "w": "13th century BCE",
+    "t": "She walks among the gods, winged, with her servants Ninatta and Kulitta.",
+    "k": "documented",
+    "s": [
+     [
+      "Shaushka (Wikipedia)",
+      "https://en.wikipedia.org/wiki/%C5%A0au%C5%A1ka"
+     ],
+     [
+      "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+      "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+     ]
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "King Tushratta of Mitanni sent her statue from Nineveh to Egypt. His letter has her say: “I wish to go to Egypt, a country that I love, and then return.”",
+    "k": "documented",
+    "s": [
+     "Amarna letter EA 23 (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Amarna_letter_EA_23"
+    ]
+   },
+   {
+    "t": "Hittite lists describe two images of her. One is a seated woman with wings and a gold cup. The other is a standing man with wings and a gold axe.",
+    "k": "documented",
+    "s": [
+     "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+    ]
+   },
+   {
+    "t": "One image received a loaf of bread and a cup of wine every day.",
+    "k": "documented",
+    "s": [
+     "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Shaushka and the serpent",
+    "t": "A sea serpent is eating everything on earth. Shaushka sets out to win him with her beauty, and with the help of her servants she tricks him into a sleeping drink.",
+    "told": "The Song of Hedammu",
+    "k": "documented",
+    "s": [
+     "Shaushka (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%C5%A0au%C5%A1ka"
+    ]
+   },
+   {
+    "n": "The song to the stone",
+    "t": "She puts on sea shells and sings to the stone giant. A wave tells her to stop, because he is deaf and blind and feels nothing.",
+    "told": "The Song of Ullikummi",
+    "k": "documented",
+    "s": [
+     "Shaushka (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%C5%A0au%C5%A1ka"
+    ]
+   },
+   {
+    "n": "The tribute to the Sea",
+    "t": "The Sea floods the world up to heaven and demands silver, gold and lapis lazuli. Shaushka is the one who carries it to him.",
+    "told": "A broken Hurrian story in Hittite",
+    "k": "documented",
+    "s": [
+     "Shaushka (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%C5%A0au%C5%A1ka"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/shaushka-1.jpg",
+    "cap": "Shaushka with her servants Ninatta and Kulitta. Yazılıkaya",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Yaz%C4%B1l%C4%B1kaya_room_A_Ninatta,_Kulitta,_%C5%A0awu%C5%A1ka,_Ea_3442.jpg",
+    "by": "Dosseman, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/shaushka-2.jpg",
+    "cap": "Ninatta and Kulitta. Yazılıkaya",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:OTYazilikayaNinattaKulitta.jpg",
+    "by": "Ziegler175, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/shaushka-5.jpg",
+    "cap": "The letter of King Tushratta that sends the goddess to Egypt. British Museum",
+    "date": "14th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:EA_23_-_Tushratta_to_Amenhotep_III.jpg",
+    "by": "Zunkir, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "mimg": []
+ },
+ "shimige": {
+  "temples": [
+   {
+    "n": "Yazılıkaya, near Hattusa",
+    "w": "13th century BCE",
+    "t": "He walks in the procession of the gods with a winged sun above his head.",
+    "k": "documented",
+    "s": [
+     "Cammarosano, Hittite Local Cults (SBL Press, 2018)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/9780884143130_txt.pdf"
+    ]
+   },
+   {
+    "n": "The gate of Shimige, Arrapha (Kirkuk)",
+    "w": "second millennium BCE",
+    "t": "One gate of the city was called his. No city is known to have been his alone.",
+    "k": "documented",
+    "s": [
+     "Shimige (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%C5%A0imige"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Because he sees everything on earth, he was linked with omens.",
+    "k": "conventional",
+    "s": [
+     "Fulco and Bernabé, Hurrian Religion (Encyclopedia of Religion)",
+     "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion"
+    ]
+   },
+   {
+    "t": "He and the moon god were witnesses to the treaty between Mitanni and the Hittites.",
+    "k": "documented",
+    "s": [
+     "Shimige (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%C5%A0imige"
+    ]
+   },
+   {
+    "t": "Parents named children after him: Eḫlip-Shimige means “Shimige saves”.",
+    "k": "documented",
+    "s": [
+     "Shimige (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%C5%A0imige"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The messenger",
+    "t": "The Sun-god is the first to see the stone giant. He goes at once to Teshub and will not eat until he has told him.",
+    "told": "The Song of Ullikummi",
+    "k": "documented",
+    "s": [
+     "Shimige (Wikipedia)",
+     "https://en.wikipedia.org/wiki/%C5%A0imige"
+    ]
+   },
+   {
+    "n": "Pulled from heaven",
+    "t": "Silver drags the sun and the moon down from heaven. They beg for their lives, because without them he would rule in darkness.",
+    "told": "The Song of Silver",
+    "k": "documented",
+    "s": [
+     [
+      "Shimige (Wikipedia)",
+      "https://en.wikipedia.org/wiki/%C5%A0imige"
+     ],
+     [
+      "Kushuh (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Ku%C5%A1u%E1%B8%AB"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/shimige-1.jpg",
+    "cap": "Shimige with a winged sun above his head. Yazılıkaya",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Yaz%C4%B1l%C4%B1kaya_room_A_%C5%A0imige_3479.jpg",
+    "by": "Dosseman, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "kushuh": {
+  "temples": [
+   {
+    "n": "Shuriniwe, in the land of Arrapha",
+    "w": "second millennium BCE",
+    "t": "A double temple for him and Teshub.",
+    "k": "documented",
+    "s": [
+     "Kushuh (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Ku%C5%A1u%E1%B8%AB"
+    ]
+   },
+   {
+    "n": "Yazılıkaya, near Hattusa",
+    "w": "13th century BCE",
+    "t": "He walks beside the Sun-god, with wings and a crescent on his cap.",
+    "k": "documented",
+    "s": [
+     "Kushuh (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Ku%C5%A1u%E1%B8%AB"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "He guarded oaths, and his wife was Nikkal.",
+    "k": "conventional",
+    "s": [
+     "Fulco and Bernabé, Hurrian Religion (Encyclopedia of Religion)",
+     "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion"
+    ]
+   },
+   {
+    "t": "He stands just after Teshub among the gods of Mitanni in its treaty with the Hittites.",
+    "k": "documented",
+    "s": [
+     "Kushuh (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Ku%C5%A1u%E1%B8%AB"
+    ]
+   },
+   {
+    "t": "At Ugarit he was worshipped side by side with the local moon god Yarikh.",
+    "k": "documented",
+    "s": [
+     "Kushuh (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Ku%C5%A1u%E1%B8%AB"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Pulled from heaven",
+    "t": "Silver drags the sun and the moon down from heaven and means to kill them. They bow and beg him to let them go.",
+    "told": "The Song of Silver",
+    "k": "documented",
+    "s": [
+     "Kushuh (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Ku%C5%A1u%E1%B8%AB"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/kushuh-1.jpg",
+    "cap": "The moon god, on the right, beside the Sun-god. Yazılıkaya",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Yazilikaya_Sonnengott_des_Himmels.jpg",
+    "by": "Klaus-Peter Simon, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "tashmishu": {
+  "temples": [
+   {
+    "n": "Kizzuwatna",
+    "w": "second millennium BCE",
+    "t": "He was honoured in the festivals of Teshub, and among the gods of the city of Lawazantiya. No temple of his own is known.",
+    "k": "conventional",
+    "s": [
+     "Tashmishu (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Ta%C5%A1mi%C5%A1u"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "In Hurrian offering lists he comes just after his brother Teshub.",
+    "k": "documented",
+    "s": [
+     "Tashmishu (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Ta%C5%A1mi%C5%A1u"
+    ]
+   },
+   {
+    "t": "The Hittites matched him with their own god Shuwaliyat.",
+    "k": "conventional",
+    "s": [
+     "Tashmishu (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Ta%C5%A1mi%C5%A1u"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Born from a mountain",
+    "t": "Kumarbi spits out part of what he has swallowed. It falls on Mount Kanzura, and the mountain gives birth to Tashmishu.",
+    "told": "The Song of Emergence, also called Kingship in Heaven, 14th century BCE",
+    "k": "documented",
+    "s": [
+     [
+      "Fulco and Bernabé, Hurrian Religion (Encyclopedia of Religion)",
+      "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion"
+     ],
+     [
+      "Kumarbi (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Kumarbi"
+     ]
+    ]
+   },
+   {
+    "n": "The way to Ea",
+    "t": "When Teshub has lost to the stone giant, Tashmishu brings the news to Hebat. Then he tells his brother that they must ask Ea for help.",
+    "told": "The Song of Ullikummi",
+    "k": "documented",
+    "s": [
+     "Tashmishu (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Ta%C5%A1mi%C5%A1u"
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [],
+  "mimg": []
+ },
+ "allani": {
+  "temples": [
+   {
+    "n": "The temple of Allani in Kizzuwatna",
+    "w": "second millennium BCE",
+    "t": "Texts of a festival for the king and queen name her temple. The king made an offering to her there.",
+    "k": "documented",
+    "s": [
+     "Allani (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Allani"
+    ]
+   },
+   {
+    "n": "Ur, in Mesopotamia",
+    "w": "21st century BCE",
+    "t": "Under the name Allatum she had a temple, most likely here.",
+    "k": "conventional",
+    "s": [
+     "Allani (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Allani"
+    ]
+   },
+   {
+    "n": "Yazılıkaya, near Hattusa",
+    "w": "13th century BCE",
+    "t": "She walks in the procession of goddesses, followed by Ishhara and Nabarbi.",
+    "k": "conventional",
+    "s": [
+     "Allani (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Allani"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "In a festival her statue was dressed in blue, and the statue of Ishhara beside her in red.",
+    "k": "documented",
+    "s": [
+     "Allani (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Allani"
+    ]
+   },
+   {
+    "t": "At Ugarit she was given a cow on one day of a ritual and two rams on the next.",
+    "k": "documented",
+    "s": [
+     "Allani (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Allani"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The feast at the gate of the dead",
+    "t": "Allani lives in a palace at the gate of the dark earth. She prepares a feast for Teshub there, and the former gods sit with him. What it means is still debated.",
+    "told": "The Song of Release",
+    "k": "documented",
+    "s": [
+     "Allani (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Allani"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/allani-1.jpg",
+    "cap": "Three goddesses at Yazılıkaya, taken as Allani, Ishhara and Nabarbi",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Yazilikaya49-51.jpg",
+    "by": "Klaus-Peter Simon, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "ullikummi": {
+  "temples": [
+   {
+    "n": "No temple known",
+    "w": "",
+    "t": "He is a figure of story. No worship of him is known from the sources read here.",
+    "k": "conventional",
+    "s": [
+     "Kumarbi (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Kumarbi"
+    ]
+   }
+  ],
+  "worship": [],
+  "myths": [
+   {
+    "n": "The stone child",
+    "t": "Kumarbi lies with a great rock, and it bears a child of stone. Its name means “Destroy Kumme”, the city of Teshub. It is hidden on the shoulder of Ubelluri, the giant who carries the world.",
+    "told": "The Song of Ullikummi",
+    "k": "documented",
+    "s": [
+     [
+      "Kumarbi (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Kumarbi"
+     ],
+     [
+      "Fulco and Bernabé, Hurrian Religion (Encyclopedia of Religion)",
+      "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion"
+     ]
+    ]
+   },
+   {
+    "n": "He reaches the sky",
+    "t": "The child grows until he touches heaven. Teshub and the gods attack him and cannot harm him.",
+    "told": "The Song of Ullikummi",
+    "k": "documented",
+    "s": [
+     "Kumarbi (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Kumarbi"
+    ]
+   },
+   {
+    "n": "Cut from his feet",
+    "t": "Ea brings out the old tool that parted heaven from earth and cuts him off at the feet. The end is lost, but Teshub seems to win.",
+    "told": "The Song of Ullikummi",
+    "k": "documented",
+    "s": [
+     [
+      "Fulco and Bernabé, Hurrian Religion (Encyclopedia of Religion)",
+      "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion"
+     ],
+     [
+      "Kumarbi (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Kumarbi"
+     ]
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/ullikummi-1.jpg",
+    "cap": "The gold bowl of Hasanlu, from Iran. Some scholars see scenes of this song on it",
+    "date": "",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Hasanlu-gold-cup.jpg",
+    "by": "Emtadbir, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ]
+ },
+ "hedammu": {
+  "temples": [
+   {
+    "n": "No temple known",
+    "w": "",
+    "t": "He is a figure of story. No worship of him is known from the sources read here.",
+    "k": "conventional",
+    "s": [
+     "Kumarbi (Wikipedia)",
+     "https://en.wikipedia.org/wiki/Kumarbi"
+    ]
+   }
+  ],
+  "worship": [],
+  "myths": [
+   {
+    "n": "The hungry serpent",
+    "t": "Kumarbi and the daughter of the Sea have a son, the serpent Hedammu. He eats animals and plants until people starve.",
+    "told": "The Song of Hedammu",
+    "k": "documented",
+    "s": [
+     "Fulco and Bernabé, Hurrian Religion (Encyclopedia of Religion)",
+     "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion"
+    ]
+   },
+   {
+    "n": "The sleeping drink",
+    "t": "Shaushka wins him with her beauty and gives him a drink that makes him sleep. The end of the song is lost.",
+    "told": "The Song of Hedammu",
+    "k": "documented",
+    "s": [
+     [
+      "Shaushka (Wikipedia)",
+      "https://en.wikipedia.org/wiki/%C5%A0au%C5%A1ka"
+     ],
+     [
+      "Fulco and Bernabé, Hurrian Religion (Encyclopedia of Religion)",
+      "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/hurrian-religion"
+     ]
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [],
+  "mimg": []
+ },
  "an": {
   "temples": [
    {

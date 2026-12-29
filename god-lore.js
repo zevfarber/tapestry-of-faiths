@@ -16350,5 +16350,3257 @@ window.LORE={
     "lic": "Public domain"
    }
   ]
+ },
+ "jupiter": {
+  "temples": [
+   {
+    "n": "The Capitol in Rome",
+    "w": "dedicated by tradition in 509 BCE",
+    "t": "The greatest temple of Rome. Jupiter shared it with Juno and Minerva, each in a room of their own. It burned and was rebuilt several times. Parts of its base can still be seen.",
+    "k": "conventional",
+    "s": [
+     "Temple of Jupiter Optimus Maximus, Rome (Smarthistory)",
+     "https://smarthistory.org/temple-of-jupiter-optimus-maximus-rome/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/jupiter-6.jpg",
+      "cap": "His temple on the Capitol, on a silver coin",
+      "date": "78 BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Tempel_Jupiter_Optimus.JPG",
+      "by": "Hermann Junghans, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0 de",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+     }
+    ]
+   },
+   {
+    "n": "The Alban Mount",
+    "w": "from early times",
+    "t": "A hill south of Rome where all the Latin cities met once a year to honour him.",
+    "k": "documented",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   },
+   {
+    "n": "Baalbek, in Lebanon",
+    "w": "1st century CE and after",
+    "t": "One of the largest holy places of the Roman world. Here Jupiter was worshipped as the god of Heliopolis, who was linked with the older god of the land.",
+    "k": "documented",
+    "s": [
+     "Heliopolis, Baalbek (Livius.org)",
+     "https://www.livius.org/articles/place/heliopolis-baalbek/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/jupiter-7.jpg",
+      "cap": "Six columns still stand at Baalbek",
+      "date": "1st century CE",
+      "page": "https://commons.wikimedia.org/wiki/File:Lebanon,_Baalbek,_Temple_of_Jupiter.jpg",
+      "by": "Vyacheslav Argenberg, Wikimedia Commons",
+      "lic": "CC BY 4.0",
+      "lu": "https://creativecommons.org/licenses/by/4.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Victorious generals ended their procession at his temple on the Capitol.",
+    "k": "documented",
+    "s": [
+     "Temple of Jupiter Optimus Maximus, Rome (Smarthistory)",
+     "https://smarthistory.org/temple-of-jupiter-optimus-maximus-rome/"
+    ]
+   },
+   {
+    "t": "At the Latin festival the cities of Latium shared a meal of meat offered to him. No war was to be started while it lasted.",
+    "k": "documented",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   },
+   {
+    "t": "In September and November a feast was laid for him, and Juno and Minerva were guests too. It was called the feast of Jupiter.",
+    "k": "conventional",
+    "s": [
+     [
+      "Fowler, The Roman Festivals of the Period of the Republic",
+      "https://www.gutenberg.org/ebooks/59007"
+     ],
+     [
+      "Fowler, The Religious Experience of the Roman People",
+      "https://www.gutenberg.org/ebooks/23349"
+     ]
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "A bargain with thunder",
+    "t": "Numa asks how to turn away his thunderbolts. Jupiter says, “Cut off a head.” Numa answers, “Of an onion.” The god laughs, and agrees.",
+    "told": "Ovid, Fasti",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 3, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti3.html"
+    ]
+   },
+   {
+    "n": "The one who makes them stand",
+    "t": "When the Romans run from battle, Romulus vows a temple to him. They stop and fight, and he is called Jupiter Stator, the one who makes them stand.",
+    "told": "Livy, History of Rome",
+    "k": "documented",
+    "s": [
+     "Livy, History of Rome, books 1 to 8",
+     "https://www.gutenberg.org/ebooks/19725"
+    ]
+   },
+   {
+    "n": "Guests at the door",
+    "t": "Jupiter and Mercury come as poor travellers. Only old Baucis and Philemon take them in. Their hut becomes a temple.",
+    "told": "Ovid, Metamorphoses",
+    "k": "documented",
+    "s": [
+     "Ovid, Metamorphoses, books 8 to 15",
+     "https://www.gutenberg.org/ebooks/26073"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/jupiter-1.jpg",
+    "cap": "Jupiter with the aegis on his shoulder. Bronze",
+    "date": "late 1st century BCE to 1st century CE",
+    "page": "https://www.metmuseum.org/art/collection/search/250540",
+    "by": "Metropolitan Museum of Art, 17.230.2",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/jupiter-2.jpg",
+    "cap": "Jupiter on his throne, as he sat in his temple on the Capitol. Small bronze",
+    "date": "1st to 2nd century CE",
+    "page": "https://www.metmuseum.org/art/collection/search/246686",
+    "by": "Metropolitan Museum of Art, 97.22.8",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/jupiter-3.jpg",
+    "cap": "Jupiter with his eagle. Louvre",
+    "date": "about 150 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:0_Jupiter_-_Louvre_MR_254_-_Louvre-Lens_(2).JPG",
+    "by": "Jean-Pol GRANDMONT, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "gods-img/jupiter-4.jpg",
+    "cap": "Jupiter between Juno and Minerva, the three gods of the Capitol. Found at Guidonia, near Rome",
+    "date": "160 to 180 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Arte_romana,_triade_capitolina,_160-180_dc_(guidonia_montecelio,_museo_civico_archeologico)_01.jpg",
+    "by": "Sailko, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "gods-img/jupiter-5.jpg",
+    "cap": "Jupiter Dolichenus, a form of the god from the east, with axe and armour. Carnuntum, Austria",
+    "date": "3rd century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Jupiter_dolichenus_3rd_century_Carnuntum.jpg",
+    "by": "User:MatthiasKabel, Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "lu": "https://creativecommons.org/licenses/by/2.5"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/jupiter-8.jpg",
+    "cap": "Marcus Aurelius sacrifices in front of the temple on the Capitol",
+    "date": "about 176 to 180 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Bas_relief_from_Arch_of_Marcus_Aurelius_showing_sacrifice.jpg",
+    "by": "User:MatthiasKabel, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/jupiter-9.jpg",
+    "cap": "An altar set up to Jupiter, best and greatest, in Vienna",
+    "date": "2nd to 3rd century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Weihealtar_f%C3%BCr_Jupiter.jpg",
+    "by": "Diana Ringo, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0 at",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en"
+   }
+  ],
+  "mimg": []
+ },
+ "juno": {
+  "temples": [
+   {
+    "n": "Juno Moneta, on the citadel in Rome",
+    "w": "dedicated 344 BCE",
+    "t": "Her temple stood near that of Jupiter. It was promised to her in a war and dedicated the year after.",
+    "k": "documented",
+    "s": [
+     "Livy, History of Rome, books 1 to 8",
+     "https://www.gutenberg.org/ebooks/19725"
+    ],
+    "img": [
+     {
+      "src": "gods-img/juno-4.jpg",
+      "cap": "Juno Moneta on a silver coin. The mint of Rome stood by her temple, and the word money comes from her name",
+      "date": "46 BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Juno_Moneta_denarius_46BC_ashmolian.JPG",
+      "by": "Geni, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   },
+   {
+    "n": "Juno the Queen, on the Aventine in Rome",
+    "w": "396 BCE and after",
+    "t": "Built for the Juno who was brought to Rome from the captured city of Veii.",
+    "k": "documented",
+    "s": [
+     "Livy, History of Rome, books 1 to 8",
+     "https://www.gutenberg.org/ebooks/19725"
+    ]
+   },
+   {
+    "n": "Lanuvium, south of Rome",
+    "w": "from early times",
+    "t": "The home of Juno Sospita, Juno the saviour. When Rome gave the town its citizenship, it kept her rites, and the two shared her temple and grove.",
+    "k": "documented",
+    "s": [
+     "Livy, History of Rome, books 1 to 8",
+     "https://www.gutenberg.org/ebooks/19725"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "On 1 March the married women of Rome held a feast for her as Lucina, who helps at birth.",
+    "k": "documented",
+    "s": [
+     [
+      "Ovid, Fasti, book 3, translated by J. G. Frazer (Theoi Project)",
+      "https://www.theoi.com/Text/OvidFasti3.html"
+     ],
+     [
+      "Fowler, The Roman Festivals of the Period of the Republic",
+      "https://www.gutenberg.org/ebooks/59007"
+     ]
+    ]
+   },
+   {
+    "t": "On 7 July women, slaves and free together, sacrificed to her under a wild fig tree.",
+    "k": "documented",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Will you come to Rome?",
+    "t": "After Veii falls, young Romans dressed in white come for her statue. One asks if she will come to Rome. The others say that she nods.",
+    "told": "Livy, History of Rome",
+    "k": "documented",
+    "s": [
+     "Livy, History of Rome, books 1 to 8",
+     "https://www.gutenberg.org/ebooks/19725"
+    ]
+   },
+   {
+    "n": "The geese",
+    "t": "Gauls climb the Capitol at night. Juno’s holy geese wake the guards, and the hill is saved.",
+    "told": "Livy, History of Rome",
+    "k": "documented",
+    "s": [
+     "Livy, History of Rome, books 1 to 8",
+     "https://www.gutenberg.org/ebooks/19725"
+    ]
+   },
+   {
+    "n": "The anger at Aeneas",
+    "t": "She hates the Trojans and has a storm sent against their ships.",
+    "told": "Virgil, Aeneid",
+    "k": "documented",
+    "s": [
+     "Virgil, Aeneid, translated by J. Dryden",
+     "https://www.gutenberg.org/ebooks/228"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/juno-1.jpg",
+    "cap": "Juno Sospita, the saviour, with her goatskin and horns. Painted clay, from the roof of a temple in Latium",
+    "date": "500 to 480 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Juno-Sospita_(Altes_Museum,_Berlin)_(10536426625).jpg",
+    "by": "Jean-Pierre Dalbéra from Paris, France, Wikimedia Commons",
+    "lic": "CC BY 2.0",
+    "lu": "https://creativecommons.org/licenses/by/2.0"
+   },
+   {
+    "src": "gods-img/juno-2.jpg",
+    "cap": "Juno Sospita as a fighter, with goatskin and shield. Vatican Museums",
+    "date": "Roman",
+    "page": "https://commons.wikimedia.org/wiki/File:Juno_Sospita_Statue.jpg",
+    "by": "Biser Todorov, Wikimedia Commons",
+    "lic": "CC BY 4.0",
+    "lu": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "src": "gods-img/juno-3.jpg",
+    "cap": "Juno the Queen on a coin of Julia Soaemias",
+    "date": "218 to 222 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Denarius-Julia_Soaemias-RIC_0237.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/juno-5.jpg",
+    "cap": "The wedding of Jupiter and Juno, or of Zeus and Hera. House of the Tragic Poet, Pompeii",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Wall_painting_-_wedding_of_Zeus_and_Hera_-_Pompeii_(VI_8_3)_-_Napoli_MAN_9559_-_01.jpg",
+    "by": "ArchaiOptix, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/juno-6.jpg",
+    "cap": "The Gauls climb the Capitol and the geese call. After a lost painting by Henri-Paul Motte",
+    "date": "1883",
+    "page": "https://commons.wikimedia.org/wiki/File:Henri-Paul_Motte_Les_oies_sacr%C3%A9es_sauvent_le_Capitole.jpg",
+    "by": "Henri-Paul Motte (1846-1922), Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "minerva": {
+  "temples": [
+   {
+    "n": "The Capitol in Rome",
+    "w": "dedicated by tradition in 509 BCE",
+    "t": "She had her own room in the great temple of Jupiter.",
+    "k": "conventional",
+    "s": [
+     "Temple of Jupiter Optimus Maximus, Rome (Smarthistory)",
+     "https://smarthistory.org/temple-of-jupiter-optimus-maximus-rome/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/minerva-5.jpg",
+      "cap": "Minerva, on the right, shares the throne of the Capitol",
+      "date": "160 to 180 CE",
+      "page": "https://commons.wikimedia.org/wiki/File:Arte_romana,_triade_capitolina,_160-180_dc_(guidonia_montecelio,_museo_civico_archeologico)_01.jpg",
+      "by": "Sailko, Wikimedia Commons",
+      "lic": "CC BY 3.0",
+      "lu": "https://creativecommons.org/licenses/by/3.0"
+     }
+    ]
+   },
+   {
+    "n": "The Aventine in Rome",
+    "w": "date not certain",
+    "t": "Her temple there had its feast on 19 March.",
+    "k": "conventional",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   },
+   {
+    "n": "Bath, in England",
+    "w": "from about 75 CE",
+    "t": "People here honoured her together with the local goddess Sulis at a hot spring. Thousands of coins were thrown into the water.",
+    "k": "documented",
+    "s": [
+     "Aquae Sulis, Bath, England (Smarthistory)",
+     "https://smarthistory.org/aquae-sulis-bath-england"
+    ],
+    "img": [
+     {
+      "src": "gods-img/minerva-4.jpg",
+      "cap": "The bronze head of Sulis Minerva, found at Bath",
+      "date": "Roman",
+      "page": "https://commons.wikimedia.org/wiki/File:Bronze_Head_of_Sulis_Minerva.jpg",
+      "by": "Jsdratm, Wikimedia Commons",
+      "lic": "CC0",
+      "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At the Quinquatrus, from 19 March, all who worked with their hands and minds honoured her: weavers, dyers, shoemakers, doctors, teachers, painters.",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 3, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti3.html"
+    ]
+   },
+   {
+    "t": "At Bath people gave her thin sheets of metal with their requests. One asks her to punish the thief of a cloak.",
+    "k": "documented",
+    "s": [
+     "Aquae Sulis, Bath, England (Smarthistory)",
+     "https://smarthistory.org/aquae-sulis-bath-england"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Arachne",
+    "t": "Arachne weaves as well as the goddess and shows the faults of the gods. Minerva turns her into a spider.",
+    "told": "Ovid, Metamorphoses",
+    "k": "documented",
+    "s": [
+     "Ovid, Metamorphoses, books 1 to 7",
+     "https://www.gutenberg.org/ebooks/21765"
+    ]
+   },
+   {
+    "n": "The false bride",
+    "t": "Mars is in love with her and asks old Anna Perenna for help. Under the veil of the bride he finds Anna herself.",
+    "told": "Ovid, Fasti",
+    "k": "documented",
+    "s": [
+     [
+      "Ovid, Fasti, book 3, translated by J. G. Frazer (Theoi Project)",
+      "https://www.theoi.com/Text/OvidFasti3.html"
+     ],
+     [
+      "Fowler, The Roman Festivals of the Period of the Republic",
+      "https://www.gutenberg.org/ebooks/59007"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/minerva-1.jpg",
+    "cap": "Minerva in helmet and aegis. Bronze",
+    "date": "2nd century CE",
+    "page": "https://www.metmuseum.org/art/collection/search/250784",
+    "by": "Metropolitan Museum of Art, 19.192.51",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/minerva-2.jpg",
+    "cap": "Minerva, or Athena, on a silver bowl from Hildesheim, Germany",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Athena-Schale_Hildesheimer_Silberfund.jpg",
+    "by": "Photo: Andreas Praefcke, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/minerva-3.jpg",
+    "cap": "A winged goddess, usually taken as Minerva of victory. Ostia",
+    "date": "modern copy of a Roman statue",
+    "page": "https://commons.wikimedia.org/wiki/File:Minerva_victrix_Ostia_Antica_2006_09_08.jpg",
+    "by": "Marie-Lan Nguyen, Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "lu": "https://creativecommons.org/licenses/by/2.5"
+   },
+   {
+    "src": "gods-img/minerva-6.jpg",
+    "cap": "Her temple at Assisi, now a church of Mary",
+    "date": "Roman temple",
+    "page": "https://commons.wikimedia.org/wiki/File:Temple.of.Minerva01.jpg",
+    "by": "Georges Jansoone, Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "lu": "https://creativecommons.org/licenses/by/2.5"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "mars": {
+  "temples": [
+   {
+    "n": "Mars Ultor, in the Forum of Augustus in Rome",
+    "w": "dedicated 2 BCE",
+    "t": "Mars the Avenger. Augustus built this huge temple. Weapons of beaten peoples were shown there.",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 5, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti5.html"
+    ],
+    "img": [
+     {
+      "src": "gods-img/mars-5.jpg",
+      "cap": "What is left of the temple of Mars Ultor",
+      "date": "dedicated 2 BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Tempio_di_Marte_Ultore_(Roma)_-_Laterale.jpg",
+      "by": "NikonZ7II, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     },
+     {
+      "src": "gods-img/mars-6.jpg",
+      "cap": "A round shrine of Mars Ultor on a gold coin",
+      "date": "time of Augustus",
+      "page": "https://commons.wikimedia.org/wiki/File:Augusto,_aureo_con_tempio_di_marte_ultore.JPG",
+      "by": "Sailko, Wikimedia Commons",
+      "lic": "CC BY 3.0",
+      "lu": "https://creativecommons.org/licenses/by/3.0"
+     }
+    ]
+   },
+   {
+    "n": "The Field of Mars in Rome",
+    "w": "from early times",
+    "t": "Open land by the Tiber with an old altar to him. The army met here.",
+    "k": "conventional",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "In March his priests, the Salii, went dancing through Rome with old shields and sang a hymn.",
+    "k": "documented",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   },
+   {
+    "t": "On 15 October, after a chariot race, a horse of the winning pair was sacrificed to him. Two parts of the city fought over its head.",
+    "k": "documented",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   },
+   {
+    "t": "Farmers prayed to him for their fields as well. Some scholars think that he was first a god of growing things. Others do not.",
+    "k": "theoretical",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Father of the twins",
+    "t": "The Vestal Rhea Silvia bears him twin sons, Romulus and Remus. They are left by the river, and a she-wolf feeds them.",
+    "told": "Livy, History of Rome",
+    "k": "documented",
+    "s": [
+     "Livy, History of Rome, books 1 to 8",
+     "https://www.gutenberg.org/ebooks/19725"
+    ]
+   },
+   {
+    "n": "The shield from heaven",
+    "t": "A shield falls from the sky as a pledge for Rome. King Numa has eleven copies made, so that no thief can know the true one.",
+    "told": "Ovid, Fasti",
+    "k": "documented",
+    "s": [
+     [
+      "Ovid, Fasti, book 3, translated by J. G. Frazer (Theoi Project)",
+      "https://www.theoi.com/Text/OvidFasti3.html"
+     ],
+     [
+      "Fowler, The Roman Festivals of the Period of the Republic",
+      "https://www.gutenberg.org/ebooks/59007"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/mars-1.jpg",
+    "cap": "Mars in armour. Large statue in the Capitoline Museums",
+    "date": "Roman",
+    "page": "https://commons.wikimedia.org/wiki/File:0_Statue_de_Mars_(Pyrrhus)_-_Musei_Capitolini_-_MC0058_(2).JPG",
+    "by": "Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "gods-img/mars-2.jpg",
+    "cap": "The head of Mars, from a relief",
+    "date": "early 3rd century CE",
+    "page": "https://www.metmuseum.org/art/collection/search/250709",
+    "by": "Metropolitan Museum of Art, 18.145.49",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/mars-3.jpg",
+    "cap": "The Mars of Todi. Etruscan bronze. Some take him for a warrior",
+    "date": "about 400 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:0_Mars_de_Todi_-_Museo_Gregoriano_Etruscano_(1).JPG",
+    "by": "Jean-Pol GRANDMONT, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/mars-4.jpg",
+    "cap": "Mars and Venus. House of Mars and Venus, Pompeii",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Pompeii_-_Casa_di_Marte_e_Venere_-_MAN.jpg",
+    "by": "WolfgangRieger, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/mars-7.jpg",
+    "cap": "A pig, a sheep and a bull are led to be offered to him. Louvre",
+    "date": "first half of the 1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Suovetaurile_Louvre.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/mars-8.jpg",
+    "cap": "Two men carry the holy shields. Drawing of a carved gem",
+    "date": "modern drawing of an ancient gem",
+    "page": "https://commons.wikimedia.org/wiki/File:Ancilia.png",
+    "by": "Wolfgang Helbig, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/mars-9.jpg",
+    "cap": "Mars comes to Rhea Silvia. Corner of a coffin",
+    "date": "late 2nd to early 3rd century CE",
+    "page": "https://www.metmuseum.org/art/collection/search/250710",
+    "by": "Metropolitan Museum of Art, 18.145.50",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/mars-10.jpg",
+    "cap": "The she-wolf with Romulus and Remus. Capitoline Museums. The age of the wolf is debated, and the twins were added later",
+    "date": "5th century BCE or Middle Ages, twins 15th century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Lupa_Capitolina,_Rome.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  ]
+ },
+ "quirinus": {
+  "temples": [
+   {
+    "n": "The Quirinal hill in Rome",
+    "w": "dedicated 293 BCE",
+    "t": "The consul Papirius Cursor dedicated his temple and hung it with weapons taken in war. The hill bears his name.",
+    "k": "documented",
+    "s": [
+     [
+      "Livy, History of Rome, books 9 to 26",
+      "https://www.gutenberg.org/ebooks/10907"
+     ],
+     [
+      "Ovid, Fasti, book 2, translated by J. G. Frazer (Theoi Project)",
+      "https://www.theoi.com/Text/OvidFasti2.html"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/quirinus-3.jpg",
+      "cap": "Drawing of the gable of a temple on a Roman relief. It is usually taken as his",
+      "date": "modern drawing",
+      "page": "https://commons.wikimedia.org/wiki/File:Relief_hartwig_schema.png",
+      "by": "Cassius Ahenobarbus, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "His day was the Quirinalia, 17 February. It was also the last day for toasting grain in the ovens, so people called it the Feast of Fools, for those who had forgotten their own day.",
+    "k": "documented",
+    "s": [
+     [
+      "Ovid, Fasti, book 2, translated by J. G. Frazer (Theoi Project)",
+      "https://www.theoi.com/Text/OvidFasti2.html"
+     ],
+     [
+      "Fowler, The Roman Festivals of the Period of the Republic",
+      "https://www.gutenberg.org/ebooks/59007"
+     ]
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Romulus is taken up",
+    "t": "A dark cloud covers King Romulus, and he is gone. He appears to Julius Proculus and says that he is now the god Quirinus.",
+    "told": "Ovid, Fasti, and Livy",
+    "k": "documented",
+    "s": [
+     [
+      "Ovid, Fasti, book 2, translated by J. G. Frazer (Theoi Project)",
+      "https://www.theoi.com/Text/OvidFasti2.html"
+     ],
+     [
+      "Livy, History of Rome, books 1 to 8",
+      "https://www.gutenberg.org/ebooks/19725"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/quirinus-1.jpg",
+    "cap": "Quirinus with long hair and beard, his name beside him. Silver coin",
+    "date": "56 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Denarius_C._Memmius_C._F._Romulus.jpg",
+    "by": "CNG[1], Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/quirinus-2.jpg",
+    "cap": "His priest, the flamen Quirinalis, with the shield that carries the name of the god. Silver coin",
+    "date": "126 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Numerius_Fabius_Pictor,_denarius,_126_BC,_RRC_268-1b.jpg",
+    "by": "CNG, Wikimedia Commons",
+    "lic": "CC BY-SA 2.5",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.5"
+   }
+  ],
+  "mimg": []
+ },
+ "janus": {
+  "temples": [
+   {
+    "n": "The gateway shrine by the Forum in Rome",
+    "w": "from early times",
+    "t": "Its doors stood open in war and were shut in peace. Livy could count only two times since King Numa that they had been shut.",
+    "k": "documented",
+    "s": [
+     "Livy, History of Rome, books 1 to 8",
+     "https://www.gutenberg.org/ebooks/19725"
+    ],
+    "img": [
+     {
+      "src": "gods-img/janus-4.jpg",
+      "cap": "The gateway of Janus with its doors shut, on a coin of Nero",
+      "date": "65 CE",
+      "page": "https://commons.wikimedia.org/wiki/File:Sesterce_temple_janus.JPG",
+      "by": "Nero_Sestertius_65_90020174.jpg: Classical Numismatic Group derivative, Wikimedia Commons",
+      "lic": "CC BY-SA 2.5",
+      "lu": "https://creativecommons.org/licenses/by-sa/2.5"
+     }
+    ]
+   },
+   {
+    "n": "His temple in Rome",
+    "w": "from 260 BCE",
+    "t": "Before this he had no temple, only the gateway.",
+    "k": "conventional",
+    "s": [
+     "Fowler, The Religious Experience of the Roman People",
+     "https://www.gutenberg.org/ebooks/23349"
+    ],
+    "img": [
+     {
+      "src": "gods-img/janus-5.jpg",
+      "cap": "The church of San Nicola in Carcere stands on three Roman temples. One of them is usually taken as his",
+      "date": "Roman temples, later church",
+      "page": "https://commons.wikimedia.org/wiki/File:San_Nicola_in_Carcere_Rome.jpg",
+      "by": "Jensens, Wikimedia Commons",
+      "lic": "Public domain"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "He was named first in every prayer, and Vesta last.",
+    "k": "documented",
+    "s": [
+     "Fowler, The Religious Experience of the Roman People",
+     "https://www.gutenberg.org/ebooks/23349"
+    ]
+   },
+   {
+    "t": "On 1 January people gave each other dates, figs, honey and coins, so that the year would be sweet.",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 1, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti1.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The hot spring",
+    "t": "The Sabines are about to break in. Janus opens a spring of boiling water at the gate, and they cannot pass.",
+    "told": "Ovid, Fasti",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 1, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti1.html"
+    ]
+   },
+   {
+    "n": "He receives Saturn",
+    "t": "Long ago Janus lives on the hill called Janiculum, and Saturn comes to him by ship. Old coins show Janus on one side and a ship on the other.",
+    "told": "Ovid, Fasti",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 1, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti1.html"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/janus-1.jpg",
+    "cap": "Janus with two faces on a bronze coin, and a ship on the other side",
+    "date": "209 to 208 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Canusium_as_79000809.jpg",
+    "by": "CNG, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/janus-2.jpg",
+    "cap": "A head with two faces. Vatican Museums. It is often called Janus",
+    "date": "Roman copy of a Greek work",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Double_herm_Chiaramonti_Inv1395.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "gods-img/janus-3.jpg",
+    "cap": "Janus as the month of January, with his key. Engraving",
+    "date": "1698 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Ianus_ianuarius.jpg",
+    "by": "Jacobus Harrewyn, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "vesta": {
+  "temples": [
+   {
+    "n": "The round temple in the Forum in Rome",
+    "w": "from early times",
+    "t": "Her fire was always kept burning here. Ovid says that the temple held no statue of her.",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 6, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti6.html"
+    ],
+    "img": [
+     {
+      "src": "gods-img/vesta-3.jpg",
+      "cap": "The rebuilt part of her round temple in the Forum",
+      "date": "Roman",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Vesta_Forum_Romanum_Rome.jpg",
+      "by": "Jebulon, Wikimedia Commons",
+      "lic": "CC0",
+      "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+     },
+     {
+      "src": "gods-img/vesta-4.jpg",
+      "cap": "The house where the Vestals lived, seen from the Palatine",
+      "date": "Roman",
+      "page": "https://commons.wikimedia.org/wiki/File:House_of_the_Vestal_Virgins,_Roman_Forum._Viewed_from_the_Palatine_Hill._Rome._-_Flickr_-_Andy_Montgomery.jpg",
+      "by": "Andy Montgomery, Wikimedia Commons",
+      "lic": "CC BY-SA 2.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "The Vestals, her priestesses, were chosen as girls and stayed unmarried. They kept the fire. A Vestal who broke her vow was buried alive.",
+    "k": "documented",
+    "s": [
+     [
+      "Livy, History of Rome, books 1 to 8",
+      "https://www.gutenberg.org/ebooks/19725"
+     ],
+     [
+      "Fowler, The Roman Festivals of the Period of the Republic",
+      "https://www.gutenberg.org/ebooks/59007"
+     ]
+    ]
+   },
+   {
+    "t": "In June, at the Vestalia, married women could go to her temple. Bakers rested, and their donkeys wore garlands and strings of bread.",
+    "k": "documented",
+    "s": [
+     [
+      "Ovid, Fasti, book 6, translated by J. G. Frazer (Theoi Project)",
+      "https://www.theoi.com/Text/OvidFasti6.html"
+     ],
+     [
+      "Fowler, The Roman Festivals of the Period of the Republic",
+      "https://www.gutenberg.org/ebooks/59007"
+     ]
+    ]
+   },
+   {
+    "t": "The Vestals made holy salt cake from the first ears of grain.",
+    "k": "documented",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The fire of 241 BCE",
+    "t": "The temple burns. The priest Metellus runs in, where no man may go, and carries out the holy things.",
+    "told": "Ovid, Fasti",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 6, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti6.html"
+    ]
+   },
+   {
+    "n": "The donkey’s cry",
+    "t": "Priapus creeps up on her while she sleeps. A donkey brays and wakes her, and since then donkeys wear garlands on her day.",
+    "told": "Ovid, Fasti",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 6, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti6.html"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/vesta-1.jpg",
+    "cap": "Vesta with her donkey, from a house shrine in Pompeii",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Fresco_of_Vesta-Hestia_from_Pompeii.jpg",
+    "by": "Mario Enzo Migliori, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/vesta-2.jpg",
+    "cap": "Vesta inside her temple, on a coin of Nero",
+    "date": "about 65 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:NERONE-RIC_I_62-155505_VESTA.jpg",
+    "by": "CNG, Wikimedia Commons",
+    "lic": "CC BY-SA 2.5",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.5"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/vesta-5.jpg",
+    "cap": "Vestals at a banquet",
+    "date": "Roman",
+    "page": "https://commons.wikimedia.org/wiki/File:ReliefVestals.jpg",
+    "by": "Rabax63, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/vesta-6.jpg",
+    "cap": "Head of a Vestal with her headdress. From the Palatine",
+    "date": "117 to 138 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Vestal_Palatino_Inv12491.jpg",
+    "by": "Jastrow, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/vesta-7.jpg",
+    "cap": "The Vestal Cornelia, buried alive, as pictured by B. Pinelli",
+    "date": "19th century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Cornelia,_the_Vestal_Virgin,_entombed_alive_surrounded_by_bo_Wellcome_V0041753.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC BY 4.0",
+    "lu": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ],
+  "mimg": []
+ },
+ "lares": {
+  "temples": [
+   {
+    "n": "Every Roman house",
+    "w": "",
+    "t": "Small shrines in the house held or showed the Lares and other gods of the home. Very many have been found at Pompeii.",
+    "k": "documented",
+    "s": [
+     "Private religion at Ostia and Pompeii (Ostia-Antica.org)",
+     "https://ostia-antica.org/privrel/privrel-intro.htm"
+    ],
+    "img": [
+     {
+      "src": "gods-img/lares-4.jpg",
+      "cap": "The house shrine of the Vettii in Pompeii: two Lares, with the guardian spirit of the family between them, and a snake below",
+      "date": "1st century CE",
+      "page": "https://commons.wikimedia.org/wiki/File:Casa_dei_Vettii_-_Larario.jpg",
+      "by": "Wikimedia Commons",
+      "lic": "CC BY-SA 2.5",
+      "lu": "https://creativecommons.org/licenses/by-sa/2.5"
+     }
+    ]
+   },
+   {
+    "n": "The crossroads of Rome",
+    "w": "from early times",
+    "t": "The Lares of the crossroads had shrines where paths and streets met. Under Augustus the ruler’s own guardian spirit was honoured with them.",
+    "k": "documented",
+    "s": [
+     [
+      "Ovid, Fasti, book 5, translated by J. G. Frazer (Theoi Project)",
+      "https://www.theoi.com/Text/OvidFasti5.html"
+     ],
+     [
+      "Suetonius, The Lives of the Twelve Caesars",
+      "https://www.gutenberg.org/ebooks/6400"
+     ]
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At family meals food was set on a dish for the Lares.",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 2, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti2.html"
+    ]
+   },
+   {
+    "t": "At the Compitalia, about the start of January, small dolls were hung up at the crossroads. Augustus had the Lares decked with flowers there twice a year.",
+    "k": "documented",
+    "s": [
+     [
+      "Fowler, The Religious Experience of the Roman People",
+      "https://www.gutenberg.org/ebooks/23349"
+     ],
+     [
+      "Suetonius, The Lives of the Twelve Caesars",
+      "https://www.gutenberg.org/ebooks/6400"
+     ]
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The nymph who told",
+    "t": "Lara tells Juno about one of Jupiter’s loves. He takes away her tongue, and Mercury leads her to the dead. She bears twins, the Lares.",
+    "told": "Ovid, Fasti",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 2, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti2.html"
+    ]
+   },
+   {
+    "n": "The gods carried from Troy",
+    "t": "Aeneas takes the Penates out of burning Troy and brings them to Italy.",
+    "told": "Virgil, Aeneid",
+    "k": "documented",
+    "s": [
+     "Virgil, Aeneid, translated by J. Dryden",
+     "https://www.gutenberg.org/ebooks/228"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/lares-1.jpg",
+    "cap": "A Lar with drinking horn and dish. Bronze",
+    "date": "1st to 2nd century CE",
+    "page": "https://www.metmuseum.org/art/collection/search/250737",
+    "by": "Metropolitan Museum of Art, 19.192.3",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/lares-2.jpg",
+    "cap": "A Lar with a horn of plenty. Bronze",
+    "date": "Roman",
+    "page": "https://commons.wikimedia.org/wiki/File:Lar_romano_de_bronce_(M.A.N._Inv.2943)_01.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/lares-3.jpg",
+    "cap": "A dancing Lar. Pompeii",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Dancing_Lar_from_Pompeii.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/lares-5.jpg",
+    "cap": "A sacrifice at a house altar, between two Lares. Pompeii, now in Naples",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Wall_painting_-_lararium_-_Pompeii_(VIII_2_or_3)_-_Napoli_MAN_8905.jpg",
+    "by": "ArchaiOptix, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/lares-6.jpg",
+    "cap": "A kitchen shrine with a niche for the gods, food and snakes. Terzigno, near Pompeii",
+    "date": "mid-1st century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Fresco_depicting_a_lararium_(domestic_shrine)_with_a_niche_and_an_altar_(51356536057).jpg",
+    "by": "Tyler Bell, Wikimedia Commons",
+    "lic": "CC BY 2.0",
+    "lu": "https://creativecommons.org/licenses/by/2.0"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/lares-7.jpg",
+    "cap": "A man sacrifices beside a small temple with two gods in it. He is usually taken as Aeneas, and the gods as the Penates. Altar of Peace, Rome",
+    "date": "13 to 9 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Ara_Pacis_Augustae,_facciata_anteriore_05.jpg",
+    "by": "Luciano Tronati, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/lares-8.jpg",
+    "cap": "The two Penates on a silver coin",
+    "date": "about 106 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:AR_serrate_denarius_of_C._Sulpicius_C._f._Galba.jpg",
+    "by": "Johny SYSEL, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ]
+ },
+ "ceres": {
+  "temples": [
+   {
+    "n": "The Aventine in Rome",
+    "w": "dedicated by tradition in 493 BCE",
+    "t": "She shared this temple with Liber and Libera. It belonged above all to the common people of Rome, the plebeians.",
+    "k": "conventional",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   },
+   {
+    "n": "Enna, in Sicily",
+    "w": "from Greek times",
+    "t": "Ovid calls it her favourite home. Here her daughter picked flowers.",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 4, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti4.html"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Her feast, the Cerialia, was on 19 April, and games were held for days before it.",
+    "k": "documented",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   },
+   {
+    "t": "At her feast foxes were let loose with burning torches tied to them. Ovid tells a story to explain it, but the real reason is not known.",
+    "k": "documented",
+    "s": [
+     [
+      "Ovid, Fasti, book 4, translated by J. G. Frazer (Theoi Project)",
+      "https://www.theoi.com/Text/OvidFasti4.html"
+     ],
+     [
+      "Fowler, The Roman Festivals of the Period of the Republic",
+      "https://www.gutenberg.org/ebooks/59007"
+     ]
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The search for Proserpina",
+    "t": "She lights two pine trees at the fire of Etna and seeks her daughter through the world.",
+    "told": "Ovid, Fasti and Metamorphoses",
+    "k": "documented",
+    "s": [
+     [
+      "Ovid, Fasti, book 4, translated by J. G. Frazer (Theoi Project)",
+      "https://www.theoi.com/Text/OvidFasti4.html"
+     ],
+     [
+      "Ovid, Metamorphoses, books 1 to 7",
+      "https://www.gutenberg.org/ebooks/21765"
+     ]
+    ]
+   },
+   {
+    "n": "The man who was always hungry",
+    "t": "Erysichthon cuts down her holy oak. She sends Hunger to him, and in the end he eats himself.",
+    "told": "Ovid, Metamorphoses",
+    "k": "documented",
+    "s": [
+     "Ovid, Metamorphoses, books 8 to 15",
+     "https://www.gutenberg.org/ebooks/26073"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/ceres-1.jpg",
+    "cap": "Ceres on her throne. Mérida, Spain",
+    "date": "second half of the 1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Ceres_of_M%C3%A9rida_(cropped).jpg",
+    "by": "Óscar Marín Repoller - User:Oscurecido. Original uploader was Cynwolfe, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "gods-img/ceres-2.jpg",
+    "cap": "A Roman woman shown as Ceres. Louvre",
+    "date": "about 235 to 250 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Ceres_statue.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   {
+    "src": "gods-img/ceres-3.jpg",
+    "cap": "Head of a deity with pomegranates in the wreath, perhaps Ceres",
+    "date": "first half of the 2nd century CE",
+    "k": "theoretical",
+    "page": "https://www.metmuseum.org/art/collection/search/252916",
+    "by": "Metropolitan Museum of Art, 27.122.1",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/ceres-4.jpg",
+    "cap": "Ceres with torch and grain, on the right side. The coin recalls the first games held for her",
+    "date": "56 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Denarius_C._Memmius_C._F._Romulus.jpg",
+    "by": "CNG[1], Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/ceres-5.jpg",
+    "cap": "On her search Ceres drinks, and a rude boy mocks her. By Adam Elsheimer and his workshop",
+    "date": "early 17th century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Ovid_Met_5_-_Star_Lizard_-_Adam_Elsheimer.jpg",
+    "by": "Adam Elsheimer and workshop, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "venus": {
+  "temples": [
+   {
+    "n": "Venus of Eryx, in Rome",
+    "w": "vowed 217 BCE",
+    "t": "In the war against Hannibal the Romans promised a temple to the Venus of Mount Eryx in Sicily.",
+    "k": "documented",
+    "s": [
+     "Livy, History of Rome, books 9 to 26",
+     "https://www.gutenberg.org/ebooks/10907"
+    ]
+   },
+   {
+    "n": "The Forum of Caesar in Rome",
+    "w": "46 BCE",
+    "t": "Caesar’s temple here was for Venus Genetrix, Venus the mother. His family said that they came from her.",
+    "k": "conventional",
+    "s": [
+     "Suetonius, The Lives of the Twelve Caesars",
+     "https://www.gutenberg.org/ebooks/6400"
+    ],
+    "img": [
+     {
+      "src": "gods-img/venus-5.jpg",
+      "cap": "Three columns of her temple in the Forum of Caesar",
+      "date": "46 BCE, later rebuilt",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Forum_of_Caesar_(built_near_the_Forum_Romanum_in_Rome_in_46_BC)_and_the_Temple_of_Venus_Genetrix,_Imperial_Forums,_Rome_(21101482544).jpg",
+      "by": "Carole Raddato from FRANKFURT, Germany, Wikimedia Commons",
+      "lic": "CC BY-SA 2.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "On 1 April women washed her statue, put its golden jewels back on, and gave it fresh roses.",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 4, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti4.html"
+    ]
+   },
+   {
+    "t": "On 23 April, the day of the Vinalia, working women brought her incense, myrtle, mint and roses at the temple by the Colline Gate.",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 4, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti4.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Mother of Aeneas",
+    "t": "Venus is the mother of the Trojan Aeneas. She protects him on his way to Italy, where his line leads to Rome.",
+    "told": "Virgil, Aeneid",
+    "k": "documented",
+    "s": [
+     "Virgil, Aeneid, translated by J. Dryden",
+     "https://www.gutenberg.org/ebooks/228"
+    ]
+   },
+   {
+    "n": "Adonis",
+    "t": "She loves the hunter Adonis. A boar kills him, and she makes the anemone grow from his blood.",
+    "told": "Ovid, Metamorphoses",
+    "k": "documented",
+    "s": [
+     "Ovid, Metamorphoses, books 8 to 15",
+     "https://www.gutenberg.org/ebooks/26073"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/venus-1.jpg",
+    "cap": "Venus Genetrix. Louvre",
+    "date": "Roman copy of a Greek work",
+    "page": "https://commons.wikimedia.org/wiki/File:Venus_Genitrix_N367.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   {
+    "src": "gods-img/venus-2.jpg",
+    "cap": "The Capitoline Venus. Rome",
+    "date": "Roman copy of a Greek work",
+    "page": "https://commons.wikimedia.org/wiki/File:Capitoline_Venus_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg",
+    "by": "José Luiz, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/venus-3.jpg",
+    "cap": "Venus. Silver",
+    "date": "1st to 2nd century CE",
+    "page": "https://www.metmuseum.org/art/collection/search/256241",
+    "by": "Metropolitan Museum of Art, 1995.539.14",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/venus-4.jpg",
+    "cap": "Venus in her shell. Pompeii",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Aphrodite_Anadyomene_from_Pompeii_cropped.jpg",
+    "by": "unknown ancient Rome artist, photo of Stephen Haynes, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/venus-6.jpg",
+    "cap": "The temple of Venus and Roma, one of the largest in Rome, seen from the Colosseum",
+    "date": "2nd century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Venus_and_Roma_(14819291950).jpg",
+    "by": "daryl_mitchell from Saskatoon, Saskatchewan, Canada, Wikimedia Commons",
+    "lic": "CC BY-SA 2.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/venus-7.jpg",
+    "cap": "Aeneas, her son, carries his father out of Troy. Coin of Julius Caesar",
+    "date": "47 to 46 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/248033",
+    "by": "Metropolitan Museum of Art, 08.170.80",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/venus-8.jpg",
+    "cap": "Venus and Anchises, the parents of Aeneas. Aphrodisias, Turkey",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Anquises_y_Afrodita_-_Afrodisias.jpg",
+    "by": "Carlos Delgado, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ]
+ },
+ "mercury": {
+  "temples": [
+   {
+    "n": "By the Circus Maximus in Rome",
+    "w": "dedicated by tradition in 495 BCE",
+    "t": "His first temple in Rome. Its feast on 15 May was kept by the guild of merchants.",
+    "k": "conventional",
+    "s": [
+     [
+      "Livy, History of Rome, books 1 to 8",
+      "https://www.gutenberg.org/ebooks/19725"
+     ],
+     [
+      "Fowler, The Roman Festivals of the Period of the Republic",
+      "https://www.gutenberg.org/ebooks/59007"
+     ],
+     [
+      "Ovid, Fasti, book 5, translated by J. G. Frazer (Theoi Project)",
+      "https://www.theoi.com/Text/OvidFasti5.html"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/mercury-5.jpg",
+      "cap": "Mercury with his winged hat on a small bronze coin",
+      "date": "215 to 211 BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Mercury_Semuncia_200BC.jpg",
+      "by": "Rc 13, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "On 15 May merchants drew water from his spring near the Capena Gate. They sprinkled their goods and their hair with it, and asked him to forgive old lies and to bless new ones.",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 5, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti5.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The cattle thief",
+    "t": "He steals the cattle that Apollo is guarding. Old Battus sees it and sells the secret, so Mercury turns him to stone.",
+    "told": "Ovid, Metamorphoses",
+    "k": "documented",
+    "s": [
+     "Ovid, Metamorphoses, books 1 to 7",
+     "https://www.gutenberg.org/ebooks/21765"
+    ]
+   },
+   {
+    "n": "The message to Aeneas",
+    "t": "Jupiter sends him to Carthage to tell Aeneas to leave Dido and sail for Italy.",
+    "told": "Virgil, Aeneid",
+    "k": "documented",
+    "s": [
+     "Virgil, Aeneid, translated by J. Dryden",
+     "https://www.gutenberg.org/ebooks/228"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/mercury-1.jpg",
+    "cap": "Mercury with his staff, on the front of a house in Pompeii",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Fresco_of_Mercury-Hermes,_Pompeii.jpg",
+    "by": "Sergey Sosnovskiy, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/mercury-2.jpg",
+    "cap": "Mercury in flight. Bronze",
+    "date": "1st to 2nd century CE",
+    "page": "https://www.metmuseum.org/art/collection/search/250928",
+    "by": "Metropolitan Museum of Art, 20.190",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/mercury-3.jpg",
+    "cap": "Mercury at rest. Bronze from the Villa of the Papyri, Herculaneum",
+    "date": "before 79 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Mercury-in-repose-Villa-of-the-Papyri-Herculaneum-1908-Barker.jpg",
+    "by": "Ethel Ross Barker, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/mercury-4.jpg",
+    "cap": "Mercury with the goddess Rosmerta. Germany",
+    "date": "Roman",
+    "page": "https://commons.wikimedia.org/wiki/File:LMW_Statue_Mercur_307473.jpg",
+    "by": "P. Frankenstein / Hendrik Zwietasch, Wikimedia Commons",
+    "lic": "CC BY 4.0",
+    "lu": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "neptune": {
+  "temples": [
+   {
+    "n": "By the Circus Flaminius in Rome",
+    "w": "3rd century BCE",
+    "t": "Livy tells that his altar here was once found covered in sweat, and that this was taken as a sign.",
+    "k": "documented",
+    "s": [
+     "Livy, History of Rome, books 27 to 36",
+     "https://www.gutenberg.org/ebooks/12582"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At the Neptunalia on 23 July, in the heat of summer, people built huts of leafy branches. Almost nothing else is known of the feast.",
+    "k": "documented",
+    "s": [
+     "Fowler, The Religious Experience of the Roman People",
+     "https://www.gutenberg.org/ebooks/23349"
+    ]
+   },
+   {
+    "t": "In 399 BCE couches were set out in Rome and a meal was laid for six gods. Neptune was one of them.",
+    "k": "documented",
+    "s": [
+     [
+      "Livy, History of Rome, books 1 to 8",
+      "https://www.gutenberg.org/ebooks/19725"
+     ],
+     [
+      "Fowler, The Roman Festivals of the Period of the Republic",
+      "https://www.gutenberg.org/ebooks/59007"
+     ]
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "He calms the storm",
+    "t": "Winds have been let loose on the ships of Aeneas. Neptune lifts his head from the sea, sends them home, and smooths the water.",
+    "told": "Virgil, Aeneid",
+    "k": "documented",
+    "s": [
+     "Virgil, Aeneid, translated by J. Dryden",
+     "https://www.gutenberg.org/ebooks/228"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/neptune-1.jpg",
+    "cap": "Neptune. Gilded bronze",
+    "date": "early 1st century CE",
+    "page": "https://www.metmuseum.org/art/collection/search/247973",
+    "by": "Metropolitan Museum of Art, 07.286.93",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/neptune-2.jpg",
+    "cap": "Neptune drives his sea horses. Mosaic from Sousse, Tunisia",
+    "date": "mid-3rd century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Sousse_neptune.jpg",
+    "by": "Asram at French Wikipedia, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   {
+    "src": "gods-img/neptune-3.jpg",
+    "cap": "Neptune in triumph, with the four seasons in the corners. Mosaic from La Chebba, Tunisia",
+    "date": "late 2nd century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Neptune_Roman_mosaic_Bardo_Museum_Tunis.jpg",
+    "by": "Tony Hisgett from Birmingham, UK, Wikimedia Commons",
+    "lic": "CC BY 2.0",
+    "lu": "https://creativecommons.org/licenses/by/2.0"
+   },
+   {
+    "src": "gods-img/neptune-4.jpg",
+    "cap": "Neptune and Amphitrite. Mosaic from Constantine, Algeria",
+    "date": "about 320 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Mosaique_de_sol_avec_le_triomphe_de_Neptune_et_son_%C3%A9pouse_Amphitrite_(Louvre,_Ma_1880)1.jpg",
+    "by": "Tangopaso, Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/neptune-5.jpg",
+    "cap": "An inscription from Chichester, England, gives a temple to Neptune and Minerva",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Chichester_inscription.jpg",
+    "by": "LinuxDude at English Wikipedia, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/neptune-6.jpg",
+    "cap": "The wedding ride of Neptune and Amphitrite. Munich",
+    "date": "2nd century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Sea_thiasos_Amphitrite_Poseidon_Glyptothek_Munich_239_front_n3.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "vulcan": {
+  "temples": [
+   {
+    "n": "The Volcanal in the Forum in Rome",
+    "w": "from early times",
+    "t": "His old place in the heart of the city, by the ground where the people met.",
+    "k": "conventional",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   },
+   {
+    "n": "By the Circus Flaminius in Rome",
+    "w": "before 215 BCE",
+    "t": "His temple stood outside the city, to keep fire away from it.",
+    "k": "documented",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   },
+   {
+    "n": "Ostia, the harbour of Rome",
+    "w": "from early times",
+    "t": "He had a temple and his own high priest here, where the grain stores were in danger of fire.",
+    "k": "documented",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At the Volcanalia on 23 August heads of families threw small live fish from the Tiber into the fire.",
+    "k": "documented",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   },
+   {
+    "t": "After the great fire under Nero a new altar was set up. Each year a red calf and a boar were offered there.",
+    "k": "documented",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The shield of Aeneas",
+    "t": "Venus asks him for arms for her son. He makes a shield that shows the future of Rome.",
+    "told": "Virgil, Aeneid",
+    "k": "documented",
+    "s": [
+     "Virgil, Aeneid, translated by J. Dryden",
+     "https://www.gutenberg.org/ebooks/228"
+    ]
+   },
+   {
+    "n": "Father of a king",
+    "t": "The slave Ocresia sits by the hearth and bears a son of the fire god. The boy is Servius Tullius, later king of Rome.",
+    "told": "Ovid, Fasti",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 6, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti6.html"
+    ]
+   },
+   {
+    "n": "The net of bronze",
+    "t": "He catches his wife Venus and Mars in a net too fine to see.",
+    "told": "Ovid, Metamorphoses",
+    "k": "documented",
+    "s": [
+     "Ovid, Metamorphoses, books 1 to 7",
+     "https://www.gutenberg.org/ebooks/21765"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/vulcan-3.jpg",
+    "cap": "Vulcan at his forge, as painted by Andrea Mantegna",
+    "date": "1497 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_045.jpg",
+    "by": "Andrea Mantegna, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/vulcan-1.jpg",
+    "cap": "Vulcan shows the shield that he has made, here for Thetis, the mother of Achilles. House of Siricus, Pompeii",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Casa_di_sirico,_triclinium,_09_teti_e_vulcano.jpg",
+    "by": "Sailko, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/vulcan-2.jpg",
+    "cap": "Apollo tells Vulcan about Venus and Mars, as pictured by Velázquez",
+    "date": "1630 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Vel%C3%A1zquez_-_La_Fragua_de_Vulcano_(Museo_del_Prado,_1630).jpg",
+    "by": "Diego Velázquez, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "diana": {
+  "temples": [
+   {
+    "n": "Nemi, near Aricia",
+    "w": "from early times",
+    "t": "Her grove by a lake in a crater, holy to the Latin cities.",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 3, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti3.html"
+    ],
+    "img": [
+     {
+      "src": "gods-img/diana-4.jpg",
+      "cap": "Remains of her temple at Nemi",
+      "date": "Roman",
+      "page": "https://commons.wikimedia.org/wiki/File:Rests_of_Temple_of_Diana_in_Nemi.jpg",
+      "by": "Livioandronico2013, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     },
+     {
+      "src": "gods-img/diana-5.jpg",
+      "cap": "Lake Nemi, which was called the mirror of Diana",
+      "date": "today",
+      "page": "https://commons.wikimedia.org/wiki/File:Panoramica_del_Lago_di_Nemi.jpg",
+      "by": "Livioandronico2013, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   },
+   {
+    "n": "The Aventine in Rome",
+    "w": "by tradition 6th century BCE",
+    "t": "King Servius Tullius had it built together with the Latins, after the example of the temple at Ephesus.",
+    "k": "conventional",
+    "s": [
+     "Livy, History of Rome, books 1 to 8",
+     "https://www.gutenberg.org/ebooks/19725"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At Nemi women whose prayers had been answered walked from Rome with burning torches and garlands.",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 3, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti3.html"
+    ]
+   },
+   {
+    "t": "The priest at Nemi, called the king of the grove, was a runaway. He held the place until another man killed him and took it.",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 3, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti3.html"
+    ]
+   },
+   {
+    "t": "13 August was the feast of her temple on the Aventine. It was a day off for slaves.",
+    "k": "documented",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Actaeon",
+    "t": "He sees her bathing. She turns him into a stag, and his own dogs tear him apart.",
+    "told": "Ovid, Metamorphoses",
+    "k": "documented",
+    "s": [
+     "Ovid, Metamorphoses, books 1 to 7",
+     "https://www.gutenberg.org/ebooks/21765"
+    ]
+   },
+   {
+    "n": "The cow of the Sabines",
+    "t": "Whoever offers a certain cow to her will rule. A Roman priest sends its owner to wash in the Tiber, and offers the cow himself.",
+    "told": "Livy, History of Rome",
+    "k": "documented",
+    "s": [
+     "Livy, History of Rome, books 1 to 8",
+     "https://www.gutenberg.org/ebooks/19725"
+    ]
+   },
+   {
+    "n": "Virbius",
+    "t": "Hippolytus is killed by his own horses and brought back to life. Diana hides him in her grove at Nemi under a new name.",
+    "told": "Virgil, Aeneid, and Ovid",
+    "k": "documented",
+    "s": [
+     [
+      "Virgil, Aeneid, translated by J. Dryden",
+      "https://www.gutenberg.org/ebooks/228"
+     ],
+     [
+      "Ovid, Metamorphoses, books 8 to 15",
+      "https://www.gutenberg.org/ebooks/26073"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/diana-1.jpg",
+    "cap": "Diana the hunter. Mosaic from Utica, Tunisia",
+    "date": "2nd century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Bardo_Diane_chasseresse.jpg",
+    "by": "Rais67, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/diana-2.jpg",
+    "cap": "A statue of Diana, painted on a wall. Pompeii",
+    "date": "1st century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Artemis,_fresco_from_Pompeii.jpg",
+    "by": "Luigi Spina, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/diana-3.jpg",
+    "cap": "Diana with deer. Tomb in Via Livenza, Rome",
+    "date": "4th century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Ipogeo_di_via_livenza,_diana_cacciatrice.jpg",
+    "by": "see filename or category, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/diana-6.jpg",
+    "cap": "The statue of Diana at Nemi, in three figures, on a silver coin",
+    "date": "43 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Diana_Nemorensis_denarius1.jpg",
+    "by": "UnknownUnknown Originally uploader was Cynwolfe at en.wikipedia, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/diana-7.jpg",
+    "cap": "A sacrifice for Diana, with her deer. House of the Vettii, Pompeii",
+    "date": "62 to 79 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Scene_of_sacrifice_in_honour_of_Diana._Fresco_from_the_triclinium_of_House_of_the_Vettii_in_Pompeii.jpg",
+    "by": "Ancient Roman painter(s), Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/diana-8.jpg",
+    "cap": "Actaeon comes upon Diana. Mosaic from Volubilis, Morocco",
+    "date": "Roman",
+    "page": "https://commons.wikimedia.org/wiki/File:Volubilis_mosaic_Diana_and_her_nymph.jpg",
+    "by": "Prioryman, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ]
+ },
+ "bacchus": {
+  "temples": [
+   {
+    "n": "The Aventine in Rome",
+    "w": "dedicated by tradition in 493 BCE",
+    "t": "As Liber he shared a temple with Ceres and Libera.",
+    "k": "conventional",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   },
+   {
+    "n": "Baalbek, in Lebanon",
+    "w": "1st to 2nd century CE",
+    "t": "A very well kept temple beside that of Jupiter, usually called the temple of Bacchus.",
+    "k": "conventional",
+    "s": [
+     "Heliopolis, Baalbek (Livius.org)",
+     "https://www.livius.org/articles/place/heliopolis-baalbek/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/bacchus-4.jpg",
+      "cap": "The temple of Bacchus at Baalbek",
+      "date": "1st to 2nd century CE",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Bacchus,_Baalbek,_Lebanon_(49890013476).jpg",
+      "by": "Lodo from Moscow, Russia, Wikimedia Commons",
+      "lic": "CC BY-SA 2.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "On 17 March, the Liberalia, old women sold honey cakes and offered a piece for each buyer.",
+    "k": "documented",
+    "s": [
+     [
+      "Ovid, Fasti, book 3, translated by J. G. Frazer (Theoi Project)",
+      "https://www.theoi.com/Text/OvidFasti3.html"
+     ],
+     [
+      "Fowler, The Roman Festivals of the Period of the Republic",
+      "https://www.gutenberg.org/ebooks/59007"
+     ]
+    ]
+   },
+   {
+    "t": "The Bacchanalia were rites held at night. In 186 BCE the Senate banned them in Rome and Italy, except with its permission and for few people.",
+    "k": "documented",
+    "s": [
+     "Livy, History of Rome, books 37 to the end",
+     "https://www.gutenberg.org/ebooks/44318"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The finding of honey",
+    "t": "Bees follow the sound of his companions’ cymbals. He shuts them in a hollow tree, and so finds honey. Old Silenus tries to steal some and is stung.",
+    "told": "Ovid, Fasti",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 3, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti3.html"
+    ]
+   },
+   {
+    "n": "The crown of Ariadne",
+    "t": "She weeps because he loves another. He comforts her, makes her a goddess, and sets her crown among the stars.",
+    "told": "Ovid, Fasti",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 3, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti3.html"
+    ]
+   },
+   {
+    "n": "Pentheus",
+    "t": "King Pentheus will not honour him. His own mother and aunts tear him apart.",
+    "told": "Ovid, Metamorphoses",
+    "k": "documented",
+    "s": [
+     "Ovid, Metamorphoses, books 1 to 7",
+     "https://www.gutenberg.org/ebooks/21765"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/bacchus-1.jpg",
+    "cap": "The Bacchus of Richelieu. Louvre",
+    "date": "Roman",
+    "page": "https://commons.wikimedia.org/wiki/File:Bacchus_Richelieu,_Louvre,_MR_1110.JPG",
+    "by": "Caroline Léna Becker, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "gods-img/bacchus-2.jpg",
+    "cap": "Bacchus with halo and staff in his chariot. Mosaic from Zeugma, Turkey",
+    "date": "Roman",
+    "page": "https://commons.wikimedia.org/wiki/File:Gaziantep_Zeugma_Museum_Dionysos_Triumf_mosaic_1921.jpg",
+    "by": "Dosseman, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/bacchus-3.jpg",
+    "cap": "Bacchus and Ceres. Villa Carmiano, near Pompeii",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Villa_Carmiano_triclinio_2_(cropped).jpg",
+    "by": "Mentnafunangann, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/bacchus-5.jpg",
+    "cap": "Bacchus leans back, in the middle of the painted rites. Villa of the Mysteries, Pompeii",
+    "date": "1st century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Roman_fresco_Villa_dei_Misteri_Pompeii_008.jpg",
+    "by": "WolfgangRieger, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/bacchus-6.jpg",
+    "cap": "A child reads while women prepare. What rite is shown is debated. Villa of the Mysteries, Pompeii",
+    "date": "1st century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Roman_fresco_Villa_dei_Misteri_Pompeii_001.jpg",
+    "by": "Pompejanischer Maler um 60 v. Chr., Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/bacchus-7.jpg",
+    "cap": "The bronze copy of the ruling against the Bacchanalia. Vienna",
+    "date": "186 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Senatus_consultum_de_bacchanalibus.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/bacchus-8.jpg",
+    "cap": "Bacchus finds Ariadne asleep. Pompeii",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Dioniso_scopre_arianna,_da_casa_dei_capitelli_colorati_a_pompei,_9278.JPG",
+    "by": "Sailko, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/bacchus-9.jpg",
+    "cap": "The women tear Pentheus apart. House of the Vettii, Pompeii",
+    "date": "62 to 79 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Pompeii_-_Casa_dei_Vettii_-_Pentheus.jpg",
+    "by": "WolfgangRieger, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "saturn": {
+  "temples": [
+   {
+    "n": "The Forum in Rome",
+    "w": "dedicated by tradition in 497 BCE",
+    "t": "His statue here had its feet bound. The columns that still stand are from a later rebuilding.",
+    "k": "conventional",
+    "s": [
+     [
+      "Livy, History of Rome, books 1 to 8",
+      "https://www.gutenberg.org/ebooks/19725"
+     ],
+     [
+      "Fowler, The Roman Festivals of the Period of the Republic",
+      "https://www.gutenberg.org/ebooks/59007"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/saturn-3.jpg",
+      "cap": "Eight columns of his temple in the Forum",
+      "date": "4th century CE rebuilding",
+      "page": "https://commons.wikimedia.org/wiki/File:Foro_romano_tempio_Saturno_09feb08_01.jpg",
+      "by": "Marcok - it.wikipedia.org, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At the Saturnalia in December masters served their slaves at table. People gave wax candles and small clay figures.",
+    "k": "documented",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   },
+   {
+    "t": "His priests sacrificed with the head uncovered, in the Greek way.",
+    "k": "documented",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The king who came by ship",
+    "t": "Jupiter drives him from heaven. He hides in Italy, teaches people to live in towns, and gives them laws. His reign is the golden age.",
+    "told": "Virgil, Aeneid, and Ovid, Fasti",
+    "k": "documented",
+    "s": [
+     [
+      "Virgil, Aeneid, translated by J. Dryden",
+      "https://www.gutenberg.org/ebooks/228"
+     ],
+     [
+      "Ovid, Fasti, book 1, translated by J. G. Frazer (Theoi Project)",
+      "https://www.theoi.com/Text/OvidFasti1.html"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/saturn-1.jpg",
+    "cap": "Saturn in his cloak, with a sickle. House of the Dioscuri, Pompeii",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Saturn_with_head_protected_by_winter_cloak,_holding_a_scythe_in_his_right_hand,_fresco_from_the_House_of_the_Dioscuri_at_Pompeii,_Naples_Archaeological_Museum_(23497733210).jpg",
+    "by": "Carole Raddato from FRANKFURT, Germany, Wikimedia Commons",
+    "lic": "CC BY-SA 2.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   {
+    "src": "gods-img/saturn-2.jpg",
+    "cap": "Saturn with his sickle, on an altar to the gods of Palmyra. Capitoline Museums",
+    "date": "Roman",
+    "page": "https://commons.wikimedia.org/wiki/File:0_Autel_d%C3%A9di%C3%A9_au_dieu_Malakb%C3%AAl_et_aux_dieux_de_Palmyra_-_Musei_Capitolini_(1b).JPG",
+    "by": "inconnu, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/saturn-4.jpg",
+    "cap": "The Saturnalia, as pictured by Antoine Callet",
+    "date": "1783 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Saturnalia_by_Antoine_Callet.jpg",
+    "by": "Themadchopper, Antoine-François Callet, Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/saturn-5.jpg",
+    "cap": "Winged children play round the throne of Saturn. Louvre",
+    "date": "1st century CE, or a copy of the 16th century",
+    "page": "https://commons.wikimedia.org/wiki/File:Throne_of_Saturn_Louvre_Ma1662.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "lu": "https://creativecommons.org/licenses/by/2.5"
+   }
+  ]
+ },
+ "pluto": {
+  "temples": [
+   {
+    "n": "The Tarentum in Rome",
+    "w": "used at the Secular Games",
+    "t": "An altar under the ground by the Tiber, for him and Proserpina. It was dug out for the rites and covered again.",
+    "k": "conventional",
+    "s": [
+     "Zosimus, New History, book 2 (Tertullian.org)",
+     "https://www.tertullian.org/fathers/zosimus02_book2.htm"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At the Secular Games black animals were offered to him and Proserpina for three nights. The games were held once in a very long time, so that no one saw them twice.",
+    "k": "documented",
+    "s": [
+     "Zosimus, New History, book 2 (Tertullian.org)",
+     "https://www.tertullian.org/fathers/zosimus02_book2.htm"
+    ]
+   },
+   {
+    "t": "Three days a year the mundus, a round pit on the Palatine, was opened. People believed that the dead could come out on those days.",
+    "k": "conventional",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "He carries off Proserpina",
+    "t": "Cupid’s arrow strikes him. He sees her picking flowers and takes her down in his chariot.",
+    "told": "Ovid, Metamorphoses",
+    "k": "documented",
+    "s": [
+     "Ovid, Metamorphoses, books 1 to 7",
+     "https://www.gutenberg.org/ebooks/21765"
+    ]
+   },
+   {
+    "n": "The altar under the ground",
+    "t": "The children of Valesius are ill. A voice tells him to warm Tiber water over the fire of Pluto and Proserpina. They drink it and are healed.",
+    "told": "Zosimus, New History",
+    "k": "documented",
+    "s": [
+     "Zosimus, New History, book 2 (Tertullian.org)",
+     "https://www.tertullian.org/fathers/zosimus02_book2.htm"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/pluto-1.jpg",
+    "cap": "Pluto. Small marble statue. Getty Museum",
+    "date": "Roman",
+    "page": "https://commons.wikimedia.org/wiki/File:Statuette_of_Pluto,_front_-_Getty_Museum_(71.AA.438).jpg",
+    "by": "J. Paul Getty Museum, Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/pluto-2.jpg",
+    "cap": "An altar to Dis Pater, as Pluto was called in Latin, and Proserpina. Cologne",
+    "date": "Roman",
+    "page": "https://commons.wikimedia.org/wiki/File:CIL_XIII_8177.jpg",
+    "by": "Arnaud Fafournoux, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/pluto-3.jpg",
+    "cap": "Pluto carries Proserpina away, by Gian Lorenzo Bernini",
+    "date": "1621 to 1622 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Gianlorenzo_bernini,_ratto_di_proserpina,_1621-22,_02.jpg",
+    "by": "Sailko, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   }
+  ]
+ },
+ "proserpina": {
+  "temples": [
+   {
+    "n": "The Tarentum in Rome",
+    "w": "used at the Secular Games",
+    "t": "She shared the altar under the ground with Pluto.",
+    "k": "conventional",
+    "s": [
+     "Zosimus, New History, book 2 (Tertullian.org)",
+     "https://www.tertullian.org/fathers/zosimus02_book2.htm"
+    ]
+   },
+   {
+    "n": "Locri, in southern Italy",
+    "w": "from Greek times",
+    "t": "Her treasure here was famous. When a Roman officer robbed it in the war with Hannibal, the Senate had it paid back.",
+    "k": "documented",
+    "s": [
+     "Livy, History of Rome, books 27 to 36",
+     "https://www.gutenberg.org/ebooks/12582"
+    ],
+    "img": [
+     {
+      "src": "gods-img/proserpina-3.jpg",
+      "cap": "She opens a basket. Clay plaque given to her at Locri",
+      "date": "490 to 450 BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Locri_Pinax_Persephone_Opens_Liknon_Mystikon.jpg",
+      "by": "AlMare assumed (based on copyright claims)., Wikimedia Commons",
+      "lic": "CC BY-SA 2.5",
+      "lu": "https://creativecommons.org/licenses/by-sa/2.5"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At the Secular Games black animals were offered to her and Pluto at night.",
+    "k": "documented",
+    "s": [
+     "Zosimus, New History, book 2 (Tertullian.org)",
+     "https://www.tertullian.org/fathers/zosimus02_book2.htm"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The pomegranate",
+    "t": "She has eaten seven seeds in the garden of the dead. Ascalaphus saw it and tells, so she can go home for only half of each year.",
+    "told": "Ovid, Metamorphoses",
+    "k": "documented",
+    "s": [
+     "Ovid, Metamorphoses, books 1 to 7",
+     "https://www.gutenberg.org/ebooks/21765"
+    ]
+   },
+   {
+    "n": "Pyrrhus is wrecked",
+    "t": "King Pyrrhus robs her temple at Locri. A storm throws his ships back on the shore, and he returns the money.",
+    "told": "Livy, History of Rome",
+    "k": "documented",
+    "s": [
+     "Livy, History of Rome, books 27 to 36",
+     "https://www.gutenberg.org/ebooks/12582"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/proserpina-1.jpg",
+    "cap": "Statue of Kore, the maiden, as she was called in Greek. Israel Museum, Jerusalem",
+    "date": "2nd century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Marble_Statue_of_Persephone,_2nd_Century_AD_(41410710410).jpg",
+    "by": "Gary Todd from Xinzheng, China, Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/proserpina-2.jpg",
+    "cap": "An altar to Dis Pater, who is Pluto, and Proserpina. Cologne",
+    "date": "Roman",
+    "page": "https://commons.wikimedia.org/wiki/File:CIL_XIII_8177.jpg",
+    "by": "Arnaud Fafournoux, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/proserpina-4.jpg",
+    "cap": "Pluto carries her away, by Gian Lorenzo Bernini",
+    "date": "1621 to 1622 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Gianlorenzo_bernini,_ratto_di_proserpina,_1621-22,_02.jpg",
+    "by": "Sailko, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "gods-img/proserpina-5.jpg",
+    "cap": "Proserpina with the pomegranate, by Dante Gabriel Rossetti",
+    "date": "1874 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Dante_Gabriel_Rossetti_-_Proserpine_-_Google_Art_Project.jpg",
+    "by": "Dante Gabriel Rossetti, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "hercules": {
+  "temples": [
+   {
+    "n": "The Great Altar, by the cattle market in Rome",
+    "w": "from early times",
+    "t": "The Ara Maxima, the oldest place of Hercules in Rome. The story says that it was set up after he killed Cacus.",
+    "k": "conventional",
+    "s": [
+     [
+      "Livy, History of Rome, books 1 to 8",
+      "https://www.gutenberg.org/ebooks/19725"
+     ],
+     [
+      "Fowler, The Roman Festivals of the Period of the Republic",
+      "https://www.gutenberg.org/ebooks/59007"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/hercules-5.jpg",
+      "cap": "The round temple by the Tiber, near the place of the altar. It is usually called the temple of Hercules Victor",
+      "date": "2nd century BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Hercules_Victor_Rome_April_2019.jpg",
+      "by": "ChromosomeGun, Wikimedia Commons",
+      "lic": "CC BY-SA 4.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Two families, the Potitii and the Pinarii, served his altar. In 312 BCE the work passed to public slaves.",
+    "k": "documented",
+    "s": [
+     [
+      "Livy, History of Rome, books 1 to 8",
+      "https://www.gutenberg.org/ebooks/19725"
+     ],
+     [
+      "Livy, History of Rome, books 9 to 26",
+      "https://www.gutenberg.org/ebooks/10907"
+     ]
+    ]
+   },
+   {
+    "t": "A tenth of what was won in war or trade was offered to him.",
+    "k": "documented",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   },
+   {
+    "t": "Women were kept away from his worship at the altar.",
+    "k": "documented",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Cacus",
+    "t": "Cacus steals some of his cattle and drags them backwards into a cave, so that the tracks lead the wrong way. A cow lows, and Hercules finds and kills him.",
+    "told": "Livy, Virgil and Ovid",
+    "k": "documented",
+    "s": [
+     [
+      "Livy, History of Rome, books 1 to 8",
+      "https://www.gutenberg.org/ebooks/19725"
+     ],
+     [
+      "Virgil, Aeneid, translated by J. Dryden",
+      "https://www.gutenberg.org/ebooks/228"
+     ],
+     [
+      "Ovid, Fasti, book 1, translated by J. G. Frazer (Theoi Project)",
+      "https://www.theoi.com/Text/OvidFasti1.html"
+     ]
+    ]
+   },
+   {
+    "n": "He becomes a god",
+    "t": "On his pyre only what he had from his mother burns away. Jupiter takes the rest up to the stars.",
+    "told": "Ovid, Metamorphoses",
+    "k": "documented",
+    "s": [
+     "Ovid, Metamorphoses, books 8 to 15",
+     "https://www.gutenberg.org/ebooks/26073"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/hercules-1.jpg",
+    "cap": "Hercules with his club and an apple of the Hesperides. Gilded bronze. Capitoline Museums",
+    "date": "2nd century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Hercules_Musei_Capitolini_MC1265.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/hercules-2.jpg",
+    "cap": "Hercules with his lion skin. Marble",
+    "date": "68 to 98 CE",
+    "page": "https://www.metmuseum.org/art/collection/search/247001",
+    "by": "Metropolitan Museum of Art, 03.12.14",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/hercules-3.jpg",
+    "cap": "Hercules from Hatra, Iraq",
+    "date": "1st to 2nd century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Hercules_Hatra_Iraq_Parthian_period_1st_2nd_century_CE.jpg",
+    "by": "World Imaging, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/hercules-4.jpg",
+    "cap": "The emperor Commodus dressed as Hercules. Rome",
+    "date": "191 to 192 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:COMMODE_HERCULE.jpg",
+    "by": "Jofrey Rudel Marie-Lan Nguyen (Jastrow), Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/hercules-6.jpg",
+    "cap": "The labours of Hercules on a marble coffin",
+    "date": "mid-3rd century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Twelve_Labours_Altemps_Inv8642.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/hercules-7.jpg",
+    "cap": "Hercules with his son, and the centaur Nessus, who will carry Deianira over the river. Pompeii",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Hercules_Nessus_MAN_Napoli_Inv9001.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ]
+ },
+ "kybele": {
+  "temples": [
+   {
+    "n": "Pessinus, in Turkey",
+    "w": "1st millennium BCE",
+    "t": "An old home of the goddess, where she was honoured as a black stone.",
+    "k": "conventional",
+    "s": [
+     "Cybele (Livius.org)",
+     "https://www.livius.org/articles/religion/cybele/"
+    ]
+   },
+   {
+    "n": "The Palatine in Rome",
+    "w": "dedicated 191 BCE",
+    "t": "The Romans brought her from Asia in 204 BCE during the war with Hannibal, and built her a temple on this hill.",
+    "k": "documented",
+    "s": [
+     "Livy, History of Rome, books 27 to 36",
+     "https://www.gutenberg.org/ebooks/12582"
+    ],
+    "img": [
+     {
+      "src": "gods-img/kybele-4.jpg",
+      "cap": "Small clay gifts from her temple on the Palatine",
+      "date": "210 to 100 BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Depositi_votivi_del_tempio_della_magna_mater,_210-100_ac_ca.jpg",
+      "by": "Sailko, Wikimedia Commons",
+      "lic": "CC BY 3.0",
+      "lu": "https://creativecommons.org/licenses/by/3.0"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "The Megalesia, her games, were held in April. Her priests, the Galli, were eunuchs. They went through the streets with drums, cymbals and flutes.",
+    "k": "documented",
+    "s": [
+     [
+      "Ovid, Fasti, book 4, translated by J. G. Frazer (Theoi Project)",
+      "https://www.theoi.com/Text/OvidFasti4.html"
+     ],
+     [
+      "Livy, History of Rome, books 27 to 36",
+      "https://www.gutenberg.org/ebooks/12582"
+     ]
+    ]
+   },
+   {
+    "t": "Her statue was washed in the little river Almo.",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 4, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti4.html"
+    ]
+   },
+   {
+    "t": "In March a pine tree was cut, brought to her temple and decked with violets for Attis.",
+    "k": "conventional",
+    "s": [
+     "Cybele (Livius.org)",
+     "https://www.livius.org/articles/religion/cybele/"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Claudia Quinta",
+    "t": "The ship with the goddess is stuck in the Tiber. Claudia, whose good name has been doubted, prays to her and pulls it free with ease.",
+    "told": "Ovid, Fasti",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 4, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti4.html"
+    ]
+   },
+   {
+    "n": "Attis",
+    "t": "The young Attis promises to be hers alone, and breaks his word. She drives him mad, and he wounds himself.",
+    "told": "Ovid, Fasti",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 4, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti4.html"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/kybele-1.jpg",
+    "cap": "The Great Mother rides in a cart drawn by lions. Bronze",
+    "date": "second half of the 2nd century CE",
+    "page": "https://www.metmuseum.org/art/collection/search/246700",
+    "by": "Metropolitan Museum of Art, 97.22.24",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/kybele-2.jpg",
+    "cap": "The Great Mother on her throne, with a crown like a city wall. From Formia",
+    "date": "about 60 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Cybele_formiae.jpg",
+    "by": "ChrisO, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "gods-img/kybele-3.jpg",
+    "cap": "A Roman woman shown as the Great Mother, with her lion. Getty Museum",
+    "date": "about 50 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Cybele_Getty_Villa_57.AA.19.jpg",
+    "by": "Marshall Astor, Wikimedia Commons",
+    "lic": "CC BY-SA 2.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/kybele-5.jpg",
+    "cap": "One of her priests, with his jewels and holy pictures. Capitoline Museums",
+    "date": "2nd century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Gallus_priest.jpg",
+    "by": "Anna-Katharina Rieger, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/kybele-6.jpg",
+    "cap": "An altar set up for the sacrifice of a bull. Lyon",
+    "date": "160 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Autel-Lyon-CIL-XIII-1751.jpg",
+    "by": "Morburre, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/kybele-7.jpg",
+    "cap": "The goddess and Attis in a lion cart, with armed dancers. Silver dish from Parabiago",
+    "date": "4th century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:9595_-_Milano_-_Museo_archeologico_-_Patera_di_Parabiago_-_Foto_Giovanni_Dall%27Orto_13_Mar_2012.jpg",
+    "by": "Giovanni Dall'Orto, Wikimedia Commons",
+    "lic": "Attribution"
+   },
+   {
+    "src": "gods-img/kybele-8.jpg",
+    "cap": "Attis lies at rest in his shrine at Ostia. Cast of the ancient statue",
+    "date": "modern cast of a Roman statue",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_a_reclining_Attis_at_the_Shrine_of_Attis_1.jpg",
+    "by": "Dennis G. Jarvis, Wikimedia Commons",
+    "lic": "CC BY-SA 2.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+   }
+  ]
+ },
+ "mithras": {
+  "temples": [
+   {
+    "n": "Ostia, the harbour of Rome",
+    "w": "2nd to 3rd century CE",
+    "t": "More than a dozen of his small temples have been found in this one town.",
+    "k": "documented",
+    "s": [
+     "The Mithraea of Ostia (Ostia-Antica.org)",
+     "https://www.ostia-antica.org/dict/topics/mithraea/mithraea.htm"
+    ],
+    "img": [
+     {
+      "src": "gods-img/mithras-4.jpg",
+      "cap": "A temple of Mithras in the baths at Ostia",
+      "date": "Roman",
+      "page": "https://commons.wikimedia.org/wiki/File:Ostia_Antica_Mithraeum.jpg",
+      "by": "Michelle Touton (Ailurophyle), Wikimedia Commons",
+      "lic": "Public domain"
+     }
+    ]
+   },
+   {
+    "n": "Carrawburgh, on Hadrian’s Wall",
+    "w": "from about 200 CE",
+    "t": "A small dark temple by a Roman fort. Three commanders of the fort set up altars in it.",
+    "k": "documented",
+    "s": [
+     "Carrawburgh Roman Fort and Temple of Mithras (English Heritage)",
+     "https://www.english-heritage.org.uk/visit/places/temple-of-mithras-carrawburgh-hadrians-wall/history/"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "His followers met in small rooms made to look like a cave, and ate together there.",
+    "k": "documented",
+    "s": [
+     [
+      "Hutton, lecture on Mithras, 2026 (Gresham College)",
+      "https://www.gresham.ac.uk/sites/default/files/transcript/R_2026_01_08_1445_Hutton_T.pdf"
+     ],
+     [
+      "Carrawburgh Roman Fort and Temple of Mithras (English Heritage)",
+      "https://www.english-heritage.org.uk/visit/places/temple-of-mithras-carrawburgh-hadrians-wall/history/"
+     ]
+    ]
+   },
+   {
+    "t": "Members passed through seven grades. A new member was led in naked and blindfolded, tested, and then shown the picture of Mithras and the bull.",
+    "k": "conventional",
+    "s": [
+     "Hutton, lecture on Mithras, 2026 (Gresham College)",
+     "https://www.gresham.ac.uk/sites/default/files/transcript/R_2026_01_08_1445_Hutton_T.pdf"
+    ]
+   },
+   {
+    "t": "Most members were soldiers, officials, traders and slaves. Nearly all were men.",
+    "k": "conventional",
+    "s": [
+     "Hutton, lecture on Mithras, 2026 (Gresham College)",
+     "https://www.gresham.ac.uk/sites/default/files/transcript/R_2026_01_08_1445_Hutton_T.pdf"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Born from a rock",
+    "t": "Pictures show him coming out of a rock as a young man. No text tells his story, so we have to read it from the pictures.",
+    "told": "Reliefs and inscriptions in his temples",
+    "k": "conventional",
+    "s": [
+     "Hutton, lecture on Mithras, 2026 (Gresham College)",
+     "https://www.gresham.ac.uk/sites/default/files/transcript/R_2026_01_08_1445_Hutton_T.pdf"
+    ]
+   },
+   {
+    "n": "He kills the bull",
+    "t": "He kneels on a great bull and stabs it. Each of his temples had this picture. What it meant is debated.",
+    "told": "Reliefs in his temples",
+    "k": "conventional",
+    "s": [
+     "Hutton, lecture on Mithras, 2026 (Gresham College)",
+     "https://www.gresham.ac.uk/sites/default/files/transcript/R_2026_01_08_1445_Hutton_T.pdf"
+    ]
+   },
+   {
+    "n": "The meal with the Sun",
+    "t": "He eats with the sun god Sol after the bull is dead.",
+    "told": "Reliefs, and the study of his temples",
+    "k": "conventional",
+    "s": [
+     "Carrawburgh Roman Fort and Temple of Mithras (English Heritage)",
+     "https://www.english-heritage.org.uk/visit/places/temple-of-mithras-carrawburgh-hadrians-wall/history/"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/mithras-1.jpg",
+    "cap": "Mithras kills the bull, with dog, snake and scorpion. Bronze",
+    "date": "mid-2nd to early 3rd century CE",
+    "page": "https://www.metmuseum.org/art/collection/search/256570",
+    "by": "Metropolitan Museum of Art, 1997.145.3",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/mithras-2.jpg",
+    "cap": "Mithras in his cloak of stars. Painted temple at Marino, near Rome",
+    "date": "2nd century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Fresque_Mithraeum_Marino.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/mithras-3.jpg",
+    "cap": "The great relief from Heddernheim, Germany",
+    "date": "Roman",
+    "page": "https://commons.wikimedia.org/wiki/File:Tauroctony_Heddernheim.jpg",
+    "by": "Dierk Schaefer, Wikimedia Commons",
+    "lic": "CC BY 2.0",
+    "lu": "https://creativecommons.org/licenses/by/2.0"
+   },
+   {
+    "src": "gods-img/mithras-5.jpg",
+    "cap": "The temple of Mithras under Santa Prisca, Rome",
+    "date": "Roman",
+    "page": "https://commons.wikimedia.org/wiki/File:Santa_Prisca_Mithraeum.jpg",
+    "by": "Desyman, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/mithras-6.jpg",
+    "cap": "Signs of one of the seven grades, on the floor of a temple at Ostia",
+    "date": "2nd century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:7th_panel_Mitreo_di_Felicissimus_Ostia_Antica_2006-09-08.jpg",
+    "by": "Marie-Lan Nguyen (User:Jastrow), Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "lu": "https://creativecommons.org/licenses/by/2.5"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/mithras-7.jpg",
+    "cap": "Mithras is born from the rock. Rome",
+    "date": "180 to 192 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Mithras_petra_genetrix_Terme.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/mithras-8.jpg",
+    "cap": "Mithras and the Sun at table on the skin of the bull. Coloured copy of a relief from Ladenburg, Germany",
+    "date": "modern copy of a relief of about 130 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Polychrome_reproduction_of_the_Mithraic_banquet_scene_featuring_Mithras_and_the_Sun_god_banqueting_on_the_hide_of_the_slaughtered_bull,_dating_to_130_AD,_Lobdengau-Museum,_Ladenburg,_Germany_(9407906616).jpg",
+    "by": "Carole Raddato from FRANKFURT, Germany, Wikimedia Commons",
+    "lic": "CC BY-SA 2.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+   }
+  ]
+ },
+ "sol": {
+  "temples": [
+   {
+    "n": "Aurelian’s temple of the Sun in Rome",
+    "w": "274 CE",
+    "t": "The emperor Aurelian built it after his victory over Palmyra and filled it with treasure from there. It is lost.",
+    "k": "documented",
+    "s": [
+     "Zosimus, New History, book 1 (Tertullian.org)",
+     "https://www.tertullian.org/fathers/zosimus01_book1.htm"
+    ],
+    "img": [
+     {
+      "src": "gods-img/sol-4.jpg",
+      "cap": "Aurelian, and the Sun with a captive at his feet. Coin",
+      "date": "270 to 275 CE",
+      "page": "https://commons.wikimedia.org/wiki/File:Antoninianus-Aurelianus-Palmyra-s3262.jpg",
+      "by": "Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+     }
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "A calendar of the year 354 gives 25 December as the birthday of the Unconquered, with thirty chariot races. This is usually taken as the feast of Sol.",
+    "k": "conventional",
+    "s": [
+     "Calendar of the year 354 (Tertullian.org)",
+     "https://www.tertullian.org/fathers/chronography_of_354_06_calendar.htm"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Phaethon",
+    "t": "The Sun lets his son Phaethon drive the chariot for a day. The boy loses hold of the horses, and the earth begins to burn. Jupiter strikes him down.",
+    "told": "Ovid, Metamorphoses",
+    "k": "documented",
+    "s": [
+     "Ovid, Metamorphoses, books 1 to 7",
+     "https://www.gutenberg.org/ebooks/21765"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/sol-1.jpg",
+    "cap": "The Sun with his rays and horses. Silver disc from Pessinus, Turkey",
+    "date": "3rd century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Disc_Sol_BM_GR1899.12-1.2.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC BY 2.5",
+    "lu": "https://creativecommons.org/licenses/by/2.5"
+   },
+   {
+    "src": "gods-img/sol-2.jpg",
+    "cap": "The Sun, and beside him an older god. Stone from the barracks of the horse guards in Rome",
+    "date": "Roman",
+    "page": "https://commons.wikimedia.org/wiki/File:Stele_Sol_Invictus_Terme.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/sol-3.jpg",
+    "cap": "The Sun with his crown of rays. Milan",
+    "date": "Roman",
+    "page": "https://commons.wikimedia.org/wiki/File:Sol_Invictus_staue_in_Milan_Archeology_Museum_IMG_4874_1.JPG",
+    "by": "CristianChirita, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/sol-5.jpg",
+    "cap": "Constantine, and the Unconquered Sun, his companion. Coin",
+    "date": "309 to 310 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Follis-Constantine-lyons_RIC_VI_309.jpg",
+    "by": "The original uploader was Panairjdde at English Wikipedia., Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  ],
+  "mimg": []
+ },
+ "fortuna": {
+  "temples": [
+   {
+    "n": "Praeneste, near Rome",
+    "w": "2nd century BCE",
+    "t": "A huge holy place on terraces up a hillside. The town of Palestrina stands on it today.",
+    "k": "documented",
+    "s": [
+     "Sanctuary of Fortuna Primigenia at Palestrina (World History Encyclopedia)",
+     "https://www.worldhistory.org/article/1643/sanctuary-of-fortuna-primigenia-at-palestrina/"
+    ],
+    "img": [
+     {
+      "src": "gods-img/fortuna-5.jpg",
+      "cap": "Model of her holy place at Praeneste",
+      "date": "modern model",
+      "page": "https://commons.wikimedia.org/wiki/File:2012-09-07_Tempio_Fortuna_Primigenia_plastico.jpg",
+      "by": "Sergio D'Afflitto, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     },
+     {
+      "src": "gods-img/fortuna-6.jpg",
+      "cap": "The steps and terraces at Praeneste",
+      "date": "2nd century BCE",
+      "page": "https://commons.wikimedia.org/wiki/File:Sanctuary_of_Fortuna_Primigenia_30.JPG",
+      "by": "Camelia.boban, Wikimedia Commons",
+      "lic": "CC BY-SA 3.0",
+      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     }
+    ]
+   },
+   {
+    "n": "Fors Fortuna, across the Tiber in Rome",
+    "w": "by tradition 6th century BCE",
+    "t": "King Servius Tullius was said to have founded it. A second temple to her was built close by in 293 BCE.",
+    "k": "conventional",
+    "s": [
+     [
+      "Ovid, Fasti, book 6, translated by J. G. Frazer (Theoi Project)",
+      "https://www.theoi.com/Text/OvidFasti6.html"
+     ],
+     [
+      "Livy, History of Rome, books 9 to 26",
+      "https://www.gutenberg.org/ebooks/10907"
+     ]
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At Praeneste a boy drew a wooden lot, and that was her answer.",
+    "k": "documented",
+    "s": [
+     "Sanctuary of Fortuna Primigenia at Palestrina (World History Encyclopedia)",
+     "https://www.worldhistory.org/article/1643/sanctuary-of-fortuna-primigenia-at-palestrina/"
+    ]
+   },
+   {
+    "t": "On 24 June people went down the Tiber to her temple in boats with flowers, and drank wine on the water. Common people and slaves loved this feast.",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 6, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti6.html"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The finding of the lots",
+    "t": "Numerius Suffustius dreams that he must split a rock. The lots fall out of it, with old letters cut in the wood.",
+    "told": "Cicero, as retold today",
+    "k": "conventional",
+    "s": [
+     "Sanctuary of Fortuna Primigenia at Palestrina (World History Encyclopedia)",
+     "https://www.worldhistory.org/article/1643/sanctuary-of-fortuna-primigenia-at-palestrina/"
+    ]
+   },
+   {
+    "n": "The king she loved",
+    "t": "She loved King Servius Tullius, who was born of a slave, and came to him through a small window.",
+    "told": "Ovid, Fasti",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 6, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti6.html"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/fortuna-1.jpg",
+    "cap": "Fortuna with a horn of plenty and a ship’s rudder. Vatican Museums",
+    "date": "Roman",
+    "page": "https://commons.wikimedia.org/wiki/File:Fortuna,_inv._2244_-_Braccio_Nuovo,_Museo_Chiaramonti_-_Vatican_Museums_-_DSC00920.jpg",
+    "by": "Daderot, Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   },
+   {
+    "src": "gods-img/fortuna-2.jpg",
+    "cap": "Fortuna with her rudder and horn. Bronze",
+    "date": "2nd century CE",
+    "page": "https://www.metmuseum.org/art/collection/search/246407",
+    "by": "Metropolitan Museum of Art, 96.9.400",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/fortuna-3.jpg",
+    "cap": "Fortuna joined with Isis. Bronze from a house shrine at Boscoreale",
+    "date": "1st century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Isis-Fortuna_Walters_54751.jpg",
+    "by": "Anonymous (Roman artist), Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/fortuna-4.jpg",
+    "cap": "Head and arm of a huge statue: Fortuna of this day. Rome",
+    "date": "about 100 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:0670_framenti_della_statua_colossale_%22Fortuna_Huiusce_Diei%22_del_Tempio_B_dell%27Area_Sacra_di_Largo_Argentina,_opera_di_Skopas_Minore_II_sec._a.C.jpg",
+    "by": "Luciano Tronati, Wikimedia Commons",
+    "lic": "CC BY-SA 4.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "gods-img/fortuna-7.jpg",
+    "cap": "The round temple of the Fortuna of this day, Largo Argentina, Rome",
+    "date": "about 100 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Largo_di_Torre_Argentina_Temple_B_4.jpg",
+    "by": "Wknight94, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "http://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "faunus": {
+  "temples": [
+   {
+    "n": "The Tiber Island in Rome",
+    "w": "dedicated 194 BCE",
+    "t": "It was paid for with fines from cattle farmers.",
+    "k": "documented",
+    "s": [
+     "Livy, History of Rome, books 27 to 36",
+     "https://www.gutenberg.org/ebooks/12582"
+    ]
+   },
+   {
+    "n": "The grove of the oracle in Latium",
+    "w": "told by Virgil",
+    "t": "People slept on the skins of sheep that they had offered, and Faunus spoke to them in dreams.",
+    "k": "documented",
+    "s": [
+     [
+      "Virgil, Aeneid, translated by J. Dryden",
+      "https://www.gutenberg.org/ebooks/228"
+     ],
+     [
+      "Ovid, Fasti, book 4, translated by J. G. Frazer (Theoi Project)",
+      "https://www.theoi.com/Text/OvidFasti4.html"
+     ]
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "At the Lupercalia on 15 February young men ran nearly naked round the Palatine and struck those they met with strips of goatskin. Women hoped that this would bring them children.",
+    "k": "documented",
+    "s": [
+     [
+      "Ovid, Fasti, book 2, translated by J. G. Frazer (Theoi Project)",
+      "https://www.theoi.com/Text/OvidFasti2.html"
+     ],
+     [
+      "Fowler, The Roman Festivals of the Period of the Republic",
+      "https://www.gutenberg.org/ebooks/59007"
+     ]
+    ]
+   },
+   {
+    "t": "Ovid says that the feast was for Faunus. Modern scholars are not sure which god it first belonged to.",
+    "k": "theoretical",
+    "s": [
+     [
+      "Ovid, Fasti, book 2, translated by J. G. Frazer (Theoi Project)",
+      "https://www.theoi.com/Text/OvidFasti2.html"
+     ],
+     [
+      "Fowler, The Roman Festivals of the Period of the Republic",
+      "https://www.gutenberg.org/ebooks/59007"
+     ]
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Caught by wine",
+    "t": "King Numa puts wine by a spring. Faunus and Picus drink it and fall asleep. He ties them up, and they tell him how to reach Jupiter.",
+    "told": "Ovid, Fasti",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 3, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti3.html"
+    ]
+   },
+   {
+    "n": "The wrong bed",
+    "t": "He creeps into a dark cave to Omphale, but she and Hercules have changed clothes. Hercules throws him out, and all laugh.",
+    "told": "Ovid, Fasti",
+    "k": "documented",
+    "s": [
+     "Ovid, Fasti, book 2, translated by J. G. Frazer (Theoi Project)",
+     "https://www.theoi.com/Text/OvidFasti2.html"
+    ]
+   }
+  ],
+  "img": [],
+  "wimg": [
+   {
+    "src": "gods-img/faunus-1.jpg",
+    "cap": "The Lupercalia, as pictured by Andrea Camassei",
+    "date": "about 1635 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Camasei-lupercales-prado.jpg",
+    "by": "Andrea Camassei, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/faunus-2.jpg",
+    "cap": "The Lupercalia, as drawn in the circle of Adam Elsheimer",
+    "date": "17th century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Circle_of_Adam_Elsheimer_The_Lupercalian_Festival_in_Rome.jpg",
+    "by": "Circle of Adam Elsheimer, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "mimg": []
+ },
+ "parcae": {
+  "temples": [
+   {
+    "n": "No temple known",
+    "w": "",
+    "t": "The sources used here do not name a temple of the Parcae in Rome.",
+    "k": "conventional",
+    "s": [
+     "Fowler, The Roman Festivals of the Period of the Republic",
+     "https://www.gutenberg.org/ebooks/59007"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "The oracle for the Secular Games asks for lambs and goats for the Fates, by night at the Tiber.",
+    "k": "documented",
+    "s": [
+     "Zosimus, New History, book 2 (Tertullian.org)",
+     "https://www.tertullian.org/fathers/zosimus02_book2.htm"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The burning branch",
+    "t": "At the birth of Meleager they throw a branch on the fire. He will live as long as it does. His mother saves it, and years later in anger she burns it.",
+    "told": "Ovid, Metamorphoses",
+    "k": "documented",
+    "s": [
+     "Ovid, Metamorphoses, books 8 to 15",
+     "https://www.gutenberg.org/ebooks/26073"
+    ]
+   },
+   {
+    "n": "The threads",
+    "t": "They are three sisters who spin the thread of each life. Even the gods must keep to what they decide.",
+    "told": "Ovid, Metamorphoses",
+    "k": "documented",
+    "s": [
+     "Ovid, Metamorphoses, books 8 to 15",
+     "https://www.gutenberg.org/ebooks/26073"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/parcae-1.jpg",
+    "cap": "The three Parcae, by Alfred Agache",
+    "date": "19th century CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Les_Parques.jpg",
+    "by": "Alfred Agache, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/parcae-2.jpg",
+    "cap": "The three Parcae, by Marco Bigio",
+    "date": "about 1540 to 1550 CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Les_trois_Parques-Marco-Bigio.jpg",
+    "by": "Marco Bigio, Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [],
+  "mimg": [
+   {
+    "src": "gods-img/parcae-3.jpg",
+    "cap": "The Parcae spin the life of a queen, by Peter Paul Rubens. Sketch",
+    "date": "1620s CE",
+    "page": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Sketches_-_WGA20439.jpg",
+    "by": "Peter Paul Rubens, Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/parcae-4.jpg",
+    "cap": "The three Parcae with the thread of life. Iron stove plate",
+    "date": "modern",
+    "page": "https://commons.wikimedia.org/wiki/File:Roscheiderhof_quint2_16_DreiParzen_H1a.jpg",
+    "by": "Helge Klaus Rieder, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ]
  }
 };

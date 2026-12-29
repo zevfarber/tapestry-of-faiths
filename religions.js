@@ -4266,7 +4266,8 @@ window.RELIGIONS=[
  texts:[['The Pyramid Texts','Spells carved in the burial chambers of kings from Unas (c. 2350 BCE).'],['The Coffin Texts','Spells painted in the coffins of officials of the Middle Kingdom.'],['The Book of the Dead','Spells on papyrus for the journey through the underworld, from the New Kingdom on.'],['The Great Hymn to the Aten','Akhenaten’s hymn, carved in the tomb of Ay at Amarna.'],['The Shabaka Stone','A text of c. 710 BCE on Ptah’s creation by word, claiming to copy an old worm-eaten book; the claim is debated.']]}},
  {id:'mes',g:'ancient',name:'Mesopotamian religion',color:'#9C6B3E',origin:[46,31],
   intro:'The religion of Sumer, Akkad, Babylon and Assyria: Anu, Enlil, Enki, Inanna/Ishtar, and later Marduk and Ashur, each god at home in a city temple.',
-  rows:[
+  rows:[{w:'Harran, the last trickle',d:'until the 11th century',kind:'documented',t:'At Harran the moon god Sin was still worshipped under Islam by the “Sabians of Harran”; the last temples were closed in the 11th century, on a date that is not known (the 1030s or the 1080s are proposed). How far this late, Hellenized star worship continues the old religion is debated.'},
+   
    {w:'First temples',d:'c. 5000 BCE',kind:'conventional',t:'Excavated temples at Eridu, rebuilt on the same spot for millennia, are dated by archaeology.'},
    {w:'First texts',d:'c. 3200 BCE',kind:'documented',t:'Archaic tablets from Uruk include lists of gods and offerings.'},
    {w:'Marduk becomes king of the gods',d:'c. 1100 BCE',kind:'conventional',t:'The Enuma Elish, recited at the Babylonian new year, tells how Marduk defeated Tiamat and was made king; many scholars date it to the reign of Nebuchadnezzar I, who brought Marduk’s statue home from Elam.'},

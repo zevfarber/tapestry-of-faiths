@@ -1105,7 +1105,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 782 | Name it | Kaqchikel Maya religion | the daykeepers, Iximché and the highland towns of Guatemala | added 29 Dec 2026 |
 | 783 | Name it | Ixil Maya religion | the Ixil triangle, the calendar priests and memory after the war | added 29 Dec 2026 |
 | 784 | Name it | Mopan and Itza Maya religion | the forests of Petén and Belize, the San Luis dance and the lake | added 30 Dec 2026 |
-| 785 | Name it | Xinca religion | the non-Maya people of south-eastern Guatemala and their revival | queued |
+| 785 | Name it | Xinca religion | the non-Maya people of south-eastern Guatemala and their revival | added 30 Dec 2026 |
 | 786 | Name it | Chontal of Tabasco religion | the Yokot’an, the lagoons and the saints | queued |
 
 ## Round 66 (drafted 28 Dec 2026; open to swaps)

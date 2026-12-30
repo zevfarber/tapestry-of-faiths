@@ -5513,6 +5513,526 @@ window.LORE={
   ],
   "mimg": []
  },
+ "iah": {
+  "temples": [
+   {
+    "n": "The Memphis area",
+    "w": "",
+    "t": "Iah had a temple and priests of his own here.",
+    "k": "documented",
+    "s": [
+     "García Fernández, El dios luna Iah (doctoral thesis, 2017)",
+     "https://portalcientifico.uah.es/documentos/6235614773242a6be9735dd8?lang=fr"
+    ]
+   },
+   {
+    "n": "Thebes",
+    "w": "from the 18th Dynasty, about 1550 BCE",
+    "t": "Iah, joined with Thoth, had a cult here, and private people prayed to him too.",
+    "k": "conventional",
+    "s": [
+     "Altmann-Wendling, Conceptualizations of the Moon (UCLA Encyclopedia of Egyptology, 2024)",
+     "https://escholarship.org/uc/item/3g7673v5"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Many kings, queens and nobles were named after him around 1550 BCE. The name of King Ahmose means “the moon is born”.",
+    "k": "documented",
+    "s": [
+     [
+      "García Fernández, El dios luna Iah (doctoral thesis, 2017)",
+      "https://portalcientifico.uah.es/documentos/6235614773242a6be9735dd8?lang=fr"
+     ],
+     [
+      "Ahmose I (New World Encyclopedia)",
+      "https://www.newworldencyclopedia.org/entry/Ahmose_I"
+     ]
+    ]
+   },
+   {
+    "t": "People gave bronze figures of Osiris-Iah, Osiris as the moon. One asks, “May Osiris-Iah give life to Pimu.” Many were found in the burial place of the Apis bulls at Saqqara.",
+    "k": "documented",
+    "s": [
+     "Teeter, Statuette of Osiris-Iah (Art Institute of Chicago, 2025)",
+     "https://www.artic.edu/digital-publications/42/ancient-egyptian-art-at-the-art-institute-of-chicago/114/cat-29-statuette-of-osiris-iah-late-period"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The king’s brother in the sky",
+    "t": "The dead king rises to the sky and calls the moon his brother and, in another spell, his father. He asks the moon to give him his arm.",
+    "told": "Pyramid Texts, 24th to 23rd century BCE",
+    "k": "documented",
+    "s": [
+     "Allen, The Ancient Egyptian Pyramid Texts (SBL Press, 2015)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/AncientEgyptianPyramid_Allen_SBL.pdf"
+    ]
+   },
+   {
+    "n": "The moon that dies and returns",
+    "t": "The waning moon is Osiris cut to pieces. It grows back piece by piece, and the full moon is his return to life.",
+    "told": "Egyptian temple texts and Plutarch",
+    "k": "documented",
+    "s": [
+     "Altmann-Wendling, Conceptualizations of the Moon (UCLA Encyclopedia of Egyptology, 2024)",
+     "https://escholarship.org/uc/item/3g7673v5"
+    ]
+   },
+   {
+    "n": "The injured eye",
+    "t": "The moon is the left eye of Horus. Seth wounds it and Thoth heals it.",
+    "told": "Egyptian religious texts",
+    "k": "documented",
+    "s": [
+     [
+      "Altmann-Wendling, Conceptualizations of the Moon (UCLA Encyclopedia of Egyptology, 2024)",
+      "https://escholarship.org/uc/item/3g7673v5"
+     ],
+     [
+      "Teeter, Statuette of Osiris-Iah (Art Institute of Chicago, 2025)",
+      "https://www.artic.edu/digital-publications/42/ancient-egyptian-art-at-the-art-institute-of-chicago/114/cat-29-statuette-of-osiris-iah-late-period"
+     ]
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/iah-1.jpg",
+    "cap": "Iah with the full moon resting on a crescent, bronze. Museo Egizio, Turin",
+    "date": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Amulet_depicting_the_god_Iah,_bronze_-_Museo_Egizio,_Turin_S_2910_p01.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   },
+   {
+    "src": "gods-img/iah-2.jpg",
+    "cap": "Osiris-Iah striding, with the moon above his crown",
+    "date": "664 to 30 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/570701",
+    "by": "Metropolitan Museum of Art, 23.6.10",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/iah-3.jpg",
+    "cap": "Osiris-Iah wrapped like a mummy, with crook, flail and moon",
+    "date": "664 to 332 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/548421",
+    "by": "Metropolitan Museum of Art, 1971.272.15",
+    "lic": "CC0"
+   }
+  ],
+  "mimg": []
+ },
+ "heqet": {
+  "temples": [
+   {
+    "n": "Herwer",
+    "w": "",
+    "t": "She was Lady of Herwer, where Khnum was worshipped too. The town has not been found for certain. It may lie near Hermopolis, in Middle Egypt.",
+    "k": "documented",
+    "s": [
+     "Heqet (Global Egyptian Museum)",
+     "https://www.globalegyptianmuseum.org/glossary.aspx?id=180"
+    ]
+   },
+   {
+    "n": "The House of Heqet, near Hermopolis",
+    "w": "rebuilt about 300 BCE",
+    "t": "The river had washed it away until “no brick nor stone was there”. In a procession the goddess stopped at the spot, and the high priest Petosiris built her temple again, with a great wall against the water.",
+    "k": "documented",
+    "s": [
+     "Biography of Petosiris, translation (Attalus)",
+     "https://www.attalus.org/egypt/petosiris.html"
+    ]
+   },
+   {
+    "n": "Qus",
+    "w": "Ptolemaic period",
+    "t": "She had a temple here, of which one gateway still stands.",
+    "k": "conventional",
+    "s": [
+     "Heqet (Ancient Egypt Online)",
+     "https://ancientegyptonline.co.uk/heqet/"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Her procession was held in the last month of the year.",
+    "k": "documented",
+    "s": [
+     "Biography of Petosiris, translation (Attalus)",
+     "https://www.attalus.org/egypt/petosiris.html"
+    ]
+   },
+   {
+    "t": "Women wore small frogs as amulets for an easy birth. Men and women wore them for rebirth after death.",
+    "k": "conventional",
+    "s": [
+     "Frog amulet (Cleveland Museum of Art)",
+     "https://www.clevelandart.org/art/1980.123"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The birth of three kings",
+    "t": "Ra sends Isis, Nephthys, Meskhenet, Heqet and Khnum to a woman in hard labour. They come dressed as musicians. Heqet hastens the births, and the three boys will all be kings.",
+    "told": "The Westcar Papyrus",
+    "k": "documented",
+    "s": [
+     "Westcar Papyrus: the birth of the three pharaohs (Ancient Egypt Online)",
+     "https://ancientegyptonline.co.uk/westcar-pharaohs-birth/"
+    ]
+   },
+   {
+    "n": "The birth of Hatshepsut",
+    "t": "Khnum, with his ram’s head, and Heqet, with her frog’s head, lead the pregnant Queen Ahmose to the room where she will give birth.",
+    "told": "Reliefs in Hatshepsut’s temple at Deir el-Bahri, about 1473 to 1458 BCE",
+    "k": "documented",
+    "s": [
+     "Queen Ahmose, mother of Hatshepsut (Metropolitan Museum)",
+     "https://www.metmuseum.org/art/collection/search/566763"
+    ]
+   },
+   {
+    "n": "Life for the child and for Osiris",
+    "t": "Khnum shapes people on his wheel, and Heqet gives them life in the womb. At Abydos the two help bring the dead Osiris back to life.",
+    "told": "Egyptian religious texts",
+    "k": "documented",
+    "s": [
+     "Heqet (Global Egyptian Museum)",
+     "https://www.globalegyptianmuseum.org/glossary.aspx?id=180"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/heqet-1.jpg",
+    "cap": "A frog in stone, called Heqet by the museum. It is not certain that so early a frog is the goddess. Cleveland Museum of Art",
+    "date": "about 2950 BCE",
+    "k": "theoretical",
+    "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Heqat,_the_Frog_Goddess,_about_2950_BC,_Predynastic_Period,_Late_Naqada_III_Period_to_early_Dynasty_1,_travertine_-_Cleveland_Museum_of_Art_-_DSC08796.JPG",
+    "by": "Daderot, Wikimedia Commons",
+    "lic": "CC0",
+    "lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   },
+   {
+    "src": "gods-img/heqet-2.jpg",
+    "cap": "Heqet, in the middle, as a woman between two gods. Temple of Ramesses II, Abydos",
+    "date": "13th century BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Abydos_Tempelrelief_Ramses_II._22.JPG",
+    "by": "Olaf Tausch, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/heqet-3.jpg",
+    "cap": "A frog amulet, porphyry",
+    "date": "about 1300 to 1200 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/544106",
+    "by": "Metropolitan Museum of Art, 26.7.1143",
+    "lic": "CC0"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/heqet-4.jpg",
+    "cap": "Khnum shapes the child Ihy on his wheel, and Heqet, with a frog’s head, kneels to give him life. Birth house, Dendera",
+    "date": "Roman period",
+    "page": "https://commons.wikimedia.org/wiki/File:DendaraMamisiKhnum-10.jpg",
+    "by": "Roland Unger, Wikimedia Commons",
+    "lic": "CC BY-SA 3.0",
+    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ]
+ },
+ "heka": {
+  "temples": [
+   {
+    "n": "Esna",
+    "w": "Ptolemaic and Roman periods",
+    "t": "He was one of the chief gods here, as Heka the Child, son of Khnum.",
+    "k": "documented",
+    "s": [
+     [
+      "Ritner, The Mechanics of Ancient Egyptian Magical Practice (University of Chicago, 1993)",
+      "https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/saoc54.pdf"
+     ],
+     [
+      "Esna temple calendar, translation",
+      "https://bookdown.org/shemanefer/Esna2/calendar-i-55.html"
+     ]
+    ],
+    "img": [
+     {
+      "src": "gods-img/heka-3.jpg",
+      "cap": "Heka the Child stands before his father Khnum. Temple of Esna",
+      "date": "Roman period",
+      "page": "https://commons.wikimedia.org/wiki/File:Esna_Tempel_Heka-pa-chered_01.jpg",
+      "by": "Olaf Tausch, Wikimedia Commons",
+      "lic": "CC BY 3.0",
+      "lu": "https://creativecommons.org/licenses/by/3.0"
+     }
+    ]
+   },
+   {
+    "n": "The western Delta",
+    "w": "Late Period",
+    "t": "He owned fields here, in the districts north of Memphis.",
+    "k": "documented",
+    "s": [
+     "Ritner, The Mechanics of Ancient Egyptian Magical Practice (University of Chicago, 1993)",
+     "https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/saoc54.pdf"
+    ]
+   }
+  ],
+  "worship": [
+   {
+    "t": "Some doctors of the Old Kingdom were also priests of Heka.",
+    "k": "documented",
+    "s": [
+     "Ritner, The Mechanics of Ancient Egyptian Magical Practice (University of Chicago, 1993)",
+     "https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/saoc54.pdf"
+    ]
+   },
+   {
+    "t": "On the 22nd day of the month Hathor his image was carried through the fields of Esna, so that they would grow after the flood.",
+    "k": "documented",
+    "s": [
+     [
+      "Ritner, The Mechanics of Ancient Egyptian Magical Practice (University of Chicago, 1993)",
+      "https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/saoc54.pdf"
+     ],
+     [
+      "Esna temple calendar, translation",
+      "https://bookdown.org/shemanefer/Esna2/calendar-i-55.html"
+     ]
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "Before there were two things",
+    "t": "Heka tells the gods that the creator made him before there were two things in the world. “To me belonged the universe before you gods had yet come into being.”",
+    "told": "Coffin Texts, spell 261, about 2000 BCE",
+    "k": "documented",
+    "s": [
+     "Ritner, The Mechanics of Ancient Egyptian Magical Practice (University of Chicago, 1993)",
+     "https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/saoc54.pdf"
+    ]
+   },
+   {
+    "n": "In the boat of the sun",
+    "t": "Heka rides with Ra in the boat of the sun, together with Hu, the word, and Sia, the mind. At night he helps to guard the boat.",
+    "told": "Egyptian funerary texts and hymns",
+    "k": "documented",
+    "s": [
+     "Ritner, The Mechanics of Ancient Egyptian Magical Practice (University of Chicago, 1993)",
+     "https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/saoc54.pdf"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/heka-1.jpg",
+    "cap": "Heka the Child with a finger to his mouth, on the front of the temple at Esna",
+    "date": "Roman period",
+    "page": "https://commons.wikimedia.org/wiki/File:Esna_Tempel_Heka-pa-chered_02.jpg",
+    "by": "Olaf Tausch, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "gods-img/heka-2.jpg",
+    "cap": "Heka the Child under a tall crown, drawn by Auguste Mariette from a temple wall",
+    "date": "drawing, 19th century",
+    "page": "https://commons.wikimedia.org/wiki/File:Heka.jpg",
+    "by": "A. F. F. Mariette (C.E.1821-1881), Wikimedia Commons",
+    "lic": "Public domain"
+   }
+  ],
+  "wimg": [],
+  "mimg": []
+ },
+ "sonshorus": {
+  "temples": [],
+  "worship": [
+   {
+    "t": "They guarded what the embalmers took out of the body: Imsety the liver, Hapy the lungs, Duamutef the stomach and Qebehsenuef the intestines. Each part went into its own jar.",
+    "k": "documented",
+    "s": [
+     [
+      "Sons of Horus (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=358"
+     ],
+     [
+      "Imsety (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=59"
+     ],
+     [
+      "Hapy, son of Horus (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=179"
+     ],
+     [
+      "Duamutef (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=138"
+     ],
+     [
+      "Qebehsenuef (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=308"
+     ]
+    ]
+   },
+   {
+    "t": "From the late 18th Dynasty, about 1300 BCE, the lids of the jars took the heads of the four gods: a man, a baboon, a jackal and a falcon. A jar with a human head is not always Imsety, because all four could be shown with human heads.",
+    "k": "conventional",
+    "s": [
+     [
+      "Sons of Horus (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=358"
+     ],
+     [
+      "Imsety (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=59"
+     ]
+    ]
+   },
+   {
+    "t": "A goddess stood behind each of them: Isis with Imsety, Nephthys with Hapy, Neith with Duamutef and Selket with Qebehsenuef.",
+    "k": "documented",
+    "s": [
+     "Sons of Horus (Global Egyptian Museum)",
+     "https://www.globalegyptianmuseum.org/glossary.aspx?id=358"
+    ]
+   },
+   {
+    "t": "Each had his own quarter of the world: Imsety the south, Hapy the north, Duamutef the east and Qebehsenuef the west. They were shown near the four corners of coffins.",
+    "k": "documented",
+    "s": [
+     [
+      "Sons of Horus (Global Egyptian Museum)",
+      "https://www.globalegyptianmuseum.org/glossary.aspx?id=358"
+     ],
+     [
+      "Allen, The Ancient Egyptian Pyramid Texts (SBL Press, 2015)",
+      "https://www.sbl-site.org/wp-content/uploads/2024/11/AncientEgyptianPyramid_Allen_SBL.pdf"
+     ]
+    ]
+   },
+   {
+    "t": "Small figures of the four, often of blue-green faience, were laid between the wrappings of the mummy.",
+    "k": "documented",
+    "s": [
+     "Sons of Horus (Global Egyptian Museum)",
+     "https://www.globalegyptianmuseum.org/glossary.aspx?id=358"
+    ]
+   }
+  ],
+  "myths": [
+   {
+    "n": "The ladder to the sky",
+    "t": "The four stand up, tie a rope ladder and make it firm, so that the dead king can climb to the sky.",
+    "told": "Pyramid Texts, spell 688",
+    "k": "documented",
+    "s": [
+     "Allen, The Ancient Egyptian Pyramid Texts (SBL Press, 2015)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/AncientEgyptianPyramid_Allen_SBL.pdf"
+    ]
+   },
+   {
+    "n": "No hunger and no thirst",
+    "t": "They take the hunger from the king’s belly and the thirst from his lips.",
+    "told": "Pyramid Texts, spell 338",
+    "k": "documented",
+    "s": [
+     "Allen, The Ancient Egyptian Pyramid Texts (SBL Press, 2015)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/AncientEgyptianPyramid_Allen_SBL.pdf"
+    ]
+   },
+   {
+    "n": "Carrying Osiris",
+    "t": "They are told to carry their father Osiris, to strike Seth and to save Osiris from him before dawn.",
+    "told": "Pyramid Texts, spells 541 and 545",
+    "k": "documented",
+    "s": [
+     "Allen, The Ancient Egyptian Pyramid Texts (SBL Press, 2015)",
+     "https://www.sbl-site.org/wp-content/uploads/2024/11/AncientEgyptianPyramid_Allen_SBL.pdf"
+    ]
+   }
+  ],
+  "img": [
+   {
+    "src": "gods-img/sonshorus-1.jpg",
+    "cap": "Imsety, with a human head",
+    "date": "about 400 to 30 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/564551",
+    "by": "Metropolitan Museum of Art, 12.182.37b",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/sonshorus-2.jpg",
+    "cap": "Hapy, with a baboon’s head. He is not Hapi, the god of the Nile flood",
+    "date": "about 400 to 30 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/564553",
+    "by": "Metropolitan Museum of Art, 12.182.37d",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/sonshorus-3.jpg",
+    "cap": "Duamutef, with a jackal’s head",
+    "date": "about 400 to 30 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/551149",
+    "by": "Metropolitan Museum of Art, 12.182.37a",
+    "lic": "CC0"
+   },
+   {
+    "src": "gods-img/sonshorus-4.jpg",
+    "cap": "Qebehsenuef, with a falcon’s head",
+    "date": "about 400 to 30 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/564552",
+    "by": "Metropolitan Museum of Art, 12.182.37c",
+    "lic": "CC0"
+   }
+  ],
+  "wimg": [
+   {
+    "src": "gods-img/sonshorus-5.jpg",
+    "cap": "A set of four jars. British Museum",
+    "date": "25th Dynasty, about 747 to 656 BCE",
+    "page": "https://commons.wikimedia.org/wiki/File:Canopic_jars_BM_4SoH.jpg",
+    "by": "Wikimedia Commons",
+    "lic": "Public domain"
+   },
+   {
+    "src": "gods-img/sonshorus-6.jpg",
+    "cap": "A jar with the baboon head of Hapy, who guards the lungs",
+    "date": "664 to 525 BCE",
+    "page": "https://www.metmuseum.org/art/collection/search/550883",
+    "by": "Metropolitan Museum of Art, 10.178.1a, b",
+    "lic": "CC0"
+   }
+  ],
+  "mimg": [
+   {
+    "src": "gods-img/sonshorus-7.jpg",
+    "cap": "The four sons stand on a lotus before Osiris, where the dead are judged. Temple of Hathor, Deir el-Medina",
+    "date": "Ptolemaic period",
+    "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Deir_el-Medina_22.JPG",
+    "by": "Olaf Tausch, Wikimedia Commons",
+    "lic": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   }
+  ]
+ },
  "atum": {
   "temples": [
    {
@@ -7237,7 +7757,7 @@ window.LORE={
    {
     "n": "Gebel el-Silsila",
     "w": "13th to 12th century BCE",
-    "t": "Seti I, Ramesses II, Merenptah and Ramesses III had stelae carved in the rock beside the river, asking Hapy for a good flood.",
+    "t": "Seti I, Ramesses II, Merenptah and Ramesses III had stelae carved in the rock beside the river, asking Hapi for a good flood.",
     "k": "documented",
     "s": [
      "The Nile Stelae (Egyptian Ministry of Antiquities)",
@@ -7280,7 +7800,7 @@ window.LORE={
   "img": [
    {
     "src": "gods-img/hapi-1.jpg",
-    "cap": "The Nile god Hapy, granite, from the Faiyum. Berlin",
+    "cap": "The Nile god Hapi, granite, from the Faiyum. Berlin",
     "date": "about 1800 BCE",
     "page": "https://commons.wikimedia.org/wiki/File:Upper_part_of_a_statue_of_the_Nile_God_Hapi,_granite._From_Faiyum,_Egypt,_12th_Dynasty,_c._1800_BCE._Neues_Museum.jpg",
     "by": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons",
@@ -7289,7 +7809,7 @@ window.LORE={
    },
    {
     "src": "gods-img/hapi-2.jpg",
-    "cap": "Hapy on a slab from Koptos. Petrie Museum",
+    "cap": "Hapi on a slab from Koptos. Petrie Museum",
     "date": "12th Dynasty",
     "page": "https://commons.wikimedia.org/wiki/File:Limestone_slab_showing_the_Nile_flood_god_Hapy._12th_Dynasty._From_the_foundations_of_the_temple_of_Thutmose_III,_Koptos,_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology,_London.jpg",
     "by": "Osama Shukir Muhammed Amin FRCP(Glasg), Wikimedia Commons",

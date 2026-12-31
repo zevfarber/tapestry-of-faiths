@@ -4809,6 +4809,60 @@ window.LORE={
   "mimg": []
  },
  "melqart": {
+  "names": [
+   {
+    "t": "Melqart is the Phoenician milk qart, “King of the City”. In Hebrew letters that is מלך קרת. The city is Tyre.",
+    "k": "documented",
+    "s": [
+     [
+      "Melqart (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/melqart"
+     ],
+     [
+      "Álvarez-Martí-Aguilar, The Egyptian Heracles of Gades (University of Málaga)",
+      "https://riuma.uma.es/bitstreams/733d171c-f25c-4e2a-8bb1-6c2685db04c6/download"
+     ]
+    ]
+   },
+   {
+    "t": "So it is a title that came to be used as a name, as Baal (“lord”) was. He was also called Baal Sur, “Lord of Tyre”. Two stones from Malta address him as “our lord Melqart, Lord of Tyre”. The word for “our lord” there comes from adon, as Adonai does in Hebrew and Adonis in Greek.",
+    "k": "documented",
+    "s": [
+     [
+      "Melqart (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/melqart"
+     ],
+     [
+      "The Cippi of Melqart from Malta, translation (Ancient Origins)",
+      "https://www.ancient-origins.net/node/6461"
+     ],
+     [
+      "Cippi of Melqart, Phoenician text (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Cippi_of_Melqart"
+     ],
+     [
+      "Lipiński, Adonis (Encyclopedia of Religion)",
+      "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/adonis"
+     ]
+    ]
+   },
+   {
+    "t": "Milkom, the god of the Ammonites, has a name from the same root, mlk, “king”. Under Persian rule he seems to have been identified with Melqart.",
+    "k": "conventional",
+    "s": [
+     "Hübner, Ammon (Encyclopedia of the Bible and Its Reception)",
+     "https://courses.edx.org/asset-v1:IsraelX+BIBARC101+3T2019+type@asset+block/Ammon_Ammonite_EBR_online.pdf"
+    ]
+   },
+   {
+    "t": "Some have read “the city” as the city of the dead. The encyclopedia cited here does not find this convincing.",
+    "k": "theoretical",
+    "s": [
+     "Melqart (Encyclopedia of Religion)",
+     "https://www.encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/melqart"
+    ]
+   }
+  ],
   "temples": [
    {
     "n": "Tyre",

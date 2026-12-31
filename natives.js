@@ -149,5 +149,6 @@ window.NATIVE={
  pmb:['','O’ob','the people’s own name'],
  kqc:['','Kaqchikel · Cholq’ij','their own name, and the 260-day calendar'],
  plw:['','palawa','their own name; palawa kani is the revived language'],
+ ewe:['','Eʋe · trɔ̃','their own name, and the word for their deities'],
  ykt:['','Yokot’an','the people’s own name for themselves and their language']
 };

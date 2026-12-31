@@ -4736,6 +4736,30 @@ window.LORE={
   ]
  },
  "yarikh": {
+  "names": [
+   {
+    "t": "Yarikh, yrḫ, is the ordinary word for the moon at Ugarit. The same word is found in Hebrew as yareach (ירח) and in Phoenician.",
+    "k": "documented",
+    "s": [
+     "Militarev, wordlist of Semitic, items 35 to 54 (Journal of Language Relationship)",
+     "https://jolr.ru/files/(57)jlr2011-5(69-95).pdf"
+    ]
+   },
+   {
+    "t": "Various scholars have proposed that it is also related to iah or yah, the Egyptian word for the moon and the name of the Egyptian moon god. The difficulty is the middle sound: Semitic has r where Egyptian has ayin, and that is not a regular match. Gábor Takács doubts the link, and Alexander Militarev agrees but thinks it may yet be shown. The question is about the two words. It does not show that worshippers took the two gods for one.",
+    "k": "theoretical",
+    "s": [
+     [
+      "Satzinger, The Egyptian Connection: Egyptian and the Semitic Languages (University of Vienna)",
+      "https://homepage.univie.ac.at/helmut.satzinger/Texte/EgnSem01.pdf"
+     ],
+     [
+      "Militarev, wordlist of Semitic, items 35 to 54 (Journal of Language Relationship)",
+      "https://jolr.ru/files/(57)jlr2011-5(69-95).pdf"
+     ]
+    ]
+   }
+  ],
   "temples": [
    {
     "n": "Ugarit",
@@ -5568,6 +5592,30 @@ window.LORE={
   "mimg": []
  },
  "iah": {
+  "names": [
+   {
+    "t": "Iah, also written Yah, is the ordinary Egyptian word for the moon.",
+    "k": "documented",
+    "s": [
+     "García Fernández, El dios luna Iah (doctoral thesis, 2017)",
+     "https://portalcientifico.uah.es/documentos/6235614773242a6be9735dd8?lang=fr"
+    ]
+   },
+   {
+    "t": "Various scholars have proposed that it is related to the Semitic word for the moon, which is yareach (ירח) in Hebrew and Yarikh, the name of the moon god, at Ugarit. The difficulty is the middle sound: Semitic has r where Egyptian has ayin, and that is not a regular match. Gábor Takács doubts the link, and Alexander Militarev agrees but thinks it may yet be shown. The question is about the two words. It does not show that worshippers took the two gods for one.",
+    "k": "theoretical",
+    "s": [
+     [
+      "Satzinger, The Egyptian Connection: Egyptian and the Semitic Languages (University of Vienna)",
+      "https://homepage.univie.ac.at/helmut.satzinger/Texte/EgnSem01.pdf"
+     ],
+     [
+      "Militarev, wordlist of Semitic, items 35 to 54 (Journal of Language Relationship)",
+      "https://jolr.ru/files/(57)jlr2011-5(69-95).pdf"
+     ]
+    ]
+   }
+  ],
   "temples": [
    {
     "n": "The Memphis area",

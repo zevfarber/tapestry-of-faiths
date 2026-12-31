@@ -1123,3 +1123,18 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 795 | Name it | Wabanaki religion | Koluskap, the Dawnland and the Penobscot, Passamaquoddy and Maliseet | queued |
 | 796 | Name it | Washoe religion | Lake Tahoe, the pine-nut harvest and the peyote road | queued |
 | 797 | Name it | K’iche’ Maya religion | Q’umarkaj, the Popol Vuh, the daykeepers of Momostenango and Chichicastenango | queued |
+
+## Round 67 (drafted 31 Dec 2026; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 798 | Name it | Tuareg (Kel Tamasheq) religion | Islam and the kel essuf spirits, the tende possession songs, the Sahara and Sahel | queued |
+| 799 | Name it | Lebu religion | the rab spirits, ndëpp healing and the Cap-Vert peninsula of Dakar | queued |
+| 800 | Name it | Bijagós religion | the island shrines, the women priestesses and the Orango queens | queued |
+| 801 | Name it | Songhay and Zarma possession religion | the holle spirits, Dongo the thunder and the Niger river towns | queued |
+| 802 | Name it | Dagomba religion | the tindana earth priests, the Ya Na's kingship and Damba | queued |
+| 803 | Name it | Lunda religion | Lueji and Chibinda Ilunga, the Mwant Yav kingship | queued |
+| 804 | Name it | Punu religion | the white okuyi masks and the forests of southern Gabon | queued |
+| 805 | Name it | Vedda religion | the yaku ancestor spirits and the Wanniyala-Aetto of Sri Lanka | queued |
+| 806 | Name it | Moken religion | the sea nomads of the Andaman Sea and the lobong spirit posts | queued |
+| 807 | Name it | Karamojong religion | Akuj, the age-sets and the cattle of north-eastern Uganda | queued |

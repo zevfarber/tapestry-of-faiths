@@ -173,6 +173,7 @@ function openGod(id){const g=GB.get(id);if(!g)return;const r=RB.get(g.r);
   const L=LORE[id]||{};const imgs=(L.img||[]).length?pics(L.img):(g.img||[]).length?`<div class="imgs">${g.img.map(i=>`<figure><a href="${esc(i.page)}" target="_blank" rel="noopener"><img src="${esc(i.src)}" alt="${esc(i.cap)}" loading="lazy"></a><figcaption>${esc(i.cap)}</figcaption></figure>`).join('')}</div>`:'<p class="note">Photographs of surviving images are being gathered; for now the description above is drawn from the art and texts.</p>';
   ov.innerHTML=`<div class="det" style="--c:${r.color}"><button class="x" aria-label="Close">×</button><h3>${esc(g.name)}</h3><div class="sub">${g.also?.length?esc(g.also.join(', '))+' · ':''}${esc(r.name)}</div>
   <div class="of">Sphere: ${esc(g.of)}</div><p>${esc(g.t)}</p>
+  ${(L.names||[]).length?`<h4>The name</h4>${L.names.map(m=>`<div class="item"><p>${esc(m.t)}</p><span class="kd" style="margin-left:0">${KD[m.k]}</span> ${srcH(m.s)}</div>`).join('')}`:''}
   <h4>How the god is shown</h4><p>${esc(g.look||'')}</p>
   <h4>Images</h4>${imgs}
   <h4>When worshipped</h4>${tl(g)}<p class="note">${g.w?`About ${yr(g.w[0])} to ${yr(g.w[1])}. First attested: ${esc(g.att[1])} (${yr(g.att[0])}, ${esc(g.att[2])}).`:''}</p>

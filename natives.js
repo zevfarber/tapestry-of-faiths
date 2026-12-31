@@ -148,5 +148,6 @@ window.NATIVE={
  grj:['','Warihó · Makurawe','their own names, in Chihuahua and Sonora'],
  pmb:['','O’ob','the people’s own name'],
  kqc:['','Kaqchikel · Cholq’ij','their own name, and the 260-day calendar'],
+ plw:['','palawa','their own name; palawa kani is the revived language'],
  ykt:['','Yokot’an','the people’s own name for themselves and their language']
 };

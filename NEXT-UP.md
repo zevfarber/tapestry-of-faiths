@@ -1114,7 +1114,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 |---|---|---|---|---|
 | 787 | Name it | Torres Strait Islander religion | Malo-Bomai, the zogo shrines and the Coming of the Light (1871) | added 31 Dec 2026 |
 | 788 | Name it | Kulin religion | Bunjil and Waa, the peoples around Port Phillip and the Wurundjeri | added 31 Dec 2026 |
-| 789 | Name it | Palawa (Tasmanian Aboriginal) religion | what the records keep, the 19th-century catastrophe and today's renewal | queued |
+| 789 | Name it | Palawa (Tasmanian Aboriginal) religion | what the records keep, the 19th-century catastrophe and today's renewal | added 31 Dec 2026 |
 | 790 | Name it | Ewe religion | the trɔ̃ deities, Notsie and the Hogbetsotso festival | queued |
 | 791 | Name it | Bwa religion | Do, the leaf and fibre masks and the wooden masks of Burkina Faso | queued |
 | 792 | Name it | Sakalava religion | the royal relics, tromba spirit possession and the fanompoana service | queued |

@@ -1120,7 +1120,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 792 | Name it | Sakalava religion | the royal relics, tromba spirit possession and the fanompoana service | added 1 Jan 2027 |
 | 793 | Name it | Yagán and Kawésqar religion | the canoe peoples of Tierra del Fuego and Gusinde's records | added 1 Jan 2027 |
 | 794 | Name it | Awajún religion | arútam visions, the Marañón forests and Bagua (2009) | added 1 Jan 2027 |
-| 795 | Name it | Wabanaki religion | Koluskap, the Dawnland and the Penobscot, Passamaquoddy and Maliseet | queued |
+| 795 | Name it | Wabanaki religion | Koluskap, the Dawnland and the Penobscot, Passamaquoddy and Maliseet | added 1 Jan 2027 |
 | 796 | Name it | Washoe religion | Lake Tahoe, the pine-nut harvest and the peyote road | queued |
 | 797 | Name it | K’iche’ Maya religion | Q’umarkaj, the Popol Vuh, the daykeepers of Momostenango and Chichicastenango | queued |
 

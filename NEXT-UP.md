@@ -1128,7 +1128,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 
 | # | Kind | Unit | Notes | Status |
 |---|---|---|---|---|
-| 798 | Name it | Tuareg (Kel Tamasheq) religion | Islam and the kel essuf spirits, the tende possession songs, the Sahara and Sahel | queued |
+| 798 | Name it | Tuareg (Kel Tamasheq) religion | Islam and the kel essuf spirits, the tende possession songs, the Sahara and Sahel | added 2 Jan 2027 |
 | 799 | Name it | Lebu religion | the rab spirits, ndëpp healing and the Cap-Vert peninsula of Dakar | queued |
 | 800 | Name it | Bijagós religion | the island shrines, the women priestesses and the Orango queens | queued |
 | 801 | Name it | Songhay and Zarma possession religion | the holle spirits, Dongo the thunder and the Niger river towns | queued |

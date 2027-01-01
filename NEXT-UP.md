@@ -1118,7 +1118,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 790 | Name it | Ewe religion | the trɔ̃ deities, Notsie and the Hogbetsotso festival | added 31 Dec 2026 |
 | 791 | Name it | Bwa religion | Do, the leaf and fibre masks and the wooden masks of Burkina Faso | added 31 Dec 2026 |
 | 792 | Name it | Sakalava religion | the royal relics, tromba spirit possession and the fanompoana service | added 1 Jan 2027 |
-| 793 | Name it | Yagán and Kawésqar religion | the canoe peoples of Tierra del Fuego and Gusinde's records | queued |
+| 793 | Name it | Yagán and Kawésqar religion | the canoe peoples of Tierra del Fuego and Gusinde's records | added 1 Jan 2027 |
 | 794 | Name it | Awajún religion | arútam visions, the Marañón forests and Bagua (2009) | queued |
 | 795 | Name it | Wabanaki religion | Koluskap, the Dawnland and the Penobscot, Passamaquoddy and Maliseet | queued |
 | 796 | Name it | Washoe religion | Lake Tahoe, the pine-nut harvest and the peyote road | queued |

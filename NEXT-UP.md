@@ -1122,7 +1122,7 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 794 | Name it | Awajún religion | arútam visions, the Marañón forests and Bagua (2009) | added 1 Jan 2027 |
 | 795 | Name it | Wabanaki religion | Koluskap, the Dawnland and the Penobscot, Passamaquoddy and Maliseet | added 1 Jan 2027 |
 | 796 | Name it | Nyoro religion | Kitara, the Bacwezi spirits, kubandwa mediumship and Mubende (swapped in: Washo religion is already on the globe) | added 1 Jan 2027 |
-| 797 | Name it | K’iche’ Maya religion | Q’umarkaj, the Popol Vuh, the daykeepers of Momostenango and Chichicastenango | queued |
+| 797 | Name it | K’iche’ Maya religion | Q’umarkaj, the Popol Vuh, the daykeepers of Momostenango and Chichicastenango | added 1 Jan 2027 |
 
 ## Round 67 (drafted 31 Dec 2026; open to swaps)
 

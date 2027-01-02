@@ -1131,10 +1131,25 @@ Each unit fills the gods page for one pantheon: a record per god (name and other
 | 798 | Name it | Tuareg (Kel Tamasheq) religion | Islam and the kel essuf spirits, the tende possession songs, the Sahara and Sahel | added 2 Jan 2027 |
 | 799 | Name it | Lebu religion | the rab spirits, ndëpp healing and the Cap-Vert peninsula of Dakar | added 2 Jan 2027 |
 | 800 | Name it | Balanta religion | Nhaala, the age grades and the Kiyang-yang movement (swapped in: Bijagó religion is already on the globe) | added 2 Jan 2027 |
-| 801 | Name it | Songhay and Zarma possession religion | the holle spirits, Dongo the thunder and the Niger river towns | queued |
+| 801 | Name it | Soninke religion | Wagadu, the serpent Bida and the Soninke clerical towns (swapped in: Songhay and Zarma spirit religion is already on the globe) | queued |
 | 802 | Name it | Dagomba religion | the tindana earth priests, the Ya Na's kingship and Damba | queued |
 | 803 | Name it | Lunda religion | Lueji and Chibinda Ilunga, the Mwant Yav kingship | queued |
 | 804 | Name it | Punu religion | the white okuyi masks and the forests of southern Gabon | queued |
 | 805 | Name it | Vedda religion | the yaku ancestor spirits and the Wanniyala-Aetto of Sri Lanka | queued |
 | 806 | Name it | Moken religion | the sea nomads of the Andaman Sea and the lobong spirit posts | queued |
 | 807 | Name it | Karamojong religion | Akuj, the age-sets and the cattle of north-eastern Uganda | queued |
+
+## Round 68 (drafted 2 Jan 2027; open to swaps)
+
+| # | Kind | Unit | Notes | Status |
+|---|---|---|---|---|
+| 808 | Name it | Grebo religion | the Grebo of Cape Palmas and the prophet William Wadé Harris (1913) | queued |
+| 809 | Name it | Nzema religion | the Kundum festival of the Nzema and Ahanta | queued |
+| 810 | Name it | Kuranko religion | initiation, the bush spirits and Kuranko storytelling | queued |
+| 811 | Name it | Ye’kwana religion | Wanadi and the Watunna cycle of the upper Orinoco | queued |
+| 812 | Name it | Piaroa religion | Wahari, the ruwang shamans and the Orinoco forests | queued |
+| 813 | Name it | Araweté religion | the Maï gods, the shamans' songs and the Xingu | queued |
+| 814 | Name it | Karajá (Iny) religion | the Araguaia river, the masked dances and the ritxòkò figures | queued |
+| 815 | Name it | Kofán religion | yagé ceremonies and the Aguarico river | queued |
+| 816 | Name it | Siraya religion | Alizu, the pot shrines and the plains of south-west Taiwan | queued |
+| 817 | Name it | Maranao religion | the Darangen epic, Lake Lanao and Islam in Mindanao | queued |
